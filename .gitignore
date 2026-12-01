@@ -1,0 +1,36 @@
+# 数据目录（本地，不提交）
+data/raw/
+data/processed/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# 环境变量（含密钥）
+.env
+
+# 日志 / 临时 / 缓存
+*.log
+*.tmp
+*.npy
+data/eval/q_emb_*.npy
+_temp_*
+debug_*
+
+# 模型权重（本地下载，不入库）
+models/
+*.pt
+*.bin
+*.safetensors
+*.gguf
+
+# 其他
+.cache/
+chroma_db/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

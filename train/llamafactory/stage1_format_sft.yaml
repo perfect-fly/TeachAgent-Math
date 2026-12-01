@@ -1,0 +1,41 @@
+### 两阶段对齐：格式对齐 → 能力对齐（Qwen2.5-7B-Instruct + LoRA）
+### 用法（在 LLaMA-Factory 目录下）：
+###   llamafactory-cli train <本文件路径>
+### 注意：先把 data/sft/*.jsonl 复制到 LLaMA-Factory/data/，
+###       并把 dataset_info.json 合并进 LLaMA-Factory/data/dataset_info.json
+
+### === Stage 1：格式对齐（单轮 L1/L2/L3 输出契约）===
+model_name_or_path: Qwen/Qwen2.5-7B-Instruct
+stage: sft
+do_train: true
+finetuning_type: lora
+lora_target: all
+lora_rank: 16
+lora_alpha: 32
+lora_dropout: 0.05
+
+dataset: format_train
+eval_dataset: format_val
+template: qwen
+cutoff_len: 4096
+overwrite_cache: true
+preprocessing_num_workers: 8
+
+output_dir: saves/qwen2.5-7b/lora/format
+logging_steps: 10
+save_steps: 500
+plot_loss: true
+overwrite_output_dir: true
+
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 8
+learning_rate: 1.0e-4
+num_train_epochs: 3.0
+lr_scheduler_type: cosine
+warmup_ratio: 0.1
+bf16: true
+ddp_timeout: 180000000
+
+per_device_eval_batch_size: 1
+eval_strategy: steps
+eval_steps: 500

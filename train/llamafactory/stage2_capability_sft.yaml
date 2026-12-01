@@ -1,0 +1,39 @@
+### Stage 2：能力对齐（多轮苏格拉底引导）
+### 用法：llamafactory-cli train <本文件路径>
+### 从 Stage 1 的 LoRA 继续训练（adapter_name_or_path 指向 stage1 输出）
+
+model_name_or_path: Qwen/Qwen2.5-7B-Instruct
+adapter_name_or_path: saves/qwen2.5-7b/lora/format
+stage: sft
+do_train: true
+finetuning_type: lora
+lora_target: all
+lora_rank: 16
+lora_alpha: 32
+lora_dropout: 0.05
+
+dataset: capability_train
+eval_dataset: capability_val
+template: qwen
+cutoff_len: 4096
+overwrite_cache: true
+preprocessing_num_workers: 8
+
+output_dir: saves/qwen2.5-7b/lora/capability
+logging_steps: 10
+save_steps: 200
+plot_loss: true
+overwrite_output_dir: true
+
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 8
+learning_rate: 5.0e-5
+num_train_epochs: 3.0
+lr_scheduler_type: cosine
+warmup_ratio: 0.1
+bf16: true
+ddp_timeout: 180000000
+
+per_device_eval_batch_size: 1
+eval_strategy: steps
+eval_steps: 200

@@ -1,0 +1,608 @@
+{
+ "n": 100,
+ "judge": "glm-4-flash",
+ "base_acc": 0.96,
+ "rag_acc": 1.0,
+ "rows": [
+  {
+   "gold": "C",
+   "judge_base": "C",
+   "judge_rag": "C",
+   "lat": 34.59526515007019
+  },
+  {
+   "gold": "C",
+   "judge_base": "C",
+   "judge_rag": "C",
+   "lat": 35.8183319568634
+  },
+  {
+   "gold": "A",
+   "judge_base": "A",
+   "judge_rag": "A",
+   "lat": 38.235530853271484
+  },
+  {
+   "gold": "C",
+   "judge_base": "C",
+   "judge_rag": "C",
+   "lat": 38.51160025596619
+  },
+  {
+   "gold": "C",
+   "judge_base": "B",
+   "judge_rag": "C",
+   "lat": 39.01056790351868
+  },
+  {
+   "gold": "C",
+   "judge_base": "C",
+   "judge_rag": "C",
+   "lat": 39.884613037109375
+  },
+  {
+   "gold": "C",
+   "judge_base": "C",
+   "judge_rag": "C",
+   "lat": 20.89765739440918
+  },
+  {
+   "gold": "D",
+   "judge_base": "D",
+   "judge_rag": "D",
+   "lat": 33.54280376434326
+  },
+  {
+   "gold": "D",
+   "judge_base": "D",
+   "judge_rag": "D",
+   "lat": 30.50309419631958
+  },
+  {
+   "gold": "D",
+   "judge_base": "D",
+   "judge_rag": "D",
+   "lat": 32.35133171081543
+  },
+  {
+   "gold": "C",
+   "judge_base": "C",
+   "judge_rag": "C",
+   "lat": 17.497393369674683
+  },
+  {
+   "gold": "B",
+   "judge_base": "B",
+   "judge_rag": "B",
+   "lat": 37.23632764816284
+  },
+  {
+   "gold": "B",
+   "judge_base": "B",
+   "judge_rag": "B",
+   "lat": 16.660428524017334
+  },
+  {
+   "gold": "A",
+   "judge_base": "A",
+   "judge_rag": "A",
+   "lat": 25.702431678771973
+  },
+  {
+   "gold": "A",
+   "judge_base": "A",
+   "judge_rag": "A",
+   "lat": 25.849334478378296
+  },
+  {
+   "gold": "D",
+   "judge_base": "D",
+   "judge_rag": "D",
+   "lat": 22.964609622955322
+  },
+  {
+   "gold": "A",
+   "judge_base": "A",
+   "judge_rag": "A",
+   "lat": 21.402867794036865
+  },
+  {
+   "gold": "D",
+   "judge_base": "D",
+   "judge_rag": "D",
+   "lat": 65.7838933467865
+  },
+  {
+   "gold": "C",
+   "judge_base": "C",
+   "judge_rag": "C",
+   "lat": 15.587494850158691
+  },
+  {
+   "gold": "D",
+   "judge_base": "D",
+   "judge_rag": "D",
+   "lat": 23.483174800872803
+  },
+  {
+   "gold": "C",
+   "judge_base": "C",
+   "judge_rag": "C",
+   "lat": 19.255486965179443
+  },
+  {
+   "gold": "A",
+   "judge_base": "A",
+   "judge_rag": "A",
+   "lat": 19.598010540008545
+  },
+  {
+   "gold": "D",
+   "judge_base": "D",
+   "judge_rag": "D",
+   "lat": 24.221022844314575
+  },
+  {
+   "gold": "C",
+   "judge_base": "C",
+   "judge_rag": "C",
+   "lat": 15.553075313568115
+  },
+  {
+   "gold": "D",
+   "judge_base": "D",
+   "judge_rag": "D",
+   "lat": 11.773703813552856
+  },
+  {
+   "gold": "C",
+   "judge_base": "C",
+   "judge_rag": "C",
+   "lat": 10.068013906478882
+  },
+  {
+   "gold": "D",
+   "judge_base": "D",
+   "judge_rag": "D",
+   "lat": 11.120200395584106
+  },
+  {
+   "gold": "B",
+   "judge_base": "B",
+   "judge_rag": "B",
+   "lat": 15.831837177276611
+  },
+  {
+   "gold": "D",
+   "judge_base": "D",
+   "judge_rag": "D",
+   "lat": 19.648929357528687
+  },
+  {
+   "gold": "D",
+   "judge_base": "D",
+   "judge_rag": "D",
+   "lat": 18.332195520401
+  },
+  {
+   "gold": "A",
+   "judge_base": "A",
+   "judge_rag": "A",
+   "lat": 11.664930820465088
+  },
+  {
+   "gold": "B",
+   "judge_base": "B",
+   "judge_rag": "B",
+   "lat": 19.166000604629517
+  },
+  {
+   "gold": "D",
+   "judge_base": "D",
+   "judge_rag": "D",
+   "lat": 18.733264923095703
+  },
+  {
+   "gold": "D",
+   "judge_base": "D",
+   "judge_rag": "D",
+   "lat": 11.207164287567139
+  },
+  {
+   "gold": "C",
+   "judge_base": "C",
+   "judge_rag": "C",
+   "lat": 8.271384000778198
+  },
+  {
+   "gold": "C",
+   "judge_base": "C",
+   "judge_rag": "C",
+   "lat": 14.338667392730713
+  },
+  {
+   "gold": "A",
+   "judge_base": "A",
+   "judge_rag": "A",
+   "lat": 21.768423318862915
+  },
+  {
+   "gold": "D",
+   "judge_base": "D",
+   "judge_rag": "D",
+   "lat": 27.961861848831177
+  },
+  {
+   "gold": "C",
+   "judge_base": "C",
+   "judge_rag": "C",
+   "lat": 21.5190851688385
+  },
+  {
+   "gold": "B",
+   "judge_base": "B",
+   "judge_rag": "B",
+   "lat": 27.718234300613403
+  },
+  {
+   "gold": "C",
+   "judge_base": "C",
+   "judge_rag": "C",
+   "lat": 30.8643798828125
+  },
+  {
+   "gold": "B",
+   "judge_base": "B",
+   "judge_rag": "B",
+   "lat": 26.05206561088562
+  },
+  {
+   "gold": "C",
+   "judge_base": "C",
+   "judge_rag": "C",
+   "lat": 25.52883529663086
+  },
+  {
+   "gold": "D",
+   "judge_base": "D",
+   "judge_rag": "D",
+   "lat": 31.744941473007202
+  },
+  {
+   "gold": "B",
+   "judge_base": "B",
+   "judge_rag": "B",
+   "lat": 37.888949394226074
+  },
+  {
+   "gold": "C",
+   "judge_base": "C",
+   "judge_rag": "C",
+   "lat": 43.28601264953613
+  },
+  {
+   "gold": "A",
+   "judge_base": "A",
+   "judge_rag": "A",
+   "lat": 43.12784457206726
+  },
+  {
+   "gold": "B",
+   "judge_base": "B",
+   "judge_rag": "B",
+   "lat": 42.25132131576538
+  },
+  {
+   "gold": "D",
+   "judge_base": "D",
+   "judge_rag": "D",
+   "lat": 18.022821187973022
+  },
+  {
+   "gold": "D",
+   "judge_base": "D",
+   "judge_rag": "D",
+   "lat": 24.756489038467407
+  },
+  {
+   "gold": "B",
+   "judge_base": "B",
+   "judge_rag": "B",
+   "lat": 14.100485801696777
+  },
+  {
+   "gold": "D",
+   "judge_base": "D",
+   "judge_rag": "D",
+   "lat": 11.589523792266846
+  },
+  {
+   "gold": "D",
+   "judge_base": "B",
+   "judge_rag": "D",
+   "lat": 19.031116724014282
+  },
+  {
+   "gold": "C",
+   "judge_base": "C",
+   "judge_rag": "C",
+   "lat": 13.363139629364014
+  },
+  {
+   "gold": "B",
+   "judge_base": "B",
+   "judge_rag": "B",
+   "lat": 21.62934923171997
+  },
+  {
+   "gold": "B",
+   "judge_base": "B",
+   "judge_rag": "B",
+   "lat": 16.949750661849976
+  },
+  {
+   "gold": "C",
+   "judge_base": "C",
+   "judge_rag": "C",
+   "lat": 18.326066493988037
+  },
+  {
+   "gold": "A",
+   "judge_base": "A",
+   "judge_rag": "A",
+   "lat": 23.099188089370728
+  },
+  {
+   "gold": "B",
+   "judge_base": "B",
+   "judge_rag": "B",
+   "lat": 18.80816912651062
+  },
+  {
+   "gold": "B",
+   "judge_base": "B",
+   "judge_rag": "B",
+   "lat": 15.154367685317993
+  },
+  {
+   "gold": "A",
+   "judge_base": "A",
+   "judge_rag": "A",
+   "lat": 18.53144598007202
+  },
+  {
+   "gold": "B",
+   "judge_base": "B",
+   "judge_rag": "B",
+   "lat": 14.663767576217651
+  },
+  {
+   "gold": "C",
+   "judge_base": "C",
+   "judge_rag": "C",
+   "lat": 16.172046184539795
+  },
+  {
+   "gold": "D",
+   "judge_base": "D",
+   "judge_rag": "D",
+   "lat": 16.854511499404907
+  },
+  {
+   "gold": "B",
+   "judge_base": "B",
+   "judge_rag": "B",
+   "lat": 12.084300994873047
+  },
+  {
+   "gold": "C",
+   "judge_base": "C",
+   "judge_rag": "C",
+   "lat": 14.260371685028076
+  },
+  {
+   "gold": "C",
+   "judge_base": "C",
+   "judge_rag": "C",
+   "lat": 13.222070693969727
+  },
+  {
+   "gold": "D",
+   "judge_base": "D",
+   "judge_rag": "D",
+   "lat": 12.774906158447266
+  },
+  {
+   "gold": "D",
+   "judge_base": "D",
+   "judge_rag": "D",
+   "lat": 14.919088125228882
+  },
+  {
+   "gold": "D",
+   "judge_base": "C",
+   "judge_rag": "D",
+   "lat": 22.46832799911499
+  },
+  {
+   "gold": "B",
+   "judge_base": "B",
+   "judge_rag": "B",
+   "lat": 16.36269974708557
+  },
+  {
+   "gold": "D",
+   "judge_base": "D",
+   "judge_rag": "D",
+   "lat": 14.669897079467773
+  },
+  {
+   "gold": "D",
+   "judge_base": "D",
+   "judge_rag": "D",
+   "lat": 19.116469383239746
+  },
+  {
+   "gold": "B",
+   "judge_base": "B",
+   "judge_rag": "B",
+   "lat": 10.275269746780396
+  },
+  {
+   "gold": "A",
+   "judge_base": "A",
+   "judge_rag": "A",
+   "lat": 18.31567144393921
+  },
+  {
+   "gold": "D",
+   "judge_base": "D",
+   "judge_rag": "D",
+   "lat": 11.915671586990356
+  },
+  {
+   "gold": "C",
+   "judge_base": "C",
+   "judge_rag": "C",
+   "lat": 18.91323161125183
+  },
+  {
+   "gold": "D",
+   "judge_base": "D",
+   "judge_rag": "D",
+   "lat": 14.783687591552734
+  },
+  {
+   "gold": "B",
+   "judge_base": "B",
+   "judge_rag": "B",
+   "lat": 17.500514268875122
+  },
+  {
+   "gold": "C",
+   "judge_base": "C",
+   "judge_rag": "C",
+   "lat": 15.841670513153076
+  },
+  {
+   "gold": "D",
+   "judge_base": "D",
+   "judge_rag": "D",
+   "lat": 11.288482666015625
+  },
+  {
+   "gold": "D",
+   "judge_base": "D",
+   "judge_rag": "D",
+   "lat": 15.709944486618042
+  },
+  {
+   "gold": "C",
+   "judge_base": "C",
+   "judge_rag": "C",
+   "lat": 17.66983151435852
+  },
+  {
+   "gold": "D",
+   "judge_base": "D",
+   "judge_rag": "D",
+   "lat": 25.35902976989746
+  },
+  {
+   "gold": "A",
+   "judge_base": "A",
+   "judge_rag": "A",
+   "lat": 17.824695348739624
+  },
+  {
+   "gold": "B",
+   "judge_base": "B",
+   "judge_rag": "B",
+   "lat": 12.007441520690918
+  },
+  {
+   "gold": "D",
+   "judge_base": "D",
+   "judge_rag": "D",
+   "lat": 8.591394901275635
+  },
+  {
+   "gold": "D",
+   "judge_base": "D",
+   "judge_rag": "D",
+   "lat": 13.609800338745117
+  },
+  {
+   "gold": "D",
+   "judge_base": "D",
+   "judge_rag": "D",
+   "lat": 14.22269868850708
+  },
+  {
+   "gold": "D",
+   "judge_base": "D",
+   "judge_rag": "D",
+   "lat": 15.058496475219727
+  },
+  {
+   "gold": "C",
+   "judge_base": "C",
+   "judge_rag": "C",
+   "lat": 14.89960789680481
+  },
+  {
+   "gold": "A",
+   "judge_base": "C",
+   "judge_rag": "A",
+   "lat": 21.31103515625
+  },
+  {
+   "gold": "A",
+   "judge_base": "A",
+   "judge_rag": "A",
+   "lat": 31.49596643447876
+  },
+  {
+   "gold": "D",
+   "judge_base": "D",
+   "judge_rag": "D",
+   "lat": 16.794904470443726
+  },
+  {
+   "gold": "A",
+   "judge_base": "A",
+   "judge_rag": "A",
+   "lat": 10.292667627334595
+  },
+  {
+   "gold": "B",
+   "judge_base": "B",
+   "judge_rag": "B",
+   "lat": 18.09710144996643
+  },
+  {
+   "gold": "B",
+   "judge_base": "B",
+   "judge_rag": "B",
+   "lat": 20.62768316268921
+  },
+  {
+   "gold": "B",
+   "judge_base": "B",
+   "judge_rag": "B",
+   "lat": 29.526788473129272
+  },
+  {
+   "gold": "B",
+   "judge_base": "B",
+   "judge_rag": "B",
+   "lat": 18.6855149269104
+  },
+  {
+   "gold": "C",
+   "judge_base": "C",
+   "judge_rag": "C",
+   "lat": 11.375968933105469
+  }
+ ]
+}

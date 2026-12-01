@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>MathRAG · 高中数学引导式教学助手</title>
+<script>
+  window.MathJax = {
+    tex: { inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['$$', '$$'], ['\\[', '\\]']] },
+    svg: { fontCache: 'global' }
+  };
+</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", "PingFang SC", sans-serif; background: #f6f7f9; color: #1f2328; }
+  header { background: #1f6feb; color: #fff; padding: 14px 20px; display: flex; align-items: center; gap: 12px; }
+  header h1 { font-size: 17px; margin: 0; font-weight: 600; }
+  header .sub { font-size: 12px; opacity: .85; }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 16px; display: grid; grid-template-columns: 1fr 320px; gap: 16px; }
+  @media (max-width: 900px) { .wrap { grid-template-columns: 1fr; } }
+  .chat { background: #fff; border-radius: 12px; box-shadow: 0 1px 4px rgba(0,0,0,.08); display: flex; flex-direction: column; height: 78vh; }
+  .messages { flex: 1; overflow-y: auto; padding: 16px; }
+  .msg { margin-bottom: 14px; display: flex; gap: 8px; }
+  .msg.user { justify-content: flex-end; }
+  .bubble { max-width: 85%; padding: 10px 14px; border-radius: 12px; line-height: 1.7; font-size: 14px; }
+  .user .bubble { background: #ddf4ff; }
+  .bot .bubble { background: #f3f4f6; }
+  .bubble .badge { display: inline-block; font-size: 11px; padding: 1px 6px; border-radius: 6px; margin-bottom: 6px; background: #e6f4ea; color: #1a7f37; }
+  .bubble .badge.warn { background: #fff8e1; color: #9a6700; }
+  .inputbar { display: flex; gap: 8px; padding: 12px; border-top: 1px solid #eaeef2; }
+  .inputbar textarea { flex: 1; resize: none; height: 60px; padding: 10px; border: 1px solid #d0d7de; border-radius: 8px; font-size: 14px; font-family: inherit; }
+  .inputbar button { padding: 0 18px; border: 0; border-radius: 8px; background: #1f6feb; color: #fff; font-size: 14px; cursor: pointer; }
+  .inputbar button:disabled { opacity: .5; cursor: wait; }
+  .controls { padding: 10px 12px 0; display: flex; gap: 14px; align-items: center; font-size: 13px; flex-wrap: wrap; }
+  .controls select, .controls label { font-size: 13px; }
+  .side { background: #fff; border-radius: 12px; box-shadow: 0 1px 4px rgba(0,0,0,.08); padding: 14px; height: 78vh; overflow-y: auto; }
+  .side h2 { font-size: 14px; margin: 0 0 10px; color: #57606a; }
+  .cite { border-left: 3px solid #1f6feb; padding: 6px 10px; margin-bottom: 10px; background: #f6f8fa; border-radius: 4px; font-size: 12px; line-height: 1.6; }
+  .cite .src { color: #1f6feb; font-weight: 600; margin-bottom: 3px; }
+  .hint { color: #8b949e; font-size: 12px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>MathRAG</h1>
+  <span class="sub">高中数学 · 引导式教学助手（RAG + sympy 校验 + DeepSeek）</span>
+</header>
+
+<div class="wrap">
+  <div class="chat">
+    <div class="controls">
+      <label>模式：
+        <select id="mode">
+          <option value="explain">讲解模式</option>
+          <option value="guided">引导模式</option>
+        </select>
+      </label>
+      <label id="levelBox" style="display:none">引导级别：
+        <select id="level">
+          <option value="1">1 启发提问</option>
+          <option value="2">2 关键提示</option>
+          <option value="3">3 完整讲解</option>
+        </select>
+      </label>
+      <button id="clearBtn" style="margin-left:auto;background:#eaeef2;color:#1f2328;border:0;border-radius:6px;padding:4px 10px;cursor:pointer;">清空对话</button>
+    </div>
+    <div class="messages" id="messages">
+      <div class="msg bot"><div class="bubble">你好！我是数学教学助手。你可以：<br>1. 问知识点（如"导数的几何意义是什么？"）<br>2. 问题目（如"求 f(x)=x³-3x 的单调区间"）<br>3. 切到"引导模式"，我会一步步引导你，不直接给答案。</div></div>
+    </div>
+    <div class="inputbar">
+      <textarea id="input" placeholder="输入数学问题（支持 LaTeX，如 f(x)=x^3-3x）..."></textarea>
+      <button id="sendBtn">发送</button>
+    </div>
+  </div>
+
+  <div class="side">
+    <h2>引用来源</h2>
+    <div id="citations"><div class="hint">回答后这里显示检索到的教材/真题出处。</div></div>
+  </div>
+</div>
+
+<script>
+const messagesEl = document.getElementById('messages');
+const citationsEl = document.getElementById('citations');
+const inputEl = document.getElementById('input');
+const sendBtn = document.getElementById('sendBtn');
+const modeEl = document.getElementById('mode');
+const levelBox = document.getElementById('levelBox');
+const levelEl = document.getElementById('level');
+
+let history = [];
+
+modeEl.onchange = () => { levelBox.style.display = modeEl.value === 'guided' ? 'inline' : 'none'; };
+document.getElementById('clearBtn').onclick = () => {
+  history = [];
+  messagesEl.innerHTML = '';
+  citationsEl.innerHTML = '<div class="hint">已清空。</div>';
+};
+
+function escapeHtml(s) {
+  return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+}
+function addMsg(role, html, badge) {
+  const wrap = document.createElement('div');
+  wrap.className = 'msg ' + (role === 'user' ? 'user' : 'bot');
+  const b = document.createElement('div');
+  b.className = 'bubble';
+  b.innerHTML = (badge ? '<div class="badge ' + (badge.warn ? 'warn' : '') + '">' + badge.text + '</div>' : '') + html;
+  wrap.appendChild(b);
+  messagesEl.appendChild(wrap);
+  messagesEl.scrollTop = messagesEl.scrollHeight;
+  return b;
+}
+function renderCitations(cites) {
+  if (!cites || !cites.length) { citationsEl.innerHTML = '<div class="hint">本次没有检索到来源。</div>'; return; }
+  citationsEl.innerHTML = cites.map(c =>
+    '<div class="cite"><div class="src">' + escapeHtml(c.source || '') + (c.year ? ' · ' + escapeHtml(c.year) : '') + '</div>' + escapeHtml(c.snippet || '') + '</div>'
+  ).join('');
+}
+
+async function send() {
+  const q = inputEl.value.trim();
+  if (!q) return;
+  const mode = modeEl.value;
+  const level = parseInt(levelEl.value, 10);
+  inputEl.value = '';
+  addMsg('user', escapeHtml(q));
+  sendBtn.disabled = true;
+  const loading = addMsg('bot', '<span class="hint">思考中...</span>');
+  try {
+    const url = mode === 'guided' ? '/api/chat/guided' : '/api/chat';
+    const body = mode === 'guided' ? { query: q, level, history } : { query: q, history };
+    const resp = await fetch(url, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(body),
+    });
+    const data = await resp.json();
+    let text = data.answer || JSON.stringify(data);
+    const v = data.verification;
+    const badge = v && v.verified ? { text: '✓ sympy 校验通过：' + (v.result || '').slice(0, 60) } : { text: '未做计算校验（模型直接回答）', warn: true };
+    loading.innerHTML = '<div class="badge ' + (badge.warn ? 'warn' : '') + '">' + escapeHtml(badge.text) + '</div>' + escapeHtml(text).replace(/\n/g, '<br>');
+    if (window.MathJax && MathJax.typesetPromise) MathJax.typesetPromise([loading]);
+    renderCitations(data.citations);
+    history.push({ role: 'user', content: q });
+    history.push({ role: 'assistant', content: text });
+  } catch (e) {
+    loading.innerHTML = '<span style="color:#cf222e">请求失败：' + escapeHtml(String(e)) + '</span>';
+  } finally {
+    sendBtn.disabled = false;
+  }
+}
+
+sendBtn.onclick = send;
+inputEl.addEventListener('keydown', (e) => {
+  if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); send(); }
+});
+</script>
+</body>
+</html>

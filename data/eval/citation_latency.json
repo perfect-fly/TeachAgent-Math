@@ -1,0 +1,12 @@
+{
+ "n": 20,
+ "citation_precision": 0.9310344827586207,
+ "citation_recall": 0.16875,
+ "citation_f1": 0.2857142857142857,
+ "no_citation_rate": 0.1,
+ "avg_cited": 1.45,
+ "avg_retrieved": 8.0,
+ "retrieval_latency_s": 0.7726200938224792,
+ "generation_latency_s": 14.789468514919282,
+ "total_latency_s": 15.56208860874176
+}
