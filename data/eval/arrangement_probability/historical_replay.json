@@ -1,0 +1,12 @@
+{
+  "method": "Offline replay of the historical wrong probability after correcting only the exam number",
+  "previous_case": "LC-02-1",
+  "source_issues": [],
+  "first_probability_issue": "志愿者分项给出的概率 1/6 与指定一个安排的概率 1/36 不一致。",
+  "first_reported_final": "1/240",
+  "probability_retry_triggered": true,
+  "retry_instruction": "上次指定志愿者安排的概率核对未通过。志愿者分项给出的概率 1/6 与指定一个安排的概率 1/36 不一致。资料中的全部合法安排有 36 种。题目指定的是一个完整工作安排，等概率选中它的概率为 1/36。请写明这个分量，再按题目的条件和独立性重算指定二元组的概率与最终结果。保留四条加权路径和各资料编号，仍按原 JSON 字段输出。",
+  "verified_arrangements": 36,
+  "verified_sequences": 20,
+  "corrected_final": "1/1440"
+}

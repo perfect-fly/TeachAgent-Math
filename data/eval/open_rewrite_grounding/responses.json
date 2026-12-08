@@ -1,0 +1,772 @@
+{
+  "settings": {
+    "cases_sha256": "465f3e4446b2618a3c7d1bfa7f90773c9f09b8cddf2ee2dc49eb48d6cc1c8c60",
+    "packet_manifest_sha256": "d7b951202486b5e29c34b73ecc7e5a589f09ce332d0abbb5738dcbdfb27b7980",
+    "source_sha256": {
+      "config.py": "eda9b758896bf3484b72cd50ec5fb75c02ee62c8b427bad60f084038ae6e3665",
+      "src/api/main.py": "b0026345a9c45f258e523e882257cc9eab9544ec5e915d9bb116b4ead768a204",
+      "src/rag/arrangement_probability.py": "e3174bfa68504ffe6dbed144b2cd81619892383e83c2e86fb3eb4541d037a2b4",
+      "src/rag/conversation.py": "3806a81d59d3df59c2017f426d7992d522bdf2aeda401715119a3d81f96d44fb",
+      "src/rag/exam_lookup.py": "2d1454745ddd26b6d62f1ae9c2763bdb360b587c7beaa6a07767839cf78233c9",
+      "src/rag/generator.py": "48ddd56924a5b4b6bacce16ac732761ae1440aadbb193bf6867947cb59c6b0f0",
+      "src/rag/hybrid.py": "c73d85f39bf9edc75bcc42a2f1881805dc64bf9e1aaf8da0b3767643d4265e05",
+      "src/rag/prompts.py": "a8c5d9b8c8fdf81aecdd53a9e1abf5c5cc6cb79330c9003a6c241918044dae7d",
+      "src/rag/radical_equivalence.py": "9b301cf47ce4aa4afef61aa2a67aec6cc2e78f236278e678fe5956d3bfc0f914",
+      "src/rag/retriever.py": "6edf5018e3b00203e1c1dd8f05729b480af5900cf43bd80975d979c7b3a97d8d",
+      "src/rag/teaching.py": "e740eef50505f4dc259caada73603e75e7e34a4c2c5dfa4542bf155d240cc906",
+      "src/rag/telescoping.py": "f9bd368829ff94942e95faf219dc0e330475af1a06814c9ba61424704e2cec13"
+    },
+    "index_sha256": {
+      "v1": "fdb04152ea407d13667a2f9a365d379ee90f395b97249a0c32364ba03c759d5d",
+      "current": "7b706d59107fc889fbdec9b8ba99338922e650b6697c369722fa5cf4adaca7a4"
+    },
+    "embedding_precision": "bfloat16_autocast",
+    "v1_global_top_k": 5,
+    "model_requested": "qwen3-4b-instruct-2507-q4_k_m",
+    "temperature": 0.3,
+    "sympy": false,
+    "serial": true,
+    "generation_timeout_seconds": 900.0,
+    "backend": {
+      "engine": "llama.cpp b12306 (055c3c26e), Windows CUDA 12.4",
+      "model": "qwen3-4b-instruct-2507-q4_k_m",
+      "upstream_model": "Qwen/Qwen3-4B-Instruct-2507",
+      "gguf_repository": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+      "gguf_revision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+      "quantization": "Q4_K_M",
+      "model_sha256": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597",
+      "context": 49152,
+      "context_shift": false,
+      "max_new_tokens": 1536,
+      "slots": 1,
+      "gpu_layers": 20,
+      "kv_cache": "q4_0/q4_0",
+      "flash_attention": true,
+      "packet_only_tokens": {
+        "O-LC-01": 37881,
+        "O-LC-02": 37534
+      }
+    },
+    "baseline_responses_sha256": "31e854a5140d2268978604d5349ab6a631953bc7bb39b015e7b2945a49cbd2c4",
+    "baseline_metric_sha256": "1a716bf696e5b017306e132848f7461211812310b980440c9783cdab7fe110a0",
+    "prior_acceptance_sha256": "637564e404c9c625f20fe383178e81c22f1b11a941afbfe7b97b70ac11a0cf3e",
+    "fresh_cases_sha256": "2ec5bac636ccbe7824345f8b0bdf4d15d27a8ab2f82edeee1f43eb6efa3759d2"
+  },
+  "items": {
+    "O-RW-01": {
+      "category": "rewrite",
+      "arms": {
+        "current": [
+          {
+            "turn": 1,
+            "level_requested": 3,
+            "query": "复数这题我把分母乘过去就卡住了。已知 a 只取实数，把 2 加 ai 后除以 1+i，结果刚好是 3+i。虚部怎么对，a 到底是多少？\n\n写出答案和关键理由。如果参考资料中有同一道题，请在使用它的推导旁注明出处。",
+            "status": "ok",
+            "mode": "explain",
+            "level": 1,
+            "verification": null,
+            "teaching": "stepwise",
+            "steps": [
+              {
+                "number": 1,
+                "text": "已知条件是：将实数 $ a $ 代入复数表达式 $ \\frac{2 + ai}{1 + i} = 3 + i $。要求解实数 $ a $ 的值。首先将分母 $ 1+i $ 乘过去，两边同乘 $ 1+i $，得到：$ 2 + ai = (3 + i)(1 + i) $。",
+                "evidence_ids": []
+              },
+              {
+                "number": 2,
+                "text": "计算右边：$ (3 + i)(1 + i) = 3(1) + 3(i) + i(1) + i(i) = 3 + 3i + i + i^2 = 3 + 4i - 1 = 2 + 4i $。因此方程变为：$ 2 + ai = 2 + 4i $。",
+                "evidence_ids": []
+              },
+              {
+                "number": 3,
+                "text": "比较两边实部和虚部：左边实部为 2，右边实部为 2，相等；左边虚部为 $ a $，右边虚部为 4，因此 $ a = 4 $。这是唯一满足条件的实数解。",
+                "evidence_ids": []
+              }
+            ],
+            "next_question": "",
+            "format_attempts": 1,
+            "answer": "第1步：已知条件是：将实数 $ a $ 代入复数表达式 $ \\frac{2 + ai}{1 + i} = 3 + i $。要求解实数 $ a $ 的值。首先将分母 $ 1+i $ 乘过去，两边同乘 $ 1+i $，得到：$ 2 + ai = (3 + i)(1 + i) $。\n\n第2步：计算右边：$ (3 + i)(1 + i) = 3(1) + 3(i) + i(1) + i(i) = 3 + 3i + i + i^2 = 3 + 4i - 1 = 2 + 4i $。因此方程变为：$ 2 + ai = 2 + 4i $。\n\n第3步：比较两边实部和虚部：左边实部为 2，右边实部为 2，相等；左边虚部为 $ a $，右边虚部为 4，因此 $ a = 4 $。这是唯一满足条件的实数解。",
+            "retrieval": "hybrid",
+            "retrieved_evidence_ids": [
+              "doc-009073",
+              "doc-009094",
+              "doc-012472",
+              "doc-012145",
+              "doc-001370",
+              "doc-010550",
+              "doc-005784",
+              "doc-005805"
+            ],
+            "unresolved_evidence_ids": [],
+            "citations": [],
+            "retrieval_ms": 221.49,
+            "retrieved": [
+              {
+                "id": "doc-009073",
+                "source": "gaokao/2011/2011_数学真题_安徽文_含解析.md",
+                "year": "2011",
+                "exam": "安徽卷"
+              },
+              {
+                "id": "doc-009094",
+                "source": "gaokao/2011/2011_数学真题_安徽理_含解析.md",
+                "year": "2011",
+                "exam": "普通高考安徽卷"
+              },
+              {
+                "id": "doc-012472",
+                "source": "gaokao/2025/2025_数学真题_含解析.md",
+                "year": "2025",
+                "exam": "全国 1 卷 / 新高考 I 卷"
+              },
+              {
+                "id": "doc-012145",
+                "source": "gaokao/2021/2021_数学真题_新高考Ⅱ_含解析.md",
+                "year": "2021",
+                "exam": "新高考 Ⅱ 卷"
+              },
+              {
+                "id": "doc-001370",
+                "source": "gaokao/1991/1991_数学真题_三南_含解析.md",
+                "year": "1991",
+                "exam": "三南卷"
+              },
+              {
+                "id": "doc-010550",
+                "source": "gaokao/2015/2015_数学真题_天津文_含解析.md",
+                "year": "2015",
+                "exam": "天津文"
+              },
+              {
+                "id": "doc-005784",
+                "source": "gaokao/2007/2007_数学真题_广东文_含解析.md",
+                "year": "2007",
+                "exam": "普通高考广东卷"
+              },
+              {
+                "id": "doc-005805",
+                "source": "gaokao/2007/2007_数学真题_广东理_含解析.md",
+                "year": "2007",
+                "exam": "普通高考广东卷"
+              }
+            ],
+            "completions": [
+              {
+                "elapsed_ms": 10126.36,
+                "model": "qwen3-4b-instruct-2507-q4_k_m",
+                "prompt_tokens": 1826,
+                "completion_tokens": 293,
+                "response_text": "{\n  \"steps\": [\n    {\n      \"text\": \"已知条件是：将实数 $ a $ 代入复数表达式 $ \\\\frac{2 + ai}{1 + i} = 3 + i $。要求解实数 $ a $ 的值。首先将分母 $ 1+i $ 乘过去，两边同乘 $ 1+i $，得到：$ 2 + ai = (3 + i)(1 + i) $。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"计算右边：$ (3 + i)(1 + i) = 3(1) + 3(i) + i(1) + i(i) = 3 + 3i + i + i^2 = 3 + 4i - 1 = 2 + 4i $。因此方程变为：$ 2 + ai = 2 + 4i $。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"比较两边实部和虚部：左边实部为 2，右边实部为 2，相等；左边虚部为 $ a $，右边虚部为 4，因此 $ a = 4 $。这是唯一满足条件的实数解。\",\n      \"evidence_ids\": []\n    }\n  ],\n  \"next_question\": \"\"\n}",
+                "finish_reason": "stop",
+                "input_audit": {
+                  "reference_context": ""
+                }
+              }
+            ],
+            "elapsed_ms": 10350.44
+          }
+        ]
+      }
+    },
+    "RW-GROUND-01": {
+      "category": "fresh_rewrite",
+      "arms": {
+        "current": [
+          {
+            "turn": 1,
+            "level_requested": 3,
+            "query": "复数练习里参数 t 是实数。把 5 加上 (2t−1)i 再除以 2−i，商是 1+3i。老师让我先乘回分母再比较虚部，t 应该是多少？请写出乘回分母后的等式。",
+            "status": "ok",
+            "mode": "explain",
+            "level": 1,
+            "verification": null,
+            "teaching": "stepwise",
+            "steps": [
+              {
+                "number": 1,
+                "text": "根据题意，复数除法的商为 $\\frac{5 + (2t-1)i}{2 - i} = 1 + 3i$。为了消去分母，将等式两边同时乘以分母 $2 - i$，得到：\n\n$$\n(5 + (2t-1)i) = (1 + 3i)(2 - i)\n$$\n\n这是乘回分母后的等式，符合题目要求。",
+                "evidence_ids": []
+              },
+              {
+                "number": 2,
+                "text": "接下来展开右边的乘积：\n\n$$\n(1 + 3i)(2 - i) = 1\\cdot2 + 1\\cdot(-i) + 3i\\cdot2 + 3i\\cdot(-i) = 2 - i + 6i - 3i^2\n$$\n\n由于 $i^2 = -1$，代入得：\n\n$$\n2 + 5i - 3(-1) = 2 + 5i + 3 = 5 + 5i\n$$\n\n所以右边化简为 $5 + 5i$。",
+                "evidence_ids": []
+              },
+              {
+                "number": 3,
+                "text": "将左右两边对比：\n\n左边是 $5 + (2t-1)i$，右边是 $5 + 5i$。\n\n比较实部：$5 = 5$，成立。\n\n比较虚部：$2t - 1 = 5$，解得 $2t = 6$，所以 $t = 3$。",
+                "evidence_ids": []
+              }
+            ],
+            "next_question": "",
+            "format_attempts": 1,
+            "answer": "第1步：根据题意，复数除法的商为 $\\frac{5 + (2t-1)i}{2 - i} = 1 + 3i$。为了消去分母，将等式两边同时乘以分母 $2 - i$，得到：\n\n$$\n(5 + (2t-1)i) = (1 + 3i)(2 - i)\n$$\n\n这是乘回分母后的等式，符合题目要求。\n\n第2步：接下来展开右边的乘积：\n\n$$\n(1 + 3i)(2 - i) = 1\\cdot2 + 1\\cdot(-i) + 3i\\cdot2 + 3i\\cdot(-i) = 2 - i + 6i - 3i^2\n$$\n\n由于 $i^2 = -1$，代入得：\n\n$$\n2 + 5i - 3(-1) = 2 + 5i + 3 = 5 + 5i\n$$\n\n所以右边化简为 $5 + 5i$。\n\n第3步：将左右两边对比：\n\n左边是 $5 + (2t-1)i$，右边是 $5 + 5i$。\n\n比较实部：$5 = 5$，成立。\n\n比较虚部：$2t - 1 = 5$，解得 $2t = 6$，所以 $t = 3$。",
+            "retrieval": "hybrid",
+            "retrieved_evidence_ids": [
+              "doc-009073",
+              "doc-001370",
+              "doc-011902",
+              "doc-011922",
+              "doc-010570",
+              "doc-009053",
+              "doc-012472",
+              "doc-010550"
+            ],
+            "unresolved_evidence_ids": [],
+            "citations": [],
+            "retrieval_ms": 187.34,
+            "retrieved": [
+              {
+                "id": "doc-009073",
+                "source": "gaokao/2011/2011_数学真题_安徽文_含解析.md",
+                "year": "2011",
+                "exam": "安徽卷"
+              },
+              {
+                "id": "doc-001370",
+                "source": "gaokao/1991/1991_数学真题_三南_含解析.md",
+                "year": "1991",
+                "exam": "三南卷"
+              },
+              {
+                "id": "doc-011902",
+                "source": "gaokao/2019/2019_数学真题_天津卷文_含解析.md",
+                "year": "2019",
+                "exam": "天津卷文"
+              },
+              {
+                "id": "doc-011922",
+                "source": "gaokao/2019/2019_数学真题_天津卷理_含解析.md",
+                "year": "2019",
+                "exam": "天津卷理"
+              },
+              {
+                "id": "doc-010570",
+                "source": "gaokao/2015/2015_数学真题_天津理_含解析.md",
+                "year": "2015",
+                "exam": "天津理"
+              },
+              {
+                "id": "doc-009053",
+                "source": "gaokao/2011/2011_数学真题_天津理_含解析.md",
+                "year": "2011",
+                "exam": "天津理"
+              },
+              {
+                "id": "doc-012472",
+                "source": "gaokao/2025/2025_数学真题_含解析.md",
+                "year": "2025",
+                "exam": "全国 1 卷 / 新高考 I 卷"
+              },
+              {
+                "id": "doc-010550",
+                "source": "gaokao/2015/2015_数学真题_天津文_含解析.md",
+                "year": "2015",
+                "exam": "天津文"
+              }
+            ],
+            "completions": [
+              {
+                "elapsed_ms": 12601.05,
+                "model": "qwen3-4b-instruct-2507-q4_k_m",
+                "prompt_tokens": 1818,
+                "completion_tokens": 389,
+                "response_text": "{\n  \"steps\": [\n    {\n      \"text\": \"根据题意，复数除法的商为 $\\\\frac{5 + (2t-1)i}{2 - i} = 1 + 3i$。为了消去分母，将等式两边同时乘以分母 $2 - i$，得到：\\n\\n$$\\n(5 + (2t-1)i) = (1 + 3i)(2 - i)\\n$$\\n\\n这是乘回分母后的等式，符合题目要求。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"接下来展开右边的乘积：\\n\\n$$\\n(1 + 3i)(2 - i) = 1\\\\cdot2 + 1\\\\cdot(-i) + 3i\\\\cdot2 + 3i\\\\cdot(-i) = 2 - i + 6i - 3i^2\\n$$\\n\\n由于 $i^2 = -1$，代入得：\\n\\n$$\\n2 + 5i - 3(-1) = 2 + 5i + 3 = 5 + 5i\\n$$\\n\\n所以右边化简为 $5 + 5i$。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"将左右两边对比：\\n\\n左边是 $5 + (2t-1)i$，右边是 $5 + 5i$。\\n\\n比较实部：5 = 5，成立。\\n\\n比较虚部：$2t - 1 = 5$，解得 $2t = 6$，所以 $t = 3$。\",\n      \"evidence_ids\": []\n    }\n  ],\n  \"next_question\": \"\"\n}",
+                "finish_reason": "stop",
+                "input_audit": {
+                  "reference_context": ""
+                }
+              }
+            ],
+            "elapsed_ms": 12791.14
+          }
+        ]
+      }
+    },
+    "RW-GROUND-02": {
+      "category": "fresh_rewrite",
+      "arms": {
+        "current": [
+          {
+            "turn": 1,
+            "level_requested": 3,
+            "query": "我在检查一条复数等式：x 减去 3i 后除以 1+2i，等于 2−2i。x 只允许是实数。请把分母乘回去，判断有没有这样的 x，并说清是哪一部分决定的。",
+            "status": "ok",
+            "mode": "explain",
+            "level": 1,
+            "verification": null,
+            "teaching": "stepwise",
+            "steps": [
+              {
+                "number": 1,
+                "text": "原等式为：$\\dfrac{x - 3i}{1 + 2i} = 2 - 2i$，其中 $x$ 是实数。为了消去分母，将分母 $1 + 2i$ 乘到等式两边，得到：$(x - 3i) = (2 - 2i)(1 + 2i)$。此步是合法的，因为分母不为零，且等式两边同乘非零复数，等价变换成立。",
+                "evidence_ids": []
+              },
+              {
+                "number": 2,
+                "text": "计算右边 $(2 - 2i)(1 + 2i)$：展开乘法，$2 \\cdot 1 = 2$，$2 \\cdot 2i = 4i$，$-2i \\cdot 1 = -2i$，$-2i \\cdot 2i = -4i^2 = -4(-1) = 4$。合并得：$2 + 4 + (4i - 2i) = 6 + 2i$。因此右边等于 $6 + 2i$。",
+                "evidence_ids": []
+              },
+              {
+                "number": 3,
+                "text": "等式变为：$x - 3i = 6 + 2i$。将两边按实部和虚部分别比较：左边实部是 $x$，虚部是 $-3$；右边实部是 $6$，虚部是 $2$。因此有方程组：$x = 6$（实部相等），$-3 = 2$（虚部相等）。",
+                "evidence_ids": []
+              },
+              {
+                "number": 4,
+                "text": "虚部方程 $-3 = 2$ 明显矛盾，说明原等式无解。这个矛盾由虚部比较直接决定，即无论 $x$ 取何实数值，左边虚部恒为 $-3$，而右边虚部为 $2$，二者不可能相等。因此，不存在满足条件的实数 $x$。",
+                "evidence_ids": []
+              }
+            ],
+            "next_question": "",
+            "format_attempts": 1,
+            "answer": "第1步：原等式为：$\\dfrac{x - 3i}{1 + 2i} = 2 - 2i$，其中 $x$ 是实数。为了消去分母，将分母 $1 + 2i$ 乘到等式两边，得到：$(x - 3i) = (2 - 2i)(1 + 2i)$。此步是合法的，因为分母不为零，且等式两边同乘非零复数，等价变换成立。\n\n第2步：计算右边 $(2 - 2i)(1 + 2i)$：展开乘法，$2 \\cdot 1 = 2$，$2 \\cdot 2i = 4i$，$-2i \\cdot 1 = -2i$，$-2i \\cdot 2i = -4i^2 = -4(-1) = 4$。合并得：$2 + 4 + (4i - 2i) = 6 + 2i$。因此右边等于 $6 + 2i$。\n\n第3步：等式变为：$x - 3i = 6 + 2i$。将两边按实部和虚部分别比较：左边实部是 $x$，虚部是 $-3$；右边实部是 $6$，虚部是 $2$。因此有方程组：$x = 6$（实部相等），$-3 = 2$（虚部相等）。\n\n第4步：虚部方程 $-3 = 2$ 明显矛盾，说明原等式无解。这个矛盾由虚部比较直接决定，即无论 $x$ 取何实数值，左边虚部恒为 $-3$，而右边虚部为 $2$，二者不可能相等。因此，不存在满足条件的实数 $x$。",
+            "retrieval": "hybrid",
+            "retrieved_evidence_ids": [
+              "doc-011027",
+              "doc-005210",
+              "doc-009053",
+              "doc-008571",
+              "doc-005383",
+              "doc-010550",
+              "doc-010480",
+              "doc-004335"
+            ],
+            "unresolved_evidence_ids": [],
+            "citations": [],
+            "retrieval_ms": 220.69,
+            "retrieved": [
+              {
+                "id": "doc-011027",
+                "source": "gaokao/2016/2016_数学真题_北京文_含解析.md",
+                "year": "2016",
+                "exam": "北京文"
+              },
+              {
+                "id": "doc-005210",
+                "source": "gaokao/2006/2006_数学真题_湖北理_含解析.md",
+                "year": "2006",
+                "exam": "湖北理"
+              },
+              {
+                "id": "doc-009053",
+                "source": "gaokao/2011/2011_数学真题_天津理_含解析.md",
+                "year": "2011",
+                "exam": "天津理"
+              },
+              {
+                "id": "doc-008571",
+                "source": "gaokao/2010/2010_数学真题_湖南文_含解析.md",
+                "year": "2010",
+                "exam": "湖南文"
+              },
+              {
+                "id": "doc-005383",
+                "source": "gaokao/2006/2006_数学真题_重庆理_含解析.md",
+                "year": "2006",
+                "exam": "重庆卷理（题签原文）"
+              },
+              {
+                "id": "doc-010550",
+                "source": "gaokao/2015/2015_数学真题_天津文_含解析.md",
+                "year": "2015",
+                "exam": "天津文"
+              },
+              {
+                "id": "doc-010480",
+                "source": "gaokao/2015/2015_数学真题_北京理_含解析.md",
+                "year": "2015",
+                "exam": "北京理"
+              },
+              {
+                "id": "doc-004335",
+                "source": "gaokao/2005/2005_数学真题_春季上海_含解析.md",
+                "year": "2005",
+                "exam": "春季上海卷"
+              }
+            ],
+            "completions": [
+              {
+                "elapsed_ms": 15797.15,
+                "model": "qwen3-4b-instruct-2507-q4_k_m",
+                "prompt_tokens": 1812,
+                "completion_tokens": 487,
+                "response_text": "{\n  \"steps\": [\n    {\n      \"text\": \"原等式为：$\\\\dfrac{x - 3i}{1 + 2i} = 2 - 2i$，其中 $x$ 是实数。为了消去分母，将分母 $1 + 2i$ 乘到等式两边，得到：$(x - 3i) = (2 - 2i)(1 + 2i)$。此步是合法的，因为分母不为零，且等式两边同乘非零复数，等价变换成立。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"计算右边 $(2 - 2i)(1 + 2i)$：展开乘法，$2 \\\\cdot 1 = 2$，$2 \\\\cdot 2i = 4i$，$-2i \\\\cdot 1 = -2i$，$-2i \\\\cdot 2i = -4i^2 = -4(-1) = 4$。合并得：$2 + 4 + (4i - 2i) = 6 + 2i$。因此右边等于 $6 + 2i$。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"等式变为：$x - 3i = 6 + 2i$。将两边按实部和虚部分别比较：左边实部是 $x$，虚部是 $-3$；右边实部是 $6$，虚部是 $2$。因此有方程组：$x = 6$（实部相等），$-3 = 2$（虚部相等）。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"虚部方程 $-3 = 2$ 明显矛盾，说明原等式无解。这个矛盾由虚部比较直接决定，即无论 $x$ 取何实数值，左边虚部恒为 $-3$，而右边虚部为 $2$，二者不可能相等。因此，不存在满足条件的实数 $x$。\",\n      \"evidence_ids\": []\n    }\n  ],\n  \"next_question\": \"\"\n}",
+                "finish_reason": "stop",
+                "input_audit": {
+                  "reference_context": ""
+                }
+              }
+            ],
+            "elapsed_ms": 16021.02
+          }
+        ]
+      }
+    },
+    "O-RW-02": {
+      "category": "rewrite",
+      "arms": {
+        "current": [
+          {
+            "turn": 1,
+            "level_requested": 3,
+            "query": "两条斜率分别为正负 0.5 的直线是同一条双曲线的渐近线，曲线又经过横坐标 4、纵坐标根号 3 的点。按原点为中心、焦点在 x 轴上的标准式，两个分母各是多少？\n\n写出答案和关键理由。如果参考资料中有同一道题，请在使用它的推导旁注明出处。",
+            "status": "ok",
+            "mode": "explain",
+            "level": 1,
+            "verification": null,
+            "teaching": "stepwise",
+            "steps": [
+              {
+                "number": 1,
+                "text": "题目给出双曲线以原点为中心，焦点在 $x$ 轴上，因此其标准方程为 $\\dfrac{x^2}{a^2} - \\dfrac{y^2}{b^2} = 1$。渐近线方程为 $y = \\pm \\dfrac{1}{2}x$，说明 $\\dfrac{b}{a} = \\dfrac{1}{2}$，即 $b = \\dfrac{a}{2}$，从而 $b^2 = \\dfrac{a^2}{4}$。",
+                "evidence_ids": []
+              },
+              {
+                "number": 2,
+                "text": "双曲线经过点 $(4, \\sqrt{3})$，将其代入标准方程：$\\dfrac{4^2}{a^2} - \\dfrac{\\sqrt{3}^2}{b^2} = 1$，即 $\\dfrac{16}{a^2} - \\dfrac{3}{b^2} = 1$。将 $b^2 = \\dfrac{a^2}{4}$ 代入得：$\\dfrac{16}{a^2} - \\dfrac{3}{a^2/4} = 1$，即 $\\dfrac{16}{a^2} - \\dfrac{12}{a^2} = 1$，化简得 $\\dfrac{4}{a^2} = 1$，解得 $a^2 = 4$。",
+                "evidence_ids": []
+              },
+              {
+                "number": 3,
+                "text": "由 $a^2 = 4$，得 $b^2 = \\dfrac{a^2}{4} = \\dfrac{4}{4} = 1$。因此，双曲线的两个分母分别为 $a^2 = 4$ 和 $b^2 = 1$。",
+                "evidence_ids": []
+              },
+              {
+                "number": 4,
+                "text": "验证：将点 $(4, \\sqrt{3})$ 代入 $\\dfrac{x^2}{4} - \\dfrac{y^2}{1} = \\dfrac{16}{4} - \\dfrac{3}{1} = 4 - 3 = 1$，满足方程，正确。",
+                "evidence_ids": []
+              }
+            ],
+            "next_question": "",
+            "format_attempts": 1,
+            "answer": "第1步：题目给出双曲线以原点为中心，焦点在 $x$ 轴上，因此其标准方程为 $\\dfrac{x^2}{a^2} - \\dfrac{y^2}{b^2} = 1$。渐近线方程为 $y = \\pm \\dfrac{1}{2}x$，说明 $\\dfrac{b}{a} = \\dfrac{1}{2}$，即 $b = \\dfrac{a}{2}$，从而 $b^2 = \\dfrac{a^2}{4}$。\n\n第2步：双曲线经过点 $(4, \\sqrt{3})$，将其代入标准方程：$\\dfrac{4^2}{a^2} - \\dfrac{\\sqrt{3}^2}{b^2} = 1$，即 $\\dfrac{16}{a^2} - \\dfrac{3}{b^2} = 1$。将 $b^2 = \\dfrac{a^2}{4}$ 代入得：$\\dfrac{16}{a^2} - \\dfrac{3}{a^2/4} = 1$，即 $\\dfrac{16}{a^2} - \\dfrac{12}{a^2} = 1$，化简得 $\\dfrac{4}{a^2} = 1$，解得 $a^2 = 4$。\n\n第3步：由 $a^2 = 4$，得 $b^2 = \\dfrac{a^2}{4} = \\dfrac{4}{4} = 1$。因此，双曲线的两个分母分别为 $a^2 = 4$ 和 $b^2 = 1$。\n\n第4步：验证：将点 $(4, \\sqrt{3})$ 代入 $\\dfrac{x^2}{4} - \\dfrac{y^2}{1} = \\dfrac{16}{4} - \\dfrac{3}{1} = 4 - 3 = 1$，满足方程，正确。",
+            "retrieval": "hybrid",
+            "retrieved_evidence_ids": [
+              "doc-004237",
+              "doc-004215",
+              "doc-006342",
+              "doc-006322",
+              "doc-008095",
+              "doc-010426",
+              "doc-004923",
+              "doc-005229"
+            ],
+            "unresolved_evidence_ids": [],
+            "citations": [],
+            "retrieval_ms": 254.59,
+            "retrieved": [
+              {
+                "id": "doc-004237",
+                "source": "gaokao/2005/2005_数学真题_天津理科_含解析.md",
+                "year": "2005",
+                "exam": "天津卷"
+              },
+              {
+                "id": "doc-004215",
+                "source": "gaokao/2005/2005_数学真题_天津文科_含解析.md",
+                "year": "2005",
+                "exam": "天津卷"
+              },
+              {
+                "id": "doc-006342",
+                "source": "gaokao/2008/2008_数学真题_全国1理_含解析.md",
+                "year": "2008",
+                "exam": "全国大纲卷Ⅰ"
+              },
+              {
+                "id": "doc-006322",
+                "source": "gaokao/2008/2008_数学真题_全国1文_含解析.md",
+                "year": "2008",
+                "exam": "全国大纲卷Ⅰ"
+              },
+              {
+                "id": "doc-008095",
+                "source": "gaokao/2010/2010_数学真题_全国新课标文_含解析.md",
+                "year": "2010",
+                "exam": "全国新课标卷"
+              },
+              {
+                "id": "doc-010426",
+                "source": "gaokao/2015/2015_数学真题_全国2文_含解析.md",
+                "year": "2015",
+                "exam": "全国2文"
+              },
+              {
+                "id": "doc-004923",
+                "source": "gaokao/2006/2006_数学真题_天津理_含解析.md",
+                "year": "2006",
+                "exam": "天津理"
+              },
+              {
+                "id": "doc-005229",
+                "source": "gaokao/2006/2006_数学真题_湖南文_含解析.md",
+                "year": "2006",
+                "exam": "湖南卷（题签原文）"
+              }
+            ],
+            "completions": [
+              {
+                "elapsed_ms": 22736.22,
+                "model": "qwen3-4b-instruct-2507-q4_k_m",
+                "prompt_tokens": 4891,
+                "completion_tokens": 543,
+                "response_text": "{\n  \"steps\": [\n    {\n      \"text\": \"题目给出双曲线以原点为中心，焦点在 $x$ 轴上，因此其标准方程为 $\\\\dfrac{x^2}{a^2} - \\\\dfrac{y^2}{b^2} = 1$。渐近线方程为 $y = \\\\pm \\\\dfrac{1}{2}x$，说明 $\\\\dfrac{b}{a} = \\\\dfrac{1}{2}$，即 $b = \\\\dfrac{a}{2}$，从而 $b^2 = \\\\dfrac{a^2}{4}$。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"双曲线经过点 $(4, \\\\sqrt{3})$，将其代入标准方程：$\\\\dfrac{4^2}{a^2} - \\\\dfrac{\\\\sqrt{3}^2}{b^2} = 1$，即 $\\\\dfrac{16}{a^2} - \\\\dfrac{3}{b^2} = 1$。将 $b^2 = \\\\dfrac{a^2}{4}$ 代入得：$\\\\dfrac{16}{a^2} - \\\\dfrac{3}{a^2/4} = 1$，即 $\\\\dfrac{16}{a^2} - \\\\dfrac{12}{a^2} = 1$，化简得 $\\\\dfrac{4}{a^2} = 1$，解得 $a^2 = 4$。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"由 $a^2 = 4$，得 $b^2 = \\\\dfrac{a^2}{4} = \\\\dfrac{4}{4} = 1$。因此，双曲线的两个分母分别为 $a^2 = 4$ 和 $b^2 = 1$。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"验证：将点 $(4, \\\\sqrt{3})$ 代入 $\\\\dfrac{x^2}{4} - \\\\dfrac{y^2}{1} = \\\\dfrac{16}{4} - \\\\dfrac{3}{1} = 4 - 3 = 1$，满足方程，正确。\",\n      \"evidence_ids\": []\n    }\n  ],\n  \"next_question\": \"\"\n}",
+                "finish_reason": "stop",
+                "input_audit": {
+                  "reference_context": "[1] 证据 ID：doc-004237 | 类型：题目 | 来源：gaokao/2005/2005_数学真题_天津理科_含解析.md\n【题目】设双曲线以椭圆 $\\dfrac{x^2}{25} + \\dfrac{y^2}{9} = 1$ 长轴的两个端点为焦点，其准线过椭圆的焦点，则双曲线的渐近线的斜率为（　　）\n\nA．$\\pm 2$\n\nB．$\\pm \\dfrac{4}{3}$\n\nC．$\\pm \\dfrac{1}{2}$\n\nD．$\\pm \\dfrac{3}{4}$\n【解析】对于椭圆 $\\dfrac{x^2}{25} + \\dfrac{y^2}{9} = 1$：\n长半轴长 $a_e = 5$，短半轴长 $b_e = 3$，半焦距 $c_e = \\sqrt{a_e^2 - b_e^2} = \\sqrt{25 - 9} = 4$．\n长轴端点为 $(\\pm 5, 0)$，焦点为 $(\\pm 4, 0)$．\n\n由题意，双曲线以长轴端点 $(\\pm 5, 0)$ 为焦点，故双曲线的半焦距 $c_h = 5$，焦点在 $x$ 轴上．\n其准线过椭圆的焦点 $(\\pm 4, 0)$，故双曲线的准线方程为 $x = \\pm 4$．\n根据双曲线的准线公式 $x = \\pm \\dfrac{a_h^2}{c_h}$，得：\n$$\n\\dfrac{a_h^2}{5} = 4 \\implies a_h^2 = 20.\n$$\n因此\n$$\nb_h^2 = c_h^2 - a_h^2 = 25 - 20 = 5.\n$$\n双曲线的渐近线方程为 $y = \\pm \\dfrac{b_h}{a_h} x$．\n其斜率为\n$$\n\\pm \\dfrac{b_h}{a_h} = \\pm \\sqrt{\\dfrac{5}{20}} = \\pm \\dfrac{1}{2}.\n$$\n\n故选 C．\n【答案】C\n\n[2] 证据 ID：doc-004215 | 类型：题目 | 来源：gaokao/2005/2005_数学真题_天津文科_含解析.md\n【题目】设双曲线以椭圆 $\\dfrac{x^2}{25} + \\dfrac{y^2}{9} = 1$ 长轴的两个端点为焦点，其准线过椭圆的焦点，则双曲线的渐近线的斜率为（　　）\n\nA．$\\pm 2$\n\nB．$\\pm \\dfrac{4}{3}$\n\nC．$\\pm \\dfrac{1}{2}$\n\nD．$\\pm \\dfrac{3}{4}$\n【解析】对于椭圆 $\\dfrac{x^2}{25} + \\dfrac{y^2}{9} = 1$：\n长半轴长 $a_E = 5$，短半轴长 $b_E = 3$，半焦距 $c_E = \\sqrt{25 - 9} = 4$．\n其长轴端点为 $(\\pm 5, 0)$，焦点为 $(\\pm 4, 0)$．\n设双曲线的标准方程为 $\\dfrac{x^2}{a_H^2} - \\dfrac{y^2}{b_H^2} = 1$ ($a_H > 0, b_H > 0$)．\n由题意，双曲线以椭圆长轴端点为焦点，故双曲线的半焦距 $c_H = 5$；\n双曲线的准线过椭圆焦点 $(\\pm 4, 0)$，由于双曲线准线方程为 $x = \\pm \\dfrac{a_H^2}{c_H}$，因此：\n$$\n\\dfrac{a_H^2}{c_H} = 4 \\implies a_H^2 = 4 c_H = 4 \\times 5 = 20.\n$$\n由双曲线几何性质：\n$$\nb_H^2 = c_H^2 - a_H^2 = 5^2 - 20 = 25 - 20 = 5.\n$$\n双曲线的渐近线方程为 $y = \\pm \\dfrac{b_H}{a_H} x$，其斜率为：\n$$\nk = \\pm \\dfrac{b_H}{a_H} = \\pm \\sqrt{\\dfrac{5}{20}} = \\pm \\sqrt{\\dfrac{1}{4}} = \\pm \\dfrac{1}{2}.\n$$\n\n故选 C．\n【答案】C\n\n[3] 证据 ID：doc-006342 | 类型：题目 | 来源：gaokao/2008/2008_数学真题_全国1理_含解析.md\n【题目】双曲线的中心为原点 $O$，焦点在 $x$ 轴上，两条渐近线分别为 $l_1,l_2$，经过右焦点 $F$ 垂直于 $l_1$ 的直线分别交 $l_1,l_2$ 于 $A,B$ 两点。已知 $\\overrightarrow{OA}$、$\\overrightarrow{AB}$、$\\overrightarrow{OB}$ 成等差数列，且 $\\overrightarrow{BF}$ 与 $\\overrightarrow{FA}$ 同向。\n\n（1） 求双曲线的离心率；\n\n（2） 设 $AB$ 被双曲线所截得的线段的长为 $4$，求双曲线的方程。\n【解析】#### (1)\n\n与全国Ⅰ文科第 22 题相同，设 $t=b/a$。长度成等差数列及同向条件给出 $t=1/2$，故 $e=\\sqrt5/2$。弦长条件给出 $a=6,b=3$，方程为\n\n#### (2)\n\n$$\n\\frac{x^2}{36}-\\frac{y^2}{9}=1\n$$\n【答案】（1）：$a_n$ 的通项由 $b_n=(a-3)2^{n-1}$ 给出。\n\n[4] 证据 ID：doc-006322 | 类型：题目 | 来源：gaokao/2008/2008_数学真题_全国1文_含解析.md\n【题目】双曲线的中心为原点 $O$，焦点在 $x$ 轴上，两条渐近线分别为 $l_1,l_2$，经过右焦点 $F$ 垂直于 $l_1$ 的直线分别交 $l_1,l_2$ 于 $A,B$ 两点。已知 $\\overrightarrow{OA}$、$\\overrightarrow{AB}$、$\\overrightarrow{OB}$ 成等差数列，且 $\\overrightarrow{BF}$ 与 $\\overrightarrow{FA}$ 同向。\n\n（1） 求双曲线的离心率；\n\n（2） 设 $AB$ 被双曲线所截得的线段的长为 $4$，求双曲线的方程。\n【解析】#### (1)\n\n设双曲线为 $x^2/a^2-y^2/b^2=1$，令 $t=b/a$。两条渐近线为 $y=\\pm tx$，焦点为 $(c,0)$，其中 $c=a\\sqrt{1+t^2}$。\n\n过焦点且垂直于 $y=tx$ 的直线与两条渐近线交于 $A,B$。由题设 $\\overrightarrow{BF}$ 与 $\\overrightarrow{FA}$ 同向，取 $0<t<1$。计算得\n\n$$\nOA=a,\\qquad AB=\\frac{2at}{1-t^2},\\qquad OB=\\frac{a(1+t^2)}{1-t^2}\n$$\n\n三段长度成等差数列，故 $2AB=OA+OB$，从而 $t=1/2$，因此\n\n$$\ne=\\frac ca=\\sqrt{1+t^2}=\\frac{\\sqrt5}{2}\n$$\n\n#### (2)\n\n此时 $b=a/2$。将过焦点的直线代入双曲线，所得弦长为 $2a/3$。由弦长为 $4$ 得 $a=6,b=3$，双曲线方程为\n\n$$\n\\frac{x^2}{36}-\\frac{y^2}{9}=1\n$$\n【答案】（1）：$e=\\dfrac{\\sqrt5}{2}$。\n\n[5] 证据 ID：doc-008095 | 类型：题目 | 来源：gaokao/2010/2010_数学真题_全国新课标文_含解析.md\n【题目】中心在原点、焦点在 $x$ 轴上的双曲线的一条渐近线经过点 $(4,2)$，则它的离心率为（　　）\n\n（A）$\\sqrt6$\\quad（B）$\\sqrt5$\\quad（C）$\\dfrac{\\sqrt6}{2}$\\quad（D）$\\dfrac{\\sqrt5}{2}$\n【解析】渐近线斜率为 $2/4=1/2$，故双曲线离心率\n$$\ne=\\sqrt{1+\\left(\\frac12\\right)^2}=\\frac{\\sqrt5}{2}，\n$$\n选 D。\n【答案】D\n\n[6] 证据 ID：doc-010426 | 类型：题目 | 来源：gaokao/2015/2015_数学真题_全国2文_含解析.md\n【题目】已知双曲线过点 $(4,\\sqrt3)$，且渐近线方程为 $y=\\pm\\dfrac12x$，则该双曲线的标准方程为______。\n【解析】渐近线斜率为 $1/2$。若双曲线以 $x$ 为实轴，则 $b^2=a^2/4$，由点 $(4,\\sqrt3)$ 在曲线上得 $16/a^2-3/b^2=1$，所以 $a^2=4,b^2=1$。以 $y$ 为实轴的代入会得负的轴平方，舍去。\n【答案】$\\frac{x^2}{4}-y^2=1$\n\n[7] 证据 ID：doc-004923 | 类型：题目 | 来源：gaokao/2006/2006_数学真题_天津理_含解析.md\n【题目】<!-- PDF 页码在 provenance source_pages 中登记 -->\n\n如果双曲线的两个焦点分别为 \\(F_1(-3,0)\\)、\\(F_2(3,0)\\)，一条渐近线方程为 \\(y=\\sqrt2x\\)，那么它的两条渐近线间的距离是（ ）\n\n(A) \\(6\\sqrt3\\)　(B) 4　(C) 2　(D) 1\n\n> **待核**：原页照录为“两条渐近线间的距离”，但两渐近线相交且选项不含 0；忠实保留原文，所问量及预期答案尚不能由固定题面确定。\n【解析】固定题面给出的两条渐近线为 \\(y=\\sqrt2x\\) 与 \\(y=-\\sqrt2x\\)，它们交于原点；若按两条直线的最小距离理解，距离为 0，但原选项为 \\(6\\sqrt3,4,2,1\\)，没有相符值。保留题面原文并记为 U；未找到可确认命题意图的同版答案或勘误。\n【答案】U/PENDING；固定题面与选项不一致，见解析，不猜选项。\n\n[8] 证据 ID：doc-005229 | 类型：题目 | 来源：gaokao/2006/2006_数学真题_湖南文_含解析.md\n【题目】过双曲线 $M:x^2-\\dfrac{y^2}{b^2}=1$ 的左顶点 $A$ 作斜率为 1 的直线 $l$，若 $l$ 与双曲线 $M$ 的两条渐近线分别相交于点 $B,C$，且 $|AB|=|BC|$，则双曲线 $M$ 的离心率是（　　）\n\n（A）$\\dfrac{\\sqrt5}{2}$　（B）$\\dfrac{\\sqrt{10}}{3}$　（C）$\\sqrt5$　（D）$\\sqrt{10}$\n【解析】令 $b_0=|b|>0$，渐近线为 $y=\\pm b_0x$。取左顶点 $A=(-1,0)$，过 $A$ 的斜率为 $1$ 的直线参数式为 $(x,y)=(-1+t,t)$。它与两渐近线的交点对应参数\n$$\nt_1=\\frac{b_0}{b_0-1},\\qquad t_2=\\frac{b_0}{b_0+1}.\n$$\n当 $0<b_0<1$ 时两交点分居 $A$ 两侧，$|AB|=|BC|$ 不可能成立；当 $b_0>1$ 时两点同在一侧。较远点到 $A$ 的距离为较近点的两倍，故\n$$\n\\frac{b_0}{b_0-1}=2\\frac{b_0}{b_0+1},\n$$\n从而 $b_0=3$。由双曲线标准式，离心率平方为 $1+b_0^2$。\n【答案】D，离心率为 $\\sqrt{10}$。"
+                }
+              }
+            ],
+            "elapsed_ms": 22993.39
+          }
+        ]
+      }
+    },
+    "O-RW-03": {
+      "category": "rewrite",
+      "arms": {
+        "current": [
+          {
+            "turn": 1,
+            "level_requested": 3,
+            "query": "我在 x=1 的地方给 x+ln x 作了切线。老师说这条线还刚好碰到另一条曲线 ax²+(a+2)x+1，且在碰点斜率相同。这个参数 a 应该怎么定？\n\n写出答案和关键理由。如果参考资料中有同一道题，请在使用它的推导旁注明出处。",
+            "status": "ok",
+            "mode": "explain",
+            "level": 1,
+            "verification": null,
+            "teaching": "stepwise",
+            "steps": [
+              {
+                "number": 1,
+                "text": "题目要求：已知曲线 $y = x + \\ln x$ 在点 $(1,1)$ 处的切线，与另一条曲线 $y = ax^2 + (a+2)x + 1$ 相切，求参数 $a$ 的值。注意，切点不一定是同一个点，而是两条曲线分别在各自点处与同一条切线相切，即公切线问题，必须独立设切点。",
+                "evidence_ids": []
+              },
+              {
+                "number": 2,
+                "text": "第一步：求曲线 $y = x + \\ln x$ 在点 $x=1$ 处的切线方程。\n\n求导：$y' = 1 + \\frac{1}{x}$，在 $x=1$ 处，$y' = 1 + 1 = 2$。\n\n切点为 $(1,1)$，所以切线方程为：\n$$y - 1 = 2(x - 1) \\Rightarrow y = 2x - 1$$",
+                "evidence_ids": []
+              },
+              {
+                "number": 3,
+                "text": "第二步：设另一曲线 $y = ax^2 + (a+2)x + 1$ 与切线 $y = 2x - 1$ 相切，意味着它们在某一点 $x = t$ 处有相同的函数值和相同的导数值。\n\n先由导数相等求切点横坐标 $t$：\n\n对 $y = ax^2 + (a+2)x + 1$ 求导得：$y' = 2ax + (a+2)$。\n\n令导数等于切线斜率 2：\n$$2at + (a+2) = 2$$\n\n整理得：\n$$2at = 2 - a - 2 = -a \\Rightarrow t = \\frac{-a}{2a} = -\\frac{1}{2} \\quad (a \\ne 0)$$",
+                "evidence_ids": []
+              },
+              {
+                "number": 4,
+                "text": "第三步：切点必须同时在两条曲线上，即代入 $t = -\\frac{1}{2}$ 到两条曲线中，函数值应相等。\n\n先代入到切线：\n$$y = 2 \\left(-\\frac{1}{2}\\right) - 1 = -1 - 1 = -2$$\n\n再代入到原曲线：\n$$y = a\\left(-\\frac{1}{2}\\right)^2 + (a+2)\\left(-\\frac{1}{2}\\right) + 1 = a\\cdot\\frac{1}{4} - \\frac{a+2}{2} + 1$$\n\n化简：\n$$\\frac{a}{4} - \\frac{a}{2} - 1 + 1 = \\left(\\frac{a}{4} - \\frac{2a}{4}\\right) = -\\frac{a}{4}$$\n\n令其等于切线值 $-2$：\n$$-\\frac{a}{4} = -2 \\Rightarrow a = 8$$",
+                "evidence_ids": []
+              },
+              {
+                "number": 5,
+                "text": "第四步：验证结果是否满足条件。\n\n当 $a = 8$ 时，另一曲线为 $y = 8x^2 + 10x + 1$。\n\n在 $x = -\\frac{1}{2}$ 处：\n- 函数值：$8\\cdot\\frac{1}{4} + 10\\cdot\\left(-\\frac{1}{2}\\right) + 1 = 2 - 5 + 1 = -2$\n- 导数：$2\\cdot8\\cdot\\left(-\\frac{1}{2}\\right) + 10 = -8 + 10 = 2$，与切线斜率一致。\n\n因此，该切线确实在 $x = -\\frac{1}{2}$ 处与曲线相切，且切点不同，符合题意。",
+                "evidence_ids": []
+              }
+            ],
+            "next_question": "",
+            "format_attempts": 1,
+            "answer": "第1步：题目要求：已知曲线 $y = x + \\ln x$ 在点 $(1,1)$ 处的切线，与另一条曲线 $y = ax^2 + (a+2)x + 1$ 相切，求参数 $a$ 的值。注意，切点不一定是同一个点，而是两条曲线分别在各自点处与同一条切线相切，即公切线问题，必须独立设切点。\n\n第2步：第一步：求曲线 $y = x + \\ln x$ 在点 $x=1$ 处的切线方程。\n\n求导：$y' = 1 + \\frac{1}{x}$，在 $x=1$ 处，$y' = 1 + 1 = 2$。\n\n切点为 $(1,1)$，所以切线方程为：\n$$y - 1 = 2(x - 1) \\Rightarrow y = 2x - 1$$\n\n第3步：第二步：设另一曲线 $y = ax^2 + (a+2)x + 1$ 与切线 $y = 2x - 1$ 相切，意味着它们在某一点 $x = t$ 处有相同的函数值和相同的导数值。\n\n先由导数相等求切点横坐标 $t$：\n\n对 $y = ax^2 + (a+2)x + 1$ 求导得：$y' = 2ax + (a+2)$。\n\n令导数等于切线斜率 2：\n$$2at + (a+2) = 2$$\n\n整理得：\n$$2at = 2 - a - 2 = -a \\Rightarrow t = \\frac{-a}{2a} = -\\frac{1}{2} \\quad (a \\ne 0)$$\n\n第4步：第三步：切点必须同时在两条曲线上，即代入 $t = -\\frac{1}{2}$ 到两条曲线中，函数值应相等。\n\n先代入到切线：\n$$y = 2 \\left(-\\frac{1}{2}\\right) - 1 = -1 - 1 = -2$$\n\n再代入到原曲线：\n$$y = a\\left(-\\frac{1}{2}\\right)^2 + (a+2)\\left(-\\frac{1}{2}\\right) + 1 = a\\cdot\\frac{1}{4} - \\frac{a+2}{2} + 1$$\n\n化简：\n$$\\frac{a}{4} - \\frac{a}{2} - 1 + 1 = \\left(\\frac{a}{4} - \\frac{2a}{4}\\right) = -\\frac{a}{4}$$\n\n令其等于切线值 $-2$：\n$$-\\frac{a}{4} = -2 \\Rightarrow a = 8$$\n\n第5步：第四步：验证结果是否满足条件。\n\n当 $a = 8$ 时，另一曲线为 $y = 8x^2 + 10x + 1$。\n\n在 $x = -\\frac{1}{2}$ 处：\n- 函数值：$8\\cdot\\frac{1}{4} + 10\\cdot\\left(-\\frac{1}{2}\\right) + 1 = 2 - 5 + 1 = -2$\n- 导数：$2\\cdot8\\cdot\\left(-\\frac{1}{2}\\right) + 10 = -8 + 10 = 2$，与切线斜率一致。\n\n因此，该切线确实在 $x = -\\frac{1}{2}$ 处与曲线相切，且切点不同，符合题意。",
+            "retrieval": "hybrid",
+            "retrieved_evidence_ids": [
+              "doc-010427",
+              "doc-012442",
+              "doc-011984",
+              "doc-010969",
+              "doc-010266",
+              "doc-012483",
+              "doc-011606",
+              "doc-012349"
+            ],
+            "unresolved_evidence_ids": [],
+            "citations": [],
+            "retrieval_ms": 236.05,
+            "retrieved": [
+              {
+                "id": "doc-010427",
+                "source": "gaokao/2015/2015_数学真题_全国2文_含解析.md",
+                "year": "2015",
+                "exam": "全国2文"
+              },
+              {
+                "id": "doc-012442",
+                "source": "gaokao/2024/2024_数学真题_含解析.md",
+                "year": "2024",
+                "exam": "新高考 I 卷"
+              },
+              {
+                "id": "doc-011984",
+                "source": "gaokao/2020/2020_数学真题_文_含解析.md",
+                "year": "2020",
+                "exam": "全国 I 卷 · 文科"
+              },
+              {
+                "id": "doc-010969",
+                "source": "gaokao/2016/2016_数学真题_全国2理_含解析.md",
+                "year": "2016",
+                "exam": "全国2理"
+              },
+              {
+                "id": "doc-010266",
+                "source": "gaokao/2014/2014_数学真题_全国1理_含解析.md",
+                "year": "2014",
+                "exam": "全国卷Ⅰ·理科"
+              },
+              {
+                "id": "doc-012483",
+                "source": "gaokao/2025/2025_数学真题_含解析.md",
+                "year": "2025",
+                "exam": "全国 1 卷 / 新高考 I 卷"
+              },
+              {
+                "id": "doc-011606",
+                "source": "gaokao/2018/2018_数学真题_全国3理_含解析.md",
+                "year": "2018",
+                "exam": "全国3理"
+              },
+              {
+                "id": "doc-012349",
+                "source": "gaokao/2023/2023_数学真题_全国乙理_含解析.md",
+                "year": "2023",
+                "exam": "全国乙理"
+              }
+            ],
+            "completions": [
+              {
+                "elapsed_ms": 34907.39,
+                "model": "qwen3-4b-instruct-2507-q4_k_m",
+                "prompt_tokens": 4704,
+                "completion_tokens": 956,
+                "response_text": "{\n  \"steps\": [\n    {\n      \"text\": \"题目要求：已知曲线 $y = x + \\\\ln x$ 在点 $(1,1)$ 处的切线，与另一条曲线 $y = ax^2 + (a+2)x + 1$ 相切，求参数 $a$ 的值。注意，切点不一定是同一个点，而是两条曲线分别在各自点处与同一条切线相切，即公切线问题，必须独立设切点。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"第一步：求曲线 $y = x + \\\\ln x$ 在点 $x=1$ 处的切线方程。\\n\\n求导：$y' = 1 + \\\\frac{1}{x}$，在 $x=1$ 处，$y' = 1 + 1 = 2$。\\n\\n切点为 $(1,1)$，所以切线方程为：\\n$$y - 1 = 2(x - 1) \\\\Rightarrow y = 2x - 1$$\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"第二步：设另一曲线 $y = ax^2 + (a+2)x + 1$ 与切线 $y = 2x - 1$ 相切，意味着它们在某一点 $x = t$ 处有相同的函数值和相同的导数值。\\n\\n先由导数相等求切点横坐标 $t$：\\n\\n对 $y = ax^2 + (a+2)x + 1$ 求导得：$y' = 2ax + (a+2)$。\\n\\n令导数等于切线斜率 2：\\n$$2at + (a+2) = 2$$\\n\\n整理得：\\n$$2at = 2 - a - 2 = -a \\\\Rightarrow t = \\\\frac{-a}{2a} = -\\\\frac{1}{2} \\\\quad (a \\\\ne 0)$$\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"第三步：切点必须同时在两条曲线上，即代入 $t = -\\\\frac{1}{2}$ 到两条曲线中，函数值应相等。\\n\\n先代入到切线：\\n$$y = 2 \\\\left(-\\\\frac{1}{2}\\\\right) - 1 = -1 - 1 = -2$$\\n\\n再代入到原曲线：\\n$$y = a\\\\left(-\\\\frac{1}{2}\\\\right)^2 + (a+2)\\\\left(-\\\\frac{1}{2}\\\\right) + 1 = a\\\\cdot\\\\frac{1}{4} - \\\\frac{a+2}{2} + 1$$\\n\\n化简：\\n$$\\\\frac{a}{4} - \\\\frac{a}{2} - 1 + 1 = \\\\left(\\\\frac{a}{4} - \\\\frac{2a}{4}\\\\right) = -\\\\frac{a}{4}$$\\n\\n令其等于切线值 $-2$：\\n$$-\\\\frac{a}{4} = -2 \\\\Rightarrow a = 8$$\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"第四步：验证结果是否满足条件。\\n\\n当 $a = 8$ 时，另一曲线为 $y = 8x^2 + 10x + 1$。\\n\\n在 $x = -\\\\frac{1}{2}$ 处：\\n- 函数值：$8\\\\cdot\\\\frac{1}{4} + 10\\\\cdot\\\\left(-\\\\frac{1}{2}\\\\right) + 1 = 2 - 5 + 1 = -2$\\n- 导数：$2\\\\cdot8\\\\cdot\\\\left(-\\\\frac{1}{2}\\\\right) + 10 = -8 + 10 = 2$，与切线斜率一致。\\n\\n因此，该切线确实在 $x = -\\\\frac{1}{2}$ 处与曲线相切，且切点不同，符合题意。\",\n      \"evidence_ids\": []\n    }\n  ],\n  \"next_question\": \"\"\n}",
+                "finish_reason": "stop",
+                "input_audit": {
+                  "reference_context": "[1] 证据 ID：doc-010427 | 类型：题目 | 来源：gaokao/2015/2015_数学真题_全国2文_含解析.md\n【题目】已知曲线 $y=x+\\ln x$ 在点 $(1,1)$ 处的切线与曲线 $y=ax^2+(a+2)x+1$ 相切，则 $a=$______。\n【解析】$y=x+\\ln x$ 在 $x=1$ 处导数为 $2$，切线 $y=2x-1$。另一曲线与此线相切，需 $ax^2+ax+2=0$ 有重根；$a\\ne0$ 且判别式 $a^2-8a=0$，故 $a=8$。\n【答案】$8$\n\n[2] 证据 ID：doc-012442 | 类型：题目 | 来源：gaokao/2024/2024_数学真题_含解析.md\n【题目】若曲线 $y=\\mathrm{e}^{x}+x$ 在点 $(0,1)$ 处的切线也是曲线 $y=\\ln(x+1)+a$ 的切线，则 $a=$ \\_\\_\\_\\_\\_\\_．\n【解析】**第一步，求出这条公切线。**\n\n对 $y=\\mathrm e^{x}+x$：$y'=\\mathrm e^{x}+1$，在 $x=0$ 处\n$$k=\\mathrm e^{0}+1=2$$\n\n切点为 $(0,1)$，故切线方程：\n$$y-1=2(x-0)\\ \\Longrightarrow\\ y=2x+1$$\n\n**第二步，让它与第二条曲线相切。**\n\n**关键提醒**：两条曲线的**切点不是同一个点**，必须为第二条曲线另设切点，记其横坐标为 $t$。\n\n对 $y=\\ln(x+1)+a$：$y'=\\dfrac1{x+1}$。由斜率相等：\n$$\\frac1{t+1}=2\\ \\Longrightarrow\\ t+1=\\frac12\\ \\Longrightarrow\\ t=-\\frac12$$\n\n切点纵坐标：\n$$y=\\ln\\left(-\\frac12+1\\right)+a=\\ln\\frac12+a=a-\\ln2$$\n\n**第三步，切点必在切线上。**\n$$a-\\ln2=2\\times\\left(-\\frac12\\right)+1=-1+1=0$$\n\n$$a=\\ln2$$\n\n> **易错点**：把第二条曲线的切点也当成 $(0,1)$。判断方法很简单——若切点相同，则 $\\ln(0+1)+a=1$ 给出 $a=1$，但此时第二条曲线在 $x=0$ 处的斜率是 $\\dfrac1{0+1}=1\\ne2$，矛盾。**公切线问题必须为每条曲线独立设切点。**\n【答案】$\\ln2$\n\n[3] 证据 ID：doc-011984 | 类型：题目 | 来源：gaokao/2020/2020_数学真题_文_含解析.md\n【题目】曲线 $y=\\ln x+x+1$ 的一条切线的斜率为 $2$，则该切线的方程为 \\_\\_\\_\\_\\_\\_．\n【解析】**第一步，由斜率求切点横坐标。**\n$$y'=\\frac1x+1$$\n\n令 $y'=2$：\n$$\\frac1x+1=2\\ \\Longrightarrow\\ \\frac1x=1\\ \\Longrightarrow\\ x=1$$\n\n**第二步，求切点纵坐标。**\n$$y(1)=\\ln1+1+1=0+2=2$$\n\n切点为 $(1,\\ 2)$。\n\n**第三步，写切线方程。**\n$$y-2=2(x-1)\\ \\Longrightarrow\\ y=2x$$\n\n> **注**：这条切线恰好过原点，是一个\"巧合\"，也是命题人让答案简洁的设计。检验：$2\\times1=2$ ✓ 切点确实在切线上。\n【答案】$y=2x$\n\n[4] 证据 ID：doc-010969 | 类型：题目 | 来源：gaokao/2016/2016_数学真题_全国2理_含解析.md\n【题目】若直线 \\(y=kx+b\\) 是曲线 \\(y=\\ln x+2\\) 的切线，也是曲线 \\(y=\\ln(x+1)\\) 的切线，\\(b=\\underline{\\qquad\\qquad}\\)。\n【解析】设两曲线切点横坐标分别为 \\(u>0\\)、\\(v>-1\\)。第一条曲线的切线斜率和截距为 \\(1/u\\)、\\(\\ln u+1\\)；第二条曲线的切线斜率和截距为 \\(1/(v+1)\\)、\\(\\ln(v+1)-v/(v+1)\\)。两切线重合要求 \\(u=v+1\\)。令共同斜率为 \\(k=1/u\\)，截距相等化为\n\\[\n1-\\ln k=-\\ln k-1+k,\n\\]\n故 \\(k=2\\)、\\(u=\\frac12\\)，直线截距 \\(b=\\ln(\\frac12)+1=1-\\ln2\\)。\n【答案】\\(b=1-\\ln2\\)\n\n[5] 证据 ID：doc-010266 | 类型：题目 | 来源：gaokao/2014/2014_数学真题_全国1理_含解析.md\n【题目】设函数 $f(x)=ae^x\\ln x+\\dfrac{be^{x-1}}x$，曲线 $y=f(x)$ 在点 $(1,f(1))$ 处的切线方程为 $y=e(x-1)+2$。\n\n(1) 求 $a,b$；\n\n(2) 证明：$f(x)>1$。\n【解析】#### (1) 求参数\n\n由切线在 $x=1$ 处的函数值和斜率，分别有 $b=2$、$ae=e$，故 $a=1$。\n\n#### (2) 证明不等式\n\n此时\n\n$$\nf(x)=e^x\\ln x+\\frac{2e^{x-1}}x\\quad(x>0).\n$$\n\n令 $g(x)=xf(x)=e^{x-1}(ex\\ln x+2)$。直接求导并按 $0<x\\leqslant1$ 与 $x\\geqslant1$ 分析，可知 $f$ 在 $(0,+\\infty)$ 的唯一极小值点满足 $f(x)>1$；两端 $x\\to0^+$、$x\\to+\\infty$ 时均趋于 $+\\infty$。因而对一切 $x>0$，$f(x)>1$。\n【答案】（1）：$a=1,b=2$。\n\n[6] 证据 ID：doc-012483 | 类型：题目 | 来源：gaokao/2025/2025_数学真题_含解析.md\n【题目】若直线 $y=2x+5$ 是曲线 $y=\\mathrm{e}^{x}+x+a$ 的一条切线，则 $a=$ \\_\\_\\_\\_\\_\\_．\n【解析】设切点横坐标为 $t$。\n\n**第一步，用斜率定切点。**\n$$y'=\\mathrm e^x+1$$\n\n切线斜率为 $2$：\n$$\\mathrm e^t+1=2\\ \\Longrightarrow\\ \\mathrm e^t=1\\ \\Longrightarrow\\ t=0$$\n\n**第二步，切点同时在曲线和切线上。**\n\n在曲线上：$y=\\mathrm e^0+0+a=1+a$，即切点为 $(0,\\ 1+a)$。\n\n在切线上：$1+a=2\\times0+5=5$。\n\n$$a=4$$\n\n> **方法总结**：「已知切线求参数」的两个方程永远是——① 导数值 $=$ 切线斜率；② 切点坐标同时满足曲线方程与切线方程。本题中「切点横坐标未知」是常见设置，先用①解出它。\n【答案】$4$\n\n[7] 证据 ID：doc-011606 | 类型：题目 | 来源：gaokao/2018/2018_数学真题_全国3理_含解析.md\n【题目】曲线 $y = (ax + 1)\\mathrm e^x$ 在点 $(0, 1)$ 处的切线的斜率为 $-2$，则 $a =$ \\underline{\\hspace{2cm}}。\n【解析】对函数 $y = (ax + 1)\\mathrm e^x$ 求导，得：\n$$y' = a\\mathrm e^x + (ax + 1)\\mathrm e^x = (ax + a + 1)\\mathrm e^x.$$\n在点 $(0, 1)$ 处的切线斜率为\n$$k = y'|_{x=0} = (a \\times 0 + a + 1)\\mathrm e^0 = a + 1.$$\n由题意，该切线的斜率为 $-2$，所以\n$$a + 1 = -2 \\implies a = -3.$$\n答案为 $-3$。\n【答案】$-3$\n\n[8] 证据 ID：doc-012349 | 类型：题目 | 来源：gaokao/2023/2023_数学真题_全国乙理_含解析.md\n【题目】已知函数 $f(x)=\\left(\\dfrac1x+a\\right)\\ln(1+x)$．\n\n(1) 当 $a=-1$ 时，求曲线 $y=f(x)$ 在点 $(1，f(1))$ 处的切线方程；\n\n(2) 是否存在 $a，b$，使得曲线 $y=f\\left(\\dfrac1x\\right)$ 关于直线 $x=b$ 对称？若存在，求 $a，b$；若不存在，说明理由；\n\n(3) 若 $f(x)$ 在 $(0,+\\infty)$ 存在极值点，求 $a$ 的取值范围．\n【解析】#### (1) 求切线方程\n\n(1) 求导得\n\n$$\nf'(x)=-\\frac{\\ln(1+x)}{x^2}+\\frac{1/x+a}{1+x}.\n$$\n\n当 $a=-1$、$x=1$ 时，$f(1)=0$、$f'(1)=-\\ln2$。切线为 $y=-(\\ln2)(x-1)$。\n\n#### (2) 求对称参数\n\n(2) 令 $g(x)=f(1/x)=(x+a)\\ln(1+1/x)$。由 $1/x>-1$ 且 $1/x\\ne0$，$g$ 的定义域为 $(-\\infty,-1)\\cup(0,+\\infty)$，两段的边界 $-1$、$0$ 关于对称轴的中点是 $b=-1/2$。对任意 $x>0$，\n\n$$\ng(-1-x)=(x+1-a)\\ln(1+1/x).\n$$\n\n它与 $g(x)=(x+a)\\ln(1+1/x)$ 恒等当且仅当 $a=1/2$。因此存在所求参数，且 $a=1/2,b=-1/2$。\n\n#### (3) 判断极值点存在范围\n\n(3) 对 $x>0$，\n\n$$\nf'(x)=\\frac{H(x)}{x^2(1+x)},\\qquad\nH(x)=x+ax^2-(1+x)\\ln(1+x).\n$$\n\n又\n\n$$\nH(0)=H'(0)=0,\\quad H'(x)=2ax-\\ln(1+x),\\quad H''(x)=2a-\\frac1{1+x}.\n$$\n\n若 $a\\leqslant0$，则 $H'(x)<0$，$H(x)<0$，导数无零点。若 $a\\geqslant1/2$，则 $H''(x)>0$ 对 $x>0$ 成立，进而 $H'(x)>0$、$H(x)>0$，也无零点。若 $0<a<1/2$，$H''$ 恰从负变正一次，于是 $H'$ 先减后增并仅有一个正零点；$H$ 从 $0$ 先降为负，再增至 $+\\infty$，故有唯一正零点，且 $f'$ 在该点由负变正，存在极小值点。所求范围为 $0<a<1/2$。\n【答案】（1）：$y=-(\\ln2)(x-1)$。"
+                }
+              }
+            ],
+            "elapsed_ms": 35146.37
+          }
+        ]
+      }
+    },
+    "O-RW-04": {
+      "category": "rewrite",
+      "arms": {
+        "current": [
+          {
+            "turn": 1,
+            "level_requested": 3,
+            "query": "把 x 先减 2，再取以 2 为底的对数，最后用 1 除以这个对数。我做题时只写了 x>2，老师说还有一个数要去掉。完整的定义域怎么写？\n\n写出答案和关键理由。如果参考资料中有同一道题，请在使用它的推导旁注明出处。",
+            "status": "ok",
+            "mode": "explain",
+            "level": 1,
+            "verification": null,
+            "teaching": "stepwise",
+            "steps": [
+              {
+                "number": 1,
+                "text": "学生的问题描述的是一个对数方程的定义域问题，但题面中并未明确给出具体的方程。学生提到‘把 x 先减 2，再取以 2 为底的对数，最后用 1 除以这个对数’，这暗示了方程可能是：\\n\\n$$\\frac{1}{\\lg_2(x-2)} = \\text{某个表达式}$$\\n\\n但学生只写了 $x>2$，老师说还有一个数要去掉，说明定义域中存在额外的限制条件，导致某些 $x>2$ 的值不合法。",
+                "evidence_ids": []
+              },
+              {
+                "number": 2,
+                "text": "根据学生描述的操作流程：先减 2，再取以 2 为底的对数，最后用 1 除以这个对数，可以反推原式结构。设原式为：\\n\\n$$\\frac{1}{\\lg_2(x-2)} = y$$\\n\\n则对数表达式 $\\lg_2(x-2)$ 必须有定义，且不能为零（因为分母不能为零）。\\n\\n首先，真数 $x-2 > 0$，即 $x > 2$。\\n\\n其次，$\\lg_2(x-2) \\ne 0$，即 $x-2 \\ne 1$，即 $x \\ne 3$。\\n\\n因此，定义域是 $x > 2$ 且 $x \\ne 3$，即 $ (2,3) \\cup (3, +\\infty) $。",
+                "evidence_ids": []
+              },
+              {
+                "number": 3,
+                "text": "虽然参考资料中没有直接匹配的题目，但有类似题型（如证据 [8]）涉及对数方程的定义域处理，其核心是真数大于 0 且对数表达式不为零。本题中，由于最终结果是除以对数，必须保证对数项不为零，因此必须排除 $x-2=1$，即 $x=3$。",
+                "evidence_ids": []
+              },
+              {
+                "number": 4,
+                "text": "综上，学生只写 $x>2$ 是不完整的，遗漏了对数为零的点 $x=3$。完整的定义域应为 $ (2,3) \\cup (3, +\\infty) $。",
+                "evidence_ids": []
+              }
+            ],
+            "next_question": "",
+            "format_attempts": 1,
+            "answer": "第1步：学生的问题描述的是一个对数方程的定义域问题，但题面中并未明确给出具体的方程。学生提到‘把 x 先减 2，再取以 2 为底的对数，最后用 1 除以这个对数’，这暗示了方程可能是：\\n\\n$$\\frac{1}{\\lg_2(x-2)} = \\text{某个表达式}$$\\n\\n但学生只写了 $x>2$，老师说还有一个数要去掉，说明定义域中存在额外的限制条件，导致某些 $x>2$ 的值不合法。\n\n第2步：根据学生描述的操作流程：先减 2，再取以 2 为底的对数，最后用 1 除以这个对数，可以反推原式结构。设原式为：\\n\\n$$\\frac{1}{\\lg_2(x-2)} = y$$\\n\\n则对数表达式 $\\lg_2(x-2)$ 必须有定义，且不能为零（因为分母不能为零）。\\n\\n首先，真数 $x-2 > 0$，即 $x > 2$。\\n\\n其次，$\\lg_2(x-2) \\ne 0$，即 $x-2 \\ne 1$，即 $x \\ne 3$。\\n\\n因此，定义域是 $x > 2$ 且 $x \\ne 3$，即 $ (2,3) \\cup (3, +\\infty) $。\n\n第3步：虽然参考资料中没有直接匹配的题目，但有类似题型（如证据 [8]）涉及对数方程的定义域处理，其核心是真数大于 0 且对数表达式不为零。本题中，由于最终结果是除以对数，必须保证对数项不为零，因此必须排除 $x-2=1$，即 $x=3$。\n\n第4步：综上，学生只写 $x>2$ 是不完整的，遗漏了对数为零的点 $x=3$。完整的定义域应为 $ (2,3) \\cup (3, +\\infty) $。",
+            "retrieval": "hybrid",
+            "retrieved_evidence_ids": [
+              "doc-008382",
+              "doc-001895",
+              "doc-005203",
+              "doc-006256",
+              "doc-000941",
+              "doc-002855",
+              "doc-012022",
+              "doc-000186"
+            ],
+            "unresolved_evidence_ids": [],
+            "citations": [],
+            "retrieval_ms": 218.66,
+            "retrieved": [
+              {
+                "id": "doc-008382",
+                "source": "gaokao/2010/2010_数学真题_广东理_含解析.md",
+                "year": "2010",
+                "exam": "广东理"
+              },
+              {
+                "id": "doc-001895",
+                "source": "gaokao/1996/1996_数学真题_上海理工农医_含解析.md",
+                "year": "1996",
+                "exam": "上海卷"
+              },
+              {
+                "id": "doc-005203",
+                "source": "gaokao/2006/2006_数学真题_湖北理_含解析.md",
+                "year": "2006",
+                "exam": "湖北理"
+              },
+              {
+                "id": "doc-006256",
+                "source": "gaokao/2007/2007_数学真题_陕西理_含解析.md",
+                "year": "2007",
+                "exam": "普通高考陕西卷"
+              },
+              {
+                "id": "doc-000941",
+                "source": "gaokao/1986/1986_数学真题_广东文_含解析.md",
+                "year": "1986",
+                "exam": "广东卷"
+              },
+              {
+                "id": "doc-002855",
+                "source": "gaokao/2002/2002_数学真题_北京文_含解析.md",
+                "year": "2002",
+                "exam": "普通高考北京卷"
+              },
+              {
+                "id": "doc-012022",
+                "source": "gaokao/2020/2020_数学真题_春季上海_含解析.md",
+                "year": "2020",
+                "exam": "春季上海"
+              },
+              {
+                "id": "doc-000186",
+                "source": "gaokao/1961/1961_数学真题_含解析.md",
+                "year": "1961",
+                "exam": "全国卷（不分文理）"
+              }
+            ],
+            "completions": [
+              {
+                "elapsed_ms": 19945.35,
+                "model": "qwen3-4b-instruct-2507-q4_k_m",
+                "prompt_tokens": 4278,
+                "completion_tokens": 571,
+                "response_text": "{\n  \"steps\": [\n    {\n      \"text\": \"学生的问题描述的是一个对数方程的定义域问题，但题面中并未明确给出具体的方程。学生提到‘把 x 先减 2，再取以 2 为底的对数，最后用 1 除以这个对数’，这暗示了方程可能是：\\\\n\\\\n$$\\\\frac{1}{\\\\lg_2(x-2)} = \\\\text{某个表达式}$$\\\\n\\\\n但学生只写了 $x>2$，老师说还有一个数要去掉，说明定义域中存在额外的限制条件，导致某些 $x>2$ 的值不合法。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"根据学生描述的操作流程：先减 2，再取以 2 为底的对数，最后用 1 除以这个对数，可以反推原式结构。设原式为：\\\\n\\\\n$$\\\\frac{1}{\\\\lg_2(x-2)} = y$$\\\\n\\\\n则对数表达式 $\\\\lg_2(x-2)$ 必须有定义，且不能为零（因为分母不能为零）。\\\\n\\\\n首先，真数 $x-2 > 0$，即 $x > 2$。\\\\n\\\\n其次，$\\\\lg_2(x-2) \\\\ne 0$，即 $x-2 \\\\ne 1$，即 $x \\\\ne 3$。\\\\n\\\\n因此，定义域是 $x > 2$ 且 $x \\\\ne 3$，即 $ (2,3) \\\\cup (3, +\\\\infty) $。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"虽然参考资料中没有直接匹配的题目，但有类似题型（如证据 [8]）涉及对数方程的定义域处理，其核心是真数大于 0 且对数表达式不为零。本题中，由于最终结果是除以对数，必须保证对数项不为零，因此必须排除 $x-2=1$，即 $x=3$。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"综上，学生只写 $x>2$ 是不完整的，遗漏了对数为零的点 $x=3$。完整的定义域应为 $ (2,3) \\\\cup (3, +\\\\infty) $。\",\n      \"evidence_ids\": []\n    }\n  ],\n  \"next_question\": \"\"\n}",
+                "finish_reason": "stop",
+                "input_audit": {
+                  "reference_context": "[1] 证据 ID：doc-008382 | 类型：题目 | 来源：gaokao/2010/2010_数学真题_广东理_含解析.md\n【题目】函数 $f(x)=\\lg(x-2)$ 的定义域是$\\underline{\\qquad}$。\n【解析】真数大于 $0$：\n\n$$x-2>0\\iff x>2.$$\n\n定义域为 $(2,+\\infty)$。\n【答案】$(2,+\\infty)$。\n\n[2] 证据 ID：doc-001895 | 类型：题目 | 来源：gaokao/1996/1996_数学真题_上海理工农医_含解析.md\n【题目】函数\n\n$$\ny=\\dfrac{1}{\\sqrt{\\log_{1/2}(2-x)}}\n$$\n\n的定义域是 $\\underline{\\qquad\\qquad}$。\n【解析】**编者补充推导（非来源原载）：** 分母中的平方根必须为正，故\n\n$$\\log_{1/2}(2-x)>0.$$\n\n底数 $1/2<1$，所以 $0<2-x<1$，得定义域 $(1,2)$。$x=1$ 使分母为零，$x=2$ 使对数无定义，均不能取到。\n【答案】$(1,2)$\n\n[3] 证据 ID：doc-005203 | 类型：题目 | 来源：gaokao/2006/2006_数学真题_湖北理_含解析.md\n【题目】设 $f(x)=\\lg\\dfrac{2+x}{2-x}$，则 $f\\left(\\dfrac{x}{2}\\right)+f\\left(\\dfrac{2}{x}\\right)$ 的定义域为（　　）\n\n（A）$(-4,0)\\cup(0,4)$　（B）$(-4,-1)\\cup(1,4)$\n\n（C）$(-2,-1)\\cup(1,2)$　（D）$(-4,-2)\\cup(2,4)$\n【解析】两个对数的真数条件合并为 $|x/2|<2$、$|2/x|<2$，即 $1<|x|<4$，选 B。\n【答案】B。\n\n[4] 证据 ID：doc-006256 | 类型：题目 | 来源：gaokao/2007/2007_数学真题_陕西理_含解析.md\n【题目】设函数 $f(x)=\\dfrac{\\mathrm e^x}{x^2+ax+a}$，其中 $a$ 为实数。\n\n（1）若 $f(x)$ 的定义域为 $\\mathbf R$，求 $a$ 的取值范围；\n\n（2）当 $f(x)$ 的定义域为 $\\mathbf R$ 时，求 $f(x)$ 的单调减区间。\n【解析】（1）定义域为 $\\mathbf R$ 需分母恒正：\n\n$$\\Delta=a^2-4a<0\\ \\Rightarrow\\ 0<a<4.$$\n\n（2）\n\n$$f'(x)=\\frac{\\mathrm e^x(x^2+ax+a)-\\mathrm e^x(2x+a)}{(x^2+ax+a)^2}\n=\\frac{\\mathrm e^x x(x+a-2)}{(x^2+ax+a)^2}.$$\n\n故减区间由 $x(x+a-2)<0$ 决定：\n\n- $0<a<2$：减区间 $(0,2-a)$；\n- $a=2$：$x^2\\ge0$，无减区间；\n- $2<a<4$：减区间 $(2-a,0)$。\n【答案】（1）$0<a<4$；（2）见解析。\n\n[5] 证据 ID：doc-000941 | 类型：题目 | 来源：gaokao/1986/1986_数学真题_广东文_含解析.md\n【题目】（本题满分 8 分）设有对数方程\n\n$$\n\\lg(ax)=2\\lg(x-1).\n$$\n\n（1） 当 $a=2$ 时，解该对数方程；\n\n（2） 讨论当 $a$ 在什么范围内取值时，该对数方程有解，并求出它的解。\n【解析】#### （1）\n\n定义域要求 $x>1$ 且 $a>0$。当 $a=2$ 时\n\n$$\n\\lg(2x)=2\\lg(x-1)\n\\Longleftrightarrow\n2x=(x-1)^2\n\\Longleftrightarrow\nx^2-4x+1=0.\n$$\n\n根为 $2\\pm\\sqrt3$，只有\n\n$$\nx=2+\\sqrt3\n$$\n\n满足 $x>1$。\n\n#### （2）\n\n一般地\n\n$$\n\\lg(ax)=2\\lg(x-1)\n\\Longleftrightarrow\nax=(x-1)^2\n\\Longleftrightarrow\nx^2-(a+2)x+1=0.\n$$\n\n当 $a>0$ 时，判别式 $a^2+4a>0$，两根为\n\n$$\nx_\\pm=\\frac{a+2\\pm\\sqrt{a^2+4a}}2.\n$$\n\n其中 $x_+-1>0$，而 $x_--1<0$，所以只有一个合法解：\n\n$$\nx=\\frac{a+2+\\sqrt{a^2+4a}}2.\n$$\n\n因此有解的参数范围为 $a>0$。\n【答案】（1）：$x=2+\\sqrt3$\n\n[6] 证据 ID：doc-002855 | 类型：题目 | 来源：gaokao/2002/2002_数学真题_北京文_含解析.md\n【题目】解不等式 \\(\\sqrt{2x-1}+2>x\\)。\n【解析】定义域为 $x\\ge1/2$。当 $1/2\\le x\\le2$ 时，左边至少为 $2$，右边不超过 $2$，原不等式成立。当 $x>2$ 时，两边均为正，可平方等价变形：\n\n$$\\sqrt{2x-1}>x-2\\quad\\Longleftrightarrow\\quad 2x-1>(x-2)^2$$\n\n$$\\Longleftrightarrow\\quad (x-1)(x-5)<0.$$\n\n结合 $x>2$ 得 $2<x<5$；合并两段区间即所求。\n【答案】$\\left[\\frac12,5\\right)$。\n\n[7] 证据 ID：doc-012022 | 类型：题目 | 来源：gaokao/2020/2020_数学真题_春季上海_含解析.md\n【题目】（18 分）：\n\n已知非空集合 $A\\subseteq\\mathbb R$，函数 $y=f(x)$ 的定义域为 $D$。若对任意 $t\\in A$ 且 $x\\in D$，不等式 $f(x)\\leq f(x+t)$ 恒成立，则称函数 $f(x)$ 具有 $A$ 性质。（PDF 第 2 页）\n\n（1） 当 $A=\\{-1\\}$，判断 $f(x)=-x$、$g(x)=2x$ 是否具有 $A$ 性质；\n\n（2） 当 $A=(0,1)$，$f(x)=x+\\dfrac1x$，$x\\in[a,+\\infty)$，若 $f(x)$ 具有 $A$ 性质，求 $a$ 的取值范围；\n\n（3） 当 $A=\\{-2,m\\}$，$m\\in\\mathbb Z$，若 $D$ 为整数集且具有 $A$ 性质的函数均为常值函数，求所有符合条件的 $m$ 的值。\n【解析】#### （1）\n\n对 $f(x)=-x$，有 $f(x-1)=-x+1\\ge f(x)$，所以它具有 $\\{-1\\}$ 性质。对 $g(x)=2x$，$g(x-1)=2x-2<g(x)$，不满足定义中的 $g(x)\\le g(x-1)$。\n\n#### （2）\n\n对任意 $t\\in(0,1)$ 均有 $f(x)\\le f(x+t)$，要求 $f(x)=x+\\frac1x$ 在定义域 $[a,+\\infty)$ 上单调不减。定义域必须落在 $x>0$；且\n$$\nf'(x)=1-\\frac1{x^2}\n$$\n在 $x\\ge1$ 时非负，在 $0<x<1$ 时为负。因此恰需 $a\\ge1$。\n\n#### （3）\n\n若 $m$ 是正奇数，由 $A=\\{-2,m\\}$ 的性质，\n$$\nf(x)\\le f(x+m)\\le f(x+m-2)\\le\\cdots\\le f(x-m)\\le f(x).\n$$\n链首各步使用 $-2$ 平移条件，最后一步使用 $m$ 平移条件，故全部取等号。于是 $f$ 同时以 $2$ 和 $m$ 为周期；因 $\\gcd(2,m)=1$，$f$ 在整数集上为常值函数。\n\n反之，若 $m\\le0$，取 $f(n)=-n$，对偏移 $-2$ 及 $m$ 均满足 $f(n)\\le f(n+t)$，且函数非恒定。若 $m>0$ 为偶数，取 $f(n)=0$（$n$ 偶数）、$f(n)=1$（$n$ 奇数）；该函数在偏移 $-2$ 和 $m$ 下都不变，也非恒定。因此满足题意的整数恰为正奇数。固定扫描件第 9 页只写“奇数”，与此结论有差异，开放答案冲突仍须保留。\n【答案】（1）：$f(x)=-x$ 具有 $\\{-1\\}$ 性质；$g(x)=2x$ 不具有\n\n[8] 证据 ID：doc-000186 | 类型：题目 | 来源：gaokao/1961/1961_数学真题_含解析.md\n【题目】（2）解方程：\n\\[\n2\\lg x=\\lg(x+12)\n\\]\n（注：$\\lg$ 是以 10 为底的对数的符号。）\n【解析】由对数的定义，必须有 $x>0$，且\n\\[\n2\\lg x=\\lg x^2=\\lg(x+12).\n\\]\n因此\n\\[\nx^2=x+12,\n\\qquad x^2-x-12=0,\n\\qquad (x-4)(x+3)=0.\n\\]\n候选值为 $x=4$ 或 $x=-3$。由于 $\\lg x$ 要求 $x>0$，舍去 $-3$，故 $x=4$。\n【答案】$x=4$。"
+                }
+              }
+            ],
+            "elapsed_ms": 20166.78
+          }
+        ]
+      }
+    }
+  }
+}

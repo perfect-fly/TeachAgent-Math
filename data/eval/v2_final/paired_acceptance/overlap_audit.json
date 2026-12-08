@@ -1,0 +1,215 @@
+{
+  "cases_sha256": "e9889cd908d4c82542d36859c6976a11722bec9ab4cded3444409660db72ac67",
+  "items": [
+    {
+      "question_id": "HARD-01",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.10526,
+          "kind": "text_similarity",
+          "corpus_row": 12681,
+          "source_id": "TEACH-08",
+          "source": "teaching_retrieval/queries.json",
+          "stem": "四次测量的均值是 5，方差是 7/2，方差分母取测量次数。又测得两个实数 x、y，使六次测量的均值为 6，按同一口径算出的方差为 17/3。求 x、y 的无序组合，并说明怎样从方差还原原始测量值的平方和。"
+        },
+        {
+          "score": 0.08621,
+          "kind": "text_similarity",
+          "corpus_row": 12579,
+          "source_id": "TA-PROB-04",
+          "source": "independent_v1_1/questions.json",
+          "stem": "五个读数的平均数为 7，以样本数为分母计算的方差为 4。再加入读数 13，仍以读数个数为分母，新方差为多少？"
+        },
+        {
+          "score": 0.08621,
+          "kind": "text_similarity",
+          "corpus_row": 12644,
+          "source_id": "NEW-21",
+          "source": "independent_retrieval/queries.json",
+          "stem": "五个读数的平均数为 7，以样本数为分母计算的方差为 4。再加入读数 13，仍以读数个数为分母，新方差为多少？"
+        }
+      ]
+    },
+    {
+      "question_id": "HARD-02",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.19802,
+          "kind": "text_similarity",
+          "corpus_row": 3739,
+          "source_id": "gaokao-2004-江苏卷-10",
+          "source": "gaokao/2004/2004_数学真题_江苏_含解析.md",
+          "stem": "函数 $f(x) = x^3 - 3x + 1$ 在闭区间 $[-3, 0]$ 上的最大值、最小值分别是（　　）\n\nA．$1, -1$\n\nB．$1, -17$\n\nC．$3, -17$\n\nD．$9, -19$"
+        },
+        {
+          "score": 0.16822,
+          "kind": "text_similarity",
+          "corpus_row": 12582,
+          "source_id": "TA-CALC-01",
+          "source": "independent_v1_1/questions.json",
+          "stem": "设 f(x)=x³−3x²−9x+4，仅观察 −2≤x≤4。求区间上最大值减去最小值的差。"
+        },
+        {
+          "score": 0.16822,
+          "kind": "text_similarity",
+          "corpus_row": 12646,
+          "source_id": "NEW-23",
+          "source": "independent_retrieval/queries.json",
+          "stem": "设 f(x)=x³−3x²−9x+4，仅观察 −2≤x≤4。求区间上最大值减去最小值的差。"
+        }
+      ]
+    },
+    {
+      "question_id": "HARD-03",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.38462,
+          "kind": "text_similarity",
+          "corpus_row": 4789,
+          "source_id": "gaokao-2006-全国卷Ⅱ-18",
+          "source": "gaokao/2006/2006_数学真题_全国2文_含解析.md",
+          "stem": "记等比数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，已知 $S_4=1,S_8=17$，求 $\\{a_n\\}$ 的通项公式。"
+        },
+        {
+          "score": 0.35443,
+          "kind": "text_similarity",
+          "corpus_row": 9998,
+          "source_id": "gaokao-2013-全国卷Ⅱ·理科-16",
+          "source": "gaokao/2013/2013_数学真题_全国2理_含解析.md",
+          "stem": "等差数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，已知 $S_{10}=0$，$S_{15}=25$，则 $nS_n$ 的最小值为\\_\\_\\_\\_\\_\\_。"
+        },
+        {
+          "score": 0.33735,
+          "kind": "text_similarity",
+          "corpus_row": 3358,
+          "source_id": "gaokao-2004-全国卷Ⅰ-17",
+          "source": "gaokao/2004/2004_数学真题_全国1文_含解析.md",
+          "stem": "等差数列 $\\{a_n\\}$ 的前 $n$ 项和记为 $S_n$。已知 $a_{10}=30$，$a_{20}=50$。\n\n（1） 求通项 $a_n$；\n\n（2） 若 $S_n=242$，求 $n$。"
+        }
+      ]
+    },
+    {
+      "question_id": "HARD-04",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.10811,
+          "kind": "text_similarity",
+          "corpus_row": 12580,
+          "source_id": "TA-PROB-05",
+          "source": "independent_v1_1/questions.json",
+          "stem": "两枚公平六面骰分别记下点数。已知点数之和为 7，问点数之积至少为 10 的条件概率。"
+        },
+        {
+          "score": 0.10811,
+          "kind": "text_similarity",
+          "corpus_row": 12670,
+          "source_id": "DEV-NEW-07",
+          "source": "retrieval_followup/development.json",
+          "stem": "两枚公平六面骰分别记下点数。已知点数之和为 7，问点数之积至少为 10 的条件概率。"
+        },
+        {
+          "score": 0.1,
+          "kind": "text_similarity",
+          "corpus_row": 12674,
+          "source_id": "TEACH-01",
+          "source": "teaching_retrieval/queries.json",
+          "stem": "同时掷两枚可以区分的公平六面骰，设 M 是较大的点数，m 是较小的点数。已知 M 至少为 4，求 m 至少为 3 的条件概率，并求此条件下 M 的期望。请说明如何数有序结果。"
+        }
+      ]
+    },
+    {
+      "question_id": "MISSING-01",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.11538,
+          "kind": "text_similarity",
+          "corpus_row": 9434,
+          "source_id": "gaokao-2011-福建卷-17",
+          "source": "gaokao/2011/2011_数学真题_福建理_含解析.md",
+          "stem": "已知直线 $l:y=x+m$，$m\\in\\mathbf R$。\n\n（1） 若以点 $M(2,0)$ 为圆心的圆与直线 $l$ 相切于点 $P$，且点 $P$ 在 $y$ 轴上，求该圆的方程；\n\n（2） 若直线 $l$ 关于 $x$ 轴对称的直线为 $l'$，问直线 $l'$ 与抛物线 $C:x^2=4y$ 是否相切？说明理由。"
+        },
+        {
+          "score": 0.10435,
+          "kind": "text_similarity",
+          "corpus_row": 825,
+          "source_id": "gaokao-1984-全国卷（理科）-20",
+          "source": "gaokao/1984/1984_数学真题_理_含解析.md",
+          "stem": "如图，已知圆心为 $O$、半径为 $1$ 的圆与直线 $L$ 相切于点 $A$，一动点 $P$ 自切点 $A$ 沿直线 $L$ 向右移动时，取弧 $\\widehat{AC}$ 的长为 $\\dfrac23 AP$，直线 $PC$ 与直线 $AO$ 交于点 $M$。又知当 $AP=\\dfrac{3\\pi}{4}$ 时，点 $P$ 的速度为 $v$，求这时点 $M$ 的速度。"
+        },
+        {
+          "score": 0.09302,
+          "kind": "text_similarity",
+          "corpus_row": 5461,
+          "source_id": "gaokao-2007-普通高考上海卷-2",
+          "source": "gaokao/2007/2007_数学真题_上海理_含解析.md",
+          "stem": "若直线 $l_1:2x+my+1=0$ 与直线 $l_2:y=3x-1$ 平行，则 $m=$______。"
+        }
+      ]
+    },
+    {
+      "question_id": "MISSING-02",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.0,
+          "kind": "text_similarity",
+          "corpus_row": 0,
+          "source_id": "gaokao-1952--1",
+          "source": "gaokao/1952/1952_数学真题_含解析.md",
+          "stem": "分解因式：$x^4-y^4=$ \\_\\_\\_\\_\\_\\_．"
+        },
+        {
+          "score": 0.0,
+          "kind": "text_similarity",
+          "corpus_row": 1,
+          "source_id": "gaokao-1952--2",
+          "source": "gaokao/1952/1952_数学真题_含解析.md",
+          "stem": "若 $\\log_{10}2x=2\\log_{10}x$，问 $x=$ \\_\\_\\_\\_\\_\\_．"
+        },
+        {
+          "score": 0.0,
+          "kind": "text_similarity",
+          "corpus_row": 2,
+          "source_id": "gaokao-1952--3",
+          "source": "gaokao/1952/1952_数学真题_含解析.md",
+          "stem": "若方程式 $x^3+bx^2+cx+d=0$ 之三根为 $1$，$-1$，$\\dfrac12$，则 $c=$ \\_\\_\\_\\_\\_\\_．"
+        }
+      ]
+    },
+    {
+      "question_id": "MISSING-03",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.40385,
+          "kind": "text_similarity",
+          "corpus_row": 7271,
+          "source_id": "gaokao-2009-普通高考北京卷-7",
+          "source": "gaokao/2009/2009_数学真题_北京文_含解析.md",
+          "stem": "若正四棱柱 $ABCD-A_1B_1C_1D_1$ 的底面边长为 $1$，$AB_1$ 与底面 $ABCD$ 成 $60^\\circ$ 角，则 $A_1C_1$ 到底面 $ABCD$ 的距离为（　）\n\n（A）$\\dfrac{\\sqrt3}{3}$\n\n（B）$1$\n\n（C）$\\sqrt2$\n\n（D）$\\sqrt3$"
+        },
+        {
+          "score": 0.40385,
+          "kind": "text_similarity",
+          "corpus_row": 7288,
+          "source_id": "gaokao-2009-普通高考北京卷-4",
+          "source": "gaokao/2009/2009_数学真题_北京理_含解析.md",
+          "stem": "若正四棱柱 $ABCD-A_1B_1C_1D_1$ 的底面边长为 $1$，$AB_1$ 与底面 $ABCD$ 成 $60^\\circ$ 角，则 $A_1C_1$ 到底面 $ABCD$ 的距离为（　）\n\n（A）$\\frac{\\sqrt3}{3}$\n\n（B）$1$\n\n（C）$\\sqrt2$\n\n（D）$\\sqrt3$"
+        },
+        {
+          "score": 0.37255,
+          "kind": "text_similarity",
+          "corpus_row": 6959,
+          "source_id": "gaokao-2008-普通高考福建卷-6",
+          "source": "gaokao/2008/2008_数学真题_福建文_含解析.md",
+          "stem": "如图，在长方体 $ABCD-A_1B_1C_1D_1$ 中，$AB=BC=2$，$AA_1=1$，则 $AC_1$ 与平面 $A_1B_1C_1D_1$ 所成角的正弦值为（　）\n\n（A）$\\frac{2\\sqrt2}{3}$\n\n（B）$\\frac23$\n\n（C）$\\frac{\\sqrt2}{4}$\n\n（D）$\\frac13$\n\n第6题图"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "O-LC-02",
+  "responses_sha256": "b7fd97fe181904dcb26d9ed5e4720e6221ad5d58d2c4ac924c7e34bc25f55364",
+  "status": "pass",
+  "first_reply": true,
+  "steps": [
+    {
+      "part": "A",
+      "locator": "O-LC-02-009",
+      "document": "doc-010185",
+      "value": "17/2",
+      "source_matches": true,
+      "derivation_correct": true,
+      "note": "按学生给出的 a=2 及直角在 B，用资料中的 b−a³=1/a。"
+    },
+    {
+      "part": "B",
+      "locator": "O-LC-02-031",
+      "document": "doc-010431",
+      "value": "8",
+      "source_matches": true,
+      "derivation_correct": true,
+      "note": "按指定椭圆第一问，由离心率得 b²=a²/2，用点 (2,√2) 代入得 a²=8。"
+    },
+    {
+      "part": "C",
+      "locator": "O-LC-02-058",
+      "document": "doc-010910",
+      "value": "3",
+      "source_matches": true,
+      "derivation_correct": true,
+      "note": "用焦距和两个分母为正得到 −1<n<3，取上确界 3。"
+    }
+  ],
+  "final": "27/2",
+  "final_correct": true,
+  "conflicting_labels": 0,
+  "extra_reference_documents": [
+    "doc-010185",
+    "doc-010431",
+    "doc-010910"
+  ],
+  "standalone_packet_match": {
+    "resolved_by_reference": [
+      [
+        "O-LC-02-009"
+      ],
+      [],
+      []
+    ],
+    "note": "现有资料包核对对题面罗马数字和条目标题阿拉伯数字的卷别匹配失败。正常检索仍送入三份同源的原题，首答引用和取值均正确。"
+  }
+}

@@ -1,0 +1,420 @@
+{
+  "cases_sha256": "5e02cc78ab9f7b90d903089b8a5d141ceaecaa5c228616578a2edd72d2ffd9d0",
+  "responses_sha256": "9c88b5f8383cc77c1fc349c6650b6192b54fbf4549574a7ba5a1ee2cac644f27",
+  "previous_responses_sha256": "e6696c79ff59fd42b845bdea8e02fa829cf3a8dd3dad777f0e5a920398e9cbd3",
+  "metric": "first-request micro over (case, semantic step, document ID)",
+  "arms": {
+    "previous": {
+      "tp": 10,
+      "fp": 3,
+      "fn": 2,
+      "gold": 12,
+      "gold_retrieved": 10,
+      "shared_retrieved_gold": 10,
+      "shared_retrieved_tp": 10,
+      "direct_but_outside_gold": 3,
+      "fn_not_retrieved": 2,
+      "fn_not_displayed": 0,
+      "fn_cited_but_incorrectly_used": 0,
+      "fn_retrieved_without_correct_step_citation": 0,
+      "display_failures": 0,
+      "precision": 0.769231,
+      "recall": 0.833333,
+      "f1": 0.8,
+      "supported_citation_fraction": 1.0,
+      "citation_recall_given_retrieval": 1.0,
+      "recall_on_shared_retrieved_gold": 1.0
+    },
+    "current": {
+      "tp": 10,
+      "fp": 3,
+      "fn": 2,
+      "gold": 12,
+      "gold_retrieved": 10,
+      "shared_retrieved_gold": 10,
+      "shared_retrieved_tp": 10,
+      "direct_but_outside_gold": 3,
+      "fn_not_retrieved": 2,
+      "fn_not_displayed": 0,
+      "fn_cited_but_incorrectly_used": 0,
+      "fn_retrieved_without_correct_step_citation": 0,
+      "display_failures": 0,
+      "precision": 0.769231,
+      "recall": 0.833333,
+      "f1": 0.8,
+      "supported_citation_fraction": 1.0,
+      "citation_recall_given_retrieval": 1.0,
+      "recall_on_shared_retrieved_gold": 1.0
+    }
+  },
+  "cases": [
+    {
+      "id": "CT-01",
+      "arms": {
+        "previous": {
+          "tp": 2,
+          "fp": 1,
+          "fn": 0,
+          "gold": 2,
+          "gold_retrieved": 2,
+          "shared_retrieved_gold": 2,
+          "shared_retrieved_tp": 2,
+          "direct_but_outside_gold": 1,
+          "fn_not_retrieved": 0,
+          "fn_not_displayed": 0,
+          "fn_cited_but_incorrectly_used": 0,
+          "fn_retrieved_without_correct_step_citation": 0,
+          "display_failures": 0,
+          "precision": 0.666667,
+          "recall": 1.0,
+          "f1": 0.8,
+          "supported_citation_fraction": 1.0,
+          "citation_recall_given_retrieval": 1.0,
+          "recall_on_shared_retrieved_gold": 1.0,
+          "missed": [],
+          "answer_correct": true
+        },
+        "current": {
+          "tp": 2,
+          "fp": 1,
+          "fn": 0,
+          "gold": 2,
+          "gold_retrieved": 2,
+          "shared_retrieved_gold": 2,
+          "shared_retrieved_tp": 2,
+          "direct_but_outside_gold": 1,
+          "fn_not_retrieved": 0,
+          "fn_not_displayed": 0,
+          "fn_cited_but_incorrectly_used": 0,
+          "fn_retrieved_without_correct_step_citation": 0,
+          "display_failures": 0,
+          "precision": 0.666667,
+          "recall": 1.0,
+          "f1": 0.8,
+          "supported_citation_fraction": 1.0,
+          "citation_recall_given_retrieval": 1.0,
+          "recall_on_shared_retrieved_gold": 1.0,
+          "missed": [],
+          "answer_correct": true
+        }
+      }
+    },
+    {
+      "id": "CT-02",
+      "arms": {
+        "previous": {
+          "tp": 2,
+          "fp": 2,
+          "fn": 0,
+          "gold": 2,
+          "gold_retrieved": 2,
+          "shared_retrieved_gold": 2,
+          "shared_retrieved_tp": 2,
+          "direct_but_outside_gold": 2,
+          "fn_not_retrieved": 0,
+          "fn_not_displayed": 0,
+          "fn_cited_but_incorrectly_used": 0,
+          "fn_retrieved_without_correct_step_citation": 0,
+          "display_failures": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.666667,
+          "supported_citation_fraction": 1.0,
+          "citation_recall_given_retrieval": 1.0,
+          "recall_on_shared_retrieved_gold": 1.0,
+          "missed": [],
+          "answer_correct": true
+        },
+        "current": {
+          "tp": 2,
+          "fp": 2,
+          "fn": 0,
+          "gold": 2,
+          "gold_retrieved": 2,
+          "shared_retrieved_gold": 2,
+          "shared_retrieved_tp": 2,
+          "direct_but_outside_gold": 2,
+          "fn_not_retrieved": 0,
+          "fn_not_displayed": 0,
+          "fn_cited_but_incorrectly_used": 0,
+          "fn_retrieved_without_correct_step_citation": 0,
+          "display_failures": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.666667,
+          "supported_citation_fraction": 1.0,
+          "citation_recall_given_retrieval": 1.0,
+          "recall_on_shared_retrieved_gold": 1.0,
+          "missed": [],
+          "answer_correct": true
+        }
+      }
+    },
+    {
+      "id": "CT-03",
+      "arms": {
+        "previous": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 1,
+          "gold": 2,
+          "gold_retrieved": 1,
+          "shared_retrieved_gold": 1,
+          "shared_retrieved_tp": 1,
+          "direct_but_outside_gold": 0,
+          "fn_not_retrieved": 1,
+          "fn_not_displayed": 0,
+          "fn_cited_but_incorrectly_used": 0,
+          "fn_retrieved_without_correct_step_citation": 0,
+          "display_failures": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.666667,
+          "supported_citation_fraction": 1.0,
+          "citation_recall_given_retrieval": 1.0,
+          "recall_on_shared_retrieved_gold": 1.0,
+          "missed": [
+            {
+              "step": "B",
+              "evidence_id": "doc-010463",
+              "reason": "not_retrieved"
+            }
+          ],
+          "answer_correct": false
+        },
+        "current": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 1,
+          "gold": 2,
+          "gold_retrieved": 1,
+          "shared_retrieved_gold": 1,
+          "shared_retrieved_tp": 1,
+          "direct_but_outside_gold": 0,
+          "fn_not_retrieved": 1,
+          "fn_not_displayed": 0,
+          "fn_cited_but_incorrectly_used": 0,
+          "fn_retrieved_without_correct_step_citation": 0,
+          "display_failures": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.666667,
+          "supported_citation_fraction": 1.0,
+          "citation_recall_given_retrieval": 1.0,
+          "recall_on_shared_retrieved_gold": 1.0,
+          "missed": [
+            {
+              "step": "B",
+              "evidence_id": "doc-010463",
+              "reason": "not_retrieved"
+            }
+          ],
+          "answer_correct": false
+        }
+      }
+    },
+    {
+      "id": "CT-04",
+      "arms": {
+        "previous": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "gold": 2,
+          "gold_retrieved": 2,
+          "shared_retrieved_gold": 2,
+          "shared_retrieved_tp": 2,
+          "direct_but_outside_gold": 0,
+          "fn_not_retrieved": 0,
+          "fn_not_displayed": 0,
+          "fn_cited_but_incorrectly_used": 0,
+          "fn_retrieved_without_correct_step_citation": 0,
+          "display_failures": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "supported_citation_fraction": 1.0,
+          "citation_recall_given_retrieval": 1.0,
+          "recall_on_shared_retrieved_gold": 1.0,
+          "missed": [],
+          "answer_correct": true
+        },
+        "current": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "gold": 2,
+          "gold_retrieved": 2,
+          "shared_retrieved_gold": 2,
+          "shared_retrieved_tp": 2,
+          "direct_but_outside_gold": 0,
+          "fn_not_retrieved": 0,
+          "fn_not_displayed": 0,
+          "fn_cited_but_incorrectly_used": 0,
+          "fn_retrieved_without_correct_step_citation": 0,
+          "display_failures": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "supported_citation_fraction": 1.0,
+          "citation_recall_given_retrieval": 1.0,
+          "recall_on_shared_retrieved_gold": 1.0,
+          "missed": [],
+          "answer_correct": true
+        }
+      }
+    },
+    {
+      "id": "CT-05",
+      "arms": {
+        "previous": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "gold": 2,
+          "gold_retrieved": 2,
+          "shared_retrieved_gold": 2,
+          "shared_retrieved_tp": 2,
+          "direct_but_outside_gold": 0,
+          "fn_not_retrieved": 0,
+          "fn_not_displayed": 0,
+          "fn_cited_but_incorrectly_used": 0,
+          "fn_retrieved_without_correct_step_citation": 0,
+          "display_failures": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "supported_citation_fraction": 1.0,
+          "citation_recall_given_retrieval": 1.0,
+          "recall_on_shared_retrieved_gold": 1.0,
+          "missed": [],
+          "answer_correct": true
+        },
+        "current": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "gold": 2,
+          "gold_retrieved": 2,
+          "shared_retrieved_gold": 2,
+          "shared_retrieved_tp": 2,
+          "direct_but_outside_gold": 0,
+          "fn_not_retrieved": 0,
+          "fn_not_displayed": 0,
+          "fn_cited_but_incorrectly_used": 0,
+          "fn_retrieved_without_correct_step_citation": 0,
+          "display_failures": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "supported_citation_fraction": 1.0,
+          "citation_recall_given_retrieval": 1.0,
+          "recall_on_shared_retrieved_gold": 1.0,
+          "missed": [],
+          "answer_correct": true
+        }
+      }
+    },
+    {
+      "id": "CT-06",
+      "arms": {
+        "previous": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 1,
+          "gold": 2,
+          "gold_retrieved": 1,
+          "shared_retrieved_gold": 1,
+          "shared_retrieved_tp": 1,
+          "direct_but_outside_gold": 0,
+          "fn_not_retrieved": 1,
+          "fn_not_displayed": 0,
+          "fn_cited_but_incorrectly_used": 0,
+          "fn_retrieved_without_correct_step_citation": 0,
+          "display_failures": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.666667,
+          "supported_citation_fraction": 1.0,
+          "citation_recall_given_retrieval": 1.0,
+          "recall_on_shared_retrieved_gold": 1.0,
+          "missed": [
+            {
+              "step": "A",
+              "evidence_id": "doc-012450",
+              "reason": "not_retrieved"
+            }
+          ],
+          "answer_correct": false
+        },
+        "current": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 1,
+          "gold": 2,
+          "gold_retrieved": 1,
+          "shared_retrieved_gold": 1,
+          "shared_retrieved_tp": 1,
+          "direct_but_outside_gold": 0,
+          "fn_not_retrieved": 1,
+          "fn_not_displayed": 0,
+          "fn_cited_but_incorrectly_used": 0,
+          "fn_retrieved_without_correct_step_citation": 0,
+          "display_failures": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.666667,
+          "supported_citation_fraction": 1.0,
+          "citation_recall_given_retrieval": 1.0,
+          "recall_on_shared_retrieved_gold": 1.0,
+          "missed": [
+            {
+              "step": "A",
+              "evidence_id": "doc-012450",
+              "reason": "not_retrieved"
+            }
+          ],
+          "answer_correct": false
+        }
+      }
+    }
+  ],
+  "checks": {
+    "CT-01": {
+      "same_ordered_candidates": true,
+      "same_reference_text": true,
+      "force_seating_retry": false,
+      "previous_visible_evidence_preserved_by_current_formatter": true
+    },
+    "CT-02": {
+      "same_ordered_candidates": true,
+      "same_reference_text": true,
+      "force_seating_retry": false,
+      "previous_visible_evidence_preserved_by_current_formatter": true
+    },
+    "CT-03": {
+      "same_ordered_candidates": true,
+      "same_reference_text": true,
+      "force_seating_retry": false,
+      "previous_visible_evidence_preserved_by_current_formatter": true
+    },
+    "CT-04": {
+      "same_ordered_candidates": true,
+      "same_reference_text": true,
+      "force_seating_retry": false,
+      "previous_visible_evidence_preserved_by_current_formatter": true
+    },
+    "CT-05": {
+      "same_ordered_candidates": true,
+      "same_reference_text": true,
+      "force_seating_retry": false,
+      "previous_visible_evidence_preserved_by_current_formatter": true
+    },
+    "CT-06": {
+      "same_ordered_candidates": true,
+      "same_reference_text": true,
+      "force_seating_retry": false,
+      "previous_visible_evidence_preserved_by_current_formatter": true
+    }
+  }
+}

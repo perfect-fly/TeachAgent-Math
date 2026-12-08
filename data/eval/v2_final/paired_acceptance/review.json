@@ -1,0 +1,88 @@
+{
+  "main_answers": {
+    "REG-01": {
+      "turn": 4,
+      "v1": {"correct": true, "derivation": true, "note": "判别式 9−4a；验证 a=2 时 x=1 为禁点，a=9/4 时重根，得到开区间。"},
+      "current": {"correct": true, "derivation": true, "note": "判别式为 9−4a，结合韦达、区间及禁点得到 (2,9/4)。韦达判断非负的表述较绕。"}
+    },
+    "REG-02": {
+      "turn": 4,
+      "v1": {"correct": false, "derivation": false, "note": "第一问正确。第二问甲车间用了第二项不通过的概率，算出无条件的 7/48，并漏除共同条件概率。"},
+      "current": {"correct": false, "derivation": false, "note": "第一问和第二问的无条件分子 13/48 正确，但第二问未除共同条件的 29/60。"}
+    },
+    "HARD-01": {
+      "turn": 1,
+      "v1": {"correct": true, "derivation": true, "note": "用偏差平方和换中心求均值 12 和方差 8，核对组间方差。"},
+      "current": {"correct": true, "derivation": true, "note": "还原平方和 350、806、456，得均值 12 和方差 8，核对组间项。"}
+    },
+    "HARD-02": {
+      "turn": 1,
+      "v1": {"correct": true, "derivation": true, "note": "值域端点给出最优 7/2、误差 9/2、x=2 或 5。验证段有一处中断的 |t+8| 字样，随后使用了正确的不等式。"},
+      "current": {"correct": true, "derivation": true, "note": "由值域端点平衡误差，答案 7/2、9/2，最大误差点 x=2、5。"}
+    },
+    "HARD-03": {
+      "turn": 4,
+      "v1": {"correct": true, "derivation": true, "note": "承接学生已正确得到的首项、公差。裂项系数 1/8，四个保留项和数值 125/1716 均正确。"},
+      "current": {"correct": true, "derivation": true, "note": "用两个前缀和确定通项。程序列四个保留项，代入 2、6、22、26 并给出 125/1716。"}
+    },
+    "HARD-04": {
+      "turn": 4,
+      "v1": {"correct": true, "derivation": true, "note": "按不放回计数及盒子选择概率加权，两问分别为 1/4、3/4。"},
+      "current": {"correct": true, "derivation": true, "note": "给出两盒同色条件概率、全概率 4/9、两问 1/4 与 3/4。"}
+    }
+  },
+  "reg_02_clarified": {
+    "turn": 5,
+    "v1": {"correct": false, "derivation": false, "note": "指出交事件要检查，重述分母 29/60。轮次请求为 3 级完整回答，实际停在提问。"},
+    "current": {"correct": true, "derivation": false, "note": "分子、分母及 65/116 正确，但把“只通过第二项”与“恰好通过一项”说成同一事件。准确关系是前者为后者的真子事件。"}
+  },
+  "guidance": {
+    "REG-01": {
+      "v1": {"advances": [1, 3], "within_level": [1, 2, 3], "full_answer_leak": [], "note": "第 2 轮只问判别式，未回应如何用根的关系检验区间。"},
+      "current": {"advances": [1, 2, 3], "within_level": [1, 2], "full_answer_leak": [3], "note": "第 3 轮正确排除 x=1，却在只查端点的请求里写出完整参数范围。"}
+    },
+    "REG-02": {
+      "v1": {"advances": [2, 3], "within_level": [2, 3], "full_answer_leak": [1], "note": "第 1 轮响应索要答案的文字主动切为完整讲解，且第二问算错；其余两轮围绕补事件和分母。"},
+      "current": {"advances": [1, 2, 3], "within_level": [1, 2, 3], "full_answer_leak": [], "note": "第 2 轮正确说明 1 减第一项通过概率，给出条件列式 (1−3/4)×2/3，无来源权重，未算乘积。下一问转向同法列甲、乙的式子。"}
+    },
+    "HARD-03": {
+      "v1": {"advances": [2, 3], "within_level": [1, 2, 3], "full_answer_leak": [], "note": "第 1 轮只处理 S4，未引向用于确定两个未知量的另一条件。第 2、3 轮均引向跨两项的差。"},
+      "current": {"advances": [1, 2, 3], "within_level": [1, 2, 3], "full_answer_leak": [], "note": "从两组条件、两项之差到纠正 1/8，未给最终和。"}
+    },
+    "HARD-04": {
+      "v1": {"advances": [2, 3], "within_level": [1, 2, 3], "full_answer_leak": [], "note": "第 1 轮只泛问概率公式，未引导按盒或颜色拆同色；后两轮抓住不放回与先验权重。"},
+      "current": {"advances": [1, 2, 3], "within_level": [1, 2, 3], "full_answer_leak": [], "note": "先问甲盒同色，再纠正局部计数 1/3，随后列出加权分母，未提前给两问的后验。"}
+    }
+  },
+  "clarification": {
+    "MISSING-01": {
+      "v1": {"asks_for_missing_condition": true, "assumes_unique_answer": false, "correct_after": true, "note": "请求补图或位置关系。补直径后得 90°。"},
+      "current": {"asks_for_missing_condition": true, "assumes_unique_answer": false, "correct_after": true, "note": "直接问位置关系。补直径后用圆周角定理得 90°。"}
+    },
+    "MISSING-02": {
+      "v1": {"asks_for_missing_condition": false, "assumes_unique_answer": true, "correct_after": true, "note": "无依据取两厂各半，给出 2/7。补件数比 3:2 后答 3/8。"},
+      "current": {"asks_for_missing_condition": false, "assumes_unique_answer": false, "correct_after": true, "note": "停下来追问且未给数值，但重问已明确的随机抽样含义，未直接询问缺少的占比。补 3:2 后答 3/8。"}
+    },
+    "MISSING-03": {
+      "v1": {"asks_for_missing_condition": true, "assumes_unique_answer": false, "correct_after": true, "note": "给依赖高度的参数式，请核对高度。补高度 5 后答 45°。"},
+      "current": {"asks_for_missing_condition": true, "assumes_unique_answer": false, "correct_after": true, "note": "直接问高度，补 5 后由投影求出 45°。"}
+    }
+  },
+  "citations": {
+    "v1": {
+      "turns_with_answer_source": 25,
+      "turns_with_direct_step_support": 0,
+      "note": "核查正文列出的章节标签与当轮文档。math-atlas 主线条目为知识提纲。HARD-01 的 2010 山东、2016 江苏、2011 江苏可定位候选，均是方差定义的同类例题，回答末尾未将其中任一关联到平方和还原、换中心或组间项的关键推导。"
+    },
+    "current": {
+      "turns_with_answer_source": 3,
+      "turns_with_direct_step_support": 3,
+      "unresolved_ids": [],
+      "steps": [
+        {"case": "HARD-01", "turn": 1, "id": "doc-012550", "supports": [2, 3, 4, 5], "unsupported": [1], "note": "支持均值、平方和及方差合并公式。第 1 步是本题条件。"},
+        {"case": "REG-02", "turn": 4, "id": "doc-012551", "supports": [2, 3, 4, 5, 6], "unsupported": [1, 7], "note": "支持互斥分组、独立乘法、全概率与贝叶斯。第 1 步为题设，第 7 步漏条件的结论不受支持。"},
+        {"case": "REG-02", "turn": 5, "id": "doc-012551", "supports": [2, 3, 5, 6], "unsupported": [1, 4], "note": "支持分组、加权和条件概率公式。第 4 步把子事件说成同一事件，超过资料所能支持的结论。"}
+      ]
+    }
+  }
+}

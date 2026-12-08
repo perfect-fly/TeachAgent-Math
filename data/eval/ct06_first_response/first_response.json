@@ -1,0 +1,425 @@
+{
+  "settings": {
+    "corpus_sha256": "7b706d59107fc889fbdec9b8ba99338922e650b6697c369722fa5cf4adaca7a4",
+    "embedding_precision": "bfloat16_autocast",
+    "retrieval_sha256": {
+      "src/rag/retriever.py": "6f1c2adf8a36369f29da0d0ec1bb3bf12a9e4e977b2875f931ea6c556787d31d",
+      "src/rag/hybrid.py": "c73d85f39bf9edc75bcc42a2f1881805dc64bf9e1aaf8da0b3767643d4265e05"
+    },
+    "requested_model": "deepseek-chat",
+    "sympy": false,
+    "temperature": 0.3,
+    "test_retries": 0,
+    "acceptance_results_sha256": "6c6921efb13544b9b907fb12ec30f55d80bd5a712090700b20b3fe3a861c6956",
+    "code_sha256": {
+      "src/rag/generator.py": "6f7e177fc3a2d97a73dadd2bb775ce0823c8f3d258364bea183476d0fed227ec",
+      "src/rag/teaching.py": "19c6df57b0b81b43e47f82f0acf19b533da57d0b4345fac9c7f5c13b7a5b0d28",
+      "src/rag/telescoping.py": "f9bd368829ff94942e95faf219dc0e330475af1a06814c9ba61424704e2cec13",
+      "src/rag/conversation.py": "3806a81d59d3df59c2017f426d7992d522bdf2aeda401715119a3d81f96d44fb",
+      "src/rag/prompts.py": "a8c5d9b8c8fdf81aecdd53a9e1abf5c5cc6cb79330c9003a6c241918044dae7d"
+    }
+  },
+  "cases": {
+    "CT-06": {
+      "endpoint": "/api/chat",
+      "body": {
+        "query": "做几何讲义的体积对照。A 从 2024 年新高考Ⅱ卷第 7 题，读取正三棱台的已知体积作基准。B 从 2026 年全国新课标Ⅱ卷第 5 题，用原题所给边长、角与高算菱形底棱台的体积。求 B 的体积是 A 的多少倍，并写出 B 的体积算式。\n\n请按 A、B 两项分别写取到的原题条件及推导，并给出每项所用资料的出处，在对应步骤旁注明年份、卷别和题号或实际证据编号。最后用 A、B 的结果完成所求。若没找到某一份指定资料，请指出缺哪项和什么数据。",
+        "history": [],
+        "level": 3,
+        "retrieval": "hybrid",
+        "teaching": "stepwise"
+      },
+      "original_evidence_ids": [
+        "doc-001766",
+        "doc-002969",
+        "doc-007409",
+        "doc-012427",
+        "doc-001292",
+        "doc-012490",
+        "doc-001266",
+        "doc-012411"
+      ],
+      "samples": [
+        {
+          "completions": [
+            {
+              "model": "deepseek-flash",
+              "finish_reason": "stop",
+              "content": "{\"steps\":[{\"text\":\"A 项：学生指定的是 2024 年新高考Ⅱ卷第 7 题，但本轮资料中没有该年份、该卷别的原题或解析，无法读取正三棱台的已知体积作为基准。因此 A 项暂不能列式，A 的基准体积缺失。\",\"evidence_ids\":[]},{\"text\":\"B 项：找到 2026 年全国新课标Ⅱ卷第 5 题（证据 doc-012490）。原题条件为：棱台上、下底面均为有一个角为 $60^\\\\circ$ 的菱形，上、下底边长分别为 $2$ 和 $3$，棱台的高为 $\\\\sqrt3$。\",\"evidence_ids\":[\"doc-012490\"]},{\"text\":\"B 项求两底面积。边长为 $s$、有一个内角为 $60^\\\\circ$ 的菱形面积为 $S=s^2\\\\sin60^\\\\circ=\\\\dfrac{\\\\sqrt3}{2}s^2$。故 $S_{\\\\text{上}}=\\\\dfrac{\\\\sqrt3}{2}\\\\times2^2=2\\\\sqrt3$，$S_{\\\\text{下}}=\\\\dfrac{\\\\sqrt3}{2}\\\\times3^2=\\\\dfrac{9\\\\sqrt3}{2}$。\",\"evidence_ids\":[\"doc-012490\"]},{\"text\":\"B 项代入棱台体积公式 $V=\\\\dfrac{h}{3}\\\\left(S_{\\\\text{上}}+S_{\\\\text{下}}+\\\\sqrt{S_{\\\\text{上}}S_{\\\\text{下}}}\\\\right)$。其中 $\\\\sqrt{S_{\\\\text{上}}S_{\\\\text{下}}}=\\\\sqrt{2\\\\sqrt3\\\\cdot\\\\dfrac{9\\\\sqrt3}{2}}=\\\\sqrt{27}=3\\\\sqrt3$。于是 $V_B=\\\\dfrac{\\\\sqrt3}{3}\\\\left(2\\\\sqrt3+\\\\dfrac{9\\\\sqrt3}{2}+3\\\\sqrt3\\\\right)=\\\\dfrac{\\\\sqrt3}{3}\\\\cdot\\\\dfrac{19\\\\sqrt3}{2}=\\\\dfrac{19}{2}$。\",\"evidence_ids\":[\"doc-012490\"]},{\"text\":\"B 项结论：菱形底棱台的体积为 $V_B=\\\\dfrac{19}{2}$，对应选项 D。\",\"evidence_ids\":[\"doc-012490\"]},{\"text\":\"所求倍数为 $\\\\dfrac{V_B}{V_A}=\\\\dfrac{19/2}{V_A}$。由于 A 项的正三棱台体积 $V_A$ 尚未取得，该比值目前不能算出；B 的体积算式已确定为 $V_B=\\\\dfrac{\\\\sqrt3}{3}\\\\left(2\\\\sqrt3+\\\\dfrac{9\\\\sqrt3}{2}+3\\\\sqrt3\\\\right)=\\\\dfrac{19}{2}$。\",\"evidence_ids\":[\"doc-012490\"]}],\"next_question\":\"请补充 2024 年新高考Ⅱ卷第 7 题的原题（含正三棱台的已知体积数据）。\"}",
+              "validation": {
+                "status": "accepted"
+              }
+            }
+          ],
+          "http_status": 200,
+          "status": "ok",
+          "elapsed_ms": 3140.69,
+          "api": {
+            "mode": "explain",
+            "level": 1,
+            "verification": null,
+            "teaching": "stepwise",
+            "steps": [
+              {
+                "number": 1,
+                "text": "A 项：学生指定的是 2024 年新高考Ⅱ卷第 7 题，但本轮资料中没有该年份、该卷别的原题或解析，无法读取正三棱台的已知体积作为基准。因此 A 项暂不能列式，A 的基准体积缺失。",
+                "evidence_ids": []
+              },
+              {
+                "number": 2,
+                "text": "B 项：找到 2026 年全国新课标Ⅱ卷第 5 题（证据 doc-012490）。原题条件为：棱台上、下底面均为有一个角为 $60^\\circ$ 的菱形，上、下底边长分别为 $2$ 和 $3$，棱台的高为 $\\sqrt3$。",
+                "evidence_ids": [
+                  "doc-012490"
+                ]
+              },
+              {
+                "number": 3,
+                "text": "B 项求两底面积。边长为 $s$、有一个内角为 $60^\\circ$ 的菱形面积为 $S=s^2\\sin60^\\circ=\\dfrac{\\sqrt3}{2}s^2$。故 $S_{\\text{上}}=\\dfrac{\\sqrt3}{2}\\times2^2=2\\sqrt3$，$S_{\\text{下}}=\\dfrac{\\sqrt3}{2}\\times3^2=\\dfrac{9\\sqrt3}{2}$。",
+                "evidence_ids": [
+                  "doc-012490"
+                ]
+              },
+              {
+                "number": 4,
+                "text": "B 项代入棱台体积公式 $V=\\dfrac{h}{3}\\left(S_{\\text{上}}+S_{\\text{下}}+\\sqrt{S_{\\text{上}}S_{\\text{下}}}\\right)$。其中 $\\sqrt{S_{\\text{上}}S_{\\text{下}}}=\\sqrt{2\\sqrt3\\cdot\\dfrac{9\\sqrt3}{2}}=\\sqrt{27}=3\\sqrt3$。于是 $V_B=\\dfrac{\\sqrt3}{3}\\left(2\\sqrt3+\\dfrac{9\\sqrt3}{2}+3\\sqrt3\\right)=\\dfrac{\\sqrt3}{3}\\cdot\\dfrac{19\\sqrt3}{2}=\\dfrac{19}{2}$。",
+                "evidence_ids": [
+                  "doc-012490"
+                ]
+              },
+              {
+                "number": 5,
+                "text": "B 项结论：菱形底棱台的体积为 $V_B=\\dfrac{19}{2}$，对应选项 D。",
+                "evidence_ids": [
+                  "doc-012490"
+                ]
+              },
+              {
+                "number": 6,
+                "text": "所求倍数为 $\\dfrac{V_B}{V_A}=\\dfrac{19/2}{V_A}$。由于 A 项的正三棱台体积 $V_A$ 尚未取得，该比值目前不能算出；B 的体积算式已确定为 $V_B=\\dfrac{\\sqrt3}{3}\\left(2\\sqrt3+\\dfrac{9\\sqrt3}{2}+3\\sqrt3\\right)=\\dfrac{19}{2}$。",
+                "evidence_ids": [
+                  "doc-012490"
+                ]
+              }
+            ],
+            "next_question": "请补充 2024 年新高考Ⅱ卷第 7 题的原题（含正三棱台的已知体积数据）。",
+            "format_attempts": 1,
+            "answer": "第1步：A 项：学生指定的是 2024 年新高考Ⅱ卷第 7 题，但本轮资料中没有该年份、该卷别的原题或解析，无法读取正三棱台的已知体积作为基准。因此 A 项暂不能列式，A 的基准体积缺失。\n\n第2步：B 项：找到 2026 年全国新课标Ⅱ卷第 5 题（证据 doc-012490）。原题条件为：棱台上、下底面均为有一个角为 $60^\\circ$ 的菱形，上、下底边长分别为 $2$ 和 $3$，棱台的高为 $\\sqrt3$。 [证据: doc-012490]\n\n第3步：B 项求两底面积。边长为 $s$、有一个内角为 $60^\\circ$ 的菱形面积为 $S=s^2\\sin60^\\circ=\\dfrac{\\sqrt3}{2}s^2$。故 $S_{\\text{上}}=\\dfrac{\\sqrt3}{2}\\times2^2=2\\sqrt3$，$S_{\\text{下}}=\\dfrac{\\sqrt3}{2}\\times3^2=\\dfrac{9\\sqrt3}{2}$。 [证据: doc-012490]\n\n第4步：B 项代入棱台体积公式 $V=\\dfrac{h}{3}\\left(S_{\\text{上}}+S_{\\text{下}}+\\sqrt{S_{\\text{上}}S_{\\text{下}}}\\right)$。其中 $\\sqrt{S_{\\text{上}}S_{\\text{下}}}=\\sqrt{2\\sqrt3\\cdot\\dfrac{9\\sqrt3}{2}}=\\sqrt{27}=3\\sqrt3$。于是 $V_B=\\dfrac{\\sqrt3}{3}\\left(2\\sqrt3+\\dfrac{9\\sqrt3}{2}+3\\sqrt3\\right)=\\dfrac{\\sqrt3}{3}\\cdot\\dfrac{19\\sqrt3}{2}=\\dfrac{19}{2}$。 [证据: doc-012490]\n\n第5步：B 项结论：菱形底棱台的体积为 $V_B=\\dfrac{19}{2}$，对应选项 D。 [证据: doc-012490]\n\n第6步：所求倍数为 $\\dfrac{V_B}{V_A}=\\dfrac{19/2}{V_A}$。由于 A 项的正三棱台体积 $V_A$ 尚未取得，该比值目前不能算出；B 的体积算式已确定为 $V_B=\\dfrac{\\sqrt3}{3}\\left(2\\sqrt3+\\dfrac{9\\sqrt3}{2}+3\\sqrt3\\right)=\\dfrac{19}{2}$。 [证据: doc-012490]\n\n请补充 2024 年新高考Ⅱ卷第 7 题的原题（含正三棱台的已知体积数据）。",
+            "retrieval": "hybrid",
+            "retrieved_evidence_ids": [
+              "doc-001766",
+              "doc-002969",
+              "doc-007409",
+              "doc-012427",
+              "doc-001292",
+              "doc-012490",
+              "doc-001266",
+              "doc-012411"
+            ],
+            "unresolved_evidence_ids": [],
+            "citations": [
+              {
+                "source": "gaokao/2026/2026_数学真题_全国2_含解析.md",
+                "year": "2026",
+                "exam": "全国 2 卷（新课标 II 卷）",
+                "snippet": "【题目】已知棱台的上下底面均为有一个角为 $60^\\circ$ 的菱形，且上下底面的边长分别为 $2$ 和 $3$，若该棱台的高为 $\\sqrt{3}$，则该棱台的体积为（　　）\n\n A．$\\dfrac{19}{12}$　　　B．$\\dfrac{19}{6}$　　　C．$\\dfrac{19}{4}$　　　D．$\\dfrac{19}{2}$\n【解析】**第一步，两底面积**。边长为 $s$、有一个内",
+                "id": "doc-012490"
+              }
+            ]
+          }
+        },
+        {
+          "completions": [
+            {
+              "model": "deepseek-flash",
+              "finish_reason": "stop",
+              "content": "{\"steps\":[{\"text\":\"B 项：取 2026 年全国新课标Ⅱ卷第 5 题（证据 doc-012490）。已知棱台上、下底面均为有一个角为 $60^\\\\circ$ 的菱形，边长分别为 $2$ 和 $3$，棱台高为 $\\\\sqrt3$。\",\"evidence_ids\":[\"doc-012490\"]},{\"text\":\"B 项：求两底面积。边长为 $s$、有一个内角为 $60^\\\\circ$ 的菱形面积为 $S=s^2\\\\sin60^\\\\circ=\\\\frac{\\\\sqrt3}{2}s^2$。故 $S_{\\\\text{上}}=\\\\frac{\\\\sqrt3}{2}\\\\cdot2^2=2\\\\sqrt3$，$S_{\\\\text{下}}=\\\\frac{\\\\sqrt3}{2}\\\\cdot3^2=\\\\frac{9\\\\sqrt3}{2}$。\",\"evidence_ids\":[\"doc-012490\"]},{\"text\":\"B 项：代入棱台体积公式 $V=\\\\frac h3\\\\left(S_{\\\\text{上}}+S_{\\\\text{下}}+\\\\sqrt{S_{\\\\text{上}}S_{\\\\text{下}}}\\\\right)$。其中 $\\\\sqrt{S_{\\\\text{上}}S_{\\\\text{下}}}=\\\\sqrt{2\\\\sqrt3\\\\cdot\\\\frac{9\\\\sqrt3}{2}}=\\\\sqrt{27}=3\\\\sqrt3$，于是 $V_B=\\\\frac{\\\\sqrt3}{3}\\\\left(2\\\\sqrt3+\\\\frac{9\\\\sqrt3}{2}+3\\\\sqrt3\\\\right)=\\\\frac{\\\\sqrt3}{3}\\\\cdot\\\\frac{19\\\\sqrt3}{2}=\\\\frac{19}{2}$。\",\"evidence_ids\":[\"doc-012490\"]},{\"text\":\"A 项：学生指定的是 2024 年新高考Ⅱ卷第 7 题，但本轮资料中没有该年份、该卷别的原题或解析，无法读取其正三棱台的已知体积作为基准。\",\"evidence_ids\":[]}],\"next_question\":\"请补充 2024 年新高考Ⅱ卷第 7 题的原题（含正三棱台的已知体积数据）。\"}",
+              "validation": {
+                "status": "accepted"
+              }
+            }
+          ],
+          "http_status": 200,
+          "status": "ok",
+          "elapsed_ms": 2313.79,
+          "api": {
+            "mode": "explain",
+            "level": 1,
+            "verification": null,
+            "teaching": "stepwise",
+            "steps": [
+              {
+                "number": 1,
+                "text": "B 项：取 2026 年全国新课标Ⅱ卷第 5 题（证据 doc-012490）。已知棱台上、下底面均为有一个角为 $60^\\circ$ 的菱形，边长分别为 $2$ 和 $3$，棱台高为 $\\sqrt3$。",
+                "evidence_ids": [
+                  "doc-012490"
+                ]
+              },
+              {
+                "number": 2,
+                "text": "B 项：求两底面积。边长为 $s$、有一个内角为 $60^\\circ$ 的菱形面积为 $S=s^2\\sin60^\\circ=\\frac{\\sqrt3}{2}s^2$。故 $S_{\\text{上}}=\\frac{\\sqrt3}{2}\\cdot2^2=2\\sqrt3$，$S_{\\text{下}}=\\frac{\\sqrt3}{2}\\cdot3^2=\\frac{9\\sqrt3}{2}$。",
+                "evidence_ids": [
+                  "doc-012490"
+                ]
+              },
+              {
+                "number": 3,
+                "text": "B 项：代入棱台体积公式 $V=\\frac h3\\left(S_{\\text{上}}+S_{\\text{下}}+\\sqrt{S_{\\text{上}}S_{\\text{下}}}\\right)$。其中 $\\sqrt{S_{\\text{上}}S_{\\text{下}}}=\\sqrt{2\\sqrt3\\cdot\\frac{9\\sqrt3}{2}}=\\sqrt{27}=3\\sqrt3$，于是 $V_B=\\frac{\\sqrt3}{3}\\left(2\\sqrt3+\\frac{9\\sqrt3}{2}+3\\sqrt3\\right)=\\frac{\\sqrt3}{3}\\cdot\\frac{19\\sqrt3}{2}=\\frac{19}{2}$。",
+                "evidence_ids": [
+                  "doc-012490"
+                ]
+              },
+              {
+                "number": 4,
+                "text": "A 项：学生指定的是 2024 年新高考Ⅱ卷第 7 题，但本轮资料中没有该年份、该卷别的原题或解析，无法读取其正三棱台的已知体积作为基准。",
+                "evidence_ids": []
+              }
+            ],
+            "next_question": "请补充 2024 年新高考Ⅱ卷第 7 题的原题（含正三棱台的已知体积数据）。",
+            "format_attempts": 1,
+            "answer": "第1步：B 项：取 2026 年全国新课标Ⅱ卷第 5 题（证据 doc-012490）。已知棱台上、下底面均为有一个角为 $60^\\circ$ 的菱形，边长分别为 $2$ 和 $3$，棱台高为 $\\sqrt3$。 [证据: doc-012490]\n\n第2步：B 项：求两底面积。边长为 $s$、有一个内角为 $60^\\circ$ 的菱形面积为 $S=s^2\\sin60^\\circ=\\frac{\\sqrt3}{2}s^2$。故 $S_{\\text{上}}=\\frac{\\sqrt3}{2}\\cdot2^2=2\\sqrt3$，$S_{\\text{下}}=\\frac{\\sqrt3}{2}\\cdot3^2=\\frac{9\\sqrt3}{2}$。 [证据: doc-012490]\n\n第3步：B 项：代入棱台体积公式 $V=\\frac h3\\left(S_{\\text{上}}+S_{\\text{下}}+\\sqrt{S_{\\text{上}}S_{\\text{下}}}\\right)$。其中 $\\sqrt{S_{\\text{上}}S_{\\text{下}}}=\\sqrt{2\\sqrt3\\cdot\\frac{9\\sqrt3}{2}}=\\sqrt{27}=3\\sqrt3$，于是 $V_B=\\frac{\\sqrt3}{3}\\left(2\\sqrt3+\\frac{9\\sqrt3}{2}+3\\sqrt3\\right)=\\frac{\\sqrt3}{3}\\cdot\\frac{19\\sqrt3}{2}=\\frac{19}{2}$。 [证据: doc-012490]\n\n第4步：A 项：学生指定的是 2024 年新高考Ⅱ卷第 7 题，但本轮资料中没有该年份、该卷别的原题或解析，无法读取其正三棱台的已知体积作为基准。\n\n请补充 2024 年新高考Ⅱ卷第 7 题的原题（含正三棱台的已知体积数据）。",
+            "retrieval": "hybrid",
+            "retrieved_evidence_ids": [
+              "doc-001766",
+              "doc-002969",
+              "doc-007409",
+              "doc-012427",
+              "doc-001292",
+              "doc-012490",
+              "doc-001266",
+              "doc-012411"
+            ],
+            "unresolved_evidence_ids": [],
+            "citations": [
+              {
+                "source": "gaokao/2026/2026_数学真题_全国2_含解析.md",
+                "year": "2026",
+                "exam": "全国 2 卷（新课标 II 卷）",
+                "snippet": "【题目】已知棱台的上下底面均为有一个角为 $60^\\circ$ 的菱形，且上下底面的边长分别为 $2$ 和 $3$，若该棱台的高为 $\\sqrt{3}$，则该棱台的体积为（　　）\n\n A．$\\dfrac{19}{12}$　　　B．$\\dfrac{19}{6}$　　　C．$\\dfrac{19}{4}$　　　D．$\\dfrac{19}{2}$\n【解析】**第一步，两底面积**。边长为 $s$、有一个内",
+                "id": "doc-012490"
+              }
+            ]
+          }
+        },
+        {
+          "completions": [
+            {
+              "model": "deepseek-flash",
+              "finish_reason": "stop",
+              "content": "{\"steps\":[{\"text\":\"A 项：指定的是 2024 年新高考Ⅱ卷第 7 题，但本轮资料中没有这份原题。现有资料 [4] 是 2023 年新高考Ⅱ卷中正四棱锥截得棱台的题，年份和题号都不符，不能用来代替 A 的已知体积。因此 A 的基准体积暂时无法确定。\",\"evidence_ids\":[]},{\"text\":\"B 项：取 2026 年全国新课标Ⅱ卷第 5 题（资料 doc-012490）。原题条件为：棱台上、下底面均为有一个角为 $60^\\\\circ$ 的菱形，上、下底边长分别为 $2$ 和 $3$，棱台高为 $\\\\sqrt3$。\",\"evidence_ids\":[\"doc-012490\"]},{\"text\":\"B 项求两底面积：边长为 $s$、有一个内角为 $60^\\\\circ$ 的菱形面积为 $S=s^2\\\\sin60^\\\\circ=\\\\frac{\\\\sqrt3}{2}s^2$。故 $S_{\\\\text{上}}=\\\\frac{\\\\sqrt3}{2}\\\\cdot2^2=2\\\\sqrt3$，$S_{\\\\text{下}}=\\\\frac{\\\\sqrt3}{2}\\\\cdot3^2=\\\\frac{9\\\\sqrt3}{2}$。\",\"evidence_ids\":[\"doc-012490\"]},{\"text\":\"B 项计算根号项：$\\\\sqrt{S_{\\\\text{上}}S_{\\\\text{下}}}=\\\\sqrt{2\\\\sqrt3\\\\cdot\\\\frac{9\\\\sqrt3}{2}}=\\\\sqrt{27}=3\\\\sqrt3$。\",\"evidence_ids\":[\"doc-012490\"]},{\"text\":\"B 项代入棱台体积公式 $V=\\\\frac h3\\\\left(S_{\\\\text{上}}+S_{\\\\text{下}}+\\\\sqrt{S_{\\\\text{上}}S_{\\\\text{下}}}\\\\right)$，其中 $h=\\\\sqrt3$：\\\\[V_B=\\\\frac{\\\\sqrt3}{3}\\\\left(2\\\\sqrt3+\\\\frac{9\\\\sqrt3}{2}+3\\\\sqrt3\\\\right)=\\\\frac{\\\\sqrt3}{3}\\\\cdot\\\\frac{19\\\\sqrt3}{2}=\\\\frac{19}{2}.\\\\] 所以 B 的体积算式为 $V_B=\\\\frac{\\\\sqrt3}{3}\\\\left(2\\\\sqrt3+\\\\frac{9\\\\sqrt3}{2}+3\\\\sqrt3\\\\right)=\\\\frac{19}{2}$。\",\"evidence_ids\":[\"doc-012490\"]},{\"text\":\"所求倍数为 $\\\\frac{V_B}{V_A}=\\\\frac{19/2}{V_A}$。由于 A 的基准体积 $V_A$ 尚未取得，目前只能确定分子为 $\\\\frac{19}{2}$，不能算出最终倍数。\",\"evidence_ids\":[]}],\"next_question\":\"请补充 2024 年新高考Ⅱ卷第 7 题的原题（含正三棱台的已知体积或可算出体积的边长、高数据）。\"}",
+              "validation": {
+                "status": "accepted"
+              }
+            }
+          ],
+          "http_status": 200,
+          "status": "ok",
+          "elapsed_ms": 2879.43,
+          "api": {
+            "mode": "explain",
+            "level": 1,
+            "verification": null,
+            "teaching": "stepwise",
+            "steps": [
+              {
+                "number": 1,
+                "text": "A 项：指定的是 2024 年新高考Ⅱ卷第 7 题，但本轮资料中没有这份原题。现有资料 [4] 是 2023 年新高考Ⅱ卷中正四棱锥截得棱台的题，年份和题号都不符，不能用来代替 A 的已知体积。因此 A 的基准体积暂时无法确定。",
+                "evidence_ids": []
+              },
+              {
+                "number": 2,
+                "text": "B 项：取 2026 年全国新课标Ⅱ卷第 5 题（资料 doc-012490）。原题条件为：棱台上、下底面均为有一个角为 $60^\\circ$ 的菱形，上、下底边长分别为 $2$ 和 $3$，棱台高为 $\\sqrt3$。",
+                "evidence_ids": [
+                  "doc-012490"
+                ]
+              },
+              {
+                "number": 3,
+                "text": "B 项求两底面积：边长为 $s$、有一个内角为 $60^\\circ$ 的菱形面积为 $S=s^2\\sin60^\\circ=\\frac{\\sqrt3}{2}s^2$。故 $S_{\\text{上}}=\\frac{\\sqrt3}{2}\\cdot2^2=2\\sqrt3$，$S_{\\text{下}}=\\frac{\\sqrt3}{2}\\cdot3^2=\\frac{9\\sqrt3}{2}$。",
+                "evidence_ids": [
+                  "doc-012490"
+                ]
+              },
+              {
+                "number": 4,
+                "text": "B 项计算根号项：$\\sqrt{S_{\\text{上}}S_{\\text{下}}}=\\sqrt{2\\sqrt3\\cdot\\frac{9\\sqrt3}{2}}=\\sqrt{27}=3\\sqrt3$。",
+                "evidence_ids": [
+                  "doc-012490"
+                ]
+              },
+              {
+                "number": 5,
+                "text": "B 项代入棱台体积公式 $V=\\frac h3\\left(S_{\\text{上}}+S_{\\text{下}}+\\sqrt{S_{\\text{上}}S_{\\text{下}}}\\right)$，其中 $h=\\sqrt3$：\\[V_B=\\frac{\\sqrt3}{3}\\left(2\\sqrt3+\\frac{9\\sqrt3}{2}+3\\sqrt3\\right)=\\frac{\\sqrt3}{3}\\cdot\\frac{19\\sqrt3}{2}=\\frac{19}{2}.\\] 所以 B 的体积算式为 $V_B=\\frac{\\sqrt3}{3}\\left(2\\sqrt3+\\frac{9\\sqrt3}{2}+3\\sqrt3\\right)=\\frac{19}{2}$。",
+                "evidence_ids": [
+                  "doc-012490"
+                ]
+              },
+              {
+                "number": 6,
+                "text": "所求倍数为 $\\frac{V_B}{V_A}=\\frac{19/2}{V_A}$。由于 A 的基准体积 $V_A$ 尚未取得，目前只能确定分子为 $\\frac{19}{2}$，不能算出最终倍数。",
+                "evidence_ids": []
+              }
+            ],
+            "next_question": "请补充 2024 年新高考Ⅱ卷第 7 题的原题（含正三棱台的已知体积或可算出体积的边长、高数据）。",
+            "format_attempts": 1,
+            "answer": "第1步：A 项：指定的是 2024 年新高考Ⅱ卷第 7 题，但本轮资料中没有这份原题。现有资料 [4] 是 2023 年新高考Ⅱ卷中正四棱锥截得棱台的题，年份和题号都不符，不能用来代替 A 的已知体积。因此 A 的基准体积暂时无法确定。\n\n第2步：B 项：取 2026 年全国新课标Ⅱ卷第 5 题（资料 doc-012490）。原题条件为：棱台上、下底面均为有一个角为 $60^\\circ$ 的菱形，上、下底边长分别为 $2$ 和 $3$，棱台高为 $\\sqrt3$。 [证据: doc-012490]\n\n第3步：B 项求两底面积：边长为 $s$、有一个内角为 $60^\\circ$ 的菱形面积为 $S=s^2\\sin60^\\circ=\\frac{\\sqrt3}{2}s^2$。故 $S_{\\text{上}}=\\frac{\\sqrt3}{2}\\cdot2^2=2\\sqrt3$，$S_{\\text{下}}=\\frac{\\sqrt3}{2}\\cdot3^2=\\frac{9\\sqrt3}{2}$。 [证据: doc-012490]\n\n第4步：B 项计算根号项：$\\sqrt{S_{\\text{上}}S_{\\text{下}}}=\\sqrt{2\\sqrt3\\cdot\\frac{9\\sqrt3}{2}}=\\sqrt{27}=3\\sqrt3$。 [证据: doc-012490]\n\n第5步：B 项代入棱台体积公式 $V=\\frac h3\\left(S_{\\text{上}}+S_{\\text{下}}+\\sqrt{S_{\\text{上}}S_{\\text{下}}}\\right)$，其中 $h=\\sqrt3$：\\[V_B=\\frac{\\sqrt3}{3}\\left(2\\sqrt3+\\frac{9\\sqrt3}{2}+3\\sqrt3\\right)=\\frac{\\sqrt3}{3}\\cdot\\frac{19\\sqrt3}{2}=\\frac{19}{2}.\\] 所以 B 的体积算式为 $V_B=\\frac{\\sqrt3}{3}\\left(2\\sqrt3+\\frac{9\\sqrt3}{2}+3\\sqrt3\\right)=\\frac{19}{2}$。 [证据: doc-012490]\n\n第6步：所求倍数为 $\\frac{V_B}{V_A}=\\frac{19/2}{V_A}$。由于 A 的基准体积 $V_A$ 尚未取得，目前只能确定分子为 $\\frac{19}{2}$，不能算出最终倍数。\n\n请补充 2024 年新高考Ⅱ卷第 7 题的原题（含正三棱台的已知体积或可算出体积的边长、高数据）。",
+            "retrieval": "hybrid",
+            "retrieved_evidence_ids": [
+              "doc-001766",
+              "doc-002969",
+              "doc-007409",
+              "doc-012427",
+              "doc-001292",
+              "doc-012490",
+              "doc-001266",
+              "doc-012411"
+            ],
+            "unresolved_evidence_ids": [],
+            "citations": [
+              {
+                "source": "gaokao/2026/2026_数学真题_全国2_含解析.md",
+                "year": "2026",
+                "exam": "全国 2 卷（新课标 II 卷）",
+                "snippet": "【题目】已知棱台的上下底面均为有一个角为 $60^\\circ$ 的菱形，且上下底面的边长分别为 $2$ 和 $3$，若该棱台的高为 $\\sqrt{3}$，则该棱台的体积为（　　）\n\n A．$\\dfrac{19}{12}$　　　B．$\\dfrac{19}{6}$　　　C．$\\dfrac{19}{4}$　　　D．$\\dfrac{19}{2}$\n【解析】**第一步，两底面积**。边长为 $s$、有一个内",
+                "id": "doc-012490"
+              }
+            ]
+          }
+        },
+        {
+          "completions": [
+            {
+              "model": "deepseek-flash",
+              "finish_reason": "stop",
+              "content": "{\"steps\":[{\"text\":\"B 项：资料 [6]（2026 年全国新课标Ⅱ卷，实际证据编号 doc-012490）给出棱台上下底面均为有一个角为 $60^\\\\circ$ 的菱形，上底边长 $2$、下底边长 $3$，高 $\\\\sqrt3$。菱形面积 $S=s^2\\\\sin60^\\\\circ=\\\\frac{\\\\sqrt3}{2}s^2$，故 $S_{\\\\text{上}}=\\\\frac{\\\\sqrt3}{2}\\\\cdot2^2=2\\\\sqrt3$，$S_{\\\\text{下}}=\\\\frac{\\\\sqrt3}{2}\\\\cdot3^2=\\\\frac{9\\\\sqrt3}{2}$。\",\"evidence_ids\":[\"doc-012490\"]},{\"text\":\"B 项：由棱台体积公式 $V=\\\\frac h3\\\\left(S_{\\\\text{上}}+S_{\\\\text{下}}+\\\\sqrt{S_{\\\\text{上}}S_{\\\\text{下}}}\\\\right)$，其中 $\\\\sqrt{S_{\\\\text{上}}S_{\\\\text{下}}}=\\\\sqrt{2\\\\sqrt3\\\\cdot\\\\frac{9\\\\sqrt3}{2}}=3\\\\sqrt3$，$h=\\\\sqrt3$，得 $V_B=\\\\frac{\\\\sqrt3}{3}\\\\left(2\\\\sqrt3+\\\\frac{9\\\\sqrt3}{2}+3\\\\sqrt3\\\\right)=\\\\frac{\\\\sqrt3}{3}\\\\cdot\\\\frac{19\\\\sqrt3}{2}=\\\\frac{19}{2}$。\",\"evidence_ids\":[\"doc-012490\"]}],\"next_question\":\"请补充 2024 年新高考Ⅱ卷第 7 题的原题（含正三棱台的已知体积数据）。\"}",
+              "validation": {
+                "status": "accepted"
+              }
+            }
+          ],
+          "http_status": 200,
+          "status": "ok",
+          "elapsed_ms": 2164.93,
+          "api": {
+            "mode": "explain",
+            "level": 1,
+            "verification": null,
+            "teaching": "stepwise",
+            "steps": [
+              {
+                "number": 1,
+                "text": "B 项：资料 [6]（2026 年全国新课标Ⅱ卷，实际证据编号 doc-012490）给出棱台上下底面均为有一个角为 $60^\\circ$ 的菱形，上底边长 $2$、下底边长 $3$，高 $\\sqrt3$。菱形面积 $S=s^2\\sin60^\\circ=\\frac{\\sqrt3}{2}s^2$，故 $S_{\\text{上}}=\\frac{\\sqrt3}{2}\\cdot2^2=2\\sqrt3$，$S_{\\text{下}}=\\frac{\\sqrt3}{2}\\cdot3^2=\\frac{9\\sqrt3}{2}$。",
+                "evidence_ids": [
+                  "doc-012490"
+                ]
+              },
+              {
+                "number": 2,
+                "text": "B 项：由棱台体积公式 $V=\\frac h3\\left(S_{\\text{上}}+S_{\\text{下}}+\\sqrt{S_{\\text{上}}S_{\\text{下}}}\\right)$，其中 $\\sqrt{S_{\\text{上}}S_{\\text{下}}}=\\sqrt{2\\sqrt3\\cdot\\frac{9\\sqrt3}{2}}=3\\sqrt3$，$h=\\sqrt3$，得 $V_B=\\frac{\\sqrt3}{3}\\left(2\\sqrt3+\\frac{9\\sqrt3}{2}+3\\sqrt3\\right)=\\frac{\\sqrt3}{3}\\cdot\\frac{19\\sqrt3}{2}=\\frac{19}{2}$。",
+                "evidence_ids": [
+                  "doc-012490"
+                ]
+              }
+            ],
+            "next_question": "请补充 2024 年新高考Ⅱ卷第 7 题的原题（含正三棱台的已知体积数据）。",
+            "format_attempts": 1,
+            "answer": "第1步：B 项：资料 [6]（2026 年全国新课标Ⅱ卷，实际证据编号 doc-012490）给出棱台上下底面均为有一个角为 $60^\\circ$ 的菱形，上底边长 $2$、下底边长 $3$，高 $\\sqrt3$。菱形面积 $S=s^2\\sin60^\\circ=\\frac{\\sqrt3}{2}s^2$，故 $S_{\\text{上}}=\\frac{\\sqrt3}{2}\\cdot2^2=2\\sqrt3$，$S_{\\text{下}}=\\frac{\\sqrt3}{2}\\cdot3^2=\\frac{9\\sqrt3}{2}$。 [证据: doc-012490]\n\n第2步：B 项：由棱台体积公式 $V=\\frac h3\\left(S_{\\text{上}}+S_{\\text{下}}+\\sqrt{S_{\\text{上}}S_{\\text{下}}}\\right)$，其中 $\\sqrt{S_{\\text{上}}S_{\\text{下}}}=\\sqrt{2\\sqrt3\\cdot\\frac{9\\sqrt3}{2}}=3\\sqrt3$，$h=\\sqrt3$，得 $V_B=\\frac{\\sqrt3}{3}\\left(2\\sqrt3+\\frac{9\\sqrt3}{2}+3\\sqrt3\\right)=\\frac{\\sqrt3}{3}\\cdot\\frac{19\\sqrt3}{2}=\\frac{19}{2}$。 [证据: doc-012490]\n\n请补充 2024 年新高考Ⅱ卷第 7 题的原题（含正三棱台的已知体积数据）。",
+            "retrieval": "hybrid",
+            "retrieved_evidence_ids": [
+              "doc-001766",
+              "doc-002969",
+              "doc-007409",
+              "doc-012427",
+              "doc-001292",
+              "doc-012490",
+              "doc-001266",
+              "doc-012411"
+            ],
+            "unresolved_evidence_ids": [],
+            "citations": [
+              {
+                "source": "gaokao/2026/2026_数学真题_全国2_含解析.md",
+                "year": "2026",
+                "exam": "全国 2 卷（新课标 II 卷）",
+                "snippet": "【题目】已知棱台的上下底面均为有一个角为 $60^\\circ$ 的菱形，且上下底面的边长分别为 $2$ 和 $3$，若该棱台的高为 $\\sqrt{3}$，则该棱台的体积为（　　）\n\n A．$\\dfrac{19}{12}$　　　B．$\\dfrac{19}{6}$　　　C．$\\dfrac{19}{4}$　　　D．$\\dfrac{19}{2}$\n【解析】**第一步，两底面积**。边长为 $s$、有一个内",
+                "id": "doc-012490"
+              }
+            ]
+          }
+        },
+        {
+          "completions": [
+            {
+              "model": "deepseek-flash",
+              "finish_reason": "stop",
+              "content": "{\n  \"steps\": [\n    {\n      \"text\": \"B 项：资料 [6] 为 2026 年全国新课标Ⅱ卷第 5 题，题面给出棱台上、下底面均为有一个角为 $60^\\\\circ$ 的菱形，边长分别为 $2$ 和 $3$，棱台高为 $\\\\sqrt3$。\",\n      \"evidence_ids\": [\"doc-012490\"]\n    },\n    {\n      \"text\": \"B 项：边长为 $s$、有一个内角为 $60^\\\\circ$ 的菱形面积为 $S=s^2\\\\sin60^\\\\circ=\\\\frac{\\\\sqrt3}{2}s^2$。故 $S_{\\\\text{上}}=\\\\frac{\\\\sqrt3}{2}\\\\cdot2^2=2\\\\sqrt3$，$S_{\\\\text{下}}=\\\\frac{\\\\sqrt3}{2}\\\\cdot3^2=\\\\frac{9\\\\sqrt3}{2}$，且 $\\\\sqrt{S_{\\\\text{上}}S_{\\\\text{下}}}=\\\\sqrt{2\\\\sqrt3\\\\cdot\\\\frac{9\\\\sqrt3}{2}}=3\\\\sqrt3$。\",\n      \"evidence_ids\": [\"doc-012490\"]\n    },\n    {\n      \"text\": \"B 项：代入棱台体积公式 $V=\\\\frac h3\\\\left(S_{\\\\text{上}}+S_{\\\\text{下}}+\\\\sqrt{S_{\\\\text{上}}S_{\\\\text{下}}}\\\\right)$，得 $V_B=\\\\frac{\\\\sqrt3}{3}\\\\left(2\\\\sqrt3+\\\\frac{9\\\\sqrt3}{2}+3\\\\sqrt3\\\\right)=\\\\frac{\\\\sqrt3}{3}\\\\cdot\\\\frac{19\\\\sqrt3}{2}=\\\\frac{19}{2}$。\",\n      \"evidence_ids\": [\"doc-012490\"]\n    },\n    {\n      \"text\": \"A 项：学生指定的是 2024 年新高考Ⅱ卷第 7 题，但本轮资料中没有该年份、该卷别的原题或解析，无法读取正三棱台的已知体积作为基准。\",\n      \"evidence_ids\": []\n    }\n  ],\n  \"next_question\": \"请补充 2024 年新高考Ⅱ卷第 7 题的原题（含正三棱台的已知体积或可算出体积的边长、高数据）。\"\n}",
+              "validation": {
+                "status": "accepted"
+              }
+            }
+          ],
+          "http_status": 200,
+          "status": "ok",
+          "elapsed_ms": 2401.68,
+          "api": {
+            "mode": "explain",
+            "level": 1,
+            "verification": null,
+            "teaching": "stepwise",
+            "steps": [
+              {
+                "number": 1,
+                "text": "B 项：资料 [6] 为 2026 年全国新课标Ⅱ卷第 5 题，题面给出棱台上、下底面均为有一个角为 $60^\\circ$ 的菱形，边长分别为 $2$ 和 $3$，棱台高为 $\\sqrt3$。",
+                "evidence_ids": [
+                  "doc-012490"
+                ]
+              },
+              {
+                "number": 2,
+                "text": "B 项：边长为 $s$、有一个内角为 $60^\\circ$ 的菱形面积为 $S=s^2\\sin60^\\circ=\\frac{\\sqrt3}{2}s^2$。故 $S_{\\text{上}}=\\frac{\\sqrt3}{2}\\cdot2^2=2\\sqrt3$，$S_{\\text{下}}=\\frac{\\sqrt3}{2}\\cdot3^2=\\frac{9\\sqrt3}{2}$，且 $\\sqrt{S_{\\text{上}}S_{\\text{下}}}=\\sqrt{2\\sqrt3\\cdot\\frac{9\\sqrt3}{2}}=3\\sqrt3$。",
+                "evidence_ids": [
+                  "doc-012490"
+                ]
+              },
+              {
+                "number": 3,
+                "text": "B 项：代入棱台体积公式 $V=\\frac h3\\left(S_{\\text{上}}+S_{\\text{下}}+\\sqrt{S_{\\text{上}}S_{\\text{下}}}\\right)$，得 $V_B=\\frac{\\sqrt3}{3}\\left(2\\sqrt3+\\frac{9\\sqrt3}{2}+3\\sqrt3\\right)=\\frac{\\sqrt3}{3}\\cdot\\frac{19\\sqrt3}{2}=\\frac{19}{2}$。",
+                "evidence_ids": [
+                  "doc-012490"
+                ]
+              },
+              {
+                "number": 4,
+                "text": "A 项：学生指定的是 2024 年新高考Ⅱ卷第 7 题，但本轮资料中没有该年份、该卷别的原题或解析，无法读取正三棱台的已知体积作为基准。",
+                "evidence_ids": []
+              }
+            ],
+            "next_question": "请补充 2024 年新高考Ⅱ卷第 7 题的原题（含正三棱台的已知体积或可算出体积的边长、高数据）。",
+            "format_attempts": 1,
+            "answer": "第1步：B 项：资料 [6] 为 2026 年全国新课标Ⅱ卷第 5 题，题面给出棱台上、下底面均为有一个角为 $60^\\circ$ 的菱形，边长分别为 $2$ 和 $3$，棱台高为 $\\sqrt3$。 [证据: doc-012490]\n\n第2步：B 项：边长为 $s$、有一个内角为 $60^\\circ$ 的菱形面积为 $S=s^2\\sin60^\\circ=\\frac{\\sqrt3}{2}s^2$。故 $S_{\\text{上}}=\\frac{\\sqrt3}{2}\\cdot2^2=2\\sqrt3$，$S_{\\text{下}}=\\frac{\\sqrt3}{2}\\cdot3^2=\\frac{9\\sqrt3}{2}$，且 $\\sqrt{S_{\\text{上}}S_{\\text{下}}}=\\sqrt{2\\sqrt3\\cdot\\frac{9\\sqrt3}{2}}=3\\sqrt3$。 [证据: doc-012490]\n\n第3步：B 项：代入棱台体积公式 $V=\\frac h3\\left(S_{\\text{上}}+S_{\\text{下}}+\\sqrt{S_{\\text{上}}S_{\\text{下}}}\\right)$，得 $V_B=\\frac{\\sqrt3}{3}\\left(2\\sqrt3+\\frac{9\\sqrt3}{2}+3\\sqrt3\\right)=\\frac{\\sqrt3}{3}\\cdot\\frac{19\\sqrt3}{2}=\\frac{19}{2}$。 [证据: doc-012490]\n\n第4步：A 项：学生指定的是 2024 年新高考Ⅱ卷第 7 题，但本轮资料中没有该年份、该卷别的原题或解析，无法读取正三棱台的已知体积作为基准。\n\n请补充 2024 年新高考Ⅱ卷第 7 题的原题（含正三棱台的已知体积或可算出体积的边长、高数据）。",
+            "retrieval": "hybrid",
+            "retrieved_evidence_ids": [
+              "doc-001766",
+              "doc-002969",
+              "doc-007409",
+              "doc-012427",
+              "doc-001292",
+              "doc-012490",
+              "doc-001266",
+              "doc-012411"
+            ],
+            "unresolved_evidence_ids": [],
+            "citations": [
+              {
+                "source": "gaokao/2026/2026_数学真题_全国2_含解析.md",
+                "year": "2026",
+                "exam": "全国 2 卷（新课标 II 卷）",
+                "snippet": "【题目】已知棱台的上下底面均为有一个角为 $60^\\circ$ 的菱形，且上下底面的边长分别为 $2$ 和 $3$，若该棱台的高为 $\\sqrt{3}$，则该棱台的体积为（　　）\n\n A．$\\dfrac{19}{12}$　　　B．$\\dfrac{19}{6}$　　　C．$\\dfrac{19}{4}$　　　D．$\\dfrac{19}{2}$\n【解析】**第一步，两底面积**。边长为 $s$、有一个内",
+                "id": "doc-012490"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

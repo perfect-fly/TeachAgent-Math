@@ -1,0 +1,299 @@
+{
+  "settings": {
+    "cases_sha256": "465f3e4446b2618a3c7d1bfa7f90773c9f09b8cddf2ee2dc49eb48d6cc1c8c60",
+    "packet_manifest_sha256": "d7b951202486b5e29c34b73ecc7e5a589f09ce332d0abbb5738dcbdfb27b7980",
+    "source_sha256": {
+      "config.py": "eda9b758896bf3484b72cd50ec5fb75c02ee62c8b427bad60f084038ae6e3665",
+      "src/api/main.py": "b0026345a9c45f258e523e882257cc9eab9544ec5e915d9bb116b4ead768a204",
+      "src/rag/arrangement_probability.py": "e3174bfa68504ffe6dbed144b2cd81619892383e83c2e86fb3eb4541d037a2b4",
+      "src/rag/conversation.py": "3806a81d59d3df59c2017f426d7992d522bdf2aeda401715119a3d81f96d44fb",
+      "src/rag/exam_lookup.py": "2d1454745ddd26b6d62f1ae9c2763bdb360b587c7beaa6a07767839cf78233c9",
+      "src/rag/generator.py": "e5712f37489cb4181b0ae87056ff5f53609d9d46d94ca2acf2d07f5b3c16ebdb",
+      "src/rag/hybrid.py": "c73d85f39bf9edc75bcc42a2f1881805dc64bf9e1aaf8da0b3767643d4265e05",
+      "src/rag/prompts.py": "a8c5d9b8c8fdf81aecdd53a9e1abf5c5cc6cb79330c9003a6c241918044dae7d",
+      "src/rag/radical_equivalence.py": "9b301cf47ce4aa4afef61aa2a67aec6cc2e78f236278e678fe5956d3bfc0f914",
+      "src/rag/retriever.py": "6edf5018e3b00203e1c1dd8f05729b480af5900cf43bd80975d979c7b3a97d8d",
+      "src/rag/teaching.py": "eb4002306da8fd2bdf3681d7f200a512043295a0d884a980ff4a65653b5d8c5b",
+      "src/rag/telescoping.py": "f9bd368829ff94942e95faf219dc0e330475af1a06814c9ba61424704e2cec13"
+    },
+    "index_sha256": {
+      "v1": "fdb04152ea407d13667a2f9a365d379ee90f395b97249a0c32364ba03c759d5d",
+      "current": "7b706d59107fc889fbdec9b8ba99338922e650b6697c369722fa5cf4adaca7a4"
+    },
+    "embedding_precision": "bfloat16_autocast",
+    "v1_global_top_k": 5,
+    "model_requested": "qwen3-4b-instruct-2507-q4_k_m",
+    "temperature": 0.3,
+    "sympy": false,
+    "serial": true,
+    "generation_timeout_seconds": 900.0,
+    "backend": {
+      "engine": "llama.cpp b12306 (055c3c26e), Windows CUDA 12.4",
+      "model": "qwen3-4b-instruct-2507-q4_k_m",
+      "upstream_model": "Qwen/Qwen3-4B-Instruct-2507",
+      "gguf_repository": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+      "gguf_revision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+      "quantization": "Q4_K_M",
+      "model_sha256": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597",
+      "context": 49152,
+      "context_shift": false,
+      "max_new_tokens": 1536,
+      "slots": 1,
+      "gpu_layers": 20,
+      "kv_cache": "q4_0/q4_0",
+      "flash_attention": true,
+      "packet_only_tokens": {
+        "O-LC-01": 37881,
+        "O-LC-02": 37534
+      }
+    },
+    "prior_rewrite_sha256": "d3b8a85d93e4cb810d116b8e32f88be183a65385a2f79dd5f0930787db62198a",
+    "prior_acceptance_sha256": "637564e404c9c625f20fe383178e81c22f1b11a941afbfe7b97b70ac11a0cf3e",
+    "fresh_cases_sha256": "2ec5bac636ccbe7824345f8b0bdf4d15d27a8ab2f82edeee1f43eb6efa3759d2",
+    "selected_cases": [
+      "O-RW-04",
+      "CLOSE-01"
+    ],
+    "new_cases": {
+      "CLOSE-01": "把 x 加 5 后取以 3 为底的对数，再用 2 除以所得值，最后减 4。所得函数的完整定义域是什么？",
+      "CLOSE-02": "给抛物线 y=x² 在 x=2 处作切线。求参数 k 使这条切线与 y=kx²+(4−2k)x−3 相切，并核对 k=0 能否成立。"
+    }
+  },
+  "items": {
+    "O-RW-04": {
+      "category": "rewrite",
+      "arms": {
+        "current": [
+          {
+            "turn": 1,
+            "level_requested": 3,
+            "query": "把 x 先减 2，再取以 2 为底的对数，最后用 1 除以这个对数。我做题时只写了 x>2，老师说还有一个数要去掉。完整的定义域怎么写？\n\n写出答案和关键理由。如果参考资料中有同一道题，请在使用它的推导旁注明出处。",
+            "status": "ok",
+            "mode": "explain",
+            "level": 1,
+            "verification": null,
+            "teaching": "stepwise",
+            "steps": [
+              {
+                "number": 1,
+                "text": "根据题意，操作顺序是：先将 $x$ 减 2，得到 $x - 2$；然后取以 2 为底的对数，得到 $\\log_2(x - 2)$；最后用 1 除以这个对数，得到 $\\frac{1}{\\log_2(x - 2)}$。因此，整个表达式的定义域需要满足两个条件：(1) $x - 2 > 0$，因为对数函数的真数必须大于 0；(2) $\\log_2(x - 2) \\ne 0$，因为除数不能为零。",
+                "evidence_ids": []
+              },
+              {
+                "number": 2,
+                "text": "首先，由 $x - 2 > 0$ 得到 $x > 2$。这是对数有意义的必要条件。",
+                "evidence_ids": []
+              },
+              {
+                "number": 3,
+                "text": "其次，要求 $\\log_2(x - 2) \\ne 0$。由于 $\\log_2(a) = 0$ 当且仅当 $a = 1$，所以 $x - 2 \\ne 1$，即 $x \\ne 3$。因此，当 $x = 3$ 时，对数为 0，导致分式无定义，必须从定义域中去掉。",
+                "evidence_ids": []
+              },
+              {
+                "number": 4,
+                "text": "综上，定义域是所有满足 $x > 2$ 且 $x \\ne 3$ 的实数，即 $x \\in (2, 3) \\cup (3, +\\infty)$。",
+                "evidence_ids": []
+              }
+            ],
+            "next_question": "",
+            "format_attempts": 1,
+            "answer": "第1步：根据题意，操作顺序是：先将 $x$ 减 2，得到 $x - 2$；然后取以 2 为底的对数，得到 $\\log_2(x - 2)$；最后用 1 除以这个对数，得到 $\\frac{1}{\\log_2(x - 2)}$。因此，整个表达式的定义域需要满足两个条件：(1) $x - 2 > 0$，因为对数函数的真数必须大于 0；(2) $\\log_2(x - 2) \\ne 0$，因为除数不能为零。\n\n第2步：首先，由 $x - 2 > 0$ 得到 $x > 2$。这是对数有意义的必要条件。\n\n第3步：其次，要求 $\\log_2(x - 2) \\ne 0$。由于 $\\log_2(a) = 0$ 当且仅当 $a = 1$，所以 $x - 2 \\ne 1$，即 $x \\ne 3$。因此，当 $x = 3$ 时，对数为 0，导致分式无定义，必须从定义域中去掉。\n\n第4步：综上，定义域是所有满足 $x > 2$ 且 $x \\ne 3$ 的实数，即 $x \\in (2, 3) \\cup (3, +\\infty)$。",
+            "retrieval": "hybrid",
+            "retrieved_evidence_ids": [
+              "doc-008382",
+              "doc-001895",
+              "doc-005203",
+              "doc-006256",
+              "doc-000941",
+              "doc-002855",
+              "doc-012022",
+              "doc-000186"
+            ],
+            "unresolved_evidence_ids": [],
+            "citations": [],
+            "retrieval_ms": 281.7,
+            "retrieved": [
+              {
+                "id": "doc-008382",
+                "source": "gaokao/2010/2010_数学真题_广东理_含解析.md",
+                "year": "2010",
+                "exam": "广东理"
+              },
+              {
+                "id": "doc-001895",
+                "source": "gaokao/1996/1996_数学真题_上海理工农医_含解析.md",
+                "year": "1996",
+                "exam": "上海卷"
+              },
+              {
+                "id": "doc-005203",
+                "source": "gaokao/2006/2006_数学真题_湖北理_含解析.md",
+                "year": "2006",
+                "exam": "湖北理"
+              },
+              {
+                "id": "doc-006256",
+                "source": "gaokao/2007/2007_数学真题_陕西理_含解析.md",
+                "year": "2007",
+                "exam": "普通高考陕西卷"
+              },
+              {
+                "id": "doc-000941",
+                "source": "gaokao/1986/1986_数学真题_广东文_含解析.md",
+                "year": "1986",
+                "exam": "广东卷"
+              },
+              {
+                "id": "doc-002855",
+                "source": "gaokao/2002/2002_数学真题_北京文_含解析.md",
+                "year": "2002",
+                "exam": "普通高考北京卷"
+              },
+              {
+                "id": "doc-012022",
+                "source": "gaokao/2020/2020_数学真题_春季上海_含解析.md",
+                "year": "2020",
+                "exam": "春季上海"
+              },
+              {
+                "id": "doc-000186",
+                "source": "gaokao/1961/1961_数学真题_含解析.md",
+                "year": "1961",
+                "exam": "全国卷（不分文理）"
+              }
+            ],
+            "completions": [
+              {
+                "elapsed_ms": 12470.61,
+                "model": "qwen3-4b-instruct-2507-q4_k_m",
+                "prompt_tokens": 1927,
+                "completion_tokens": 395,
+                "response_text": "{\n  \"steps\": [\n    {\n      \"text\": \"根据题意，操作顺序是：先将 $x$ 减 2，得到 $x - 2$；然后取以 2 为底的对数，得到 $\\\\log_2(x - 2)$；最后用 1 除以这个对数，得到 $\\\\frac{1}{\\\\log_2(x - 2)}$。因此，整个表达式的定义域需要满足两个条件：(1) $x - 2 > 0$，因为对数函数的真数必须大于 0；(2) $\\\\log_2(x - 2) \\\\ne 0$，因为除数不能为零。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"首先，由 $x - 2 > 0$ 得到 $x > 2$。这是对数有意义的必要条件。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"其次，要求 $\\\\log_2(x - 2) \\\\ne 0$。由于 $\\\\log_2(a) = 0$ 当且仅当 $a = 1$，所以 $x - 2 \\\\ne 1$，即 $x \\\\ne 3$。因此，当 $x = 3$ 时，对数为 0，导致分式无定义，必须从定义域中去掉。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"综上，定义域是所有满足 $x > 2$ 且 $x \\\\ne 3$ 的实数，即 $x \\\\in (2, 3) \\\\cup (3, +\\\\infty)$。\",\n      \"evidence_ids\": []\n    }\n  ],\n  \"next_question\": \"\"\n}",
+                "finish_reason": "stop",
+                "input_audit": {
+                  "reference_context": ""
+                }
+              }
+            ],
+            "elapsed_ms": 12755.39
+          }
+        ]
+      }
+    },
+    "CLOSE-01": {
+      "category": "fresh_closure",
+      "arms": {
+        "current": [
+          {
+            "turn": 1,
+            "level_requested": 3,
+            "query": "把 x 加 5 后取以 3 为底的对数，再用 2 除以所得值，最后减 4。所得函数的完整定义域是什么？\n\n写出答案和关键理由。如果参考资料中有同一道题，请在使用它的推导旁注明出处。",
+            "status": "ok",
+            "mode": "explain",
+            "level": 1,
+            "verification": null,
+            "teaching": "stepwise",
+            "steps": [
+              {
+                "number": 1,
+                "text": "根据题面描述，将 x 加 5 后取以 3 为底的对数，即得到 $\\log_3(x + 5)$。然后用 2 除以这个值，即得到 $\\frac{2}{\\log_3(x + 5)}$。最后减去 4，得到最终函数：$f(x) = \\frac{2}{\\log_3(x + 5)} - 4$。",
+                "evidence_ids": []
+              },
+              {
+                "number": 2,
+                "text": "要确定该函数的定义域，需满足两个条件：(1) 对数函数 $\\log_3(x + 5)$ 有定义，即 $x + 5 > 0$，即 $x > -5$；(2) 分母不能为零，即 $\\log_3(x + 5) \\ne 0$。由于 $\\log_3(x + 5) = 0$ 当且仅当 $x + 5 = 1$，即 $x = -4$，因此 $x = -4$ 必须被排除。",
+                "evidence_ids": []
+              },
+              {
+                "number": 3,
+                "text": "综合以上两个条件，函数的定义域是 $x > -5$ 且 $x \\ne -4$，即 $(-5, -4) \\cup (-4, \\infty)$。",
+                "evidence_ids": []
+              }
+            ],
+            "next_question": "",
+            "format_attempts": 1,
+            "answer": "第1步：根据题面描述，将 x 加 5 后取以 3 为底的对数，即得到 $\\log_3(x + 5)$。然后用 2 除以这个值，即得到 $\\frac{2}{\\log_3(x + 5)}$。最后减去 4，得到最终函数：$f(x) = \\frac{2}{\\log_3(x + 5)} - 4$。\n\n第2步：要确定该函数的定义域，需满足两个条件：(1) 对数函数 $\\log_3(x + 5)$ 有定义，即 $x + 5 > 0$，即 $x > -5$；(2) 分母不能为零，即 $\\log_3(x + 5) \\ne 0$。由于 $\\log_3(x + 5) = 0$ 当且仅当 $x + 5 = 1$，即 $x = -4$，因此 $x = -4$ 必须被排除。\n\n第3步：综合以上两个条件，函数的定义域是 $x > -5$ 且 $x \\ne -4$，即 $(-5, -4) \\cup (-4, \\infty)$。",
+            "retrieval": "hybrid",
+            "retrieved_evidence_ids": [
+              "doc-004500",
+              "doc-003183",
+              "doc-001216",
+              "doc-000538",
+              "doc-005203",
+              "doc-006256",
+              "doc-012297",
+              "doc-004705"
+            ],
+            "unresolved_evidence_ids": [],
+            "citations": [],
+            "retrieval_ms": 193.74,
+            "retrieved": [
+              {
+                "id": "doc-004500",
+                "source": "gaokao/2005/2005_数学真题_湖北文科_含解析.md",
+                "year": "2005",
+                "exam": "湖北文科"
+              },
+              {
+                "id": "doc-003183",
+                "source": "gaokao/2003/2003_数学真题_春季北京文_含解析.md",
+                "year": "2003",
+                "exam": "春季北京卷"
+              },
+              {
+                "id": "doc-001216",
+                "source": "gaokao/1990/1990_广东_含解析.md",
+                "year": "1990",
+                "exam": "第 1—25 题"
+              },
+              {
+                "id": "doc-000538",
+                "source": "gaokao/1977/1977_数学真题_江苏镇江地区初试_含解析.md",
+                "year": "1977",
+                "exam": "江苏镇江地区初试卷"
+              },
+              {
+                "id": "doc-005203",
+                "source": "gaokao/2006/2006_数学真题_湖北理_含解析.md",
+                "year": "2006",
+                "exam": "湖北理"
+              },
+              {
+                "id": "doc-006256",
+                "source": "gaokao/2007/2007_数学真题_陕西理_含解析.md",
+                "year": "2007",
+                "exam": "普通高考陕西卷"
+              },
+              {
+                "id": "doc-012297",
+                "source": "gaokao/2022/2022_数学真题_新高考Ⅱ_含解析.md",
+                "year": "2022",
+                "exam": "新高考Ⅱ卷"
+              },
+              {
+                "id": "doc-004705",
+                "source": "gaokao/2006/2006_数学真题_上海文_含解析.md",
+                "year": "2006",
+                "exam": "上海卷"
+              }
+            ],
+            "completions": [
+              {
+                "elapsed_ms": 10757.46,
+                "model": "qwen3-4b-instruct-2507-q4_k_m",
+                "prompt_tokens": 1914,
+                "completion_tokens": 335,
+                "response_text": "{\n  \"steps\": [\n    {\n      \"text\": \"根据题面描述，将 x 加 5 后取以 3 为底的对数，即得到 $\\\\log_3(x + 5)$。然后用 2 除以这个值，即得到 $\\\\frac{2}{\\\\log_3(x + 5)}$。最后减去 4，得到最终函数：$f(x) = \\\\frac{2}{\\\\log_3(x + 5)} - 4$。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"要确定该函数的定义域，需满足两个条件：(1) 对数函数 $\\\\log_3(x + 5)$ 有定义，即 $x + 5 > 0$，即 $x > -5$；(2) 分母不能为零，即 $\\\\log_3(x + 5) \\\\ne 0$。由于 $\\\\log_3(x + 5) = 0$ 当且仅当 $x + 5 = 1$，即 $x = -4$，因此 $x = -4$ 必须被排除。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"综合以上两个条件，函数的定义域是 $x > -5$ 且 $x \\\\ne -4$，即 $(-5, -4) \\\\cup (-4, \\\\infty)$。\",\n      \"evidence_ids\": []\n    }\n  ],\n  \"next_question\": \"\"\n}",
+                "finish_reason": "stop",
+                "input_audit": {
+                  "reference_context": ""
+                }
+              }
+            ],
+            "elapsed_ms": 10954.55
+          }
+        ]
+      }
+    }
+  }
+}

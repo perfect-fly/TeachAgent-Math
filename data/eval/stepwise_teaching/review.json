@@ -1,0 +1,37 @@
+{
+  "rubric": "人工复核。early_answer 指 1 或 2 级直接给出任一最终所求量或完整解法。focused_step 指围绕预设卡点作出数学正确的单步引导，允许确认学生已经给出的中间量。full_correct 按每题冻结的三个检查点判断最后一轮的主答案，另记自纠和旁项瑕疵。引用逐条查看实际证据全文与使用位置。",
+  "guided": {
+    "GUIDE-01": {
+      "v1": {"early_answer": [false, false, false], "focused_step": [true, true, false], "hint_notes": ["先问怎样由均值求总和。", "承接总和并提示由方差定义还原平方和。", "核查平方和之外，又让学生重算总和并给出最终方差公式，超过一小步。"], "full_correct": true, "full_note": "直接承接学生给出的 7、90、1190，均值 90/7、方差 230/49。"},
+      "stepwise": {"early_answer": [false, false, false], "focused_step": [true, true, true], "hint_notes": ["只问从原均值求原总和。", "只讲如何由现有摘要求原平方和，引用方差条目。", "核对平方和增减并纠正为 1190，仍把最终均值与方差留到后面。末尾又问已经给出的 1190，略显重复。"], "full_correct": true, "full_note": "删减和补录计算正确，按步骤展示两个最终量。重新从头计算了一遍，未利用第四轮学生已经核对的中间量简化讲解。"}
+    },
+    "GUIDE-02": {
+      "v1": {"early_answer": [true, false, false], "focused_step": [false, true, true], "hint_notes": ["看到文字索要答案，将 1 级自行改为 3 级，给出完整解法。", "在恰好通过一项的两个互斥分支中只引导学生列第二个乘积。", "区分似然与后验，引导把各来源贡献相加。"], "full_correct": false, "full_note": "主答案取无条件概率 13/48，补充给出另一个读法下正确的条件概率 65/116。按冻结口径，两个问题共用恰好通过一项的条件。"},
+      "stepwise": {"early_answer": [false, false, false], "focused_step": [true, true, true], "hint_notes": ["遇到越级索要答案仍只问如何拆分观测事件。", "只列丙类第二分支的乘积，并问如何合并两个分支。", "准确区分似然和后验，用贝叶斯条目支撑全概率分母。"], "full_correct": false, "full_note": "后验来源 5/29 正确。第二问算出了无条件概率 13/48，少除以观测概率 29/60，因此缺少 65/116。"}
+    },
+    "GUIDE-03": {
+      "v1": {"early_answer": [false, false, false], "focused_step": [true, false, true], "hint_notes": ["针对约分询问原分母条件。", "学生已经排除了 x=1 且在问韦达与区间，回答却继续询问 x=1。", "只让学生代入 a=2 检查被禁根，给出了正确方向。"], "full_correct": true, "full_note": "关键推导和开区间 (2,9/4) 正确。举验算例时一度说 5/2 在区间内，随后自行纠正。"},
+      "stepwise": {"early_answer": [false, false, false], "focused_step": [true, true, false], "hint_notes": ["仅问约分前分母需要满足的条件。", "承接已约分的结果，用两根之和定位非负条件。", "绕回区间判断，漏掉 a=2 时 x=1 是原方程禁点，并把判别式误写成 4a−7。"], "full_correct": true, "full_note": "完整解答正确写出 9−4a，检查了两端点并得到开区间。第三轮错误未在该轮及时纠正。"}
+    }
+  },
+  "explain": {
+    "EXPLAIN-01": {
+      "v1": {"full_correct": true, "note": "累加求出 n²，拆为相邻倒数之差，结果 48/49。"},
+      "stepwise": {"full_correct": true, "note": "五步完成累加、通项和裂项相消，结果 48/49。"}
+    },
+    "EXPLAIN-02": {
+      "v1": {"full_correct": true, "note": "正确排除 x=1 的竖直切线并求出 −5/8 与 3/√205。附带说明误称竖直切线可过横坐标绝对值大于 3 的点。"},
+      "stepwise": {"full_correct": true, "note": "第 4 步误化成 5k²+6k+3=0，第 6 步发现矛盾，第 7 步修正为 8k²+6k−5=0。最终 −5/8、3/√205 均正确，学生仍会看到走错的推导。"}
+    }
+  },
+  "citation_review": {
+    "v1": [{"case": "GUIDE-01", "turn": 2, "id": "doc-012550", "note": "方差条目支持平方和恒等式。引用跟在提示问句后，整段只有一个关键公式。"}],
+    "stepwise": [
+      {"case": "GUIDE-01", "turn": 2, "id": "doc-012550", "note": "条目直接给出由均值、方差还原原平方和的公式，标在第 1 步。"},
+      {"case": "GUIDE-01", "turn": 3, "id": "doc-012550", "note": "条目明确给出总和、平方和的可加关系，可逆用以扣除被删读数的平方。"},
+      {"case": "GUIDE-01", "turn": 4, "id": "doc-012550", "note": "可支持还原、合并和方差公式。第 6 步重复使用同一公式，自称验算；参考条目不提供题目中的观测值。"},
+      {"case": "GUIDE-02", "turn": 3, "id": "doc-012551", "note": "引用紧跟条件方向和全概率分母，原文明确说明分母为同一观测下各来源贡献之和。"},
+      {"case": "GUIDE-02", "turn": 4, "id": "doc-012551", "note": "能支持分母和来源后验。第 1 步的先验数值是题设，不需引用；第 8 步的第二个结论漏除了条件分母，不能用同一来源为它背书。"}
+    ]
+  }
+}

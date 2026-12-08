@@ -1,0 +1,57 @@
+{
+  "all": {
+    "current": {
+      "ok": 2,
+      "errors": 0,
+      "recorded_failed_requests": 0,
+      "median_ms": 3389.11,
+      "p90_ms": 3828.88,
+      "median_retrieval_ms": 444.83,
+      "median_completion_ms": 2940.77
+    }
+  },
+  "fresh": {
+    "current": {
+      "ok": 0,
+      "errors": 0,
+      "recorded_failed_requests": 0,
+      "median_ms": null,
+      "p90_ms": null,
+      "median_retrieval_ms": null,
+      "median_completion_ms": null
+    }
+  },
+  "regression": {
+    "current": {
+      "ok": 2,
+      "errors": 0,
+      "recorded_failed_requests": 0,
+      "median_ms": 3389.11,
+      "p90_ms": 3828.88,
+      "median_retrieval_ms": 444.83,
+      "median_completion_ms": 2940.77
+    }
+  },
+  "hard": {
+    "current": {
+      "ok": 0,
+      "errors": 0,
+      "recorded_failed_requests": 0,
+      "median_ms": null,
+      "p90_ms": null,
+      "median_retrieval_ms": null,
+      "median_completion_ms": null
+    }
+  },
+  "missing": {
+    "current": {
+      "ok": 0,
+      "errors": 0,
+      "recorded_failed_requests": 0,
+      "median_ms": null,
+      "p90_ms": null,
+      "median_retrieval_ms": null,
+      "median_completion_ms": null
+    }
+  }
+}

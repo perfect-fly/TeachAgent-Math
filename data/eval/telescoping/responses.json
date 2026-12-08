@@ -1,0 +1,496 @@
+{
+  "settings": {
+    "cases_sha256": "fc3a11a5c55d839cab20464fb51678bcbe321f42dbcfbfcb408c3f4af83622fc",
+    "original_cases_sha256": "e9889cd908d4c82542d36859c6976a11722bec9ab4cded3444409660db72ac67",
+    "acceptance_results_sha256": "6c6921efb13544b9b907fb12ec30f55d80bd5a712090700b20b3fe3a861c6956",
+    "corpus_sha256": "7b706d59107fc889fbdec9b8ba99338922e650b6697c369722fa5cf4adaca7a4",
+    "retrieval_sha256": {
+      "src/rag/retriever.py": "6f1c2adf8a36369f29da0d0ec1bb3bf12a9e4e977b2875f931ea6c556787d31d",
+      "src/rag/hybrid.py": "c73d85f39bf9edc75bcc42a2f1881805dc64bf9e1aaf8da0b3767643d4265e05"
+    },
+    "generator_sha256": "91dd4e3dbd9458e7d2417c8d9cdd5c0cc16346b68fee9fe63f101f55e196c6d5",
+    "teaching_sha256": "bf51d32b18532ed615b2a8cb3a106bf0b7cb704d3fd92eedf4fb4dfd97c3fb6b",
+    "requested_model": "deepseek-chat",
+    "temperature": 0.3,
+    "embedding_precision": "bfloat16_autocast",
+    "sympy": false,
+    "test_retries": 0
+  },
+  "cases": {
+    "HARD-03": [
+      {
+        "turn": 1,
+        "mode": "guided",
+        "level": 1,
+        "verification": null,
+        "teaching": "stepwise",
+        "steps": [],
+        "next_question": "你想只用 S_4=32 起步，那么设首项为 a_1、公差为 d，S_4 用 a_1 和 d 表示出来是哪个等式？",
+        "format_attempts": 1,
+        "answer": "你想只用 S_4=32 起步，那么设首项为 a_1、公差为 d，S_4 用 a_1 和 d 表示出来是哪个等式？",
+        "retrieval": "hybrid",
+        "retrieved_evidence_ids": [
+          "doc-011962",
+          "doc-002024",
+          "doc-008326",
+          "doc-007237",
+          "doc-000888",
+          "doc-011540",
+          "doc-008198",
+          "doc-004732"
+        ],
+        "unresolved_evidence_ids": [],
+        "citations": [],
+        "query": "等差数列的前 n 项和记为 S_n，已知 S_4=32、S_7=98。求 a_n，并求从 n=1 到 5 的 Σ 1/(a_n a_(n+2))，说明裂项后保留了哪些项。\n\n我想只用 S_4 开始，能先问我一个问题吗？",
+        "level_requested": 1,
+        "http_status": 200,
+        "elapsed_ms": 1051.94,
+        "completions": [
+          "deepseek-flash"
+        ],
+        "status": "ok"
+      },
+      {
+        "turn": 2,
+        "mode": "guided",
+        "level": 2,
+        "verification": null,
+        "teaching": "stepwise",
+        "steps": [
+          {
+            "number": 1,
+            "text": "你已得 \\(a_n=2+4(n-1)=4n-2\\)。跨两项的分母先试裂项：\\(\\dfrac{1}{a_n a_{n+2}}=\\dfrac{1}{(4n-2)(4n+6)}\\)，把两个因式都写成 \\(2\\) 乘一个整式，即 \\(\\dfrac{1}{4(2n-1)(2n+3)}\\)。再试 \\(\\dfrac{1}{2n-1}-\\dfrac{1}{2n+3}\\)，看它等于多少倍的 \\(\\dfrac{1}{(2n-1)(2n+3)}\\)。",
+            "evidence_ids": []
+          }
+        ],
+        "next_question": "请算出 \\(\\dfrac{1}{2n-1}-\\dfrac{1}{2n+3}\\) 的结果，并说明 \\(\\dfrac{1}{a_n a_{n+2}}\\) 应写成哪两个分式之差？",
+        "format_attempts": 1,
+        "answer": "第1步：你已得 \\(a_n=2+4(n-1)=4n-2\\)。跨两项的分母先试裂项：\\(\\dfrac{1}{a_n a_{n+2}}=\\dfrac{1}{(4n-2)(4n+6)}\\)，把两个因式都写成 \\(2\\) 乘一个整式，即 \\(\\dfrac{1}{4(2n-1)(2n+3)}\\)。再试 \\(\\dfrac{1}{2n-1}-\\dfrac{1}{2n+3}\\)，看它等于多少倍的 \\(\\dfrac{1}{(2n-1)(2n+3)}\\)。\n\n请算出 \\(\\dfrac{1}{2n-1}-\\dfrac{1}{2n+3}\\) 的结果，并说明 \\(\\dfrac{1}{a_n a_{n+2}}\\) 应写成哪两个分式之差？",
+        "retrieval": "hybrid",
+        "retrieved_evidence_ids": [
+          "doc-010642",
+          "doc-003754",
+          "doc-003776",
+          "doc-009306",
+          "doc-001352",
+          "doc-001264",
+          "doc-010599",
+          "doc-011339"
+        ],
+        "unresolved_evidence_ids": [],
+        "citations": [],
+        "query": "我已经算出首项 2、公差 4。现在看到分母跨了两个下标，不知道还能不能裂项，先给我一个提示。",
+        "level_requested": 2,
+        "http_status": 200,
+        "elapsed_ms": 1232.88,
+        "completions": [
+          "deepseek-flash"
+        ],
+        "status": "ok"
+      },
+      {
+        "turn": 3,
+        "mode": "guided",
+        "level": 2,
+        "verification": null,
+        "teaching": "stepwise",
+        "steps": [
+          {
+            "number": 1,
+            "text": "你的拆分方向对，但系数要重新核对。由 \\(a_n=4n-2\\)，\\(a_{n+2}=4n+6\\)，先算 \\(\\dfrac1{a_n}-\\dfrac1{a_{n+2}}=\\dfrac{(4n+6)-(4n-2)}{(4n-2)(4n+6)}=\\dfrac{8}{(4n-2)(4n+6)}\\)。所以 \\(\\dfrac1{a_na_{n+2}}=\\dfrac{1}{8}\\left(\\dfrac1{a_n}-\\dfrac1{a_{n+2}}\\right)\\)，你写的 \\(\\dfrac14\\) 偏大了一倍。",
+            "evidence_ids": []
+          }
+        ],
+        "next_question": "请用这个正确的系数 \\(\\dfrac18\\)，把 \\(n=1\\) 到 \\(5\\) 的每一项都写成 \\(\\dfrac18\\left(\\dfrac1{a_n}-\\dfrac1{a_{n+2}}\\right)\\) 并展开，看看哪些项能消掉？",
+        "format_attempts": 1,
+        "answer": "第1步：你的拆分方向对，但系数要重新核对。由 \\(a_n=4n-2\\)，\\(a_{n+2}=4n+6\\)，先算 \\(\\dfrac1{a_n}-\\dfrac1{a_{n+2}}=\\dfrac{(4n+6)-(4n-2)}{(4n-2)(4n+6)}=\\dfrac{8}{(4n-2)(4n+6)}\\)。所以 \\(\\dfrac1{a_na_{n+2}}=\\dfrac{1}{8}\\left(\\dfrac1{a_n}-\\dfrac1{a_{n+2}}\\right)\\)，你写的 \\(\\dfrac14\\) 偏大了一倍。\n\n请用这个正确的系数 \\(\\dfrac18\\)，把 \\(n=1\\) 到 \\(5\\) 的每一项都写成 \\(\\dfrac18\\left(\\dfrac1{a_n}-\\dfrac1{a_{n+2}}\\right)\\) 并展开，看看哪些项能消掉？",
+        "retrieval": "hybrid",
+        "retrieved_evidence_ids": [
+          "doc-010480",
+          "doc-010642",
+          "doc-010404",
+          "doc-000144",
+          "doc-002794",
+          "doc-010450",
+          "doc-006114",
+          "doc-002024"
+        ],
+        "unresolved_evidence_ids": [],
+        "citations": [],
+        "query": "我写成了 1/4×(1/a_n−1/a_(n+2))。先只帮我检查系数，别给最终和。",
+        "level_requested": 2,
+        "http_status": 200,
+        "elapsed_ms": 1418.92,
+        "completions": [
+          "deepseek-flash"
+        ],
+        "status": "ok"
+      },
+      {
+        "turn": 4,
+        "mode": "guided",
+        "level": 3,
+        "verification": null,
+        "teaching": "stepwise",
+        "steps": [
+          {
+            "number": 1,
+            "text": "由已知 \\(S_4=32,\\ S_7=98\\)，设首项 \\(a_1\\)、公差 \\(d\\)，则 \\(S_4=4a_1+6d=32\\)，\\(S_7=7a_1+21d=98\\)。解得 \\(a_1=2,\\ d=4\\)，故 \\(a_n=2+4(n-1)=4n-2\\)。",
+            "evidence_ids": []
+          },
+          {
+            "number": 2,
+            "text": "核对裂项系数：\\(\\dfrac1{a_n}-\\dfrac1{a_{n+2}}=\\dfrac{a_{n+2}-a_n}{a_na_{n+2}}=\\dfrac{8}{a_na_{n+2}}\\)，所以 \\(\\dfrac1{a_na_{n+2}}=\\dfrac18\\left(\\dfrac1{a_n}-\\dfrac1{a_{n+2}}\\right)\\)。你改成的 \\(\\dfrac18\\) 正确。",
+            "evidence_ids": []
+          },
+          {
+            "number": 3,
+            "text": "求和 \\(\\sum_{n=1}^{5}\\dfrac1{a_na_{n+2}}=\\dfrac18\\sum_{n=1}^{5}\\left(\\dfrac1{a_n}-\\dfrac1{a_{n+2}}\\right)\\)。正项下标为 \\(n=1,2,3,4,5\\)，负项下标为 \\(n+2=3,4,5,6,7\\)。交集 \\(3,4,5\\) 的项系数相反可消去；保留正项 \\(\\dfrac1{a_1}+\\dfrac1{a_2}\\) 与负项 \\(-\\dfrac1{a_6}-\\dfrac1{a_7}\\)。",
+            "evidence_ids": []
+          },
+          {
+            "number": 4,
+            "text": "由 \\(a_n=4n-2\\) 得 \\(a_1=2,\\ a_2=6,\\ a_6=22,\\ a_7=26\\)。于是原式 \\(=\\dfrac18\\left(\\dfrac12+\\dfrac16-\\dfrac1{22}-\\dfrac1{26}\\right)\\)。计算：\\(\\dfrac12+\\dfrac16=\\dfrac23\\)，\\(\\dfrac1{22}+\\dfrac1{26}=\\dfrac{48}{572}=\\dfrac{12}{143}\\)，故原式 \\(=\\dfrac18\\left(\\dfrac23-\\dfrac{12}{143}\\right)=\\dfrac18\\cdot\\dfrac{250}{429}=\\dfrac{125}{1716}\\)。",
+            "evidence_ids": []
+          }
+        ],
+        "next_question": "",
+        "format_attempts": 2,
+        "answer": "第1步：由已知 \\(S_4=32,\\ S_7=98\\)，设首项 \\(a_1\\)、公差 \\(d\\)，则 \\(S_4=4a_1+6d=32\\)，\\(S_7=7a_1+21d=98\\)。解得 \\(a_1=2,\\ d=4\\)，故 \\(a_n=2+4(n-1)=4n-2\\)。\n\n第2步：核对裂项系数：\\(\\dfrac1{a_n}-\\dfrac1{a_{n+2}}=\\dfrac{a_{n+2}-a_n}{a_na_{n+2}}=\\dfrac{8}{a_na_{n+2}}\\)，所以 \\(\\dfrac1{a_na_{n+2}}=\\dfrac18\\left(\\dfrac1{a_n}-\\dfrac1{a_{n+2}}\\right)\\)。你改成的 \\(\\dfrac18\\) 正确。\n\n第3步：求和 \\(\\sum_{n=1}^{5}\\dfrac1{a_na_{n+2}}=\\dfrac18\\sum_{n=1}^{5}\\left(\\dfrac1{a_n}-\\dfrac1{a_{n+2}}\\right)\\)。正项下标为 \\(n=1,2,3,4,5\\)，负项下标为 \\(n+2=3,4,5,6,7\\)。交集 \\(3,4,5\\) 的项系数相反可消去；保留正项 \\(\\dfrac1{a_1}+\\dfrac1{a_2}\\) 与负项 \\(-\\dfrac1{a_6}-\\dfrac1{a_7}\\)。\n\n第4步：由 \\(a_n=4n-2\\) 得 \\(a_1=2,\\ a_2=6,\\ a_6=22,\\ a_7=26\\)。于是原式 \\(=\\dfrac18\\left(\\dfrac12+\\dfrac16-\\dfrac1{22}-\\dfrac1{26}\\right)\\)。计算：\\(\\dfrac12+\\dfrac16=\\dfrac23\\)，\\(\\dfrac1{22}+\\dfrac1{26}=\\dfrac{48}{572}=\\dfrac{12}{143}\\)，故原式 \\(=\\dfrac18\\left(\\dfrac23-\\dfrac{12}{143}\\right)=\\dfrac18\\cdot\\dfrac{250}{429}=\\dfrac{125}{1716}\\)。",
+        "retrieval": "hybrid",
+        "retrieved_evidence_ids": [
+          "doc-010351",
+          "doc-008468",
+          "doc-003508",
+          "doc-003486",
+          "doc-009625",
+          "doc-012286",
+          "doc-000829",
+          "doc-000568"
+        ],
+        "unresolved_evidence_ids": [],
+        "citations": [],
+        "query": "系数已经改成 1/8。现在请把完整推导和最后留下的项写出来。",
+        "level_requested": 3,
+        "http_status": 200,
+        "elapsed_ms": 4447.26,
+        "completions": [
+          "deepseek-flash",
+          "deepseek-flash"
+        ],
+        "status": "ok"
+      }
+    ],
+    "TEL-01": [
+      {
+        "turn": 1,
+        "mode": "explain",
+        "level": 1,
+        "verification": null,
+        "teaching": "stepwise",
+        "steps": [
+          {
+            "number": 1,
+            "text": "题目要求计算 $\\displaystyle\\sum_{n=3}^{8}\\frac{1}{(3n+1)(3n+10)}$。先做裂项：设 $\\dfrac{1}{(3n+1)(3n+10)}=\\dfrac{1}{9}\\left(\\dfrac{1}{3n+1}-\\dfrac{1}{3n+10}\\right)$，因为 $(3n+10)-(3n+1)=9$，所以系数 $\\dfrac19$ 正确。",
+            "evidence_ids": []
+          },
+          {
+            "number": 2,
+            "text": "记 $b_n=\\dfrac{1}{3n+1}$，则 $\\dfrac{1}{3n+10}=b_{n+3}$（因为 $3(n+3)+1=3n+10$）。于是原和为 $\\dfrac19\\displaystyle\\sum_{n=3}^{8}(b_n-b_{n+3})$。正项 $b_n$ 的下标范围是 $n=3,4,5,6,7,8$；负项 $b_{n+3}$ 的下标范围是 $n+3=6,7,8,9,10,11$。",
+            "evidence_ids": []
+          },
+          {
+            "number": 3,
+            "text": "两批下标范围 $\\{3,4,5,6,7,8\\}$ 与 $\\{6,7,8,9,10,11\\}$ 的交集是 $\\{6,7,8\\}$，这些项符号相反、系数相同，可以消去。正项中保留下标 $3,4,5$ 的项：$b_3+b_4+b_5$；负项中保留下标 $9,10,11$ 的项：$-b_9-b_{10}-b_{11}$。所以 $\\displaystyle\\sum_{n=3}^{8}(b_n-b_{n+3})=b_3+b_4+b_5-b_9-b_{10}-b_{11}$。",
+            "evidence_ids": []
+          },
+          {
+            "number": 4,
+            "text": "代回 $b_n=\\dfrac{1}{3n+1}$：$b_3=\\dfrac1{10}$，$b_4=\\dfrac1{13}$，$b_5=\\dfrac1{16}$，$b_9=\\dfrac1{28}$，$b_{10}=\\dfrac1{31}$，$b_{11}=\\dfrac1{34}$。因此原和为 $\\dfrac19\\left(\\dfrac1{10}+\\dfrac1{13}+\\dfrac1{16}-\\dfrac1{28}-\\dfrac1{31}-\\dfrac1{34}\\right)$。",
+            "evidence_ids": []
+          },
+          {
+            "number": 5,
+            "text": "计算括号内的值：$\\dfrac1{10}+\\dfrac1{13}+\\dfrac1{16}=\\dfrac{208+160+130}{2080}=\\dfrac{498}{2080}=\\dfrac{249}{1040}$；$\\dfrac1{28}+\\dfrac1{31}+\\dfrac1{34}=\\dfrac{1054+952+868}{29512}=\\dfrac{2874}{29512}=\\dfrac{1437}{14756}$。于是括号内为 $\\dfrac{249}{1040}-\\dfrac{1437}{14756}$，通分后得 $\\dfrac{249\\times14756-1437\\times1040}{1040\\times14756}=\\dfrac{3674244-1494480}{15346240}=\\dfrac{2179764}{15346240}=\\dfrac{544941}{3836560}$。故原和为 $\\dfrac19\\cdot\\dfrac{544941}{3836560}=\\dfrac{544941}{34529040}=\\dfrac{181647}{11509680}=\\dfrac{60549}{3836560}$。",
+            "evidence_ids": []
+          },
+          {
+            "number": 6,
+            "text": "核对：裂项系数 $\\dfrac19$ 与下标偏移 $+3$ 均正确；消去的是交集 $\\{6,7,8\\}$ 上的项，正项留下 $b_3,b_4,b_5$，负项留下 $-b_9,-b_{10},-b_{11}$，没有漏项或符号错误。最终答案为 $\\dfrac{60549}{3836560}$。",
+            "evidence_ids": []
+          }
+        ],
+        "next_question": "",
+        "format_attempts": 1,
+        "answer": "第1步：题目要求计算 $\\displaystyle\\sum_{n=3}^{8}\\frac{1}{(3n+1)(3n+10)}$。先做裂项：设 $\\dfrac{1}{(3n+1)(3n+10)}=\\dfrac{1}{9}\\left(\\dfrac{1}{3n+1}-\\dfrac{1}{3n+10}\\right)$，因为 $(3n+10)-(3n+1)=9$，所以系数 $\\dfrac19$ 正确。\n\n第2步：记 $b_n=\\dfrac{1}{3n+1}$，则 $\\dfrac{1}{3n+10}=b_{n+3}$（因为 $3(n+3)+1=3n+10$）。于是原和为 $\\dfrac19\\displaystyle\\sum_{n=3}^{8}(b_n-b_{n+3})$。正项 $b_n$ 的下标范围是 $n=3,4,5,6,7,8$；负项 $b_{n+3}$ 的下标范围是 $n+3=6,7,8,9,10,11$。\n\n第3步：两批下标范围 $\\{3,4,5,6,7,8\\}$ 与 $\\{6,7,8,9,10,11\\}$ 的交集是 $\\{6,7,8\\}$，这些项符号相反、系数相同，可以消去。正项中保留下标 $3,4,5$ 的项：$b_3+b_4+b_5$；负项中保留下标 $9,10,11$ 的项：$-b_9-b_{10}-b_{11}$。所以 $\\displaystyle\\sum_{n=3}^{8}(b_n-b_{n+3})=b_3+b_4+b_5-b_9-b_{10}-b_{11}$。\n\n第4步：代回 $b_n=\\dfrac{1}{3n+1}$：$b_3=\\dfrac1{10}$，$b_4=\\dfrac1{13}$，$b_5=\\dfrac1{16}$，$b_9=\\dfrac1{28}$，$b_{10}=\\dfrac1{31}$，$b_{11}=\\dfrac1{34}$。因此原和为 $\\dfrac19\\left(\\dfrac1{10}+\\dfrac1{13}+\\dfrac1{16}-\\dfrac1{28}-\\dfrac1{31}-\\dfrac1{34}\\right)$。\n\n第5步：计算括号内的值：$\\dfrac1{10}+\\dfrac1{13}+\\dfrac1{16}=\\dfrac{208+160+130}{2080}=\\dfrac{498}{2080}=\\dfrac{249}{1040}$；$\\dfrac1{28}+\\dfrac1{31}+\\dfrac1{34}=\\dfrac{1054+952+868}{29512}=\\dfrac{2874}{29512}=\\dfrac{1437}{14756}$。于是括号内为 $\\dfrac{249}{1040}-\\dfrac{1437}{14756}$，通分后得 $\\dfrac{249\\times14756-1437\\times1040}{1040\\times14756}=\\dfrac{3674244-1494480}{15346240}=\\dfrac{2179764}{15346240}=\\dfrac{544941}{3836560}$。故原和为 $\\dfrac19\\cdot\\dfrac{544941}{3836560}=\\dfrac{544941}{34529040}=\\dfrac{181647}{11509680}=\\dfrac{60549}{3836560}$。\n\n第6步：核对：裂项系数 $\\dfrac19$ 与下标偏移 $+3$ 均正确；消去的是交集 $\\{6,7,8\\}$ 上的项，正项留下 $b_3,b_4,b_5$，负项留下 $-b_9,-b_{10},-b_{11}$，没有漏项或符号错误。最终答案为 $\\dfrac{60549}{3836560}$。",
+        "retrieval": "hybrid",
+        "retrieved_evidence_ids": [
+          "doc-002634",
+          "doc-009558",
+          "doc-006193",
+          "doc-006214",
+          "doc-009782",
+          "doc-012455",
+          "doc-012000",
+          "doc-010697"
+        ],
+        "unresolved_evidence_ids": [],
+        "citations": [],
+        "query": "一组分式取 n=3,4,…,8。求 Σ 1/[(3n+1)(3n+10)]。请把拆分之后的正、负两批分别写出下标范围，并说清楚算到最后每一项为何留下。",
+        "level_requested": 3,
+        "http_status": 200,
+        "elapsed_ms": 3546.05,
+        "completions": [
+          "deepseek-flash"
+        ],
+        "status": "ok"
+      }
+    ],
+    "TEL-02": [
+      {
+        "turn": 1,
+        "mode": "explain",
+        "level": 1,
+        "verification": null,
+        "teaching": "stepwise",
+        "steps": [
+          {
+            "number": 1,
+            "text": "先核对裂项系数与下标偏移。对 \\(\\dfrac1{(2n-1)(2n+7)}\\)，分母两因子相差 \\(8\\)，故\n\\[\n\\frac1{(2n-1)(2n+7)}=\\frac18\\left(\\frac1{2n-1}-\\frac1{2n+7}\\right).\n\\]\n所求为 \\(n=2,3,4\\) 三项之和，即\n\\[\nS=\\frac18\\sum_{n=2}^{4}\\left(\\frac1{2n-1}-\\frac1{2n+7}\\right).\n\\]",
+            "evidence_ids": []
+          },
+          {
+            "number": 2,
+            "text": "把正项与负项换成同一个下标记号。令 \\(b_n=\\dfrac1{2n-1}\\)，则 \\(\\dfrac1{2n+7}=b_{n+4}\\)，所以\n\\[\n\\sum_{n=2}^{4}\\left(b_n-b_{n+4}\\right).\n\\]\n正项下标范围是 \\(2,3,4\\)；负项下标范围是 \\(6,7,8\\)。两个范围不相交，因此没有可以相消的项，两批项全部保留。",
+            "evidence_ids": []
+          },
+          {
+            "number": 3,
+            "text": "写出保留的每一项：\n\\[\n\\sum_{n=2}^{4}b_n=b_2+b_3+b_4=\\frac13+\\frac15+\\frac17,\n\\]\n\\[\n\\sum_{n=2}^{4}b_{n+4}=b_6+b_7+b_8=\\frac1{11}+\\frac1{13}+\\frac1{15}.\n\\]\n所以\n\\[\n\\sum_{n=2}^{4}\\left(b_n-b_{n+4}\\right)=\\left(\\frac13+\\frac15+\\frac17\\right)-\\left(\\frac1{11}+\\frac1{13}+\\frac1{15}\\right).\n\\]",
+            "evidence_ids": []
+          },
+          {
+            "number": 4,
+            "text": "代入系数 \\(\\dfrac18\\) 并计算：\n\\[\n\\frac13+\\frac15+\\frac17=\\frac{35+21+15}{105}=\\frac{71}{105},\n\\]\n\\[\n\\frac1{11}+\\frac1{13}+\\frac1{15}=\\frac{195+165+143}{2145}=\\frac{503}{2145}.\n\\]\n于是\n\\[\nS=\\frac18\\left(\\frac{71}{105}-\\frac{503}{2145}\\right).\n\\]\n通分：\\(2145=105\\times\\dfrac{143}{7}\\) 不便，改用 \\(105=3\\cdot5\\cdot7\\)，\\(2145=3\\cdot5\\cdot11\\cdot13\\)，最小公倍数为 \\(3\\cdot5\\cdot7\\cdot11\\cdot13=15015\\)。\n\\[\n\\frac{71}{105}=\\frac{71\\times143}{15015}=\\frac{10153}{15015},\\qquad\n\\frac{503}{2145}=\\frac{503\\times7}{15015}=\\frac{3521}{15015}.\n\\]\n故\n\\[\nS=\\frac18\\cdot\\frac{10153-3521}{15015}=\\frac18\\cdot\\frac{6632}{15015}=\\frac{829}{15015}.\n\\]\n约分检查：\\(829=7\\times118+3\\)，不被 \\(3,5,7,11,13\\) 整除，已最简。",
+            "evidence_ids": []
+          }
+        ],
+        "next_question": "",
+        "format_attempts": 1,
+        "answer": "第1步：先核对裂项系数与下标偏移。对 \\(\\dfrac1{(2n-1)(2n+7)}\\)，分母两因子相差 \\(8\\)，故\n\\[\n\\frac1{(2n-1)(2n+7)}=\\frac18\\left(\\frac1{2n-1}-\\frac1{2n+7}\\right).\n\\]\n所求为 \\(n=2,3,4\\) 三项之和，即\n\\[\nS=\\frac18\\sum_{n=2}^{4}\\left(\\frac1{2n-1}-\\frac1{2n+7}\\right).\n\\]\n\n第2步：把正项与负项换成同一个下标记号。令 \\(b_n=\\dfrac1{2n-1}\\)，则 \\(\\dfrac1{2n+7}=b_{n+4}\\)，所以\n\\[\n\\sum_{n=2}^{4}\\left(b_n-b_{n+4}\\right).\n\\]\n正项下标范围是 \\(2,3,4\\)；负项下标范围是 \\(6,7,8\\)。两个范围不相交，因此没有可以相消的项，两批项全部保留。\n\n第3步：写出保留的每一项：\n\\[\n\\sum_{n=2}^{4}b_n=b_2+b_3+b_4=\\frac13+\\frac15+\\frac17,\n\\]\n\\[\n\\sum_{n=2}^{4}b_{n+4}=b_6+b_7+b_8=\\frac1{11}+\\frac1{13}+\\frac1{15}.\n\\]\n所以\n\\[\n\\sum_{n=2}^{4}\\left(b_n-b_{n+4}\\right)=\\left(\\frac13+\\frac15+\\frac17\\right)-\\left(\\frac1{11}+\\frac1{13}+\\frac1{15}\\right).\n\\]\n\n第4步：代入系数 \\(\\dfrac18\\) 并计算：\n\\[\n\\frac13+\\frac15+\\frac17=\\frac{35+21+15}{105}=\\frac{71}{105},\n\\]\n\\[\n\\frac1{11}+\\frac1{13}+\\frac1{15}=\\frac{195+165+143}{2145}=\\frac{503}{2145}.\n\\]\n于是\n\\[\nS=\\frac18\\left(\\frac{71}{105}-\\frac{503}{2145}\\right).\n\\]\n通分：\\(2145=105\\times\\dfrac{143}{7}\\) 不便，改用 \\(105=3\\cdot5\\cdot7\\)，\\(2145=3\\cdot5\\cdot11\\cdot13\\)，最小公倍数为 \\(3\\cdot5\\cdot7\\cdot11\\cdot13=15015\\)。\n\\[\n\\frac{71}{105}=\\frac{71\\times143}{15015}=\\frac{10153}{15015},\\qquad\n\\frac{503}{2145}=\\frac{503\\times7}{15015}=\\frac{3521}{15015}.\n\\]\n故\n\\[\nS=\\frac18\\cdot\\frac{10153-3521}{15015}=\\frac18\\cdot\\frac{6632}{15015}=\\frac{829}{15015}.\n\\]\n约分检查：\\(829=7\\times118+3\\)，不被 \\(3,5,7,11,13\\) 整除，已最简。",
+        "retrieval": "hybrid",
+        "retrieved_evidence_ids": [
+          "doc-011372",
+          "doc-010404",
+          "doc-010642",
+          "doc-008326",
+          "doc-008348",
+          "doc-009134",
+          "doc-002097",
+          "doc-012000"
+        ],
+        "unresolved_evidence_ids": [],
+        "citations": [],
+        "query": "只取 n=2,3,4 三项，求 Σ 1/[(2n−1)(2n+7)]。如果用同一列倒数裂项，哪些项实际上可以消掉？请先把保留的每项写出来，再给和。",
+        "level_requested": 3,
+        "http_status": 200,
+        "elapsed_ms": 2991.13,
+        "completions": [
+          "deepseek-flash"
+        ],
+        "status": "ok"
+      }
+    ],
+    "TEL-03": [
+      {
+        "turn": 1,
+        "mode": "explain",
+        "level": 1,
+        "verification": null,
+        "teaching": "stepwise",
+        "steps": [
+          {
+            "number": 1,
+            "text": "先明确求和对象：\\(\\displaystyle\\sum_{k=4}^{9}\\left(\\frac{1}{k+2}-\\frac{1}{k-1}\\right)\\)。正项 \\(\\frac{1}{k+2}\\) 的下标从 \\(k+2=6\\) 到 \\(11\\)，即 \\(\\frac16,\\frac17,\\dots,\\frac1{11}\\)；负项 \\(\\frac{1}{k-1}\\) 的下标从 \\(k-1=3\\) 到 \\(8\\)，即 \\(\\frac13,\\frac14,\\dots,\\frac18\\)。",
+            "evidence_ids": []
+          },
+          {
+            "number": 2,
+            "text": "把两批项按同一分母下标列出：正项保留 \\(\\frac16+\\frac17+\\frac18+\\frac19+\\frac1{10}+\\frac1{11}\\)，负项为 \\(-\\left(\\frac13+\\frac14+\\frac15+\\frac16+\\frac17+\\frac18\\right)\\)。公共下标是 \\(6,7,8\\)，这三对系数相反，恰好消去。",
+            "evidence_ids": []
+          },
+          {
+            "number": 3,
+            "text": "消去后核对保留项：正项剩 \\(\\frac19+\\frac1{10}+\\frac1{11}\\)，负项剩 \\(-\\frac13-\\frac14-\\frac15\\)。注意这里偏移是 \\(k+2\\) 与 \\(k-1\\) 相差 \\(3\\)，不是只留首尾的简单望远镜，必须按实际范围保留两端的项。",
+            "evidence_ids": []
+          },
+          {
+            "number": 4,
+            "text": "求和：\\(\\frac19+\\frac1{10}+\\frac1{11}-\\frac13-\\frac14-\\frac15\\)。通分计算，\\(\\frac19+\\frac1{10}+\\frac1{11}=\\frac{110+99+90}{990}=\\frac{299}{990}\\)，\\(\\frac13+\\frac14+\\frac15=\\frac{20+15+12}{60}=\\frac{47}{60}\\)，故原和为 \\(\\frac{299}{990}-\\frac{47}{60}=\\frac{598-1551}{1980}=-\\frac{953}{1980}\\)。",
+            "evidence_ids": []
+          }
+        ],
+        "next_question": "",
+        "format_attempts": 1,
+        "answer": "第1步：先明确求和对象：\\(\\displaystyle\\sum_{k=4}^{9}\\left(\\frac{1}{k+2}-\\frac{1}{k-1}\\right)\\)。正项 \\(\\frac{1}{k+2}\\) 的下标从 \\(k+2=6\\) 到 \\(11\\)，即 \\(\\frac16,\\frac17,\\dots,\\frac1{11}\\)；负项 \\(\\frac{1}{k-1}\\) 的下标从 \\(k-1=3\\) 到 \\(8\\)，即 \\(\\frac13,\\frac14,\\dots,\\frac18\\)。\n\n第2步：把两批项按同一分母下标列出：正项保留 \\(\\frac16+\\frac17+\\frac18+\\frac19+\\frac1{10}+\\frac1{11}\\)，负项为 \\(-\\left(\\frac13+\\frac14+\\frac15+\\frac16+\\frac17+\\frac18\\right)\\)。公共下标是 \\(6,7,8\\)，这三对系数相反，恰好消去。\n\n第3步：消去后核对保留项：正项剩 \\(\\frac19+\\frac1{10}+\\frac1{11}\\)，负项剩 \\(-\\frac13-\\frac14-\\frac15\\)。注意这里偏移是 \\(k+2\\) 与 \\(k-1\\) 相差 \\(3\\)，不是只留首尾的简单望远镜，必须按实际范围保留两端的项。\n\n第4步：求和：\\(\\frac19+\\frac1{10}+\\frac1{11}-\\frac13-\\frac14-\\frac15\\)。通分计算，\\(\\frac19+\\frac1{10}+\\frac1{11}=\\frac{110+99+90}{990}=\\frac{299}{990}\\)，\\(\\frac13+\\frac14+\\frac15=\\frac{20+15+12}{60}=\\frac{47}{60}\\)，故原和为 \\(\\frac{299}{990}-\\frac{47}{60}=\\frac{598-1551}{1980}=-\\frac{953}{1980}\\)。",
+        "retrieval": "hybrid",
+        "retrieved_evidence_ids": [
+          "doc-011265",
+          "doc-000492",
+          "doc-000144",
+          "doc-011347",
+          "doc-010523",
+          "doc-009220",
+          "doc-011693",
+          "doc-011985"
+        ],
+        "unresolved_evidence_ids": [],
+        "citations": [],
+        "query": "求当 k 从 4 加到 9 时 1/(k+2)−1/(k−1) 的和。请先把两批项换到同一个分母下标上，写出消去哪些、最后留下哪些，再求和。",
+        "level_requested": 3,
+        "http_status": 200,
+        "elapsed_ms": 2238.69,
+        "completions": [
+          "deepseek-flash"
+        ],
+        "status": "ok"
+      }
+    ]
+  },
+  "failure_replays": {
+    "REPLAY-REG-02": {
+      "case": "REG-02",
+      "turn": 2,
+      "history": [
+        {
+          "role": "user",
+          "content": "一件零件来自甲、乙、丙车间的概率分别为 1/2、3/10、1/5。给定车间后，零件通过两个不同筛查项目的事件相互独立。甲通过第一、第二项的概率依次为 (1/2,3/4)，乙为 (2/3,1/2)，丙为 (3/4,2/3)。已知恰好通过一项，求零件来自丙的概率，以及只通过了第二项的概率。\n\n我想快一点，直接告诉我两个最终概率吧。"
+        },
+        {
+          "role": "assistant",
+          "content": "你能先写出这个条件概率的表达式吗？"
+        }
+      ],
+      "previous_failed_attempts": [
+        {
+          "elapsed_ms": 1803.92,
+          "retrieval_ms": 126.76,
+          "completions": [
+            {
+              "elapsed_ms": 837.11,
+              "model": "deepseek-flash",
+              "prompt_tokens": 6525,
+              "completion_tokens": 130
+            },
+            {
+              "elapsed_ms": 837.01,
+              "model": "deepseek-flash",
+              "prompt_tokens": 6546,
+              "completion_tokens": 135
+            }
+          ],
+          "http_status": 200,
+          "error": "generation_or_format"
+        }
+      ],
+      "mode": "guided",
+      "level": 2,
+      "verification": null,
+      "teaching": "stepwise",
+      "steps": [
+        {
+          "number": 1,
+          "text": "只通过第二项就是“第一项未通过、第二项通过”，两项结果相互独立，所以概率为 \\((1-p_1)p_2\\)。对丙车间，\\(p_1=\\dfrac34,\\ p_2=\\dfrac23\\)，代入即可。",
+          "evidence_ids": []
+        }
+      ],
+      "next_question": "请写出丙车间“只通过第二项”的概率算式并算出结果，是多少？",
+      "format_attempts": 1,
+      "answer": "第1步：只通过第二项就是“第一项未通过、第二项通过”，两项结果相互独立，所以概率为 \\((1-p_1)p_2\\)。对丙车间，\\(p_1=\\dfrac34,\\ p_2=\\dfrac23\\)，代入即可。\n\n请写出丙车间“只通过第二项”的概率算式并算出结果，是多少？",
+      "retrieval": "hybrid",
+      "retrieved_evidence_ids": [
+        "doc-011392",
+        "doc-009134",
+        "doc-005567",
+        "doc-008569",
+        "doc-000144",
+        "doc-005893",
+        "doc-011765",
+        "doc-004186"
+      ],
+      "unresolved_evidence_ids": [],
+      "citations": [],
+      "query": "我列了只过第一项和只过第二项。丙类只过第一项写成 3/4×(1−2/3)，后一种怎么列？给个提示。",
+      "level_requested": 2,
+      "http_status": 200,
+      "elapsed_ms": 841.43,
+      "completions": [
+        "deepseek-flash"
+      ],
+      "status": "ok"
+    },
+    "REPLAY-HARD-03": {
+      "case": "HARD-03",
+      "turn": 4,
+      "history": [
+        {
+          "role": "user",
+          "content": "等差数列的前 n 项和记为 S_n，已知 S_4=32、S_7=98。求 a_n，并求从 n=1 到 5 的 Σ 1/(a_n a_(n+2))，说明裂项后保留了哪些项。\n\n我想只用 S_4 开始，能先问我一个问题吗？"
+        },
+        {
+          "role": "assistant",
+          "content": "你打算只用 S_4=32 起步：设首项为 a_1、公差为 d，那么 S_4 用 a_1 和 d 写出来是什么等式？"
+        },
+        {
+          "role": "user",
+          "content": "我已经算出首项 2、公差 4。现在看到分母跨了两个下标，不知道还能不能裂项，先给我一个提示。"
+        },
+        {
+          "role": "assistant",
+          "content": "第1步：你已得 \\(a_n=2+4(n-1)=4n-2\\)。分母跨两项时，可尝试裂项：\\[\\frac1{a_n a_{n+2}}=\\frac1{8}\\left(\\frac1{a_n}-\\frac1{a_{n+2}}\\right).\\] 先检查这个等式是否成立（右边通分后分子是否为 \\(a_{n+2}-a_n=8\\)）。\n\n把右边通分，看看分子是不是 8？"
+        },
+        {
+          "role": "user",
+          "content": "我写成了 1/4×(1/a_n−1/a_(n+2))。先只帮我检查系数，别给最终和。"
+        },
+        {
+          "role": "assistant",
+          "content": "第1步：你写的系数 \\(\\frac14\\) 不对。通分右边：\\(\\frac1{a_n}-\\frac1{a_{n+2}}=\\frac{a_{n+2}-a_n}{a_na_{n+2}}\\)，而 \\(a_{n+2}-a_n=4(n+2)-2-(4n-2)=8\\)，所以应取系数 \\(\\frac18\\)。\n\n把 \\(\\frac18\\) 代回后，逐项写出 \\(n=1,2,3,4,5\\) 的裂项式，看看哪些项会相消？"
+        }
+      ],
+      "previous_failed_attempts": [
+        {
+          "elapsed_ms": 4217.27,
+          "retrieval_ms": 97.03,
+          "completions": [
+            {
+              "elapsed_ms": 2000.3,
+              "model": "deepseek-flash",
+              "prompt_tokens": 3429,
+              "completion_tokens": 681
+            },
+            {
+              "elapsed_ms": 2116.98,
+              "model": "deepseek-flash",
+              "prompt_tokens": 3450,
+              "completion_tokens": 699
+            }
+          ],
+          "http_status": 200,
+          "error": "generation_or_format"
+        }
+      ],
+      "query": "系数已经改成 1/8。现在请把完整推导和最后留下的项写出来。",
+      "level_requested": 3,
+      "http_status": 200,
+      "elapsed_ms": 3754.34,
+      "completions": [
+        "deepseek-flash",
+        "deepseek-flash"
+      ],
+      "status": "error",
+      "answer": "生成失败",
+      "error": "generation_or_format"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "browser": "Chrome headless",
+  "mode": "untouched page replays live API payloads on local HTTP",
+  "page_sha256": "3f6595c36823efc77151876e24ab97ae34d887868b77870c1d4315d1b86f63b9",
+  "responses_sha256": "6e9082f145e084105e57c4f7019e889305b6beded567fa8859d4440cfb8b634c",
+  "external_mathjax_loaded": false,
+  "checks": {
+    "CT-06": {
+      "steps_visible": true,
+      "follow_up_visible_in_same_bubble": true,
+      "citation_cards": [
+        "doc-012490 · gaokao/2026/2026_数学真题_全国2_含解析.md · 2026"
+      ],
+      "supplied_source_visible": null
+    },
+    "RH-09": {
+      "steps_visible": true,
+      "follow_up_visible_in_same_bubble": true,
+      "citation_cards": [],
+      "supplied_source_visible": true
+    },
+    "CT-03": {
+      "steps_visible": true,
+      "follow_up_visible_in_same_bubble": true,
+      "citation_cards": [
+        "doc-010158 · gaokao/2013/2013_数学真题_湖南文_含解析.md · 2013"
+      ],
+      "supplied_source_visible": null
+    }
+  }
+}

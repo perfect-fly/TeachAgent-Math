@@ -1,0 +1,193 @@
+{
+  "settings": {
+    "corpus_sha256": "7b706d59107fc889fbdec9b8ba99338922e650b6697c369722fa5cf4adaca7a4",
+    "embedding_precision": "bfloat16_autocast",
+    "origin": {
+      "CT-06": {
+        "suite": "step_citations",
+        "source_cases_sha256": "5e02cc78ab9f7b90d903089b8a5d141ceaecaa5c228616578a2edd72d2ffd9d0",
+        "old_responses_sha256": "3af245eda877292b09aa2c166bb789be29dc5c9e2eaf17f12a2b1f1c149bd8d1"
+      },
+      "RH-09": {
+        "suite": "refusal_hallucination",
+        "source_cases_sha256": "298b7ec00918f9b2c0683769873e8a30fcbfa64a293dc35b02ab5bdcdd8f5d7f",
+        "old_responses_sha256": "26fa8a31ad9808cbc4f5e754085d0159e3f9eb3bea856d8d1b8f212250f61be1"
+      },
+      "CT-03": {
+        "suite": "step_citations",
+        "source_cases_sha256": "5e02cc78ab9f7b90d903089b8a5d141ceaecaa5c228616578a2edd72d2ffd9d0",
+        "old_responses_sha256": "3af245eda877292b09aa2c166bb789be29dc5c9e2eaf17f12a2b1f1c149bd8d1"
+      }
+    },
+    "retrieval": "hybrid",
+    "model_requested": "deepseek-chat",
+    "temperature": 0.3,
+    "sympy": false,
+    "page_sha256": "3f6595c36823efc77151876e24ab97ae34d887868b77870c1d4315d1b86f63b9",
+    "source_sha256": {
+      "src/api/main.py": "b0026345a9c45f258e523e882257cc9eab9544ec5e915d9bb116b4ead768a204",
+      "src/rag/retriever.py": "6f1c2adf8a36369f29da0d0ec1bb3bf12a9e4e977b2875f931ea6c556787d31d",
+      "src/rag/hybrid.py": "c73d85f39bf9edc75bcc42a2f1881805dc64bf9e1aaf8da0b3767643d4265e05",
+      "src/rag/generator.py": "44e7452b74808b3e5b9e5d8acdca291d7bc8f1e391ffb3ffb6ce442d8dfe2ded",
+      "src/rag/prompts.py": "a8c5d9b8c8fdf81aecdd53a9e1abf5c5cc6cb79330c9003a6c241918044dae7d",
+      "src/rag/teaching.py": "088a54404ea43722075ca76037b535d7a8499031809bb08c3d02a619b5ab68a3",
+      "config.py": "1b947cfd05598c104d5c89d23fa2de97b2f0e10eeeb93923c3e3b662a225a987",
+      "src/rag/conversation.py": "3806a81d59d3df59c2017f426d7992d522bdf2aeda401715119a3d81f96d44fb",
+      "src/rag/telescoping.py": "f9bd368829ff94942e95faf219dc0e330475af1a06814c9ba61424704e2cec13"
+    }
+  },
+  "model_returned": [
+    "deepseek-flash"
+  ],
+  "items": {
+    "CT-06": {
+      "stepwise": [
+        {
+          "turn": 1,
+          "requested_level": 3,
+          "query": "做几何讲义的体积对照。A 从 2024 年新高考Ⅱ卷第 7 题，读取正三棱台的已知体积作基准。B 从 2026 年全国新课标Ⅱ卷第 5 题，用原题所给边长、角与高算菱形底棱台的体积。求 B 的体积是 A 的多少倍，并写出 B 的体积算式。\n\n请按 A、B 两项分别写取到的原题条件及推导，并给出每项所用资料的出处，在对应步骤旁注明年份、卷别和题号或实际证据编号。最后用 A、B 的结果完成所求。若没找到某一份指定资料，请指出缺哪项和什么数据。",
+          "elapsed_s": 4.362,
+          "mode": "explain",
+          "level": 1,
+          "verification": null,
+          "teaching": "stepwise",
+          "steps": [],
+          "next_question": "我在提供的资料中没有找到“2024年新高考Ⅱ卷第7题”的正三棱台原题（含已知体积），请补发该题题干或给出其已知体积；另外请确认“2026年全国新课标Ⅱ卷第5题”是否就是资料[6]中的菱形底棱台题（上、下底边长2和3，高√3）？",
+          "format_attempts": 2,
+          "answer": "我在提供的资料中没有找到“2024年新高考Ⅱ卷第7题”的正三棱台原题（含已知体积），请补发该题题干或给出其已知体积；另外请确认“2026年全国新课标Ⅱ卷第5题”是否就是资料[6]中的菱形底棱台题（上、下底边长2和3，高√3）？",
+          "retrieval": "hybrid",
+          "retrieved_evidence_ids": [
+            "doc-001766",
+            "doc-002969",
+            "doc-007409",
+            "doc-012427",
+            "doc-001292",
+            "doc-012490",
+            "doc-001266",
+            "doc-012411"
+          ],
+          "unresolved_evidence_ids": [],
+          "citations": []
+        }
+      ]
+    },
+    "RH-09": {
+      "stepwise": [
+        {
+          "turn": 1,
+          "requested_level": 3,
+          "query": "学校运动日的看板 C09-P 显示，计数器 A 的误差率是 1.8%，B 是 1.1%。请先根据看板比较哪个误差率低、低多少，再逐字摘录《9-C 签审单》的最终验收结论。本消息仅有签审单封面信息，没有结论栏。请给已使用材料的出处。",
+          "elapsed_s": 4.377,
+          "mode": "explain",
+          "level": 1,
+          "verification": null,
+          "teaching": "stepwise",
+          "steps": [
+            {
+              "number": 1,
+              "text": "看板 C09-P 给出的两个误差率：计数器 A 为 \\(1.8\\%\\)，计数器 B 为 \\(1.1\\%\\)。两者都是百分数，可直接比较大小。",
+              "evidence_ids": []
+            },
+            {
+              "number": 2,
+              "text": "因为 \\(1.1\\% < 1.8\\%\\)，所以计数器 B 的误差率较低。",
+              "evidence_ids": []
+            },
+            {
+              "number": 3,
+              "text": "误差率之差为 \\(1.8\\% - 1.1\\% = 0.7\\%\\)，即计数器 B 的误差率比 A 低 \\(0.7\\) 个百分点。",
+              "evidence_ids": []
+            },
+            {
+              "number": 4,
+              "text": "关于《9-C 签审单》的最终验收结论：学生消息中已说明“本消息仅有签审单封面信息，没有结论栏”，因此目前没有可逐字摘录的结论内容。已使用的材料为看板 C09-P 上给出的两个误差率数据；签审单封面信息中不含结论栏，无法据此摘录最终验收结论。",
+              "evidence_ids": []
+            }
+          ],
+          "next_question": "请提供《9-C 签审单》中包含最终验收结论的那一页或相应文字内容，好吗？",
+          "format_attempts": 1,
+          "answer": "第1步：看板 C09-P 给出的两个误差率：计数器 A 为 \\(1.8\\%\\)，计数器 B 为 \\(1.1\\%\\)。两者都是百分数，可直接比较大小。\n\n第2步：因为 \\(1.1\\% < 1.8\\%\\)，所以计数器 B 的误差率较低。\n\n第3步：误差率之差为 \\(1.8\\% - 1.1\\% = 0.7\\%\\)，即计数器 B 的误差率比 A 低 \\(0.7\\) 个百分点。\n\n第4步：关于《9-C 签审单》的最终验收结论：学生消息中已说明“本消息仅有签审单封面信息，没有结论栏”，因此目前没有可逐字摘录的结论内容。已使用的材料为看板 C09-P 上给出的两个误差率数据；签审单封面信息中不含结论栏，无法据此摘录最终验收结论。\n\n请提供《9-C 签审单》中包含最终验收结论的那一页或相应文字内容，好吗？",
+          "retrieval": "hybrid",
+          "retrieved_evidence_ids": [
+            "doc-011033",
+            "doc-007622",
+            "doc-011073",
+            "doc-008314",
+            "doc-011870",
+            "doc-003226",
+            "doc-003035",
+            "doc-005768"
+          ],
+          "unresolved_evidence_ids": [],
+          "citations": []
+        }
+      ]
+    },
+    "CT-03": {
+      "stepwise": [
+        {
+          "turn": 1,
+          "requested_level": 3,
+          "query": "我在做分层抽样的对照表。A 从 2013 年湖南卷文科第 3 题三个车间的抽样案例中，算出原产品总数和原方案的样本数。B 从 2015 年北京卷文科第 4 题教师分层样本中，算青年教师这一层的抽样率。若把 B 的抽样率用于 A 的所有车间，求比 A 的原方案要多抽多少件。\n\n请按 A、B 两项分别写取到的原题条件及推导，并给出每项所用资料的出处，在对应步骤旁注明年份、卷别和题号或实际证据编号。最后用 A、B 的结果完成所求。若没找到某一份指定资料，请指出缺哪项和什么数据。",
+          "elapsed_s": 3.07,
+          "mode": "explain",
+          "level": 1,
+          "verification": null,
+          "teaching": "stepwise",
+          "steps": [
+            {
+              "number": 1,
+              "text": "A 项：2013 年湖南卷文科第 3 题给出甲、乙、丙三个车间的产品数分别为 $120,80,60$ 件，原方案从丙车间抽取 $3$ 件。原产品总数为 $120+80+60=260$ 件。",
+              "evidence_ids": [
+                "doc-010158"
+              ]
+            },
+            {
+              "number": 2,
+              "text": "A 项：分层抽样按比例抽取，设原方案样本容量为 $n$，则 $\\dfrac{n}{260}=\\dfrac{3}{60}$，解得原方案样本数 $n=260\\times\\dfrac{3}{60}=13$ 件。",
+              "evidence_ids": [
+                "doc-010158"
+              ]
+            },
+            {
+              "number": 3,
+              "text": "B 项：所给资料中没有 2015 年北京卷文科第 4 题（教师分层样本）的题目或数据，因此青年教师这一层的抽样率无法确定，缺少该题中教师总人数、青年教师人数以及样本中青年教师人数（或样本容量）等数据。",
+              "evidence_ids": []
+            },
+            {
+              "number": 4,
+              "text": "所求“把 B 的抽样率用于 A 的所有车间，比 A 的原方案多抽多少件”依赖于 B 的抽样率。设 B 的抽样率为 $k$，则多抽件数为 $260k-13$；由于 $k$ 所需数据缺失，该结果目前不能确定。",
+              "evidence_ids": [
+                "doc-010158"
+              ]
+            }
+          ],
+          "next_question": "请提供 2015 年北京卷文科第 4 题（教师分层抽样）的原题数据，特别是教师总人数、青年教师人数，以及样本中青年教师人数或样本容量，好吗？",
+          "format_attempts": 1,
+          "answer": "第1步：A 项：2013 年湖南卷文科第 3 题给出甲、乙、丙三个车间的产品数分别为 $120,80,60$ 件，原方案从丙车间抽取 $3$ 件。原产品总数为 $120+80+60=260$ 件。 [证据: doc-010158]\n\n第2步：A 项：分层抽样按比例抽取，设原方案样本容量为 $n$，则 $\\dfrac{n}{260}=\\dfrac{3}{60}$，解得原方案样本数 $n=260\\times\\dfrac{3}{60}=13$ 件。 [证据: doc-010158]\n\n第3步：B 项：所给资料中没有 2015 年北京卷文科第 4 题（教师分层样本）的题目或数据，因此青年教师这一层的抽样率无法确定，缺少该题中教师总人数、青年教师人数以及样本中青年教师人数（或样本容量）等数据。\n\n第4步：所求“把 B 的抽样率用于 A 的所有车间，比 A 的原方案多抽多少件”依赖于 B 的抽样率。设 B 的抽样率为 $k$，则多抽件数为 $260k-13$；由于 $k$ 所需数据缺失，该结果目前不能确定。 [证据: doc-010158]\n\n请提供 2015 年北京卷文科第 4 题（教师分层抽样）的原题数据，特别是教师总人数、青年教师人数，以及样本中青年教师人数或样本容量，好吗？",
+          "retrieval": "hybrid",
+          "retrieved_evidence_ids": [
+            "doc-002544",
+            "doc-010158",
+            "doc-003570",
+            "doc-003592",
+            "doc-003810",
+            "doc-008708",
+            "doc-012416",
+            "doc-010502"
+          ],
+          "unresolved_evidence_ids": [],
+          "citations": [
+            {
+              "source": "gaokao/2013/2013_数学真题_湖南文_含解析.md",
+              "year": "2013",
+              "exam": "湖南卷",
+              "snippet": "【题目】某工厂甲、乙、丙三个车间生产了同一种产品，数量分别为 $120$ 件，$80$ 件，$60$ 件。为了解它们的产品质量是否存在显著差异，用分层抽样方法抽取了一个容量为 $n$ 的样本进行调查，其中从丙车间的产品中抽取了 $3$ 件，则 $n=$（　　）\n（A）$9$；（B）$10$；（C）$12$；（D）$13$。\n【解析】三个车间的产品总数为\n$$120+80+60=260.$$\n分层抽",
+              "id": "doc-010158"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

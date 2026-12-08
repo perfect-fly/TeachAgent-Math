@@ -1,0 +1,156 @@
+{
+  "cases_sha256": "93d577f281c5ea6d63b9d00ceb5076bacafd6a0a7d4687d91b9ca227a4064a97",
+  "corpus_sha256": "7b706d59107fc889fbdec9b8ba99338922e650b6697c369722fa5cf4adaca7a4",
+  "items": [
+    {
+      "question_id": "GUIDE-01",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.0597,
+          "kind": "text_similarity",
+          "corpus_row": 12458,
+          "source_id": "gaokao-2025-全国 2 卷 / 新高考 II 卷-1",
+          "source": "gaokao/2025/2025_数学真题_全国2_含解析.md",
+          "stem": "样本数据 $2,8,14,16,20$ 的平均数为（　　）\n\n A．$8$　　B．$9$　　C．$12$　　D．$18$"
+        },
+        {
+          "score": 0.05405,
+          "kind": "text_similarity",
+          "corpus_row": 10703,
+          "source_id": "gaokao-2015-江苏-2",
+          "source": "gaokao/2015/2015_数学真题_江苏_含解析.md",
+          "stem": "已知一组数据 4，6，5，8，7，6，那么这组数据的平均数为______。"
+        },
+        {
+          "score": 0.05333,
+          "kind": "text_similarity",
+          "corpus_row": 11229,
+          "source_id": "gaokao-2016-江苏-4",
+          "source": "gaokao/2016/2016_数学真题_江苏_含解析.md",
+          "stem": "已知一组数据 4.7，4.8，5.1，5.4，5.5，则该组数据的方差是______。"
+        }
+      ]
+    },
+    {
+      "question_id": "GUIDE-02",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.09524,
+          "kind": "text_similarity",
+          "corpus_row": 12214,
+          "source_id": "gaokao-2022-全国乙理-10",
+          "source": "gaokao/2022/2022_数学真题_全国乙理_含解析.md",
+          "stem": "某棋手与甲、乙、丙三位棋手各比赛一盘，各盘比赛结果相互独立。已知该棋手与甲、乙、丙比赛获胜的概率分别为 $p_1,p_2,p_3$，且 $p_3>p_2>p_1>0$。记该棋手连胜两盘的概率为 $p$，则（　　）\n\n A．$p$ 与该棋手和甲、乙、丙的比赛次序无关\n\n B．该棋手在第二盘与甲比赛，$p$ 最大\n\n C．该棋手在第二盘与乙比赛，$p$ 最大\n\n D．该棋手在第二盘与丙比赛，$p$ 最大\n\n> 页码：PDF 第 1 页 / 纸面第 1165 页。"
+        },
+        {
+          "score": 0.09091,
+          "kind": "text_similarity",
+          "corpus_row": 5367,
+          "source_id": "gaokao-2006-重庆卷文（题签原文）-17",
+          "source": "gaokao/2006/2006_数学真题_重庆文_含解析.md",
+          "stem": "甲、乙、丙三人在同一办公室工作，办公室里只有一部电话机，设经该机打进的电话是打给甲、乙、丙的概率依次为 \\(\\frac16,\\frac13,\\frac12\\)。若在一段时间内打进三个电话，且各个电话相互独立。求：\n\n(1) 这三个电话是打给同一个人的概率；\n\n(2) 这三个电话中恰有两个是打给甲的概率。"
+        },
+        {
+          "score": 0.08654,
+          "kind": "text_similarity",
+          "corpus_row": 5954,
+          "source_id": "gaokao-2007-普通高考江西卷-19",
+          "source": "gaokao/2007/2007_数学真题_江西理_含解析.md",
+          "stem": "某陶瓷厂准备烧制甲、乙、丙三件不同的工艺品，制作过程中必须先后经过两次烧制，当第一次烧制合格后可进入第二次烧制，两次烧制过程相互独立。根据该厂现有的技术水平，经过第一次烧制后，甲、乙、丙三件产品合格的概率依次为 $0.5$，$0.6$，$0.4$。经过第二次烧制后，甲、乙、丙三件产品合格的概率依次为 $0.6$，$0.5$，$0.75$。\n\n（1）求第一次烧制后恰有一件产品合格的概率；\n\n（2）经过前后两次烧制后，合格工艺品的个数为 $\\xi$，求随机变量 $\\xi$ 的期望。"
+        }
+      ]
+    },
+    {
+      "question_id": "GUIDE-03",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.21875,
+          "kind": "text_similarity",
+          "corpus_row": 672,
+          "source_id": "gaokao-1977-黑龙江卷-7",
+          "source": "gaokao/1977/1977_数学真题_黑龙江_含解析.md",
+          "stem": "解方程：$\\lg(2^x+2x-16)=x(1-\\lg5)$。"
+        },
+        {
+          "score": 0.16667,
+          "kind": "text_similarity",
+          "corpus_row": 537,
+          "source_id": "gaokao-1977-江苏镇江地区初试卷-3",
+          "source": "gaokao/1977/1977_数学真题_江苏镇江地区初试_含解析.md",
+          "stem": "解方程\n\n$$\n\\frac{x-1}{x^2+4x+3}-\\frac{2}{x^2-1}=0.\n$$"
+        },
+        {
+          "score": 0.16216,
+          "kind": "text_similarity",
+          "corpus_row": 48,
+          "source_id": "gaokao-1955-甲-1",
+          "source": "gaokao/1955/1955_数学真题_含解析.md",
+          "stem": "（甲）以二次方程 $x^2-3x-1=0$ 的两根的平方为两根作一二次方程．"
+        }
+      ]
+    },
+    {
+      "question_id": "EXPLAIN-01",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.20408,
+          "kind": "text_similarity",
+          "corpus_row": 8695,
+          "source_id": "gaokao-2010-辽宁理-16",
+          "source": "gaokao/2010/2010_数学真题_辽宁理_含解析.md",
+          "stem": "已知数列 $\\{a_n\\}$ 满足 $a_1=33$，$a_{n+1}-a_n=2n$，则 $\\dfrac{a_n}{n}$ 的最小值为 $\\underline{\\qquad}$。"
+        },
+        {
+          "score": 0.19417,
+          "kind": "text_similarity",
+          "corpus_row": 10712,
+          "source_id": "gaokao-2015-江苏-11",
+          "source": "gaokao/2015/2015_数学真题_江苏_含解析.md",
+          "stem": "设数列 \\(\\{a_{n}\\}\\) 满足 \\(a_{1}=1\\)，且 \\(a_{n+1}-a_{n}=n+1\\)（\\(n\\in\\mathbf{N}^{*}\\)），则数列 \\(\\left\\{\\dfrac{1}{a_{n}}\\right\\}\\) 前 10 项的和为______。"
+        },
+        {
+          "score": 0.19259,
+          "kind": "text_similarity",
+          "corpus_row": 8898,
+          "source_id": "gaokao-2011-全国大纲卷-20",
+          "source": "gaokao/2011/2011_数学真题_全国大纲理_含解析.md",
+          "stem": "设数列 $\\{a_n\\}$ 满足 $a_1=0$ 且\n\n$$\n\\frac{1}{1-a_{n+1}}-\\frac{1}{1-a_n}=1.\n$$\n\n（1） 求 $\\{a_n\\}$ 的通项公式；\n\n（2） 设 $b_n=\\dfrac{1-\\sqrt{a_{n+1}}}{\\sqrt n}$，记 $S_n=\\displaystyle\\sum_{k=1}^n b_k$，证明：$S_n<1$。"
+        }
+      ]
+    },
+    {
+      "question_id": "EXPLAIN-02",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.23404,
+          "kind": "text_similarity",
+          "corpus_row": 4734,
+          "source_id": "gaokao-2006-全国卷Ⅰ-7",
+          "source": "gaokao/2006/2006_数学真题_全国1文_含解析.md",
+          "stem": "从圆 $x^2-2x+y^2-2y+1=0$ 外一点 $P(3,2)$ 向这个圆作两条切线，则两切线夹角的余弦值为（　　）\n\n（A）$\\dfrac12$\\quad（B）$\\dfrac35$\\quad（C）$\\dfrac{\\sqrt3}2$\\quad（D）$0$"
+        },
+        {
+          "score": 0.2093,
+          "kind": "text_similarity",
+          "corpus_row": 4174,
+          "source_id": "gaokao-2005-北京卷-5",
+          "source": "gaokao/2005/2005_数学真题_北京文科_含解析.md",
+          "stem": "从原点向圆 $x^2 + y^2 - 12y + 27 = 0$ 作两条切线，则这两条切线的夹角的大小为（　　）\n\nA．$\\dfrac{\\pi}{6}$\n\nB．$\\dfrac{\\pi}{3}$\n\nC．$\\dfrac{\\pi}{2}$\n\nD．$\\dfrac{2\\pi}{3}$"
+        },
+        {
+          "score": 0.15909,
+          "kind": "text_similarity",
+          "corpus_row": 4193,
+          "source_id": "gaokao-2005-北京卷-4",
+          "source": "gaokao/2005/2005_数学真题_北京理科_含解析.md",
+          "stem": "从原点向圆 $x^2 + y^2 - 12y + 27 = 0$ 作两条切线，则该圆夹在两条切线间的劣弧长为（　　）\n\nA．$\\pi$\n\nB．$2\\pi$\n\nC．$4\\pi$\n\nD．$6\\pi$"
+        }
+      ]
+    }
+  ]
+}

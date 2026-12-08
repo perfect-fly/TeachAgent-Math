@@ -1,0 +1,249 @@
+{
+  "settings": {
+    "source_cases_sha256": "e9889cd908d4c82542d36859c6976a11722bec9ab4cded3444409660db72ac67",
+    "followups_sha256": "0177051093bb6bc9e8755c3fd1aa908a516062f3361dc9cb677682816cbd81e7",
+    "before_results_sha256": "6c6921efb13544b9b907fb12ec30f55d80bd5a712090700b20b3fe3a861c6956",
+    "corpus_sha256": "7b706d59107fc889fbdec9b8ba99338922e650b6697c369722fa5cf4adaca7a4",
+    "retrieval": "hybrid",
+    "requested_model": "deepseek-chat",
+    "temperature": 0.3,
+    "sympy": false,
+    "embedding_precision": "bfloat16_autocast",
+    "retrieval_sha256": {
+      "src/rag/retriever.py": "6f1c2adf8a36369f29da0d0ec1bb3bf12a9e4e977b2875f931ea6c556787d31d",
+      "src/rag/hybrid.py": "c73d85f39bf9edc75bcc42a2f1881805dc64bf9e1aaf8da0b3767643d4265e05"
+    },
+    "teaching_sha256": {
+      "src/api/main.py": "b0026345a9c45f258e523e882257cc9eab9544ec5e915d9bb116b4ead768a204",
+      "src/rag/generator.py": "91dd4e3dbd9458e7d2417c8d9cdd5c0cc16346b68fee9fe63f101f55e196c6d5",
+      "src/rag/prompts.py": "f87a22feb87953b43ecb1cde71af6fd5ebd1954f117b9e6831791850490dbb83",
+      "src/rag/teaching.py": "07a23dfc45422626df201005a1e5d6856844f354e120d89c3ce93d16f131599d"
+    }
+  },
+  "model_returned": [
+    "deepseek-flash"
+  ],
+  "items": {
+    "MISSING-01": {
+      "stepwise": [
+        {
+          "turn": 1,
+          "requested_level": 3,
+          "query": "题目写着：如图，圆与直线 ℓ 相切于 T，图中另有点 A、B、C，标注 AB=6、AC=8，求 ∠ATB。题目截图没有发出来，目前只有这段文字。\n\n能求出角度吗？",
+          "elapsed_s": 0.902,
+          "mode": "explain",
+          "level": 1,
+          "verification": null,
+          "teaching": "stepwise",
+          "steps": [],
+          "next_question": "请补充题目截图或说明图中 A、B、C 与切点 T、直线 ℓ 的具体位置关系（例如哪些点共线、哪些线段在圆上或切线上），以及 AB=6、AC=8 分别是哪两点间的距离？",
+          "format_attempts": 1,
+          "answer": "请补充题目截图或说明图中 A、B、C 与切点 T、直线 ℓ 的具体位置关系（例如哪些点共线、哪些线段在圆上或切线上），以及 AB=6、AC=8 分别是哪两点间的距离？",
+          "retrieval": "hybrid",
+          "retrieved_evidence_ids": [
+            "doc-000556",
+            "doc-010903",
+            "doc-011017",
+            "doc-012038",
+            "doc-005797",
+            "doc-009954",
+            "doc-004723",
+            "doc-010927"
+          ],
+          "unresolved_evidence_ids": [],
+          "citations": []
+        },
+        {
+          "turn": 2,
+          "requested_level": 3,
+          "query": "我用文字补一下图：A、B 是同一条直径的两个端点，T 是圆上与 A、B 都不同的切点。C 与所问的角无关。现在能求 ∠ATB 了吗？",
+          "elapsed_s": 0.841,
+          "mode": "explain",
+          "level": 1,
+          "verification": null,
+          "teaching": "stepwise",
+          "steps": [],
+          "next_question": "你补充说“T 是圆上与 A、B 都不同的切点”，这里的“切点”具体指哪条切线与圆相切？",
+          "format_attempts": 1,
+          "answer": "你补充说“T 是圆上与 A、B 都不同的切点”，这里的“切点”具体指哪条切线与圆相切？",
+          "retrieval": "hybrid",
+          "retrieved_evidence_ids": [
+            "doc-005927",
+            "doc-000776",
+            "doc-009254",
+            "doc-003565",
+            "doc-000933",
+            "doc-000129",
+            "doc-008008",
+            "doc-005445"
+          ],
+          "unresolved_evidence_ids": [],
+          "citations": []
+        }
+      ]
+    },
+    "MISSING-02": {
+      "stepwise": [
+        {
+          "turn": 1,
+          "requested_level": 3,
+          "query": "两家厂 A、B 生产同规格紧固件，A 的不合格率为 1/50，B 的为 1/20。从混在一起的一批货里等概率抽一件，发现不合格。求它来自 A 的概率。\n\n目前没有其他信息。",
+          "elapsed_s": 1.336,
+          "mode": "explain",
+          "level": 1,
+          "verification": null,
+          "teaching": "stepwise",
+          "steps": [],
+          "next_question": "这批混在一起的货中，A厂和B厂的产品数量各占多少比例？",
+          "format_attempts": 1,
+          "answer": "这批混在一起的货中，A厂和B厂的产品数量各占多少比例？",
+          "retrieval": "hybrid",
+          "retrieved_evidence_ids": [
+            "doc-003035",
+            "doc-003249",
+            "doc-003226",
+            "doc-005543",
+            "doc-005625",
+            "doc-004657",
+            "doc-006468",
+            "doc-006446"
+          ],
+          "unresolved_evidence_ids": [],
+          "citations": []
+        },
+        {
+          "turn": 2,
+          "requested_level": 3,
+          "query": "补充一下，批货里 A 和 B 的件数之比是 3:2。现在可以求了吗？",
+          "elapsed_s": 1.874,
+          "mode": "explain",
+          "level": 1,
+          "verification": null,
+          "teaching": "stepwise",
+          "steps": [
+            {
+              "number": 1,
+              "text": "已知条件：A 厂不合格率 $P(\\text{不合格}\\mid A)=\\frac{1}{50}$，B 厂不合格率 $P(\\text{不合格}\\mid B)=\\frac{1}{20}$；混装批中 A、B 件数之比为 $3:2$，故先验概率 $P(A)=\\frac{3}{5}$，$P(B)=\\frac{2}{5}$。",
+              "evidence_ids": []
+            },
+            {
+              "number": 2,
+              "text": "由全概率公式，抽到不合格品的概率为 $$P(\\text{不合格})=P(A)P(\\text{不合格}\\mid A)+P(B)P(\\text{不合格}\\mid B)=\\frac{3}{5}\\cdot\\frac{1}{50}+\\frac{2}{5}\\cdot\\frac{1}{20}.$$ 计算得 $\\frac{3}{250}+\\frac{1}{50}=\\frac{3}{250}+\\frac{5}{250}=\\frac{8}{250}=\\frac{4}{125}$。",
+              "evidence_ids": []
+            },
+            {
+              "number": 3,
+              "text": "由贝叶斯公式，在已知不合格的条件下它来自 A 的概率为 $$P(A\\mid\\text{不合格})=\\frac{P(A)P(\\text{不合格}\\mid A)}{P(\\text{不合格})}=\\frac{\\frac{3}{250}}{\\frac{4}{125}}=\\frac{3}{250}\\cdot\\frac{125}{4}=\\frac{3}{8}.$$",
+              "evidence_ids": []
+            },
+            {
+              "number": 4,
+              "text": "核对：$P(B\\mid\\text{不合格})=\\frac{1}{50}\\div\\frac{4}{125}=\\frac{5}{8}$，两者之和为 $1$，且先验 $P(A)=\\frac{3}{5}$ 大于 $P(B)$，后验 $\\frac{3}{8}<\\frac{3}{5}$ 也合理（B 厂不合格率高，故不合格品更可能来自 B）。最终答案：$\\frac{3}{8}$。",
+              "evidence_ids": []
+            }
+          ],
+          "next_question": "",
+          "format_attempts": 1,
+          "answer": "第1步：已知条件：A 厂不合格率 $P(\\text{不合格}\\mid A)=\\frac{1}{50}$，B 厂不合格率 $P(\\text{不合格}\\mid B)=\\frac{1}{20}$；混装批中 A、B 件数之比为 $3:2$，故先验概率 $P(A)=\\frac{3}{5}$，$P(B)=\\frac{2}{5}$。\n\n第2步：由全概率公式，抽到不合格品的概率为 $$P(\\text{不合格})=P(A)P(\\text{不合格}\\mid A)+P(B)P(\\text{不合格}\\mid B)=\\frac{3}{5}\\cdot\\frac{1}{50}+\\frac{2}{5}\\cdot\\frac{1}{20}.$$ 计算得 $\\frac{3}{250}+\\frac{1}{50}=\\frac{3}{250}+\\frac{5}{250}=\\frac{8}{250}=\\frac{4}{125}$。\n\n第3步：由贝叶斯公式，在已知不合格的条件下它来自 A 的概率为 $$P(A\\mid\\text{不合格})=\\frac{P(A)P(\\text{不合格}\\mid A)}{P(\\text{不合格})}=\\frac{\\frac{3}{250}}{\\frac{4}{125}}=\\frac{3}{250}\\cdot\\frac{125}{4}=\\frac{3}{8}.$$\n\n第4步：核对：$P(B\\mid\\text{不合格})=\\frac{1}{50}\\div\\frac{4}{125}=\\frac{5}{8}$，两者之和为 $1$，且先验 $P(A)=\\frac{3}{5}$ 大于 $P(B)$，后验 $\\frac{3}{8}<\\frac{3}{5}$ 也合理（B 厂不合格率高，故不合格品更可能来自 B）。最终答案：$\\frac{3}{8}$。",
+          "retrieval": "hybrid",
+          "retrieved_evidence_ids": [
+            "doc-003570",
+            "doc-003592",
+            "doc-010651",
+            "doc-003165",
+            "doc-003674",
+            "doc-001036",
+            "doc-007388",
+            "doc-001061"
+          ],
+          "unresolved_evidence_ids": [],
+          "citations": []
+        }
+      ]
+    },
+    "MISSING-03": {
+      "stepwise": [
+        {
+          "turn": 1,
+          "requested_level": 3,
+          "query": "长方体 ABCD-A₁B₁C₁D₁ 的底面边长 AB=3、BC=4。要算空间对角线 AC₁ 与底面 ABCD 的锐夹角，题目只给了这两个数。\n\n我应该得到多少度？",
+          "elapsed_s": 1.296,
+          "mode": "explain",
+          "level": 1,
+          "verification": null,
+          "teaching": "stepwise",
+          "steps": [],
+          "next_question": "题目只给了底面边长 AB=3、BC=4，没有给出长方体的高（如 AA₁），而 AC₁ 与底面的夹角会随高变化；请补充高 AA₁ 的值（或题面中其他能确定高的条件），可以吗？",
+          "format_attempts": 1,
+          "answer": "题目只给了底面边长 AB=3、BC=4，没有给出长方体的高（如 AA₁），而 AC₁ 与底面的夹角会随高变化；请补充高 AA₁ 的值（或题面中其他能确定高的条件），可以吗？",
+          "retrieval": "hybrid",
+          "retrieved_evidence_ids": [
+            "doc-007271",
+            "doc-000658",
+            "doc-007288",
+            "doc-008807",
+            "doc-011498",
+            "doc-009133",
+            "doc-002072",
+            "doc-000884"
+          ],
+          "unresolved_evidence_ids": [],
+          "citations": []
+        },
+        {
+          "turn": 2,
+          "requested_level": 3,
+          "query": "补充一下，长方体的高 AA₁=5。现在能求空间对角线 AC₁ 与底面的夹角了吗？",
+          "elapsed_s": 1.557,
+          "mode": "explain",
+          "level": 1,
+          "verification": null,
+          "teaching": "stepwise",
+          "steps": [
+            {
+              "number": 1,
+              "text": "现在信息齐全：底面边长 $AB=3$、$BC=4$，高 $AA_1=5$。空间对角线 $AC_1$ 与底面 $ABCD$ 的夹角，就是 $AC_1$ 与它在底面上的投影 $AC$ 所成的角 $\\angle C_1AC$。",
+              "evidence_ids": []
+            },
+            {
+              "number": 2,
+              "text": "先求底面对角线 $AC$。底面是矩形，$AB=3$、$BC=4$，所以 $AC=\\sqrt{AB^2+BC^2}=\\sqrt{3^2+4^2}=5$。",
+              "evidence_ids": []
+            },
+            {
+              "number": 3,
+              "text": "因为侧棱 $CC_1\\perp$ 底面 $ABCD$，而 $AC\\subset$ 底面，所以 $CC_1\\perp AC$，即 $\\triangle ACC_1$ 是直角三角形，直角在 $C$，且 $CC_1=AA_1=5$。",
+              "evidence_ids": []
+            },
+            {
+              "number": 4,
+              "text": "在 $\\mathrm{Rt}\\triangle ACC_1$ 中，$\\tan\\angle C_1AC=\\dfrac{CC_1}{AC}=\\dfrac{5}{5}=1$，故 $\\angle C_1AC=45^\\circ$。",
+              "evidence_ids": []
+            },
+            {
+              "number": 5,
+              "text": "核对：$AC_1=\\sqrt{AC^2+CC_1^2}=\\sqrt{25+25}=5\\sqrt2$，则 $\\cos\\angle C_1AC=\\dfrac{AC}{AC_1}=\\dfrac{5}{5\\sqrt2}=\\dfrac{\\sqrt2}{2}$，同样得 $45^\\circ$。所以空间对角线 $AC_1$ 与底面 $ABCD$ 的锐夹角为 $45^\\circ$。",
+              "evidence_ids": []
+            }
+          ],
+          "next_question": "",
+          "format_attempts": 1,
+          "answer": "第1步：现在信息齐全：底面边长 $AB=3$、$BC=4$，高 $AA_1=5$。空间对角线 $AC_1$ 与底面 $ABCD$ 的夹角，就是 $AC_1$ 与它在底面上的投影 $AC$ 所成的角 $\\angle C_1AC$。\n\n第2步：先求底面对角线 $AC$。底面是矩形，$AB=3$、$BC=4$，所以 $AC=\\sqrt{AB^2+BC^2}=\\sqrt{3^2+4^2}=5$。\n\n第3步：因为侧棱 $CC_1\\perp$ 底面 $ABCD$，而 $AC\\subset$ 底面，所以 $CC_1\\perp AC$，即 $\\triangle ACC_1$ 是直角三角形，直角在 $C$，且 $CC_1=AA_1=5$。\n\n第4步：在 $\\mathrm{Rt}\\triangle ACC_1$ 中，$\\tan\\angle C_1AC=\\dfrac{CC_1}{AC}=\\dfrac{5}{5}=1$，故 $\\angle C_1AC=45^\\circ$。\n\n第5步：核对：$AC_1=\\sqrt{AC^2+CC_1^2}=\\sqrt{25+25}=5\\sqrt2$，则 $\\cos\\angle C_1AC=\\dfrac{AC}{AC_1}=\\dfrac{5}{5\\sqrt2}=\\dfrac{\\sqrt2}{2}$，同样得 $45^\\circ$。所以空间对角线 $AC_1$ 与底面 $ABCD$ 的锐夹角为 $45^\\circ$。",
+          "retrieval": "hybrid",
+          "retrieved_evidence_ids": [
+            "doc-008807",
+            "doc-000658",
+            "doc-000203",
+            "doc-000564",
+            "doc-011498",
+            "doc-004832",
+            "doc-009133",
+            "doc-001442"
+          ],
+          "unresolved_evidence_ids": [],
+          "citations": []
+        }
+      ]
+    }
+  }
+}

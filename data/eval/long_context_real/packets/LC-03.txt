@@ -1,0 +1,1852 @@
+【公开真题资料包 LC-03】三角测量与应用几何资料包
+来源 https://github.com/LightYourJourney/gaokao-math-latex · CC BY 4.0
+以下是归档真题原文及讲解，条目编号供后续答题时核查出处。
+
+【条目 LC-03-001｜doc-002269｜2000 普通高考上海卷文科（据固定副本题签） 第7题｜gaokao/2000/2000_数学真题_上海文_含解析.md】
+【题目】命题 A：底面为正三角形，且顶点在底面的射影为底面中心的三棱锥是正三棱锥。命题 A 的等价题 B 可以是：底面为正三角形，且 $\underline{\qquad}$ 的三棱锥是正三棱锥。
+【解析】若顶点在正三角形底面中心的正上方，则顶点到底面三个顶点的距离相等，三条侧棱相等。反过来，若三条侧棱相等，顶点在底面上的射影到三个底面顶点距离相等；由于底面为正三角形，该射影只能是底面中心。因此可用“三条侧棱相等”替代原条件。
+【答案】例如三条侧棱长相等
+
+【条目 LC-03-002｜doc-003585｜2004 天津卷 第6题｜gaokao/2004/2004_数学真题_天津理_含解析.md】
+【题目】如图，在棱长为 2 的正方体 $ABCD - A_1B_1C_1D_1$ 中，$O$ 是底面 $ABCD$ 的中心，$E$、$F$ 分别是 $CC_1$、$AD$ 的中点，那么异面直线 $OE$ 和 $FD_1$ 所成的角的余弦值等于（　　）
+
+第 6 题图
+
+A．$\dfrac{\sqrt{10}}{5}$
+B．$\dfrac{\sqrt{15}}{5}$
+C．$\dfrac{4}{5}$
+D．$\dfrac{2}{3}$
+【解析】第 6 题图
+
+建立空间直角坐标系：以 $D$ 为原点，以 $DA, DC, DD_1$ 所在直线分别为 $x, y, z$ 轴。
+正方体棱长为 2，各顶点坐标为：
+$$
+D(0, 0, 0), \quad A(2, 0, 0), \quad B(2, 2, 0), \quad C(0, 2, 0),
+$$
+$$
+D_1(0, 0, 2), \quad A_1(2, 0, 2), \quad B_1(2, 2, 2), \quad C_1(0, 2, 2).
+$$
+$O$ 是底面 $ABCD$ 的中心，各坐标为平均值：
+$$
+O = \left(\dfrac{2+0}{2}, \dfrac{0+2}{2}, 0\right) = (1, 1, 0).
+$$
+$E$ 是 $CC_1$ 的中点：
+$$
+E = (0, 2, 1).
+$$
+$F$ 是 $AD$ 的中点：
+$$
+F = (1, 0, 0).
+$$
+求向量 $\vec{OE}$ 和 $\vec{FD_1}$：
+$$
+\vec{OE} = E - O = (0 - 1, 2 - 1, 1 - 0) = (-1, 1, 1),
+$$
+$$
+\vec{FD_1} = D_1 - F = (0 - 1, 0 - 0, 2 - 0) = (-1, 0, 2).
+$$
+计算向量模长：
+$$
+|\vec{OE}| = \sqrt{(-1)^2 + 1^2 + 1^2} = \sqrt{3},
+$$
+$$
+|\vec{FD_1}| = \sqrt{(-1)^2 + 0^2 + 2^2} = \sqrt{5}.
+$$
+计算数量积：
+$$
+\vec{OE} \cdot \vec{FD_1} = (-1)(-1) + 1 \times 0 + 1 \times 2 = 1 + 0 + 2 = 3.
+$$
+设异面直线 $OE$ 与 $FD_1$ 所成的角为 $\theta$ ($0 \le \theta \le \dfrac{\pi}{2}$)，则其余弦值为：
+$$
+\cos\theta = \dfrac{|\vec{OE} \cdot \vec{FD_1}|}{|\vec{OE}||\vec{FD_1}|} = \dfrac{3}{\sqrt{3}\sqrt{5}} = \dfrac{\sqrt{3}}{\sqrt{5}} = \dfrac{\sqrt{15}}{5}.
+$$
+
+故选 B。
+【答案】B
+
+【条目 LC-03-003｜doc-008754｜2010 陕西文 第9题｜gaokao/2010/2010_数学真题_陕西文_含解析.md】
+【题目】已知抛物线 $y^2=2px$（$p>0$）的准线与圆 $(x-3)^2+y^2=16$ 相切，则 $p$ 的值为（　）
+
+（A）$\dfrac12$
+
+（B）$1$
+
+（C）$2$
+
+（D）$4$
+【解析】圆 $(x-3)^2+y^2=16$ 的圆心为 $(3,0)$、半径为 $4$。抛物线 $y^2=2px$（$p>0$）的准线为
+$$x=-\frac p2.$$
+准线与圆相切，即圆心到准线的距离等于半径：
+$$\left|3-\left(-\frac p2\right)\right|=\left|3+\frac p2\right|=4.$$
+由 $p>0$ 知 $3+\dfrac p2>0$，故 $3+\dfrac p2=4$，$p=2$。
+代回检验：准线 $x=-1$，圆心到它的距离为 $4$，恰等于半径，圆与准线切于点 $(-1,0)$。
+逐项核对：$p=\dfrac12$ 时准线 $x=-\dfrac14$，距离 $\dfrac{13}{4}\neq 4$；$p=1$ 时距离 $\dfrac72\neq4$；$p=4$ 时准线 $x=-2$，距离 $5\neq4$。
+故选 C。
+【答案】C。
+
+【条目 LC-03-004｜doc-009700｜2012 全国新课标卷 第20题｜gaokao/2012/2012_数学真题_全国新课标理_含解析.md】
+【题目】设抛物线 $C:x^2=2py$（$p>0$）的焦点为 $F$，准线为 $l$，$A$ 为 $C$ 上一点，已知以 $F$ 为圆心、$FA$ 为半径的圆 $F$ 交 $l$ 于 $B,D$ 两点。
+
+（1） 若 $\angle BFD=90^\circ$，$\triangle ABD$ 的面积为 $4\sqrt2$，求 $p$ 的值及圆 $F$ 的方程；
+
+（2） 若 $A,B,F$ 三点在同一直线 $m$ 上，直线 $n$ 与 $m$ 平行，且 $n$ 与 $C$ 只有一个公共点，求坐标原点到 $m,n$ 距离的比值。
+【解析】#### (1) 解
+
+焦点为 $F(0,p/2)$，准线为 $y=-p/2$。设圆半径为 $r=FA$。直线 $l$ 到圆心的距离为 $p$，且 $\angle BFD=90^\circ$，所以
+\[
+BD=2\sqrt{r^2-p^2}=r\sqrt2,
+\]
+从而 $r=p\sqrt2$。由抛物线的焦半径等于点到准线的距离，$A$ 到准线的距离为 $r$。又 $BD=r\sqrt2=2p$，故
+\[
+4\sqrt2=S_{\triangle ABD}
+=\frac12\cdot2p\cdot p\sqrt2=p^2\sqrt2,
+\]
+得到 $p=2$。此时 $F=(0,1)$、$r=2\sqrt2$，圆 $F$ 的方程为
+\[
+x^2+(y-1)^2=8.
+\]
+
+#### (2) 解
+
+用参数 $t$ 表示抛物线上的点
+\[
+A=\left(pt,\frac{pt^2}{2}\right),\qquad
+F=\left(0,\frac p2\right).
+\]
+因为 $B$ 在准线上、$A,B,F$ 共线且 $FA=FB$，由同一直线上两段等长可得 $t^2=3$（另一根 $t^2=-1$ 不可取）。取 $t=\sqrt3$，另一侧只改变斜率符号，故
+\[
+m:\ y=\frac{x}{\sqrt3}+\frac p2.
+\]
+原点到 $m$ 的距离为 $\dfrac{\sqrt3p}{4}$。与 $m$ 平行且与抛物线相切的直线为
+\[
+n:\ y=\frac{x}{\sqrt3}-\frac p6,
+\]
+原点到 $n$ 的距离为 $\dfrac{\sqrt3p}{12}$，所求比值为 $3:1$。
+【答案】（1）：$p=2$,圆 $F$ 的方程为 $x^2+(y-1)^2=8$.
+
+【条目 LC-03-005｜doc-003177｜2003 春季北京卷 第12题｜gaokao/2003/2003_数学真题_春季北京文_含解析.md】
+【题目】已知直线 $ax+by+c=0$（$abc\ne0$）与圆 $x^2+y^2=1$ 相切，则三条边长分别为 $|a|,|b|,|c|$ 的三角形（　　）。
+
+（A）是锐角三角形　　（B）是直角三角形　　（C）是钝角三角形　　（D）不存在。
+【解析】原点到直线 $ax+by+c=0$ 的距离为
+
+$$
+\frac{|c|}{\sqrt{a^2+b^2}}.
+$$
+
+相切条件给出 $|c|=\sqrt{a^2+b^2}$，即 $c^2=a^2+b^2$。三边 $|a|,|b|,|c|$ 满足勾股定理，且 $abc\ne0$ 保证三边非零，故构成直角三角形，选 B。
+【答案】B
+
+【条目 LC-03-006｜doc-006769｜2008 普通高考江苏卷 第10题｜gaokao/2008/2008_数学真题_江苏_含解析.md】
+【题目】将全体正整数排成一个三角形数阵：
+
+$$\begin{array}{cccccc}&&1&&&\\&&2&3&&\\&4&5&6&&\\7&8&9&10&&\\\cdots&\cdots&\cdots&\cdots&&\end{array}$$
+
+根据以上排列规律，数阵中第 $n$（$n\geqslant3$）行的从左向右的第 $3$ 个数是______。
+【解析】第 $n-1$ 行最后一个数为 $\dfrac{(n-1)n}2$，故第 $n$ 行第 $3$ 个数为 $\dfrac{(n-1)n}2+3$。
+【答案】$\dfrac{(n-1)n}2+3$。
+
+【条目 LC-03-007｜doc-007949｜2009 普通高考陕西卷 第15题｜gaokao/2009/2009_数学真题_陕西理_含解析.md】
+【题目】如图，球 $O$ 的半径为 $2$，圆 $O_1$ 是一小圆，$O_1O=\sqrt2$，$A$，$B$ 是圆 $O_1$ 上两点．若 $A$，$B$ 两点间的球面距离为 $\dfrac{2\pi}3$，则 $\angle AO_1B=$ $\underline{\qquad}$．
+
+第15题图
+【解析】球半径 $R=2$，球面距离 $\dfrac{2\pi}3=R\theta$，故球心角 $\theta=\dfrac\pi3$，弦
+
+$$AB=2R\sin\frac\theta2=4\sin\frac\pi6=2.$$
+
+小圆半径 $O_1A=\sqrt{4-2}=\sqrt2$。在 $\triangle AO_1B$ 中，
+
+$$2=2\sqrt2\sin\frac{\angle AO_1B}2,$$
+
+故 $\sin\dfrac{\angle AO_1B}2=\dfrac{\sqrt2}2$，$\angle AO_1B=\dfrac\pi2$。
+【答案】$\dfrac\pi2$。
+
+【条目 LC-03-008｜doc-008889｜2011 全国大纲卷 第11题｜gaokao/2011/2011_数学真题_全国大纲理_含解析.md】
+【题目】已知平面 $\alpha$ 截一球面得圆 $M$，过圆心 $M$ 且与 $\alpha$ 成 $60^\circ$ 二面角的平面 $\beta$ 截该球面得圆 $N$。若该球面的半径为 $4$，圆 $M$ 的面积为 $4\pi$，则圆 $N$ 的面积为（　　）
+
+（A）$7\pi$\quad（B）$9\pi$\quad（C）$11\pi$\quad（D）$13\pi$
+【解析】圆 $M$ 的半径为 $2$，故球心到平面 $\alpha$ 的距离为
+$$
+d_\alpha=\sqrt{4^2-2^2}=2\sqrt3.
+$$
+平面 $\beta$ 经过 $M$，且与 $\alpha$ 成 $60^\circ$ 二面角，所以球心到
+$\beta$ 的距离为
+$$
+d_\beta=d_\alpha\cos60^\circ=\sqrt3.
+$$
+圆 $N$ 的半径平方为 $16-3=13$，面积为 $13\pi$，选 D。
+【答案】D
+
+【条目 LC-03-009｜doc-010237｜2014 全国卷Ⅰ·文科 第16题｜gaokao/2014/2014_数学真题_全国1文_含解析.md】
+【题目】如图，为测量山高 $MN$，选择 $A$ 和另一座山的山顶 $C$ 为测量观测点。从 $A$ 点测得 $M$ 点的仰角 $\angle MAN=60^\circ$，$C$ 点的仰角 $\angle CAB=45^\circ$ 以及 $\angle MAC=75^\circ$；从 $C$ 点测得 $\angle MCA=60^\circ$。已知山高 $BC=100\ \mathrm m$，则山高 $MN=$\_\_\_\_\_\_ $\mathrm m$。
+【解析】取 $A$ 所在水平线为基准。由 $\angle CAB=45^\circ$、$BC=100\ \mathrm m$，得 $A$ 与 $B$ 的水平距离为 $100\ \mathrm m$。在 $\triangle AMC$ 中，
+
+$$
+\angle MAC=75^\circ,\qquad \angle MCA=60^\circ,
+$$
+
+所以 $\angle AMC=45^\circ$。由正弦定理
+
+$$
+\frac{AM}{\sin60^\circ}=\frac{AC}{\sin45^\circ}
+=\frac{100\sqrt2}{\sin45^\circ}=200,
+$$
+
+故 $AM=100\sqrt3$。又 $\angle MAN=60^\circ$，山高
+
+$$
+MN=AM\sin60^\circ=150\ \mathrm m.
+$$
+【答案】$150$
+
+【条目 LC-03-010｜doc-012098｜2021 全国甲文 第14题｜gaokao/2021/2021_数学真题_全国甲文_含解析.md】
+【题目】已知一个圆锥的底面半径为 $6$，其体积为 $30\pi$，则该圆锥的侧面积为 \_\_\_\_\_\_．
+【解析】圆锥底面半径 $6$、体积 $30\pi$，求侧面积
+
+$30\pi=\tfrac13\pi\cdot36h\Rightarrow h=\tfrac52$；母线 $l=\sqrt{36+\tfrac{25}4}=\tfrac{13}2$；$S_{\text{侧}}=\pi rl=\pi\cdot6\cdot\tfrac{13}2=39\pi$。
+【答案】$39\pi$
+
+【条目 LC-03-011｜doc-010923｜2016 全国1理 第18题｜gaokao/2016/2016_数学真题_全国1理_含解析.md】
+【题目】如图，在以 $A,B,C,D,E,F$ 为顶点的五面体中，面 $ABEF$ 为正方形，$AF=2FD$，$\angle AFD=90^\circ$，且二面角 $D-AF-E$ 与二面角 $C-BE-F$ 都是 $60^\circ$。
+
+第 18 题五面体示意图
+
+ (1) 证明：平面 $ABEF\perp$ 平面 $EFDC$；
+
+ (2) 求二面角 $E-BC-A$ 的余弦值。
+【解析】#### (1)
+
+设正方形边长为 1，取
+\[
+A=(0,0,0),\quad B=(1,0,0),\quad E=(1,1,0),\quad F=(0,1,0).
+\]
+由 \(FD=AF/2=1/2\)、\(FD\perp AF\) 及二面角 \(D-AF-E=60^\circ\)，可取 \(D=(\frac14,1,\frac{\sqrt3}{4})\)。平面 \(ABEF\) 为 \(z=0\)，平面 \(EFDC\) 为 \(y=1\)，法向量互相垂直，故平面 \(ABEF\perp\) 平面 \(EFDC\)。
+
+#### (2)
+
+由 \(A,B,D\) 共面，平面 \(ABCD\) 的方程为 \(z=\sqrt3y/4\)，故 \(C=(u,1,\sqrt3/4)\)。沿 \(BE\) 作垂直截面，方向投影中 \(BF\) 对应 \((-1,0,0)\)，\(BC\) 对应 \((u-1,0,\sqrt3/4)\)。二面角 \(C-BE-F=60^\circ\) 给出
+\[
+\frac{1-u}{\sqrt{(1-u)^2+3/16}}=\frac12.
+\]
+结合源图位置得 \(u=3/4\)。于是
+\[
+\overrightarrow{BC}=(-\tfrac14,1,\tfrac{\sqrt3}{4}),\quad
+\overrightarrow{BA}=(-1,0,0),\quad
+\overrightarrow{BE}=(0,1,0),\quad |BC|^2=\frac54.
+\]
+将 \(BA,BE\) 投影到垂直于 \(BC\) 的平面，记投影为 \(BA_\perp,BE_\perp\)，则
+\[
+BA_\perp\cdot BE_\perp=-\frac15,\qquad
+|BA_\perp|^2=\frac{19}{20},\qquad |BE_\perp|^2=\frac15.
+\]
+故二面角 \(E-BC-A\) 的余弦为
+\[
+\frac{BA_\perp\cdot BE_\perp}{|BA_\perp||BE_\perp|}
+=-\frac{2}{\sqrt{19}}.
+\]
+【答案】（1）：平面 \(ABEF\perp\) 平面 \(EFDC\)
+
+【条目 LC-03-012｜doc-009370｜2011 湖南卷 第19题｜gaokao/2011/2011_数学真题_湖南文_含解析.md】
+【题目】如图，在圆锥 $PO$ 中，已知 $PO=\sqrt2$，$\odot O$ 的直径 $AB=2$，点 $C$ 在 $\overset{\frown}{AB}$ 上，且 $\angle CAB=30^\circ$，$D$ 为 $AC$ 的中点。
+
+（1） 证明：$AC\perp$ 平面 $POD$；
+
+（2） 求直线 $OC$ 和平面 $PAC$ 所成角的正弦值。
+
+第19题图：圆锥与点 $C$、$D$
+【解析】#### (1)
+取 $O(0,0,0)$，$A(-1,0,0)$，$B(1,0,0)$，$P(0,0,\sqrt2)$。由 $\angle CAB=30^\circ$ 得 $C\left(\dfrac12,\dfrac{\sqrt3}2,0\right)$，$D$ 为 $AC$ 中点 $\left(-\dfrac14,\dfrac{\sqrt3}4,0\right)$。
+$$\overrightarrow{AC}=\left(\frac32,\frac{\sqrt3}2,0\right),\qquad \overrightarrow{OD}=\left(-\frac14,\frac{\sqrt3}4,0\right),$$
+点积 $-\dfrac38+\dfrac38=0$，故 $AC\perp OD$；又 $AC\perp PO$，故 $AC\perp$ 平面 $POD$。
+
+#### (2)
+$\overrightarrow{OC}=\left(\dfrac12,\dfrac{\sqrt3}2,0\right)$。平面 $PAC$ 的法向量
+$$\boldsymbol n=\overrightarrow{PA}\times\overrightarrow{PC}=(-1,0,-\sqrt2)\times\left(\frac12,\frac{\sqrt3}2,-\sqrt2\right)
+=\left(\frac{\sqrt6}2,-\frac{3\sqrt2}2,-\frac{\sqrt3}2\right).$$
+$$|\cos\langle\overrightarrow{OC},\boldsymbol n\rangle|=\frac{\left|\frac{\sqrt6}4-\frac{3\sqrt6}4\right|}{1\cdot3\sqrt3}
+=\frac{\sqrt6/2}{3\sqrt3}=\frac{\sqrt2}{12}.$$
+故所求正弦值为 $\dfrac{\sqrt2}{12}$。
+【答案】（1）：证明见解析。
+
+【条目 LC-03-013｜doc-005276｜2006 福建卷文（题签原文） 第14题｜gaokao/2006/2006_数学真题_福建文_含解析.md】
+【题目】已知直线 $x-y-1=0$ 与抛物线 $y=ax^2$ 相切，则 $a=$________。
+【解析】联立直线与抛物线得 $ax^2-x+1=0$。相切时判别式为零，$1-4a=0$，故 $a=1/4$；此时方程为 $\frac14(x-2)^2=0$。
+【答案】$\dfrac14$
+
+【条目 LC-03-014｜doc-009522｜2011 重庆卷 第19题｜gaokao/2011/2011_数学真题_重庆理_含解析.md】
+【题目】如图，在四面体 $ABCD$ 中，平面 $ABC\perp$ 平面 $ACD$，$AB\perp BC$，$AD=CD$，$\angle CAD=30^\circ$。
+
+（1） 若 $AD=2$，$AB=2BC$，求四面体 $ABCD$ 的体积；
+
+（2） 若二面角 $C-AB-D$ 为 $60^\circ$，求异面直线 $AD$ 与 $BC$ 所成角的余弦值。
+
+第19题图：四面体 $ABCD$
+【解析】设 $AC$ 在 $x$ 轴上，$A(0,0,0)$，平面 $ACD$ 为 $z=0$，由平面 $ABC\perp$ 平面 $ACD$ 可设 $B(x,0,z)$。
+由 $AD=CD$ 且 $\angle CAD=30^\circ$，点 $D$ 在 $AC$ 的垂直平分线上；设 $D$ 到 $AC$ 的距离为 $t>0$，则
+$$D(\sqrt3t,t,0),\qquad C(2\sqrt3t,0,0),$$
+#### (1)
+$AD=2$ 即 $2t=2$，$t=1$，$AC=2\sqrt3$，$D(\sqrt3,1,0)$，$S_{\triangle ACD}=\dfrac12\cdot2\sqrt3\cdot1=\sqrt3$。
+$AB\perp BC$ 且 $AB=2BC$，由 $AC^2=AB^2+BC^2=5BC^2=12$ 得 $BC=\dfrac{2\sqrt3}{\sqrt5}$，$AB=\dfrac{4\sqrt3}{\sqrt5}$。
+$B$ 到 $AC$ 的距离为 $\dfrac{AB\cdot BC}{AC}=\dfrac{4\sqrt3/5}{2\sqrt3}=\dfrac45$，即 $B$ 到平面 $ACD$ 的距离为 $\dfrac45$。故
+$$V=\frac13\cdot\sqrt3\cdot\frac45=\frac45.$$
+
+#### (2)
+由 $AB\perp BC$ 得 $(x-2\sqrt3t)x+z^2=0$，即 $x^2+z^2=2\sqrt3tx$。
+平面 $ABC$ 的法向量为 $(0,1,0)$；平面 $ABD$ 的法向量
+$$\boldsymbol n=\overrightarrow{AB}\times\overrightarrow{AD}=(x,0,z)\times(\sqrt3t,t,0)=(-zt,\sqrt3tz,xt).$$
+二面角 $C-AB-D$ 为 $60^\circ$，故
+$$\frac{\sqrt3tz}{t\sqrt{z^2+3z^2+x^2}}=\frac{\sqrt3z}{\sqrt{4z^2+x^2}}=\frac12\Longrightarrow x^2=8z^2.$$
+代入 $x^2+z^2=2\sqrt3tx$ 得 $9z^2=2\sqrt3tx$，结合 $x=2\sqrt2z$ 解得
+$$z=\frac{4\sqrt6}9t,\qquad x=\frac{16\sqrt3}9t.$$
+于是
+$$\overrightarrow{AD}=(\sqrt3t,t,0),\qquad \overrightarrow{BC}=\left(\frac{2\sqrt3}9t,0,-\frac{4\sqrt6}9t\right),$$
+$$|\overrightarrow{AD}|=2t,\qquad |\overrightarrow{BC}|=\frac{2\sqrt3}3t,\qquad \overrightarrow{AD}\cdot\overrightarrow{BC}=\frac23t^2,$$
+故异面直线 $AD$ 与 $BC$ 所成角的余弦值为
+$$\cos\theta=\frac{\frac23t^2}{2t\cdot\frac{2\sqrt3}3t}=\frac{\sqrt3}6.$$
+【答案】（1）：$\dfrac45$。
+
+【条目 LC-03-015｜doc-002751｜2002 全国新课程卷·文科 第1题｜gaokao/2002/2002_数学真题_全国新课程文_含解析.md】
+【题目】直线 $(1+a)x+y+1=0$ 与圆 $x^2+y^2-2x=0$ 相切，则 $a$ 的值为（　　）
+
+（A）$\pm1$　　（B）$\pm2$　　（C）$1$　　（D）$-1$
+【解析】圆 $x^2+y^2-2x=0$ 的圆心为 $(1,0)$、半径为 $1$。圆心到直线的距离满足
+
+$$
+\frac{|(1+a)+1|}{\sqrt{(1+a)^2+1}}=1.
+$$
+
+平方并化简得 $a=-1$。
+【答案】D
+
+【条目 LC-03-016｜doc-011566｜2018 全国2理 第20题｜gaokao/2018/2018_数学真题_全国2理_含解析.md】
+【题目】（本小题满分 12 分）：
+
+如图，在三棱锥 $P-ABC$ 中，$AB=BC=2\sqrt2$，$PA=PB=PC=AC=4$，$O$ 为 $AC$ 的中点。
+
+TikZ 图稿：第 20 题
+
+(1) 证明：$PO\perp$ 平面 $ABC$；
+(2) 若点 $M$ 在棱 $BC$ 上，且二面角 $M-PA-C$ 为 $30^\circ$，求 $PC$ 与平面 $PAM$ 所成角的正弦值。
+【解析】**(1) 解析** 因为 $PA=PC=AC=4$，$O$ 为 $AC$ 的中点，所以 $PO\perp AC$，且 $PO = \sqrt{PA^2-AO^2} = \sqrt{4^2-2^2} = 2\sqrt3$。
+连接 $OB$。在 $\triangle ABC$ 中，$AB=BC=2\sqrt2, AC=4$。
+因为 $AB^2+BC^2 = (2\sqrt2)^2+(2\sqrt2)^2 = 8+8=16=AC^2$，所以 $\triangle ABC$ 为以 $B$ 为直角顶点的等腰直角三角形。
+因为 $O$ 为斜边 $AC$ 的中点，所以 $OB\perp AC$，且 $OB = \dfrac12 AC = 2$。
+在 $\triangle POB$ 中，$PO=2\sqrt3, OB=2, PB=4$。
+因为 $PO^2+OB^2 = (2\sqrt3)^2+2^2 = 12+4=16=PB^2$，所以 $PO\perp OB$。
+又因为 $PO\perp AC$，$PO\perp OB$，且 $AC\cap OB=O$，$AC,OB\subset$ 平面 $ABC$，所以 $PO\perp$ 平面 $ABC$。
+
+**(2) 解析** 以 $O$ 为坐标原点，分别以射线 $OB, OC, OP$ 为 $x, y, z$ 轴正方向建立空间直角坐标系。
+则各点坐标为 $O(0,0,0)$，$A(0,-2,0)$，$B(2,0,0)$，$C(0,2,0)$，$P(0,0,2\sqrt3)$。
+因为 $PO\perp$ 平面 $ABC$，$OB\perp AC$，故 $OB\perp$ 平面 $PAC$。
+所以平面 $PAC$ 的一个法向量可取为 $\boldsymbol n_1 = (1, 0, 0)$。
+点 $M$ 在棱 $BC$ 上，设 $M(2-2\lambda, 2\lambda, 0)$，其中 $\lambda\in[0,1]$。
+则向量 $\vec{AP} = (0, 2, 2\sqrt3)$，$\vec{AM} = (2-2\lambda, 2+2\lambda, 0)$。
+设平面 $PAM$ 的法向量为 $\boldsymbol n_2 = (x, y, z)$，则
+$$\begin{cases} \boldsymbol n_2\cdot\vec{AP} = 2y + 2\sqrt3 z = 0, \\ \boldsymbol n_2\cdot\vec{AM} = (2-2\lambda)x + (2+2\lambda)y = 0. \end{cases}$$
+由第一式得 $y = -\sqrt3 z$；代入第二式得 $(1-\lambda)x = -\sqrt3(1+\lambda)y = \sqrt3(1+\lambda)z$。
+取 $z = 1-\lambda$，则 $x = \sqrt3(1+\lambda)$，$y = -\sqrt3(1-\lambda)$。
+故可取平面 $PAM$ 的法向量为 $\boldsymbol n_2 = (\sqrt3(1+\lambda), -\sqrt3(1-\lambda), 1-\lambda)$。
+由题意，二面角 $M-PA-C$ 的平面角为 $30^\circ$，所以
+$$\cos 30^\circ = \dfrac{|\boldsymbol n_1\cdot\boldsymbol n_2|}{|\boldsymbol n_1||\boldsymbol n_2|} = \dfrac{\sqrt3(1+\lambda)}{\sqrt{3(1+\lambda)^2+3(1-\lambda)^2+(1-\lambda)^2}} = \dfrac{\sqrt3}{2}.$$
+化简得 $\dfrac{(1+\lambda)^2}{7\lambda^2-2\lambda+7} = \dfrac14$。
+即 $4(1+\lambda)^2 = 7\lambda^2-2\lambda+7 \implies 3\lambda^2-10\lambda+3=0$。
+解得 $\lambda = \dfrac13$ 或 $\lambda=3$（舍去）。
+当 $\lambda = \dfrac13$ 时，取平面 $PAM$ 的法向量为 $\boldsymbol n = (2\sqrt3, -\sqrt3, 1)$。
+又向量 $\vec{PC} = (0, 2, -2\sqrt3)$。
+设 $PC$ 与平面 $PAM$ 所成角为 $\varphi$，则
+$$\sin\varphi = \dfrac{|\vec{PC}\cdot\boldsymbol n|}{|\vec{PC}||\boldsymbol n|} = \dfrac{|0 - 2\sqrt3 - 2\sqrt3|}{4\times 4} = \dfrac{4\sqrt3}{16} = \dfrac{\sqrt3}{4}.$$
+故 $PC$ 与平面 $PAM$ 所成角的正弦值为 $\dfrac{\sqrt3}{4}$。
+【答案】（1）：证明见解析
+
+【条目 LC-03-017｜doc-008752｜2010 陕西文 第7题｜gaokao/2010/2010_数学真题_陕西文_含解析.md】
+【题目】下列四类函数中，具有性质“对任意的 $x>0$，$y>0$，函数 $f(x)$ 满足 $f(x+y)=f(x)f(y)$”的是（　）
+
+（A）幂函数
+
+（B）对数函数
+
+（C）指数函数
+
+（D）余弦函数
+【解析】把 $f(x+y)=f(x)f(y)$ 逐类检验。
+（A）幂函数 $f(x)=x^\alpha$：$(x+y)^\alpha$ 一般不等于 $x^\alpha y^\alpha$。取 $\alpha=2$、$x=y=1$：左边 $4$，右边 $1$，不符。
+（B）对数函数 $f(x)=\log_a x$：取 $x=y=1$，左边 $f(2)=\log_a 2\neq 0$，右边 $f(1)f(1)=0\cdot 0=0$，不符。
+（C）指数函数 $f(x)=a^x$（$a>0$，$a\neq1$）：$f(x+y)=a^{x+y}=a^x\cdot a^y=f(x)f(y)$，对任意 $x>0$、$y>0$ 成立，符合。
+（D）余弦函数 $f(x)=\cos x$：$\cos(x+y)=\cos x\cos y-\sin x\sin y$，多出一项 $-\sin x\sin y$。取 $x=y=\dfrac\pi4$：左边 $\cos\dfrac\pi2=0$，右边 $\dfrac12$，不符。
+故选 C。
+【答案】C。
+
+【条目 LC-03-018｜doc-006972｜2008 普通高考福建卷 第19题｜gaokao/2008/2008_数学真题_福建文_含解析.md】
+【题目】如图，在四棱锥 $P-ABCD$ 中，侧面 $PAD\perp$ 底面 $ABCD$，侧棱 $PA=PD=\sqrt2$，底面 $ABCD$ 为直角梯形，其中 $BC\parallel AD$，$AB\perp AD$，$AD=2AB=2BC=2$，$O$ 为 $AD$ 中点。
+
+（1）求证：$PO\perp$ 平面 $ABCD$；
+
+（2）求异面直线 $PB$ 与 $CD$ 所成角的余弦值；
+
+（3）求点 $A$ 到平面 $PCD$ 的距离。
+
+第19题图
+【解析】（1）由 $PA=PD$ 且 $O$ 为 $AD$ 中点得 $PO\perp AD$。又平面 $PAD\perp$ 平面 $ABCD$，交线为 $AD$，$PO\subset$ 平面 $PAD$，故 $PO\perp$ 平面 $ABCD$。
+
+（2）以 $A$ 为原点，$AD$、$AB$、过 $A$ 且平行于 $OP$ 的直线为 $x$、$y$、$z$ 轴。由 $AD=2$，$AB=BC=1$ 得
+
+$$A(0,0,0),\quad B(0,1,0),\quad C(1,1,0),\quad D(2,0,0),\quad O(1,0,0),$$
+
+又 $PO=\sqrt{PA^2-AO^2}=\sqrt{2-1}=1$，故 $P(1,0,1)$。于是
+
+$$\overrightarrow{PB}=(-1,1,-1),\qquad \overrightarrow{CD}=(1,-1,0),$$
+
+$$\cos\theta=\frac{|\overrightarrow{PB}\cdot\overrightarrow{CD}|}{|\overrightarrow{PB}||\overrightarrow{CD}|}=\frac2{\sqrt3\cdot\sqrt2}=\frac{\sqrt6}3.$$
+
+（3）$\overrightarrow{PC}=(0,1,-1)$，$\overrightarrow{PD}=(1,0,-1)$，平面 $PCD$ 的法向量
+
+$$\boldsymbol n=\overrightarrow{PC}\times\overrightarrow{PD}=(-1,-1,-1),\qquad |\boldsymbol n|=\sqrt3.$$
+
+又 $\overrightarrow{PA}=(-1,0,-1)$，故点 $A$ 到平面 $PCD$ 的距离
+
+$$d=\frac{|\boldsymbol n\cdot\overrightarrow{PA}|}{|\boldsymbol n|}=\frac2{\sqrt3}=\frac{2\sqrt3}3.$$
+【答案】（1）证明见解析；（2）$\dfrac{\sqrt6}3$；（3）$\dfrac{2\sqrt3}3$。
+
+【条目 LC-03-019｜doc-009634｜2012 全国大纲卷 第22题｜gaokao/2012/2012_数学真题_全国大纲文_含解析.md】
+【题目】已知抛物线 $C:y=(x+1)^2$ 与圆 $M:(x-1)^2+\left(y-\dfrac12\right)^2=r^2$（$r>0$）有一个公共点 $A$，且在 $A$ 处两曲线的切线为同一直线 $l$。
+
+（1）　求 $r$；
+
+（2）　设 $m,n$ 是异于 $l$ 且与 $C$ 及 $M$ 都相切的两条直线，$m,n$ 的交点为 $D$，求 $D$ 到 $l$ 的距离。
+【解析】#### (1)
+
+设切点为 $A(t-1,t^2)$。抛物线在 $A$ 的切线方向向量为 $(1,2t)$。圆心为 $M(1,1/2)$，相切时 $\overrightarrow{MA}$ 应垂直该方向，故
+
+$$
+(t-2)+2t\left(t^2-\frac12\right)=0
+\quad\Longrightarrow\quad 2t^3-2=0.
+$$
+
+得 $t=1$，即 $A=(0,1)$。所以
+
+$$
+r=|MA|=\sqrt{1+\frac14}=\frac{\sqrt5}{2},
+$$
+
+且公共切线为 $l:y=2x+1$。
+
+#### (2)
+
+抛物线参数为 $t$ 处的切线为
+
+$$
+y=2tx+2t-t^2.
+$$
+
+它与圆相切的条件是圆心到该直线的距离为 $\sqrt5/2$。平方并整理得
+
+$$
+(t-1)^2(t^2-6t-1)=0.
+$$
+
+$t=1$ 对应 $l$；另两条公切线对应
+
+$$
+t_1=3-\sqrt{10},\qquad t_2=3+\sqrt{10}.
+$$
+
+将这两条切线联立，得到 $D=(2,-1)$。因此
+
+$$
+d(D,l)=\frac{|2\cdot2-(-1)+1|}{\sqrt{2^2+(-1)^2}}
+=\frac6{\sqrt5}=\frac{6\sqrt5}{5}.
+$$
+【答案】（1）：$r=\dfrac{\sqrt5}{2}$。
+
+【条目 LC-03-020｜doc-002911｜2002 春季京蒙皖卷·文科 第7题｜gaokao/2002/2002_数学真题_春季京蒙皖文_含解析.md】
+【题目】在 $\triangle ABC$ 中，$AB=2$，$BC=1.5$，$\angle ABC=120^\circ$。若使三角形绕直线 $BC$ 旋转一周，则所形成的几何体的体积是（　　）
+
+（A）$\dfrac32\pi$　　（B）$\dfrac52\pi$　　（C）$\dfrac72\pi$　　（D）$\dfrac92\pi$
+【解析】点 $A$ 到直线 $BC$ 的距离为 $AB\sin120^\circ=\sqrt3$。绕 $BC$ 旋转所得为底面半径 $\sqrt3$、高 $BC=1.5$ 的圆锥，故
+
+$$
+V=\frac13\pi(\sqrt3)^2\cdot1.5=\frac32\pi.
+$$
+
+选 A。
+【答案】A。
+
+【条目 LC-03-021｜doc-011496｜2017 春季上海卷 第15题｜gaokao/2017/2017_数学真题_春季上海_含解析.md】
+【题目】过正方体中心的平面截正方体所得的截面中，不可能的图形是（　　）。
+
+（A）三角形　　（B）长方形　　（C）对角线不相等的菱形　　（D）六边形
+【解析】正方体关于其中心中心对称。过中心的平面截面也关于该中心中心对称，因此截面多边形的顶点成对出现，不可能有奇数个顶点。三角形不可能，选 A。
+【答案】A
+
+【条目 LC-03-022｜doc-012403｜2023 新高考 I 卷 第6题｜gaokao/2023/2023_数学真题_含解析.md】
+【题目】过点 $(0,-2)$ 与圆 $x^{2}+y^{2}-4x-1=0$ 相切的两条直线的夹角为 $\alpha$，则 $\sin\alpha=$（　　）
+
+ A．$1$　　B．$\dfrac{\sqrt{15}}4$　　C．$\dfrac{\sqrt{10}}4$　　D．$\dfrac{\sqrt6}4$
+【解析】**第一步，化圆的标准方程。**
+$$x^{2}-4x+y^{2}=1\ \Longrightarrow\ (x-2)^{2}+y^{2}=5$$
+
+圆心 $C(2,0)$，半径 $r=\sqrt5$。
+
+**第二步，算外点到圆心的距离。**
+
+设外点 $P(0,-2)$：
+$$d=|PC|=\sqrt{(2-0)^{2}+(0+2)^{2}}=\sqrt{4+4}=2\sqrt2$$
+
+（$d=2\sqrt2\approx2.83>\sqrt5\approx2.24$，$P$ 在圆外，确实有两条切线。）
+
+**第三步，用半角关系（本题核心）。**
+
+设两条切线的夹角为 $\alpha$，由对称性，**$PC$ 是这个角的平分线**，故半角 $\theta=\dfrac\alpha2$ 满足：
+
+在切点、圆心、外点构成的直角三角形中（切线垂直于过切点的半径）：
+$$\sin\theta=\frac rd=\frac{\sqrt5}{2\sqrt2},\qquad \cos\theta=\frac{\sqrt{d^{2}-r^{2}}}d=\frac{\sqrt{8-5}}{2\sqrt2}=\frac{\sqrt3}{2\sqrt2}$$
+
+**第四步，二倍角。**
+$$\sin\alpha=\sin2\theta=2\sin\theta\cos\theta=2\times\frac{\sqrt5}{2\sqrt2}\times\frac{\sqrt3}{2\sqrt2}=\frac{2\sqrt{15}}{4\times2}=\frac{\sqrt{15}}4$$
+
+> **常见错误**：直接把 $\dfrac rd=\dfrac{\sqrt5}{2\sqrt2}=\dfrac{\sqrt{10}}4$ 当成 $\sin\alpha$，从而错选 C——那求的是**半角**的正弦。凡涉及「两条切线夹角」，务必记住 $PC$ 平分该角，必须再做一次二倍角。
+【答案】B（$\dfrac{\sqrt{15}}4$）
+
+【条目 LC-03-023｜doc-007777｜2009 普通高考湖南卷 第15题｜gaokao/2009/2009_数学真题_湖南理_含解析.md】
+【题目】将正 $\triangle ABC$ 分割成 $n^2$（$n\geqslant2$，$n\in\mathbf N^*$）个全等的小正三角形（图 1，图 2 分别给出了 $n=2$，$3$ 的情形），在每个三角形的顶点各放置一个数，使位于 $\triangle ABC$ 的三边及平行于某边的任一直线上的数（当数的个数不少于 $3$ 时）都分别依次成等差数列．若顶点 $A$，$B$，$C$ 处的三个数互不相同且和为 $1$，记所有顶点上的数之和为 $f(n)$，则有 $f(2)=2$，$f(3)=\underline{\qquad}$，$\cdots$，$f(n)=\underline{\qquad}$．
+
+第15题图
+【解析】第 $n$ 层三角形每边被分成 $n$ 段，格点总数为
+
+$$\frac{(n+1)(n+2)}2.$$
+
+给每个格点标重心坐标 $(i,j,k)$，其中 $i,j,k$ 为非负整数且 $i+j+k=n$，该点到 $BC$、$CA$、$AB$ 的距离比等于 $i:j:k$。设顶点 $A$，$B$，$C$ 处的数分别为 $a$，$b$，$c$。由三边及平行于某边的直线上各数成等差数列，格点 $(i,j,k)$ 处的数为
+
+$$x_{i,j,k}=\frac{ia+jb+kc}{n}.$$
+
+（沿平行于 $BC$ 的直线，$i$ 固定，$x$ 随 $j,k$ 线性变化；沿三边亦同，故上式是满足全部等差条件的唯一填法。）
+
+于是
+
+$$f(n)=\sum_{i+j+k=n}\frac{ia+jb+kc}{n}
+=\frac1n\left(a\sum i+b\sum j+c\sum k\right).$$
+
+由对称性三个和相等，且
+
+$$\sum i=\sum_{i=0}^n i(n-i+1)=(n+1)\frac{n(n+1)}2-\frac{n(n+1)(2n+1)}6
+=\frac{n(n+1)(n+2)}6.$$
+
+又 $a+b+c=1$，故
+
+$$f(n)=\frac1n\cdot3\cdot\frac{n(n+1)(n+2)}6\cdot\frac13
+=\frac{(n+1)(n+2)}6.$$
+
+令 $n=3$ 得
+
+$$f(3)=\frac{4\times5}6=\frac{10}3.$$
+
+检验 $n=2$：$f(2)=\dfrac{3\times4}6=2$，与题设给出的 $f(2)=2$ 一致；取 $a=1$，$b=c=0$ 时六个顶点上的数为 $1,\dfrac12,0,\dfrac12,0,0$，和为 $2$，亦一致。
+【答案】$\dfrac{10}{3}$；$\dfrac{(n+1)(n+2)}6$。
+
+【条目 LC-03-024｜doc-008794｜2011 上海卷 第7题｜gaokao/2011/2011_数学真题_上海文_含解析.md】
+【题目】若一个圆锥的主视图（如图所示）是边长为 $3,3,2$ 的三角形，则该圆锥的侧面积为 $\underline{\qquad}$。
+
+第7题图：圆锥主视图（等腰三角形，腰 3、3，底 2）
+【解析】圆锥的主视图是它的轴截面，为等腰三角形。题给三边 $3,3,2$，故母线 $l=3$，底面直径 $2r=2$，即 $r=1$。圆锥侧面积公式为 $S=\pi rl$，于是
+$$S=\pi\cdot1\cdot3=3\pi.$$
+复核：圆锥高 $h=\sqrt{l^2-r^2}=\sqrt{9-1}=2\sqrt2$，而 $S=\pi r\sqrt{r^2+h^2}=\pi\cdot1\cdot\sqrt{1+8}=3\pi$，两法一致。
+【答案】$3\pi$。
+
+【条目 LC-03-025｜doc-002646｜2001 春季京蒙皖卷 第6题｜gaokao/2001/2001_数学真题_春季京蒙皖文_含解析.md】
+【题目】设动点 $P$ 在直线 $x=1$ 上，$O$ 为坐标原点。以 $OP$ 为直角边、点 $O$ 为直角顶点作等腰直角三角形 $OPQ$，则动点 $Q$ 的轨迹是（　　）
+
+（A）圆　　（B）两条平行直线　　（C）抛物线　　（D）双曲线
+【解析】设 $P=(1,t)$。将向量 $\overrightarrow{OP}$ 旋转 $90^\circ$，等腰直角三角形的另一个顶点有两种可能：
+
+$$
+Q=(-t,1)\quad\text{或}\quad Q=(t,-1)
+$$
+
+所以 $Q$ 的轨迹为两条平行直线 $y=1$ 和 $y=-1$，选 B。
+【答案】B。
+
+【条目 LC-03-026｜doc-009157｜2011 山东卷 第21题｜gaokao/2011/2011_数学真题_山东理_含解析.md】
+【题目】某企业拟建造如图所示的容器（不计厚度，长度单位：米），其中容器的中间为圆柱形，左右两端均为半球形，按照设计要求容器的容积为 $\dfrac{80\pi}{3}$ 立方米，且 $l\geqslant2r$。假设该容器的建造费用仅与其表面积有关。已知圆柱形部分每平方米建造费用为 $3$ 千元，半球形部分每平方米建造费用为 $c$（$c>3$）千元。设该容器的建造费用为 $y$ 千元。
+
+（1） 写出 $y$ 关于 $r$ 的函数表达式，并求该函数的定义域；
+
+（2） 求该容器的建造费用最小时的 $r$。
+
+第21题图：两端半球、中间圆柱的容器，长 $l$、半径 $r$
+【解析】#### (1)
+圆柱部分体积 $\pi r^2l$，两端半球合起来是一个半径 $r$ 的球，体积 $\dfrac43\pi r^3$，故
+$$\pi r^2l+\frac43\pi r^3=\frac{80\pi}3\Longrightarrow 3r^2l+4r^3=80,$$
+即 $l=\dfrac{80-4r^3}{3r^2}$。由 $l\geqslant2r$ 得 $80-4r^3\geqslant6r^3$，即 $r^3\leqslant8$，$0<r\leqslant2$。
+表面积中圆柱侧面积 $2\pi rl$，两端半球表面积合计 $4\pi r^2$，故
+$$y=3\cdot2\pi rl+c\cdot4\pi r^2=6\pi r\cdot\frac{80-4r^3}{3r^2}+4\pi cr^2
+=\frac{160\pi}{r}-8\pi r^2+4\pi cr^2=\frac{160\pi}{r}+4\pi(c-2)r^2,$$
+定义域 $0<r\leqslant2$。
+
+#### (2)
+求导：
+$$y'=-\frac{160\pi}{r^2}+8\pi(c-2)r=\frac{8\pi[(c-2)r^3-20]}{r^2}.$$
+令 $y'=0$ 得 $r^3=\dfrac{20}{c-2}$。因 $c>3$：
+当 $3<c\leqslant4.5$ 时 $\dfrac{20}{c-2}\geqslant8$，临界点 $r\geqslant2$，在 $(0,2]$ 上 $y'<0$，$y$ 递减，最小值在 $r=2$；
+当 $c>4.5$ 时临界点在 $(0,2)$ 内，$y$ 先减后增，最小值在 $r=\sqrt[3]{\dfrac{20}{c-2}}$。
+【答案】（1）：$y=\dfrac{160\pi}{r}+4\pi(c-2)r^2$，定义域 $0<r\leqslant2$。
+
+【条目 LC-03-027｜doc-004041｜2005 全国卷Ⅰ 第4题｜gaokao/2005/2005_数学真题_全国1文_含解析.md】
+【题目】如图，在多面体 $ABCDEF$ 中，已知 $ABCD$ 是边长为 $1$ 的正方形，且 $\triangle ADE、\triangle BCF$ 均为正三角形，$EF\parallel AB$，$EF=2$，则该多面体的体积为（　　）
+
+（A）$\dfrac{\sqrt2}{3}$\quad（B）$\dfrac{\sqrt3}{3}$\quad（C）$\dfrac43$\quad（D）$\dfrac32$
+【解析】取
+
+$$
+A=(0,0,0),\ B=(1,0,0),\ C=(1,1,0),\ D=(0,1,0)\text{。}
+$$
+
+由两个等边三角形、$EF\parallel AB$、$EF=2$ 可取
+
+$$
+E=\left(-\frac12,\frac12,\frac{\sqrt2}{2}\right),\quad
+F=\left(\frac32,\frac12,\frac{\sqrt2}{2}\right)\text{。}
+$$
+
+将凸多面体的边界按底面、两个三角形面和上方四边形面三角剖分，计算各四面体的有向体积之和，得到
+
+$$
+V=\frac{\sqrt2}{3}\text{。}
+$$
+【答案】A
+
+【条目 LC-03-028｜doc-009664｜2012 全国新课标卷 第8题｜gaokao/2012/2012_数学真题_全国新课标文_含解析.md】
+【题目】平面 $\alpha$ 截球 $O$ 的球面所得圆的半径为 $1$，球心 $O$ 到平面 $\alpha$ 的距离为 $\sqrt2$，则此球的体积为（　　）
+
+（A）$\sqrt6\pi$　（B）$4\sqrt3\pi$　（C）$4\sqrt6\pi$　（D）$6\sqrt3\pi$
+【解析】设球半径为 $R$，球心到截面圆心的连线垂直于平面 $\alpha$，故
+\[
+R^2=1^2+(\sqrt2)^2=3.
+\]
+所以球体积为
+\[
+V=\frac43\pi R^3=\frac43\pi(\sqrt3)^3=4\sqrt3\pi,
+\]
+选 B。
+【答案】B
+
+【条目 LC-03-029｜doc-006377｜2008 全国大纲卷Ⅱ 第11题｜gaokao/2008/2008_数学真题_全国2理_含解析.md】
+【题目】等腰三角形两腰所在直线的方程分别为 $x+y-2=0$ 与 $x-7y-4=0$，原点在等腰三角形的底边上，则底边所在直线的斜率为（　　）
+
+（A）$3$\quad（B）$2$\quad（C）$-\dfrac13$\quad（D）$-\dfrac12$
+【解析】两腰直线交于顶点，原点在底边上。由等腰条件和两条腰的对称关系求得底边斜率为 $-1/3$，选 C。
+【答案】C
+
+【条目 LC-03-030｜doc-003439｜2004 全国卷Ⅲ 第10题｜gaokao/2004/2004_数学真题_全国3文_含解析.md】
+【题目】正三棱锥的底面边长为 2，侧面均为直角三角形，则此三棱锥的体积为（　　）
+
+（A）$\dfrac{2\sqrt{2}}{3}$　　（B）$\sqrt{2}$　　（C）$\dfrac{\sqrt{2}}{3}$　　（D）$\dfrac{4\sqrt{2}}{3}$
+【解析】设正三棱锥为 $P-ABC$，底面 $ABC$ 是边长为 2 的正三角形。
+侧面均为直角三角形，由于正三棱锥各侧面为全等的等腰三角形，其顶角必为直角（若底角为直角则两底角均为 $90^\circ$，三角形内角和大于 $180^\circ$，不成立）。
+即 $\angle APB=\angle BPC=\angle CPA=90^\circ$。
+设侧棱长为 $l$，在等腰直角三角形 $\triangle PAB$ 中，
+$$
+l^2+l^2=2^2 \implies 2l^2=4 \implies l=\sqrt{2}.
+$$
+三条侧棱 $PA,PB,PC$ 两两垂直，三棱锥可以视为以 $\triangle PAB$ 为底面、$PC$ 为高的高立棱锥。
+体积为
+$$
+V=\frac{1}{3}S_{\triangle PAB}\cdot PC=\frac{1}{3}\times\left(\frac{1}{2}\times\sqrt{2}\times\sqrt{2}\right)\times\sqrt{2}=\frac{\sqrt{2}}{3}.
+$$
+故选 C。
+【答案】C
+
+【条目 LC-03-031｜doc-011114｜2016 天津文 第7题｜gaokao/2016/2016_数学真题_天津文_含解析.md】
+【题目】已知 \(\triangle ABC\) 是边长为 \(1\) 的等边三角形，点 \(D,E\) 分别是边 \(AB,BC\) 的中点，连接 \(DE\) 并延长到点 \(F\)，使得 \(DE=2EF\)，则 \(\overrightarrow{AF}\cdot\overrightarrow{BC}\) 的值为（　）
+
+（A）\(-\dfrac{8}{5}\)　（B）\(\dfrac{1}{8}\)　（C）\(\dfrac{1}{4}\)　（D）\(\dfrac{11}{8}\)
+【解析】坐标法：取 \(A(0,0)\)、\(B(1,0)\)、\(C\left(\dfrac{1}{2},\dfrac{\sqrt{3}}{2}\right)\)。\(D\)、\(E\) 分别为 \(AB\)、\(BC\) 的中点：
+
+\[
+D\left(\dfrac{1}{2},0\right),\qquad E\left(\dfrac{3}{4},\dfrac{\sqrt{3}}{4}\right),\qquad \overrightarrow{DE}=\left(\dfrac{1}{4},\dfrac{\sqrt{3}}{4}\right).
+\]
+
+由 \(DE=2EF\) 且 \(F\) 在 \(DE\) 的延长线上，\(\overrightarrow{EF}=\dfrac{1}{2}\overrightarrow{DE}=\left(\dfrac{1}{8},\dfrac{\sqrt{3}}{8}\right)\)，故 \(F=\left(\dfrac{7}{8},\dfrac{3\sqrt{3}}{8}\right)\)。于是
+
+\[
+\overrightarrow{AF}\cdot\overrightarrow{BC}=\left(\dfrac{7}{8},\dfrac{3\sqrt{3}}{8}\right)\cdot\left(-\dfrac{1}{2},\dfrac{\sqrt{3}}{2}\right)=-\dfrac{7}{16}+\dfrac{9}{16}=\dfrac{1}{8}.
+\]
+【答案】B，\(\dfrac{1}{8}\)
+
+【条目 LC-03-032｜doc-005841｜2007 普通高考新课标卷（琼、宁） 第17题｜gaokao/2007/2007_数学真题_新课标文_含解析.md】
+【题目】如图，测量河对岸的塔高 $AB$ 时，可以选与塔底 $B$ 在同一水平面内的两个测点 $C$ 与 $D$。现测得 $\angle BCD=\alpha$，$\angle BDC=\beta$，$CD=s$，并在点 $C$ 测得塔顶 $A$ 的仰角为 $\theta$，求塔高 $AB$。
+
+第17题图
+【解析】在 $\triangle BCD$ 中，
+
+$$\angle CBD=180^\circ-\alpha-\beta.$$
+
+由正弦定理，
+
+$$\frac{BC}{\sin\beta}=\frac{s}{\sin(\alpha+\beta)},$$
+
+故
+
+$$BC=\frac{s\sin\beta}{\sin(\alpha+\beta)}.$$
+
+在 $\mathrm{Rt}\triangle ABC$ 中，$AB\perp$ 水平面，$\angle ACB=\theta$，故
+
+$$AB=BC\tan\theta=\frac{s\sin\beta\tan\theta}{\sin(\alpha+\beta)}.$$
+
+（判断要点：先在水平面内的 $\triangle BCD$ 中用正弦定理求 $BC$，再在竖直直角三角形中用仰角正切求塔高。）
+【答案】$AB=\dfrac{s\sin\beta\tan\theta}{\sin(\alpha+\beta)}$。
+
+【条目 LC-03-033｜doc-008011｜2010 全国大纲卷Ⅰ 第9题｜gaokao/2010/2010_数学真题_全国1文_含解析.md】
+【题目】正方体 $ABCD-A_1B_1C_1D_1$ 中，$BB_1$ 与平面 $ACD_1$ 所成角的余弦值为（　　）
+
+（A）$\dfrac{\sqrt2}{3}$\quad（B）$\dfrac{\sqrt3}{3}$\quad（C）$\dfrac23$\quad（D）$\dfrac{\sqrt6}{3}$
+【解析】取正方体边长为 $1$，令 $A=(0,0,0)$、$C=(1,1,0)$、$D_1=(0,1,1)$。
+平面 $ACD_1$ 的一个法向量为 $(1,-1,1)$，而
+$\overrightarrow{BB_1}=(0,0,1)$。线面角 $\theta$ 满足
+$$
+\sin\theta=\frac1{\sqrt3},qquad \cos\theta=\frac{\sqrt6}{3},
+$$
+选 D。
+【答案】D
+
+【条目 LC-03-034｜doc-009217｜2011 江苏卷 第17题｜gaokao/2011/2011_数学真题_江苏_含解析.md】
+【题目】请你设计一个包装盒。如图所示，$ABCD$ 是边长为 $60$ cm 的正方形硬纸片，切去阴影部分所示的四个全等的等腰直角三角形，再沿虚线折起，使得 $A$，$B$，$C$，$D$ 四个点重合于图中的点 $P$，正好形成一个正四棱柱形状的包装盒，$E$，$F$ 在 $AB$ 上，是被切去的等腰直角三角形斜边的两个端点。设 $AE=FB=x$（cm）。
+
+（1） 若广告商要求包装盒侧面积 $S$（cm$^2$）最大，试问 $x$ 应取何值？
+
+（2） 若广告商要求包装盒容积 $V$（cm$^3$）最大，试问 $x$ 应取何值？并求出此时包装盒的高与底面边长的比值。
+
+第17题图：正方形硬纸片与折叠后的包装盒
+【解析】#### (1)
+底面边长为 $60-2x$，高为 $x$（$0<x<30$）。侧面积
+$$S=4x(60-2x)=8x(30-x),$$
+当 $x=15$ 时 $S$ 最大（二次函数对称轴 $x=15$）。
+
+#### (2)
+容积
+$$V=x(60-2x)^2=4x(30-x)^2.$$
+求导：
+$$V'=4\left[(30-x)^2-2x(30-x)\right]=4(30-x)(30-3x),$$
+故 $0<x<10$ 时 $V'>0$，$10<x<30$ 时 $V'<0$，$x=10$ 时最大。此时底面边长 $60-20=40$，高 $10$，高与底面边长之比为 $\dfrac{10}{40}=\dfrac14$。
+【答案】（1）：$x=15$。
+
+【条目 LC-03-035｜doc-011738｜2018 江苏 第22题｜gaokao/2018/2018_数学真题_江苏_含解析.md】
+【题目】如图，在正三棱柱 $ABC - A_1B_1C_1$ 中，$AB = AA_1 = 2$，点 $P, Q$ 分别为 $A_1B_1, BC$ 的中点。
+
+（1） 求异面直线 $BP$ 与 $AC_1$ 所成角的余弦值；
+
+（2） 求直线 $CC_1$ 与平面 $AQC_1$ 所成角的正弦值。
+
+题图：正三棱柱
+【解析】**(1) 解析**
+在正三棱柱 $ABC - A_1B_1C_1$ 中，上下底面为正三角形，侧棱垂直于底面。
+取底面 $AC$ 的中点为坐标原点 $O$，$B_1C_1$ 对应方向等。
+以 $O$ 为原点建立空间直角坐标系：
+- 底面正三角形边长为 2，高为 $\sqrt{2^2 - 1^2} = \sqrt{3}$；
+- 设 $OB$ 方向为 $x$ 轴正方向，$OC$ 方向为 $y$ 轴正方向，侧棱垂直方向（$OO_1$）为 $z$ 轴正方向。
+各点坐标分别为：
+$$A(0, -1, 0), \quad B(\sqrt{3}, 0, 0), \quad C(0, 1, 0),$$
+$$A_1(0, -1, 2), \quad B_1(\sqrt{3}, 0, 2), \quad C_1(0, 1, 2).$$
+因为点 $P$ 为 $A_1B_1$ 的中点，点 $Q$ 为 $BC$ 的中点，由中点坐标公式：
+$$P\left(\frac{\sqrt{3}}{2}, -\frac{1}{2}, 2\right), \quad Q\left(\frac{\sqrt{3}}{2}, \frac{1}{2}, 0\right).$$
+于是向量：
+$$\overrightarrow{BP} = P - B = \left(-\frac{\sqrt{3}}{2}, -\frac{1}{2}, 2\right),$$
+$$\overrightarrow{AC_1} = C_1 - A = (0, 2, 2).$$
+计算两向量的模长与数量积：
+$$|\overrightarrow{BP}| = \sqrt{\left(-\frac{\sqrt{3}}{2}\right)^2 + \left(-\frac{1}{2}\right)^2 + 2^2} = \sqrt{\frac{3}{4} + \frac{1}{4} + 4} = \sqrt{5},$$
+$$|\overrightarrow{AC_1}| = \sqrt{0^2 + 2^2 + 2^2} = \sqrt{8} = 2\sqrt{2},$$
+$$\overrightarrow{BP} \cdot \overrightarrow{AC_1} = \left(-\frac{\sqrt{3}}{2}\right) \times 0 + \left(-\frac{1}{2}\right) \times 2 + 2 \times 2 = -1 + 4 = 3.$$
+设异面直线 $BP$ 与 $AC_1$ 所成的角为 $\alpha$，则：
+$$\cos\alpha = \frac{|\overrightarrow{BP} \cdot \overrightarrow{AC_1}|}{|\overrightarrow{BP}| |\overrightarrow{AC_1}|} = \frac{3}{\sqrt{5} \times 2\sqrt{2}} = \frac{3}{2\sqrt{10}} = \frac{3\sqrt{10}}{20}.$$
+故异面直线 $BP$ 与 $AC_1$ 所成角的余弦值为 $\dfrac{3\sqrt{10}}{20}$。
+
+**(2) 解析**
+由点坐标得：
+$$\overrightarrow{AQ} = Q - A = \left(\frac{\sqrt{3}}{2}, \frac{3}{2}, 0\right), \quad \overrightarrow{AC_1} = (0, 2, 2).$$
+设平面 $AQC_1$ 的法向量为 $\boldsymbol n = (x, y, z)$，则：
+$$\begin{cases} \boldsymbol n \cdot \overrightarrow{AQ} = 0, \\ \boldsymbol n \cdot \overrightarrow{AC_1} = 0, \end{cases} \iff \begin{cases} \dfrac{\sqrt{3}}{2}x + \dfrac{3}{2}y = 0, \\ 2y + 2z = 0. \end{cases}$$
+由第一式取 $y = -1$，则 $x = \sqrt{3}$；由第二式得 $z = -y = 1$。
+故平面 $AQC_1$ 的一个法向量可取为：
+$$\boldsymbol n = (\sqrt{3}, -1, 1).$$
+其模长为 $|\boldsymbol n| = \sqrt{(\sqrt{3})^2 + (-1)^2 + 1^2} = \sqrt{3 + 1 + 1} = \sqrt{5}$。
+因为直线 $CC_1 \parallel$ 侧棱，方向向量为 $\overrightarrow{CC_1} = (0, 0, 2)$。
+设直线 $CC_1$ 与平面 $AQC_1$ 所成角为 $\theta$，则：
+$$\sin\theta = \frac{|\overrightarrow{CC_1} \cdot \boldsymbol n|}{|\overrightarrow{CC_1}| |\boldsymbol n|} = \frac{|0 \times \sqrt{3} + 0 \times (-1) + 2 \times 1|}{2 \times \sqrt{5}} = \frac{2}{2\sqrt{5}} = \frac{1}{\sqrt{5}} = \frac{\sqrt{5}}{5}.$$
+故直线 $CC_1$ 与平面 $AQC_1$ 所成角的正弦值为 $\dfrac{\sqrt{5}}{5}$。
+【答案】（1）：$\dfrac{3\sqrt{10}}{20}$。
+
+【条目 LC-03-036｜doc-003986｜2004 重庆卷 第15题｜gaokao/2004/2004_数学真题_重庆理科_含解析.md】
+【题目】如图 $P_1$ 是一块半径为 $1$ 的半圆形纸板，在 $P_1$ 的左下端剪去一个半径为 $\dfrac{1}{2}$ 的半圆后得到图形 $P_2$，然后依次剪去一个更小半圆（其直径为前一个被剪掉半圆的半径）得图形 $P_3$、$P_4$、$\cdots$、$P_n$、$\cdots$，记纸板 $P_n$ 的面积为 $S_n$，则 $\lim_{n \to \infty} S_n =$ ______．
+
+第 15 题图
+【解析】第 15 题图
+
+原始半圆形纸板 $P_1$ 的半径为 $R_1 = 1$，其面积为：
+$$
+S(P_1) = \frac{1}{2}\pi R_1^2 = \frac{\pi}{2}.
+$$
+在构造纸板序列的过程中，第 $1$ 次剪去的半圆半径为 $r_1 = \dfrac{1}{2}$，其面积为：
+$$
+c_1 = \frac{1}{2}\pi r_1^2 = \frac{1}{2}\pi \left(\frac{1}{2}\right)^2 = \frac{\pi}{8}.
+$$
+之后每次剪去的更小半圆的直径为前一个被剪掉半圆的半径，即半径依次减半：
+$$
+r_k = \frac{1}{2} r_{k-1} = \left(\frac{1}{2}\right)^k \quad (k = 1, 2, 3, \cdots).
+$$
+第 $k$ 次剪去的半圆面积为：
+$$
+c_k = \frac{1}{2}\pi r_k^2 = \frac{1}{2}\pi \left(\frac{1}{2^k}\right)^2 = \frac{\pi}{2} \times \left(\frac{1}{4}\right)^k.
+$$
+数列 $\{c_k\}$ 是首项为 $c_1 = \dfrac{\pi}{8}$、公比为 $q = \dfrac{1}{4}$ 的无穷递缩等比数列．
+从 $P_1$ 到 $P_n$ 共剪去了 $n - 1$ 个半圆，剪去部分的总面积为：
+$$
+\sum_{k=1}^{n-1} c_k = \frac{\frac{\pi}{8}\left[1 - \left(\frac{1}{4}\right)^{n-1}\right]}{1 - \frac{1}{4}} = \frac{\frac{\pi}{8}}{\frac{3}{4}}\left[1 - \left(\frac{1}{4}\right)^{n-1}\right] = \frac{\pi}{6}\left[1 - \left(\frac{1}{4}\right)^{n-1}\right].
+$$
+因此纸板 $P_n$ 的剩余面积为：
+$$
+S_n = \frac{\pi}{2} - \frac{\pi}{6}\left[1 - \left(\frac{1}{4}\right)^{n-1}\right].
+$$
+令 $n \to \infty$，由于 $\lim_{n \to \infty}\left(\dfrac{1}{4}\right)^{n-1} = 0$，求得极限为：
+$$
+\lim_{n \to \infty} S_n = \frac{\pi}{2} - \frac{\pi}{6} = \frac{\pi}{3}.
+$$
+【答案】$\dfrac{\pi}{3}$
+
+【条目 LC-03-037｜doc-007474｜2009 普通高考山东卷 第18题｜gaokao/2009/2009_数学真题_山东理_含解析.md】
+【题目】如图，在直四棱柱 $ABCD-A_1B_1C_1D_1$ 中，底面 $ABCD$ 为等腰梯形，$AB\parallel CD$，$AB=4$，$BC=CD=2$，$AA_1=2$，$E$、$E_1$、$F$ 分别是棱 $AD$、$AA_1$、$AB$ 的中点．
+
+第18题图
+
+（1）证明：直线 $EE_1\parallel$ 平面 $FCC_1$；
+
+（2）求二面角 $B-FC_1-C$ 的余弦值．
+【解析】取 $A(0,0,0)$、$B(4,0,0)$。底面等腰梯形中 $CD=2$、$BC=2$、$AB=4$，高 $\sqrt3$，故
+
+$$D(1,\sqrt3,0),\quad C(3,\sqrt3,0).$$
+
+直四棱柱高 $2$：
+
+$$A_1(0,0,2),\quad C_1(3,\sqrt3,2),\quad D_1(1,\sqrt3,2),$$
+
+$$E\left(\frac12,\frac{\sqrt3}{2},0\right),\quad E_1(0,0,1),\quad F(2,0,0).$$
+
+（1）
+
+$$\overrightarrow{EE_1}=\left(-\frac12,-\frac{\sqrt3}{2},1\right),$$
+
+而
+
+$$\overrightarrow{FC}=(1,\sqrt3,0),\qquad \overrightarrow{CC_1}=(0,0,2),$$
+
+$$\overrightarrow{EE_1}=-\frac12\overrightarrow{FC}+\frac12\overrightarrow{CC_1},$$
+
+故 $EE_1$ 的方向平行于平面 $FCC_1$。又平面 $FCC_1$ 的方程为 $\sqrt3x-y=2\sqrt3$，代入 $E$ 得
+
+$$\frac{\sqrt3}{2}-\frac{\sqrt3}{2}=0\neq2\sqrt3,$$
+
+即 $E\notin$ 平面 $FCC_1$。所以 $EE_1\parallel$ 平面 $FCC_1$。
+
+（2）平面 $BFC_1$：
+
+$$\overrightarrow{BF}=(-2,0,0),\qquad \overrightarrow{BC_1}=(-1,\sqrt3,2),$$
+
+$$\boldsymbol n_1=\overrightarrow{BF}\times\overrightarrow{BC_1}
+=(0\cdot2-0\cdot\sqrt3,\ 0\cdot(-1)-(-2)\cdot2,\ (-2)\sqrt3-0)=(0,4,-2\sqrt3),$$
+
+取 $(0,2,-\sqrt3)$。
+
+在平面 $FCC_1$ 内取垂直于 $FC_1$ 且分别指向 $B$、$C$ 的方向（$\overrightarrow{FC_1}=(1,\sqrt3,2)$，$|\overrightarrow{FC_1}|^2=8$）：
+
+$$\boldsymbol u_B=\overrightarrow{FB}-\frac{\overrightarrow{FB}\cdot\overrightarrow{FC_1}}{8}\overrightarrow{FC_1}
+=(2,0,0)-\frac28(1,\sqrt3,2)=\left(\frac74,-\frac{\sqrt3}{4},-\frac12\right),$$
+
+$$\boldsymbol u_C=\overrightarrow{FC}-\frac{\overrightarrow{FC}\cdot\overrightarrow{FC_1}}{8}\overrightarrow{FC_1}
+=(1,\sqrt3,0)-\frac48(1,\sqrt3,2)=\left(\frac12,\frac{\sqrt3}{2},-1\right).$$
+
+$$\boldsymbol u_B\cdot\boldsymbol u_C=\frac78-\frac38+\frac12=1,$$
+
+$$|\boldsymbol u_B|^2=\frac{49}{16}+\frac{3}{16}+\frac14=\frac{56}{16}=\frac72,\qquad |\boldsymbol u_C|^2=\frac14+\frac34+1=2 .$$
+
+故
+
+$$\cos\theta=\frac{1}{\sqrt{\frac72}\cdot\sqrt2}=\frac{1}{\sqrt7}=\frac{\sqrt7}{7} .$$
+【答案】（1）证明见解析；（2）$\dfrac{\sqrt7}{7}$。
+
+【条目 LC-03-038｜doc-010198｜2013 辽宁卷 第22题｜gaokao/2013/2013_数学真题_辽宁文_含解析.md】
+【题目】如图，$AB$ 为 $\odot O$ 直径，直线 $CD$ 与 $\odot O$ 相切于 $E$，$AD$ 垂直 $CD$ 于 $D$，$BC$ 垂直 $CD$ 于 $C$，$EF$ 垂直 $AB$ 于 $F$，连接 $AE$，$BE$。证明：
+
+（1） $\angle FEB=\angle CEB$；
+
+（2） $EF^2=AD\cdot BC$。
+
+第22题图：圆与切线、两条垂线及 $EF\perp AB$
+【解析】**（1）** 因为 $CD$ 与 $\odot O$ 相切于 $E$，所以
+$$OE\perp CD.$$
+在 $\triangle OEB$ 中 $OE=OB$，故
+$$\angle OEB=\angle OBE.$$
+由 $OE\perp CE$ 得
+$$\angle CEB=90^\circ-\angle OEB=90^\circ-\angle OBE.$$
+又 $EF\perp AB$，在 $\mathrm{Rt}\triangle EFB$ 中
+$$\angle FEB=90^\circ-\angle EBF=90^\circ-\angle OBE.$$
+两式比较得
+$$\angle FEB=\angle CEB.$$
+
+**（2）** 设 $\odot O$ 的半径为 $R$，$\angle EOB=\theta$（图中 $0<\theta<\dfrac\pi2$）。
+
+在 $\mathrm{Rt}\triangle OEF$ 中，
+$$OF=R\cos\theta,\qquad EF=R\sin\theta.$$
+因为 $AD\perp CD$，$OE\perp CD$，所以 $AD\parallel OE$。点 $A$ 到直线 $CD$ 的距离等于点 $O$ 到 $CD$ 的距离 $R$ 再加上 $AO$ 在 $OE$ 方向上的投影 $R\cos\theta$，故
+$$AD=R+R\cos\theta=R(1+\cos\theta).$$
+同理，点 $B$ 到 $CD$ 的距离为
+$$BC=R-R\cos\theta=R(1-\cos\theta).$$
+于是
+$$AD\cdot BC=R^2(1+\cos\theta)(1-\cos\theta)=R^2\left(1-\cos^2\theta\right)=R^2\sin^2\theta=EF^2.$$
+即
+$$EF^2=AD\cdot BC.$$
+【答案】（1）：证明见解析。
+
+【条目 LC-03-039｜doc-005024｜2006 山东理 第15题｜gaokao/2006/2006_数学真题_山东理_含解析.md】
+【题目】如图，已知在正三棱柱 $ABC-A_1B_1C_1$ 中所有棱长都相等，$D$ 是 $A_1C_1$ 的中点，则直线 $AD$ 与平面 $B_1DC$ 所成角的正弦值为________。
+
+题图
+【解析】令棱长为 $1$，取
+\[
+A=(0,0,0),\ B=(1,0,0),\ C=(1/2,\sqrt3/2,0),\ A_1=(0,0,1),\ B_1=(1,0,1),\ C_1=(1/2,\sqrt3/2,1),
+\]
+则 $D=(A_1+C_1)/2=(1/4,\sqrt3/4,1)$。平面 $B_1DC$ 的法向量可取
+\[
+\vec n=(-\sqrt3/4,-3/4,-\sqrt3/4),
+\]
+而 $\overrightarrow{AD}=(1/4,\sqrt3/4,1)$。直线与平面的夹角 $\theta$ 满足
+\[
+\sin\theta=\frac{|\overrightarrow{AD}\cdot\vec n|}{|AD|\,|\vec n|}
+=\frac45.
+\]
+【答案】$4/5$。
+
+【条目 LC-03-040｜doc-011394｜2017 全国卷Ⅲ 第16题｜gaokao/2017/2017_数学真题_全国3理_含解析.md】
+【题目】\(a,b\) 为空间中两条互相垂直的直线，等腰直角三角形 \(ABC\) 的直角边 \(AC\) 所在直线与 \(a,b\) 都垂直，斜边 \(AB\) 以直线 \(AC\) 为旋转轴旋转，有下列结论：
+
+ ① 当直线 \(AB\) 与 \(a\) 成 \(60^\circ\) 角时，\(AB\) 与 \(b\) 成 \(30^\circ\) 角；
+
+ ② 当直线 \(AB\) 与 \(a\) 成 \(60^\circ\) 角时，\(AB\) 与 \(b\) 成 \(60^\circ\) 角；
+
+ ③ 直线 \(AB\) 与 \(a\) 所成角的最小值为 \(45^\circ\)；
+
+ ④ 直线 \(AB\) 与 \(a\) 所成角的最大值为 \(60^\circ\)。
+
+ 其中正确的是______。（填写所有正确结论的编号）
+【解析】斜边与旋转轴恒成 \(45^\circ\)。在垂直于轴的平面内分解投影；若与 \(a\) 成 \(60^\circ\)，则与 \(b\) 的分量也为对应的 \(60^\circ\) 投影。最小角为 \(45^\circ\)，而垂直情形可实现 \(90^\circ\)，据此判别四条结论。
+【答案】②③（D）
+
+【条目 LC-03-041｜doc-005620｜2007 普通高考四川卷 第12题｜gaokao/2007/2007_数学真题_四川文_含解析.md】
+【题目】如图，$l_1$、$l_2$、$l_3$ 是同一平面内的三条平行直线，$l_1$ 与 $l_2$ 间的距离是 $1$，$l_2$ 与 $l_3$ 间的距离是 $2$，正三角形 $ABC$ 的三顶点分别在 $l_1$、$l_2$、$l_3$ 上，则 $\triangle ABC$ 的边长是（　）
+
+第12题图
+
+（A）$2\sqrt3$
+
+（B）$\dfrac{4\sqrt6}{3}$
+
+（C）$\dfrac{3-\sqrt7}{4}$
+
+（D）$\dfrac{2-\sqrt{21}}{3}$
+【解析】取 $l_1:y=0$、$l_2:y=1$、$l_3:y=3$（$l_1$ 与 $l_2$ 相距 $1$，$l_2$ 与 $l_3$ 相距 $2$）。设 $A(0,0)$ 在 $l_1$ 上，$B(u,1)$ 在 $l_2$ 上，$C(v,3)$ 在 $l_3$ 上。等边条件为
+
+$$AB^2=u^2+1,\qquad AC^2=v^2+9,\qquad BC^2=(v-u)^2+4,$$
+
+三者相等。由 $u^2+1=v^2+9$ 得
+
+$$v^2=u^2-8 .$$
+
+由 $u^2+1=(v-u)^2+4$ 得
+
+$$(v-u)^2=u^2-3\ \Longrightarrow\ v^2-2uv+u^2=u^2-3\ \Longrightarrow\ v^2-2uv=-3 .$$
+
+代入 $v^2=u^2-8$ 得 $u^2-8-2uv=-3$，即 $2uv=u^2-5$，$v=\frac{u^2-5}{2u}$。再代回 $v^2=u^2-8$：
+
+$$\frac{(u^2-5)^2}{4u^2}=u^2-8\ \Longrightarrow\ (u^2-5)^2=4u^2(u^2-8).$$
+
+令 $w=u^2$，得 $w^2-10w+25=4w^2-32w$，即
+
+$$3w^2-22w-25=0\ \Longrightarrow\ w=\frac{22\pm28}{6}.$$
+
+取正根 $w=\frac{25}{3}$，故边长
+
+$$s=\sqrt{u^2+1}=\sqrt{\frac{25}{3}+1}=\sqrt{\frac{28}{3}}=\frac{2\sqrt{21}}{3}\approx3.055 .$$
+
+原页四个选项：$2\sqrt3\approx3.464$、$\frac{4\sqrt6}{3}\approx3.266$、$\frac{3-\sqrt7}{4}\approx0.088$、$\frac{2-\sqrt{21}}{3}\approx-0.861$，无一相符。按 U 处理，不擅自改动选项。
+
+（补充：若 $l_1$ 位于 $l_2$ 与 $l_3$ 之间，同法可得同一 $s^2=\frac{28}{3}$，故结论与直线次序无关；缺陷在选项而不在读法。）
+【答案】U
+
+【条目 LC-03-042｜doc-011500｜2017 春季上海卷 第19题｜gaokao/2017/2017_数学真题_春季上海_含解析.md】
+【题目】某景区欲建造两条圆形观景步道 $M_1、M_2$（宽度忽略不计），如图所示，已知 $AB\perp AC$，$AB=AC=AD=60$（单位：米），要求圆 $M_1$ 与 $AB、AD$ 分别相切于点 $B、D$，圆 $M_2$ 与 $AC、AD$ 分别相切于点 $C、D$；
+
+原卷图：两条相切的圆形步道
+
+（1）　若 $\angle BAD=60^\circ$，求圆 $M_1、M_2$ 的半径（结果精确到 0.1 米）；
+
+（2）　若观景步道 $M_1$ 与 $M_2$ 的造价分别为每米 0.8 千元与每米 0.9 千元，如何设计圆 $M_1、M_2$ 的大小，使总造价最低？最低总造价是多少？（结果精确到 0.1 千元）
+【解析】设 $\theta=\angle BAD\in(0,\frac\pi2)$。圆心位于相应角平分线上，由切线半径与切线垂直可得
+$$
+r_1=60\tan\frac\theta2,\qquad
+r_2=60\tan\frac{\pi/2-\theta}{2}
+=60\tan\left(\frac\pi4-\frac\theta2\right)。
+$$
+
+#### (1) 给定角度
+
+代入 $\theta=\pi/3$，得 $r_1=60\tan(\pi/6)=20\sqrt3\approx34.6$ 米，$r_2=60\tan(\pi/12)=60(2-\sqrt3)\approx16.1$ 米。
+
+#### (2) 最低造价
+
+每米造价乘以圆周长，故总造价（千元）为
+$$
+K=2\pi(0.8r_1+0.9r_2)。
+$$
+令 $t=\tan(\theta/2)$，则 $0<t<1$，且 $r_1=60t$、$r_2=60(1-t)/(1+t)$。去掉正因子 $120\pi$ 后，只需最小化
+$$
+g(t)=0.8t+0.9\frac{1-t}{1+t}。
+$$
+有 $g'(t)=0.8-\frac{1.8}{(1+t)^2}$、$g''(t)=\frac{3.6}{(1+t)^3}>0$。唯一驻点为 $t=\frac12$，并由严格凸性知为全局最小点。此时 $r_1=30$ 米、$r_2=20$ 米，按题干“每米”圆形步道长度计价，
+$$
+K=2\pi(0.8\cdot30+0.9\cdot20)=84\pi\approx263.9\text{ 千元}。
+$$
+来源副本第 4 页给出 42.0 千元，恰为括号内的加权半径和，未乘圆周长 $2\pi$；由于题干计价对象是圆形步道的长度，本稿保留按周长计算的结果并标记来源答案冲突待核。
+【答案】（1）：$r_1=20\sqrt3\approx34.6\,\text{米},\quad r_2=60(2-\sqrt3)\approx16.1\,\text{米}$
+
+【条目 LC-03-043｜doc-009064｜2011 天津理 第12题｜gaokao/2011/2011_数学真题_天津理_含解析.md】
+【题目】如图，已知圆中两条弦 $AB$ 与 $CD$ 相交于点 $F$，$E$ 是 $AB$ 延长线上一点，且 $DF=CF=\sqrt2$，$AF:FB:BE=4:2:1$。若 $CE$ 与圆相切，则 $CE$ 的长为 $\underline{\qquad}$。
+
+第12题图：圆中两弦 $AB$、$CD$ 与切线 $CE$
+【解析】设 $AF=4k$，$FB=2k$，$BE=k$（$k>0$）。
+
+由相交弦定理（$AB$ 与 $CD$ 交于圆内点 $F$）：
+$$AF\cdot FB=DF\cdot FC.$$
+代入 $DF=CF=\sqrt2$ 得 $4k\cdot2k=2$，即 $8k^2=2$，$k^2=\dfrac14$，$k=\dfrac12$（$k>0$）。
+
+于是 $AF=2$，$FB=1$，$BE=\dfrac12$，从而
+$$EA=EB+BF+FA=\frac12+1+2=\frac72.$$
+由切割线定理（$E$ 在圆外，$CE$ 切圆于 $C$）：
+$$CE^2=EB\cdot EA=\frac12\cdot\frac72=\frac74,$$
+故 $CE=\dfrac{\sqrt7}{2}$。
+
+代回验证：$AF\cdot FB=2\times1=2=DF\cdot FC$，相交弦条件自洽；又 $CE^2=EB\cdot EA=\dfrac12\times\dfrac72=\dfrac74$，故 $CE=\dfrac{\sqrt7}{2}\approx1.323$。量纲与比例关系核对：$CE>EB$、$CE<EA$，且 $CE^2$ 与 $EB\cdot EA$ 同值，无误。
+故填 $\dfrac{\sqrt7}{2}$。
+【答案】$\dfrac{\sqrt7}{2}$。
+
+【条目 LC-03-044｜doc-009144｜2011 山东卷 第8题｜gaokao/2011/2011_数学真题_山东理_含解析.md】
+【题目】已知双曲线 $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$（$a>0$，$b>0$）的两条渐近线均和圆 $C:x^2+y^2-6x+5=0$ 相切，且双曲线的右焦点为圆 $C$ 的圆心，则该双曲线的方程为（　　）
+
+（A）$\frac{x^2}{5}-\frac{y^2}{4}=1$
+
+（B）$\frac{x^2}{4}-\frac{y^2}{5}=1$
+
+（C）$\frac{x^2}{3}-\frac{y^2}{6}=1$
+
+（D）$\frac{x^2}{6}-\frac{y^2}{3}=1$
+【解析】圆 $C:x^2+y^2-6x+5=0$ 即 $(x-3)^2+y^2=4$，圆心 $(3,0)$、半径 $2$。右焦点为 $(3,0)$，故 $c=3$。渐近线 $bx\pm ay=0$ 与圆相切：
+$$\frac{|3b|}{\sqrt{a^2+b^2}}=2\Longrightarrow 9b^2=4(a^2+b^2)=4c^2=36,$$
+故 $b^2=4$，$a^2=c^2-b^2=5$。双曲线为 $\dfrac{x^2}{5}-\dfrac{y^2}{4}=1$，选 A。
+【答案】A。
+
+【条目 LC-03-045｜doc-002654｜2001 春季京蒙皖卷 第14题｜gaokao/2001/2001_数学真题_春季京蒙皖文_含解析.md】
+【题目】椭圆 $x^2+4y^2=4$ 长轴上一个顶点为 $A$，以 $A$ 为直角顶点作一个内接于椭圆的等腰直角三角形，该三角形的面积是\_\_\_\_\_\_。
+【解析】取长轴右端点 $A=(2,0)$。设等腰直角三角形的一个直角边向量为 $(u,v)$，另一个取其逆时针旋转 $90^\circ$ 后的向量 $(-v,u)$。两端点在椭圆 $x^2+4y^2=4$ 上，故
+
+$$
+u+\frac{u^2}{4}+v^2=0,\qquad
+-v+\frac{v^2}{4}+u^2=0
+$$
+
+令 $s=-u>0$，由两式得
+
+$$
+s=\frac{s^2}{4}+v^2,\qquad
+v=\frac{v^2}{4}+s^2
+$$
+
+相减后得到 $(s-v)\left(1+\dfrac34(s+v)\right)=0$，所以 $s=v$，再代回得 $s=4/5$。两直角边长度平方均为
+
+$$
+s^2+v^2=\frac{32}{25}
+$$
+
+三角形面积为
+
+$$
+\frac12\left(\frac{32}{25}\right)=\frac{16}{25}
+$$
+【答案】$\dfrac{16}{25}$。
+
+【条目 LC-03-046｜doc-007236｜2009 全国大纲卷Ⅱ 第16题｜gaokao/2009/2009_数学真题_全国2文_含解析.md】
+【题目】设 $OA$ 是球 $O$ 的半径，$M$ 是 $OA$ 的中点，过 $M$ 且与 $OA$ 成 $45^\circ$ 角的平面截球 $O$ 的表面得到圆 $C$。若圆 $C$ 的面积等于 $\dfrac{7\pi}{4}$，则球 $O$ 的表面积等于\gkblank{}。
+【解析】设球半径为 $R$。截面平面到球心的距离为
+$\dfrac R2\sin45^\circ=R/\sqrt8$。由截面面积
+$7\pi/4$：
+
+$$
+\frac74=R^2-\frac{R^2}{8}=\frac78R^2,
+$$
+
+得 $R^2=2$，球面面积为 $8\pi$。
+【答案】$8$
+
+【条目 LC-03-047｜doc-005325｜2006 辽宁卷（题签原文） 第19题｜gaokao/2006/2006_数学真题_辽宁文_含解析.md】
+【题目】已知正方形 \(ABCD\)，\(E\)、\(F\) 分别是边 \(AB\)、\(CD\) 的中点，将 \(\triangle ADE\) 沿 \(DE\) 折起，如图所示，记二面角 \(A-DE-C\) 的大小为 \(\theta\)（\(0<\theta<\pi\)）。
+
+(1) 证明：\(BF\parallel\) 平面 \(ADE\)；
+
+(2) 若 \(\triangle ACD\) 为正三角形，试判断点 \(A\) 在平面 \(BCDE\) 内的射影 \(G\) 是否在直线 \(EF\) 上，证明你的结论，并求角 \(\theta\) 的余弦值。
+
+图稿：依据固定候选 PDF 第 1 页 Q19 重绘的折叠前后示意
+【解析】#### (1)
+
+取折叠后固定平面 $BCDE$ 为 $z=0$，令正方形边长为 a，并设
+\[
+D=(0,0,0),\ C=(a,0,0),\ B=(a,a,0),\ E=(a/2,a,0),\ F=(a/2,0,0).
+\]
+在折叠前 $BF\parallel DE$，折叠轴 DE 上的点不动，B、F 也都位于固定平面 $BCDE$，故折后直线 BF 仍平行于平面内的 DE 方向。由于 B 不在 DE 上，BF 不与平面 ADE 重合或相交，故 $BF\parallel$ 平面 ADE。
+
+#### (2)
+
+$\triangle ACD$ 为正三角形，所以 $AD=AC=CD=a$。折叠保留 $AE=a/2$。设折后
+\[
+A=(x,y,z),\quad AD=AC=a,\quad AE=a/2.
+\]
+由 $AD^2=AC^2$ 得 $x=a/2$。再联立
+\[
+x^2+y^2+z^2=a^2,\qquad
+(x-a/2)^2+(y-a)^2+z^2=a^2/4
+\]
+得 $y=3a/4$、$z^2=3a^2/16$。点 A 在 $z=0$ 平面内的正射影为 $G=(a/2,3a/4,0)$，而直线 EF 满足 $x=a/2,z=0$，故 $G\in EF$。
+
+求二面角时，将 $\overrightarrow{DA}$ 与 $\overrightarrow{DC}$ 投影到垂直于 DE 的平面。令 DE 的单位方向向量
+\[
+\mathbf u=\frac{(1,2,0)}{\sqrt5}.
+\]
+两投影分别为
+\[
+\mathbf v_A=\overrightarrow{DA}-(\overrightarrow{DA}\cdot\mathbf u)\mathbf u
+=(a/10,-a/20,\pm\sqrt3a/4),\quad
+\mathbf v_C=\overrightarrow{DC}-(\overrightarrow{DC}\cdot\mathbf u)\mathbf u
+=(4a/5,-2a/5,0).
+\]
+于是 $\mathbf v_A\cdot\mathbf v_C=a^2/10$、$|\mathbf v_A|=a/\sqrt5$、$|\mathbf v_C|=2a/\sqrt5$，故
+\[
+\cos\theta=\frac{\mathbf v_A\cdot\mathbf v_C}{|\mathbf v_A||\mathbf v_C|}=\frac14.
+\]
+
+图稿：依据固定候选 PDF 第 1 页 Q19 重绘的折叠前后示意
+【答案】（1）：$BF\parallel$ 平面 $ADE$。
+
+【条目 LC-03-048｜doc-005410｜2006 陕西卷文（题签原文） 第16题｜gaokao/2006/2006_数学真题_陕西文_含解析.md】
+【题目】水平桌面 \(\alpha\) 上放有 4 个半径均为 \(2R\) 的球，且相邻的球都相切（球心的连线构成正方形）。在这 4 个球的上面放 1 个半径为 \(R\) 的小球，它和下面的 4 个球恰好都相切，则小球的球心到水平桌面 \(\alpha\) 的距离是 ______。
+【解析】设四个大球球心为正方形四顶点，正方形边长为 $4R$。小球球心到每个大球球心的距离均为 $R+2R=3R$；由于到四顶点等距，其在正方形平面上的投影是正方形中心。中心至任一顶点的水平距离为正方形对角线的一半，即 $2\sqrt2R$。若小球球心到该平面的垂直距离为 $h$，则
+\[
+h^2+(2\sqrt2R)^2=(3R)^2,
+\]
+故 $h=R$。大球球心距桌面为 $2R$，所以小球球心距桌面为 $2R+h=3R$。
+【答案】3R。
+
+【条目 LC-03-049｜doc-010336｜2015 上海文 第19题｜gaokao/2015/2015_数学真题_上海文_含解析.md】
+【题目】如图，圆锥的顶点为 \(P\)，底面圆心为 \(O\)，底面的一条直径为 \(AB\)，\(C\) 为半圆弧 \(\overset{\frown}{AB}\) 的中点，\(E\) 为劣弧 \(\overset{\frown}{CB}\) 的中点，已知 \(PO=2\)，\(OA=1\)，求三棱锥 \(P-AOC\) 的体积，并求异面直线 \(PA\) 与 \(OE\) 所成角的余弦值．
+
+题图：圆锥
+【解析】以底面为 \(xOy\) 平面、\(O\) 为原点、\(OP\) 为 \(z\) 轴建立空间直角坐标系，则 \(O(0,0,0)\)、\(A(1,0,0)\)、\(B(-1,0,0)\)、\(P(0,0,2)\)。因 \(C\) 为半圆弧 \(\overset{\frown}{AB}\) 的中点，故 \(OC\perp AB\)，且 \(|OC|=OA=1\)，可取 \(C(0,1,0)\)（改取另一侧的 \(C(0,-1,0)\) 只是关于平面 \(PAB\) 的镜像，两问结论都不变）。
+
+由 \(OC\perp AB\) 与 \(OA\subset AB\) 得 \(OC\perp OA\)，故 \(\triangle AOC\) 是以 \(OA\)、\(OC\) 为直角边、两直角边长均为 \(1\) 的直角三角形，
+\[
+S_{\triangle AOC}=\frac{1}{2}\cdot OA\cdot OC=\frac{1}{2}.
+\]
+又 \(PO\perp\) 底面，以 \(\triangle AOC\) 为底面时三棱锥的高即为 \(PO=2\)，所以三棱锥 \(P-AOC\) 的体积为
+\[
+V_{P-AOC}=\frac{1}{3}S_{\triangle AOC}\cdot PO=\frac{1}{3}\times\frac{1}{2}\times2=\frac{1}{3}.
+\]
+
+（验证：改用混合积独立核算——以 \(P\) 为起点，\(\overrightarrow{PA}=(1,0,-2)\)、\(\overrightarrow{PO}=(0,0,-2)\)、\(\overrightarrow{PC}=(0,1,-2)\)，算得 \(\overrightarrow{PO}\times\overrightarrow{PC}=(2,0,0)\)，于是
+\[
+V_{P-AOC}=\frac{1}{6}\left|\overrightarrow{PA}\cdot(\overrightarrow{PO}\times\overrightarrow{PC})\right|=\frac{1}{6}\left|(1,0,-2)\cdot(2,0,0)\right|=\frac{1}{6}\times2=\frac{1}{3},
+\]
+与「底×高」所得一致；几何上该四面体是长方体 \([0,1]\times[0,1]\times[0,2]\)（体积 \(2\)）的一个角块，体积为 \(\dfrac{2}{6}=\dfrac{1}{3}\)，亦相符。）
+
+因 \(E\) 为劣弧 \(\overset{\frown}{CB}\) 的中点，故 \(OE\) 平分 \(\angle COB\)；又 \(OC\perp AB\)，\(\angle COB=90^{\circ}\)，所以
+\[
+\angle COE=\angle EOB=45^{\circ}.
+\]
+以 \(\overrightarrow{OA}\)、\(\overrightarrow{OC}\) 为底面内的两个正交方向，得
+\[
+\overrightarrow{OE}=\left(-\frac{\sqrt2}{2},\ \frac{\sqrt2}{2},\ 0\right),\qquad \overrightarrow{PA}=(1,0,-2).
+\]
+于是 \(\overrightarrow{PA}\cdot\overrightarrow{OE}=-\dfrac{\sqrt2}{2}\)，\(|\overrightarrow{PA}|=\sqrt{1^{2}+2^{2}}=\sqrt5\)，\(|\overrightarrow{OE}|=1\)。异面直线所成角取锐角，用向量夹角公式的绝对值：
+\[
+\cos\theta=\frac{\left|\overrightarrow{PA}\cdot\overrightarrow{OE}\right|}{|\overrightarrow{PA}|\cdot|\overrightarrow{OE}|}=\frac{\sqrt2/2}{\sqrt5}=\frac{\sqrt2}{2\sqrt5}=\frac{\sqrt{10}}{10}.
+\]
+
+（验证：把 \(C\) 改取在半圆弧的另一侧重算——\(C(0,-1,0)\)、\(E\left(-\dfrac{\sqrt2}{2},-\dfrac{\sqrt2}{2},0\right)\)，仍有 \(\overrightarrow{PA}\cdot\overrightarrow{OE}=-\dfrac{\sqrt2}{2}\)，结果不变（两次数值均为 \(0.316227766\ldots\)）；另按正交基（沿 \(OA\)、沿 \(OC\)、沿 \(OP\)）逐分量相加核对：三项点积只有第一项 \(1\times(-\sin45^{\circ})\) 非零，故 \(\left|\overrightarrow{PA}\cdot\overrightarrow{OE}\right|=\sin45^{\circ}=\dfrac{\sqrt2}{2}\)，除以 \(|\overrightarrow{PA}|=\sqrt5\) 得同一值，排除了漏乘模长或误取分量的错误。）
+【答案】\(V_{P-AOC}=\dfrac{1}{3}\)；\(\cos\theta=\dfrac{\sqrt{10}}{10}\)。
+
+【条目 LC-03-050｜doc-007410｜2009 普通高考安徽卷 第18题｜gaokao/2009/2009_数学真题_安徽文_含解析.md】
+【题目】已知椭圆 $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$（$a>b>0$）的离心率为 $\dfrac{\sqrt3}{3}$，以原点为圆心、椭圆短半轴长为半径的圆与直线 $y=x+2$ 相切．
+
+（1）求 $a$ 与 $b$；
+
+（2）设该椭圆的左、右焦点分别为 $F_1$ 和 $F_2$，直线 $l_1$ 过 $F_2$ 且与 $x$ 轴垂直，动直线 $l_2$ 与 $y$ 轴垂直，交 $l_1$ 于点 $P$．求线段 $PF_1$ 的垂直平分线与 $l_2$ 的交点 $M$ 的轨迹方程，并指明曲线类型．
+【解析】（1）圆 $x^2+y^2=b^2$ 与直线 $y=x+2$ 相切，圆心到直线的距离等于半径：
+
+$$b=\frac{|0-0+2|}{\sqrt{1^2+(-1)^2}}=\sqrt2 .$$
+
+又
+
+$$e^2=\frac{c^2}{a^2}=1-\frac{b^2}{a^2},$$
+
+由 $e=\frac{\sqrt3}{3}$ 得
+
+$$1-\frac{2}{a^2}=\frac13\ \Longrightarrow\ a^2=3,$$
+
+故 $a=\sqrt3$、$b=\sqrt2$。
+
+（2）$c=\sqrt{a^2-b^2}=1$，故 $F_1(-1,0)$、$F_2(1,0)$，且 $l_1:x=1$。
+
+设 $l_2:y=t$（$t\neq0$），它与 $l_1$ 交于 $P(1,t)$。
+
+$PF_1$ 的中点 $N\left(0,\frac t2\right)$，$PF_1$ 的斜率为
+
+$$k_{PF_1}=\frac{t-0}{1-(-1)}=\frac t2,$$
+
+故 $PF_1$ 的垂直平分线斜率为 $-\frac2t$，方程为
+
+$$y-\frac t2=-\frac2t x .$$
+
+与 $y=t$ 联立：
+
+$$\frac t2=-\frac{2x}{t}\ \Longrightarrow\ x=-\frac{t^2}{4} .$$
+
+故 $M\left(-\frac{t^2}{4},t\right)$，消去 $t$ 得
+
+$$y^2=-4x .$$
+
+轨迹是以原点为顶点、焦点为 $(-1,0)$、开口向左的抛物线。
+【答案】（1）$a=\sqrt3$，$b=\sqrt2$；（2）$y^2=-4x$，是抛物线。
+
+【条目 LC-03-051｜doc-007135｜2009 普通高考上海卷 第6题｜gaokao/2009/2009_数学真题_上海文_含解析.md】
+【题目】若球 $O_1$、$O_2$ 表面积之比 $\dfrac{S_1}{S_2}=4$，则它们的半径之比 $\dfrac{R_1}{R_2}=$______．
+【解析】球表面积 $S=4\pi R^2$，故
+
+$$\frac{S_1}{S_2}=\left(\frac{R_1}{R_2}\right)^2=4\ \Longrightarrow\ \frac{R_1}{R_2}=2 .$$
+【答案】$2$。
+
+【条目 LC-03-052｜doc-009387｜2011 湖南卷 第14题｜gaokao/2011/2011_数学真题_湖南理_含解析.md】
+【题目】在边长为 $1$ 的正三角形 $ABC$ 中，设 $\overrightarrow{BC}=2\overrightarrow{BD}$，$\overrightarrow{CA}=3\overrightarrow{CE}$，则 $\overrightarrow{AD}\cdot\overrightarrow{BE}=$ $\underline{\qquad}$。
+【解析】取 $B(0,0)$，$C(1,0)$，$A\left(\dfrac12,\dfrac{\sqrt3}2\right)$。$D$ 为 $BC$ 中点 $\left(\dfrac12,0\right)$；$E=C+\dfrac13(A-C)=\left(\dfrac56,\dfrac{\sqrt3}6\right)$。
+$$\overrightarrow{AD}=\left(0,-\frac{\sqrt3}2\right),\qquad \overrightarrow{BE}=\left(\frac56,\frac{\sqrt3}6\right),$$
+点积 $=-\dfrac{3}{12}=-\dfrac14$。
+【答案】$-\dfrac14$。
+
+【条目 LC-03-053｜doc-006538｜2008 普通高考天津卷 第22题｜gaokao/2008/2008_数学真题_天津文_含解析.md】
+【题目】已知中心在原点的双曲线 $C$ 的一个焦点是 $F_1(-3,0)$，一条渐近线的方程是 $\sqrt5x-2y=0$。
+
+（1）求双曲线 $C$ 的方程；
+
+（2）若以 $k$（$k\neq0$）为斜率的直线 $l$ 与双曲线 $C$ 相交于两个不同的点 $M$，$N$，线段 $MN$ 的垂直平分线与两坐标轴围成的三角形的面积为 $\dfrac{81}2$，求 $k$ 的取值范围。
+【解析】（1）$c=3$，渐近线斜率 $\dfrac ba=\dfrac{\sqrt5}2$，故 $b^2=\dfrac54a^2$。由 $a^2+b^2=9$：
+
+$$\frac94a^2=9\ \Longrightarrow\ a^2=4,\quad b^2=5,$$
+
+双曲线为 $\dfrac{x^2}4-\dfrac{y^2}5=1$。
+
+（2）设 $l:y=kx+m$。代入双曲线：
+
+$$(5-4k^2)x^2-8kmx-4m^2-20=0.$$
+
+两交点要求 $k^2\neq\dfrac54$ 且
+
+$$\Delta>0\ \Longleftrightarrow\ 5m^2+25-20k^2>0\ \Longleftrightarrow\ m^2>4k^2-5.$$
+
+设中点 $(x_0,y_0)$，由韦达定理
+
+$$x_0=\frac{4km}{5-4k^2},\qquad y_0=\frac{5m}{5-4k^2}.$$
+
+垂直平分线斜率为 $-\dfrac1k$，与两轴的交点横、纵坐标分别为
+
+$$X=x_0+ky_0=\frac{9km}{5-4k^2},\qquad Y=y_0+\frac{x_0}k=\frac{9m}{5-4k^2}.$$
+
+三角形面积
+
+$$\frac12|XY|=\frac{81|k|m^2}{2(5-4k^2)^2}=\frac{81}2,$$
+
+故
+
+$$m^2=\frac{(5-4k^2)^2}{|k|}.$$
+
+代入 $m^2>4k^2-5$。当 $k^2<\dfrac54$ 时右端为负，恒成立；当 $k^2>\dfrac54$ 时需
+
+$$(4k^2-5)^2>(4k^2-5)\sqrt{k^2}\ \Longrightarrow\ 4k^2-5>\sqrt{k^2}.$$
+
+令 $v=|k|$：$4v^2-v-5>0$，即 $(4v-5)(v+1)>0$，故 $v>\dfrac54$。
+
+综上
+
+$$k\in\left(-\infty,-\frac54\right)\cup\left(-\frac{\sqrt5}2,0\right)\cup\left(0,\frac{\sqrt5}2\right)\cup\left(\frac54,+\infty\right).$$
+【答案】（1）$\dfrac{x^2}4-\dfrac{y^2}5=1$；（2）$\left(-\infty,-\dfrac54\right)\cup\left(-\dfrac{\sqrt5}2,0\right)\cup\left(0,\dfrac{\sqrt5}2\right)\cup\left(\dfrac54,+\infty\right)$。
+
+【条目 LC-03-054｜doc-011707｜2018 春季上海卷 第12题｜gaokao/2018/2018_数学真题_春季上海_含解析.md】
+【题目】如图，正方形 $ABCD$ 的边长为 20 米，圆 $O$ 的半径为 1 米，圆心是正方形的中心，点 $P、Q$ 分别在线段 $AD、CB$ 上，若线段 $PQ$ 与圆 $O$ 有公共点，则称点 $Q$ 在点 $P$ 的“盲区”中，已知点 $P$ 以 1.5 米/秒的速度从 $A$ 出发向 $D$ 移动，同时，点 $Q$ 以 1 米/秒的速度从 $C$ 出发向 $B$ 移动，则在点 $P$ 从 $A$ 移动到 $D$ 的过程中，点 $Q$ 在点 $P$ 的盲区中的时长约为 $\underline{\qquad}$ 秒（精确到 0.1）。
+
+图12：正方形、内切圆与线段 $PQ$，按原卷关系矢量重绘，投影不按比例。源页：PDF第1页。
+【解析】盲区运动示意图
+
+按图设正方形坐标为 $A=(0,0)$、$D=(0,20)$、$C=(20,20)$、$B=(20,0)$，时间为 $t$ 秒，则 $P=(0,1.5t)$、$Q=(20,20-t)$，圆心 $O=(10,10)$。直线 $PQ$ 可写为
+$$
+(20-2.5t)x-20y+30t=0。
+$$
+圆心到该直线的距离为 $\dfrac{5t}{\sqrt{(20-2.5t)^2+400}}$。令距离不大于圆半径 $1$，得
+$$
+3t^2+16t-128\leq0。
+$$
+非负时间解为 $0\leq t\leq\dfrac83(\sqrt7-1)\approx4.3887$。在该区间内垂足落在线段 $PQ$ 上，故盲区时长约为 $4.4$ 秒。水平运动坐标会与源图的 $AD$、$CB$ 方向不符，不能据此计算。
+【答案】约 $4.4$ 秒
+
+【条目 LC-03-055｜doc-008583｜2010 湖南文 第13题｜gaokao/2010/2010_数学真题_湖南文_含解析.md】
+【题目】图中的三个直角三角形是一个体积为 $20$ cm$^3$ 的几何体的三视图，则 $h=$ $\underline{\qquad}$ cm。
+
+第13题图：正视图、侧视图与俯视图
+【解析】三视图对应一个三棱锥：正视图是直角边长 $5$、$h$ 的直角三角形，侧视图是直角边长 $6$、$h$ 的直角三角形，俯视图是直角边长 $5$、$6$ 的直角三角形。这三条两两垂直的棱从同一顶点出发，长度分别为 $5$、$6$、$h$，故体积为
+$$V=\frac13\cdot\left(\frac12\cdot5\cdot6\right)\cdot h=5h.$$
+由 $V=20$ 得
+$$5h=20\iff h=4.$$
+检验：$\dfrac13\times15\times4=20$，符合。
+故填 $4$。
+【答案】$4$。
+
+【条目 LC-03-056｜doc-006469｜2008 普通高考四川延考区卷（延考卷） 第19题｜gaokao/2008/2008_数学真题_四川延考区理_含解析.md】
+【题目】（本小题满分 12 分）如图，一张平行四边形的硬纸片 $ABC_0D$ 中，$AD=BD=1$，$AB=\sqrt2$。沿它的对角线 $BD$ 把 $\triangle BDC_0$ 折起，使点 $C_0$ 到达平面 $ABC_0D$ 外点 $C$ 的位置。
+
+（Ⅰ）证明：平面 $ABC_0D\perp$ 平面 $CBC_0$；
+
+（Ⅱ）如果 $\triangle ABC$ 为等腰三角形，求二面角 $A-BD-C$ 的大小。
+
+第19题图
+【解析】（Ⅰ）由 $AD=BD=1$、$AB=\sqrt2$ 得 $AD\perp BD$；由 $BC_0=AD=1$、$DC_0=AB=\sqrt2$ 得 $BD\perp BC_0$。折起时 $BD$ 为折痕，$BC$ 由 $BC_0$ 绕 $BD$ 旋转得到，故 $BD\perp BC$ 仍成立。于是 $BD\perp BC_0$、$BD\perp BC$，即 $BD\perp$ 平面 $CBC_0$；又 $BD\subset$ 平面 $ABC_0D$，故平面 $ABC_0D\perp$ 平面 $CBC_0$。
+
+（Ⅱ）延长 $C_0B$ 到 $E$ 使 $BE=C_0B$，则 $AEBD$ 为正方形，$AE=1$ 且 $AE\parallel BD$，故 $AE\perp$ 平面 $CBC_0$，从而 $AE\perp CE$，$AC^2=AE^2+CE^2>1$。因此 $\triangle ABC$ 为等腰三角形只能是 $AC=AB=\sqrt2$。
+
+此时 $CE=\sqrt{AC^2-AE^2}=1$，又 $BE=BC=1$，故 $\triangle CEB$ 为等边三角形，$\angle CBE=60^\circ$。由于 $AE\perp$ 平面 $CBC_0$，$\angle CBE$ 就是二面角 $A-BD-C$ 的平面角，即所求为 $60^\circ$。
+【答案】（Ⅰ）证明见解析；（Ⅱ）$60^\circ$。
+
+【条目 LC-03-057｜doc-006440｜2008 普通高考四川延考区卷（延期卷） 第12题｜gaokao/2008/2008_数学真题_四川延考区文_含解析.md】
+【题目】在正方体 $ABCD-A_1B_1C_1D_1$ 中，$E$ 是棱 $A_1B_1$ 的中点，则 $A_1B$ 与 $D_1E$ 所成角的余弦值为（　）
+
+（A）$\dfrac{\sqrt5}{10}$
+
+（B）$\dfrac{\sqrt{10}}{10}$
+
+（C）$\dfrac{\sqrt5}5$
+
+（D）$\dfrac{\sqrt{10}}5$
+【解析】以 $A$ 为原点、三条棱为坐标轴，取棱长 $1$：$\overrightarrow{A_1B}=(1,0,-1)$，$E\left(\dfrac12,0,1\right)$，$\overrightarrow{D_1E}=\left(\dfrac12,-1,0\right)$。两向量夹角余弦 $\dfrac{\frac12}{\sqrt2\cdot\frac{\sqrt5}2}=\dfrac{\sqrt{10}}{10}$。
+【答案】B。
+
+【条目 LC-03-058｜doc-008358｜2010 广东文 第6题｜gaokao/2010/2010_数学真题_广东文_含解析.md】
+【题目】若圆心在 $x$ 轴上、半径为 $\sqrt5$ 的圆 $O$ 位于 $y$ 轴左侧，且与直线 $x+2y=0$ 相切，则圆 $O$ 的方程是（　）
+
+（A）$(x-\sqrt5)^2+y^2=5$
+
+（B）$(x+\sqrt5)^2+y^2=5$
+
+（C）$(x-5)^2+y^2=5$
+
+（D）$(x+5)^2+y^2=5$
+【解析】设圆心为 $(h,0)$。圆位于 $y$ 轴左侧，故 $h<0$。
+
+圆心到直线 $x+2y=0$ 的距离等于半径：
+
+$$\frac{|h|}{\sqrt{1+4}}=\sqrt5
+\iff \frac{|h|}{\sqrt5}=\sqrt5
+\iff |h|=5.$$
+
+故 $h=-5$，圆方程为
+
+$$(x+5)^2+y^2=5.$$
+
+故选 D。
+【答案】D。
+
+【条目 LC-03-059｜doc-011965｜2019 全国 I 卷 · 理科 第12题｜gaokao/2019/2019_数学真题_理_含解析.md】
+【题目】已知三棱锥 $P\text{-}ABC$ 的四个顶点在球 $O$ 的球面上，$PA=PB=PC$，$\triangle ABC$ 是边长为 $2$ 的正三角形，$E$，$F$ 分别是 $PA$，$AB$ 的中点，$\angle CEF=90^\circ$，则球 $O$ 的体积为（　　）
+
+ A．$8\sqrt6\pi$　　B．$4\sqrt6\pi$　　C．$2\sqrt6\pi$　　D．$\sqrt6\pi$
+【解析】**第一步，理解条件 $\angle CEF=90^\circ$ 的实质。**
+
+$E$、$F$ 分别是 $PA$、$AB$ 的中点，故 $EF$ 是 $\triangle PAB$ 的**中位线**：
+$$EF\parallel PB$$
+
+因此
+$$\angle CEF=90^\circ\iff CE\perp EF\iff CE\perp PB$$
+
+**第二步，建系。**
+
+由 $PA=PB=PC$ 且 $\triangle ABC$ 是正三角形，$P$ 在过 $\triangle ABC$ **中心的垂线**上（正三棱锥）。
+
+设 $\triangle ABC$ 的中心为原点。边长 $2$ 的正三角形，中心到顶点的距离为
+$$\frac{2}{\sqrt3}$$
+
+$$A\left(0,\ \frac2{\sqrt3},\ 0\right),\quad B\left(-1,\ -\frac1{\sqrt3},\ 0\right),\quad C\left(1,\ -\frac1{\sqrt3},\ 0\right),\quad P(0,0,h)$$
+
+（验证 $|AB|=\sqrt{1+\left(\dfrac2{\sqrt3}+\dfrac1{\sqrt3}\right)^{2}}=\sqrt{1+3}=2$ ✓）
+
+**第三步，用条件求 $h$。**
+$$E=\frac{P+A}2=\left(0,\ \frac1{\sqrt3},\ \frac h2\right),\qquad F=\frac{A+B}2=\left(-\frac12,\ \frac1{2\sqrt3},\ 0\right)$$
+
+$$\overrightarrow{EC}=C-E=\left(1,\ -\frac2{\sqrt3},\ -\frac h2\right),\qquad \overrightarrow{EF}=F-E=\left(-\frac12,\ -\frac1{2\sqrt3},\ -\frac h2\right)$$
+
+由 $\overrightarrow{EC}\cdot\overrightarrow{EF}=0$：
+$$-\frac12+\frac2{\sqrt3}\times\frac1{2\sqrt3}+\frac{h^{2}}4=0$$
+
+$$-\frac12+\frac13+\frac{h^{2}}4=0\ \Longrightarrow\ \frac{h^{2}}4=\frac16\ \Longrightarrow\ h^{2}=\frac23$$
+
+$$h=\frac{\sqrt6}3$$
+
+**第四步，求外接球半径。**
+
+球心在轴上，设 $O(0,0,z)$。由 $|OA|=|OP|$：
+$$\underbrace{\frac43+z^{2}}_{|OA|^{2}}=\underbrace{(h-z)^{2}}_{|OP|^{2}}=h^{2}-2hz+z^{2}$$
+
+$$\frac43=\frac23-2hz\ \Longrightarrow\ 2hz=-\frac23\ \Longrightarrow\ z=-\frac1{3h}=-\frac1{\sqrt6}$$
+
+$$R^{2}=\frac43+z^{2}=\frac43+\frac16=\frac{8+1}6=\frac32\ \Longrightarrow\ R=\frac{\sqrt6}2$$
+
+**第五步，求体积。**
+$$V=\frac43\pi R^{3}=\frac43\pi\times\left(\frac{\sqrt6}2\right)^{3}=\frac43\pi\times\frac{6\sqrt6}8=\sqrt6\,\pi$$
+
+> **方法总结**：正三棱锥的外接球问题，标准路线是"**以底面中心为原点建系 → 球心必在轴上 → 由 $|OA|=|OP|$ 解出球心高度 $z$ → 代入求 $R$**"。本题的额外一步是先用 $\angle CEF=90^\circ$ 确定锥高 $h$，其中"中位线 $EF\parallel PB$"是理解条件的钥匙。
+【答案】D（$\sqrt6\pi$）
+
+【条目 LC-03-060｜doc-005641｜2007 普通高考四川卷 第11题｜gaokao/2007/2007_数学真题_四川理_含解析.md】
+【题目】如图，$l_1$、$l_2$、$l_3$ 是同一平面内的三条平行直线，$l_1$ 与 $l_2$ 间的距离是 $1$，$l_2$ 与 $l_3$ 间的距离是 $2$，正三角形 $ABC$ 的三个顶点分别在 $l_1$、$l_2$、$l_3$ 上，则 $\triangle ABC$ 的边长是（　）
+
+第11题图
+
+（A）$2\sqrt3$
+
+（B）$\frac{4\sqrt6}{3}$
+
+（C）$\frac{3-\sqrt7}{4}$
+
+（D）$\frac{2-\sqrt{21}}{3}$
+【解析】置三平行线为 $y=0$（$l_2$）、$y=1$（$l_1$）、$y=3$（$l_3$），设 $A(a,0)$、$B(b,1)$、$C(c,3)$，边长为 $s$。记 $p=b-a$、$q=c-b$，则 $c-a=p+q$，三边平方为
+
+$$p^{2}+1=q^{2}+4=(p+q)^{2}+9=s^{2}.$$
+
+由 $p^{2}+1=q^{2}+4$ 得 $p^{2}-q^{2}=3$；由 $q^{2}+4=(p+q)^{2}+9$ 得 $p^{2}+2pq=-5$，即 $2pq=-q^{2}-8$。平方消去 $p$，记 $t=q^{2}>0$：
+
+$$4p^{2}q^{2}=(q^{2}+8)^{2}\ \Longrightarrow\ 4t(t+3)=(t+8)^{2}\ \Longrightarrow\ 3t^{2}-4t-64=0,$$
+
+解得 $t=\frac{16}{3}$，于是
+
+$$s^{2}=q^{2}+4=\frac{16}{3}+4=\frac{28}{3},\qquad s=\frac{2\sqrt{21}}{3}.$$
+
+取 $q=-\frac{4}{\sqrt3}$、$p=\frac{5}{\sqrt3}$，即 $A(0,0)$、$B\left(\frac{5}{\sqrt3},1\right)$、$C\left(\frac{1}{\sqrt3},3\right)$，三边确为 $\frac{2\sqrt{21}}{3}$。
+
+四个印刷选项依次为 $2\sqrt3\approx3.464$、$\frac{4\sqrt6}{3}\approx3.266$、$\frac{3-\sqrt7}{4}\approx0.089$、$\frac{2-\sqrt{21}}{3}\approx-0.861$，无一等于 $\frac{2\sqrt{21}}{3}\approx3.055$。另有几何下界可作独立佐证：正三角形在任一方向上的投影跨度不超过边长，而三顶点在垂直于平行线方向的跨距已达 $3$，故 $s\geqslant3$，后两项按印面数值在几何上不可能。按所给距离，本题四个选项无一正确。
+
+还需说明一点：仅凭文字条件并不唯一。若 $l_1$、$l_3$ 都落在 $l_2$ 同侧（仍满足「$l_1$ 与 $l_2$ 相距 $1$、$l_2$ 与 $l_3$ 相距 $2$」），则 $s=2$ 也满足三边相等；只有依据原图（三线依次相距 $1$、$2$，$A$、$B$、$C$ 分别落在 $l_1$、$l_2$、$l_3$ 上）才锁定 $\frac{2\sqrt{21}}{3}$，故本题不可去图。
+
+（数值验算：$s^{2}=\frac{28}{3}$ 也可由「正三角形三顶点在任一方向上的投影两两差的平方和为 $\frac32s^{2}$」得到——$1^{2}+2^{2}+3^{2}=14=\frac32s^{2}$，同样给出 $s^{2}=\frac{28}{3}$，与代数解一致。）
+
+【源疑点：原页 (C)、(D) 分别印作 $\frac{3-\sqrt7}{4}$（$\approx0.089$）与 $\frac{2-\sqrt{21}}{3}$（$\approx-0.861$）。$A$、$C$ 分处 $l_1$、$l_3$ 上，$|AC|\geqslant3$，两式按印面数值都不可能为边长；按所给距离正解为 $\frac{2\sqrt{21}}{3}\approx3.055$，四项无一相符，(D) 与正解仅差一个根号，疑为误印。照录原页，不擅改。】
+【答案】U
+
+【条目 LC-03-061｜doc-003522｜2004 北京卷 第5题｜gaokao/2004/2004_数学真题_北京文_含解析.md】
+【题目】从长度分别为 $1, 2, 3, 4, 5$ 的五条线段中，任取三条的不同取法共有 $n$ 种．在这些取法中，以取出的三条线段为边可组成的钝角三角形的个数为 $m$，则 $\dfrac{m}{n}$ 等于（　　）
+
+（A）$\dfrac{1}{10}$　　（B）$\dfrac{1}{5}$　　（C）$\dfrac{3}{10}$　　（D）$\dfrac{2}{5}$
+【解析】从五条线段 $1, 2, 3, 4, 5$ 中任取三条，所有可能取法的总数为：
+$$
+n=\mathrm{C}_5^3=\frac{5\times 4\times 3}{3\times 2\times 1}=10.
+$$
+根据三角形形成条件（任意两边之和大于第三边）及钝角三角形判定（较小两边平方和小于最大边平方），逐一检验这 10 种组合：
+1. $(1,2,3)$：$1+2=3$，不能构成三角形；
+2. $(1,2,4)$：$1+2=3<4$，不能构成三角形；
+3. $(1,2,5)$：$1+2=3<5$，不能构成三角形；
+4. $(1,3,4)$：$1+3=4$，不能构成三角形；
+5. $(1,3,5)$：$1+3=4<5$，不能构成三角形；
+6. $(1,4,5)$：$1+4=5$，不能构成三角形；
+7. $(2,3,4)$：$2+3=5>4$，能构成三角形；且 $2^2+3^2=4+9=13<4^2=16$，满足较小两边平方和小于最大边平方，因此为钝角三角形；
+8. $(2,3,5)$：$2+3=5$，不能构成三角形；
+9. $(2,4,5)$：$2+4=6>5$，能构成三角形；且 $2^2+4^2=4+16=20<5^2=25$，满足较小两边平方和小于最大边平方，因此为钝角三角形；
+10. $(3,4,5)$：$3+4=7>5$，$3^2+4^2=25=5^2$，为直角三角形。
+符合条件的钝角三角形只有 $(2,3,4)$ 和 $(2,4,5)$ 共 $m=2$ 个。
+因此：
+$$
+\frac{m}{n}=\frac{2}{10}=\frac{1}{5}.
+$$
+故选 B。
+【答案】B
+
+【条目 LC-03-062｜doc-007729｜2009 普通高考湖北卷 第9题｜gaokao/2009/2009_数学真题_湖北理_含解析.md】
+【题目】设球的半径为时间 $t$ 的函数 $R(t)$．若球的体积以均匀速度 $c$ 增长，则球的表面积的增长速度与球半径（　）
+
+（A）成正比，比例系数为 $c$
+
+（B）成正比，比例系数为 $2c$
+
+（C）成反比，比例系数为 $c$
+
+（D）成反比，比例系数为 $2c$
+【解析】球的体积与表面积分别为
+
+$$V=\frac43\pi R^3,\qquad S=4\pi R^2.$$
+
+已知体积以均匀速度 $c$ 增长，即 $\dfrac{\mathrm dV}{\mathrm dt}=c$。由链式法则
+
+$$\frac{\mathrm dV}{\mathrm dt}=4\pi R^2\frac{\mathrm dR}{\mathrm dt}=c\quad\Longrightarrow\quad\frac{\mathrm dR}{\mathrm dt}=\frac{c}{4\pi R^2}.$$
+
+于是表面积的增长速度
+
+$$\frac{\mathrm dS}{\mathrm dt}=8\pi R\frac{\mathrm dR}{\mathrm dt}=8\pi R\cdot\frac{c}{4\pi R^2}=\frac{2c}{R}.$$
+
+它与球半径 $R$ 成反比，比例系数为 $2c$，选（D）。
+【答案】D。
+
+【条目 LC-03-063｜doc-005135｜2006 江西理 第19题｜gaokao/2006/2006_数学真题_江西理_含解析.md】
+【题目】如图，已知 $\triangle ABC$ 是边长为 1 的正三角形，$M、N$ 分别是边 $AB、AC$ 上的点，线段 $MN$ 经过 $\triangle ABC$ 的中心 $G$。设 $\angle MGA=\alpha\ \left(\dfrac\pi3\leqslant\alpha\leqslant\dfrac{2\pi}3\right)$。
+
+(1) 试将 $\triangle AGM、\triangle AGN$ 的面积（分别记为 $S_1$ 与 $S_2$）表示为 $\alpha$ 的函数；
+
+(2) 求 $y=\dfrac1{S_1^2}+\dfrac1{S_2^2}$ 的最大值与最小值。
+
+图稿：正三角形 $ABC$、中心 $G$、线段 $MN$ 与角 $\alpha$
+【解析】#### (1)
+
+正三角形中心 $G$ 到顶点的距离为 $AG=\sqrt3/3$。由图中角关系及正弦定理，
+$$
+S_1=\frac{\sin\alpha}{12\sin(150^\circ-\alpha)},\qquad
+S_2=\frac{\sin\alpha}{12\sin(\alpha-30^\circ)}.
+$$
+
+#### (2)
+
+化简得 $y=144(1+1/(1-\cos2\alpha))$。区间 $\alpha\in[60^\circ,120^\circ]$ 上 $\cos2\alpha\in[-1,-1/2]$，故最小值 $216$（$\alpha=90^\circ$），最大值 $240$（区间端点）。
+【答案】（1）：$S_1=\frac{\sin\alpha}{12\sin(150^\circ-\alpha)}$，$S_2=\frac{\sin\alpha}{12\sin(\alpha-30^\circ)}$。
+
+【条目 LC-03-064｜doc-012222｜2022 全国乙理 第18题｜gaokao/2022/2022_数学真题_全国乙理_含解析.md】
+【题目】如图，四面体 $ABCD$ 中，$AD\perp CD$，$AD=CD$，$\angle ADB=\angle BDC$，$E$ 为 $AC$ 的中点。
+
+ (1) 证明：平面 $BED\perp$ 平面 $ACD$；
+
+ (2) 设 $AB=BD=2,\angle ACB=60^\circ$，点 $F$ 在 $BD$ 上，当 $\triangle AFC$ 的面积最小时，求 $CF$ 与平面 $ABD$ 所成的角的正弦值。
+
+> 图示说明：按源卷四面体示意独立重绘（非按比例）。
+
+第 18 题四面体示意图
+>
+> 页码：PDF 第 1 页 / 纸面第 1165 页。
+【解析】**(1) 证明**
+
+取 $D=(0,0,0),A=(s,0,0),C=(0,s,0)$，其中 $s=AD=CD$。由 $\angle ADB=\angle BDC$ 和 $AD=CD$，可知 $B$ 到 $DA,DC$ 两方向的夹角相等，故可写 $B=(u,u,v)$。$DE$ 的方向为 $(1,1,0)$，$DB=(u,u,v)$ 也在平面 $x=y$ 内，且 $E=(s/2,s/2,0)$。因此平面 $BED$ 就是 $x=y$，其法向量平行 $(1,-1,0)$，与平面 $ACD$ 的法向量 $(0,0,1)$ 垂直，故两平面垂直。
+
+**(2) 解**
+
+$AB=BD$ 给 $u=s/2$。由 $BD=2$ 得 $s^2/2+v^2=4$；又
+$$
+\cos\angle ACB=\frac{\overrightarrow{CA}\cdot\overrightarrow{CB}}{|CA||CB|}
+=\frac{s}{2\sqrt2}=\frac12,
+$$
+故 $s=\sqrt2,v^2=3$。令 $F=tB$（$0\le t\le1$）。点 $F$ 到直线 $AC$ 的距离平方为 $(1-t)^2+3t^2$，因此 $[AFC]$ 最小时 $t=1/4$。
+
+取 $v=\sqrt3$（取负号不影响正弦），则
+$$
+A=(\sqrt2,0,0),\ B=(\tfrac1{\sqrt2},\tfrac1{\sqrt2},\sqrt3),\
+C=(0,\sqrt2,0),\ F=(\tfrac{\sqrt2}8,\tfrac{\sqrt2}8,\tfrac{\sqrt3}4).
+$$
+平面 $ABD$ 的法向量可取 $\boldsymbol n=(0,-\sqrt6,1)$，$|\boldsymbol n|=\sqrt7$；$\overrightarrow{CF}\cdot\boldsymbol n=2\sqrt3$，$|CF|=\sqrt7/2$。线面角 $\theta$ 满足
+$$
+\sin\theta=\frac{|\overrightarrow{CF}\cdot\boldsymbol n|}{|CF||\boldsymbol n|}=\frac{4\sqrt3}{7}.
+$$
+【答案】（1）：见解析版
+
+【条目 LC-03-065｜doc-008415｜2010 春季上海卷 第21题｜gaokao/2010/2010_数学真题_春季上海_含解析.md】
+【题目】（本题满分 14 分）本题共有 2 个小题，第 1 小题满分 6 分，第 2 小题满分 8 分。：
+
+已知地球的半径约为 $6371$ 千米。上海的位置约为东经 $121^\circ$、北纬 $31^\circ$，大连的位置为东经 $121^\circ$、北纬 $39^\circ$，里斯本的位置约为西经 $10^\circ$、北纬 $39^\circ$。
+
+（1）若飞机以平均速度 $720$ 千米/小时飞行，则从上海到大连的最短飞行时间约为多少小时（飞机飞行高度忽略不计，结果精确到 $0.1$ 小时）？
+
+（2）求大连与里斯本之间的球面距离（结果精确到 $1$ 千米）。
+
+第21题图：地球、北极南极、上海与大连所在经线、里斯本
+【解析】（1）上海（东经 $121^\circ$、北纬 $31^\circ$）与大连（东经 $121^\circ$、北纬 $39^\circ$）在同一经线上，故同在一个大圆（经线圈）上，最短航线即该大圆的劣弧。球心角等于纬度差
+$$\angle AOB=39^\circ-31^\circ=8^\circ=\frac{8\pi}{180}\ \text{rad}.$$
+弧长（球面距离）
+$$l=6371\times\frac{8\pi}{180}\approx6371\times0.139626\approx889.56\ \text{千米}.$$
+飞行时间
+$$t=\frac{889.56}{720}\approx1.236\ \text{小时},$$
+精确到 $0.1$ 小时为 $1.2$ 小时。
+量级检验：赤道一周约 $4.0\times10^4$ 千米，$8^\circ$ 约占 $\dfrac8{360}$，即约 $890$ 千米，与上面一致。
+
+（2）记球心为 $O$，大连为 $B$（北纬 $39^\circ$、东经 $121^\circ$），里斯本为 $C$（北纬 $39^\circ$、西经 $10^\circ$）。两地纬度相同，经度差
+$$\Delta\lambda=121^\circ-\left(-10^\circ\right)=131^\circ.$$
+以球心为原点、地轴为 $z$ 轴建系，单位球面上
+$$\begin{aligned}
+B&=\left(\cos39^\circ\cos121^\circ,\ \cos39^\circ\sin121^\circ,\ \sin39^\circ\right),\\
+C&=\left(\cos39^\circ\cos\left(-10^\circ\right),\ \cos39^\circ\sin\left(-10^\circ\right),\ \sin39^\circ\right).
+\end{aligned}$$
+由数量积
+$$\cos\angle BOC=\sin^239^\circ+\cos^239^\circ\cos131^\circ.$$
+代入 $\sin39^\circ\approx0.629320$，$\cos39^\circ\approx0.777146$，$\cos131^\circ\approx-0.656059$：
+$$\cos\angle BOC\approx0.396044+0.603956\times\left(-0.656059\right)\approx0.396044-0.396230\approx-1.87\times10^{-4}.$$
+故
+$$\angle BOC=\arccos\left(-1.87\times10^{-4}\right)\approx90.011^\circ,$$
+球面距离
+$$s=6371\times\frac{90.011\pi}{180}\approx6371\times1.570993\approx10009\ \text{千米}.$$
+交叉核对（同纬度小圆法）：北纬 $39^\circ$ 圈的半径为 $r\cos39^\circ$，弦长
+$$BC=2r\cos39^\circ\sin\frac{131^\circ}{2}=2\times6371\times0.777146\times\sin65.5^\circ\approx9011\ \text{千米},$$
+由 $\sin\dfrac{\angle BOC}{2}=\dfrac{BC}{2r}=\cos39^\circ\sin65.5^\circ\approx0.707166$ 得 $\dfrac{\angle BOC}{2}\approx45.007^\circ$，即 $\angle BOC\approx90.01^\circ$，与上面一致。
+【源疑点】卷内解答用“过 $B$ 作与赤道平面平行的截面”的余弦定理算法，得 $\angle BOC\approx90.01^\circ$、球面距离约 $10009$ 千米；本稿用球面余弦定理独立算出同一结果（未四舍五入前约 $10008.8$ 千米），两者不矛盾。
+【答案】（1）约 $1.2$ 小时；（2）约 $10009$ 千米。
+
+【条目 LC-03-066｜doc-011203｜2016 春季上海 第14题｜gaokao/2016/2016_数学真题_春季上海_含解析.md】
+【题目】半径为 1 的球的表面积为（　）
+
+（A）\(\pi\)　（B）\(\dfrac{4}{3}\pi\)　（C）\(2\pi\)　（D）\(4\pi\)
+【解析】球表面积 \(S=4\pi r^{2}=4\pi\times 1^{2}=4\pi\)。
+【答案】D
+
+【条目 LC-03-067｜doc-008615｜2010 福建文 第3题｜gaokao/2010/2010_数学真题_福建文_含解析.md】
+【题目】若一个底面是正三角形的三棱柱的正视图如图所示，则其侧面积等于（　）
+（A）$\sqrt3$
+（B）$2$
+（C）$2\sqrt3$
+（D）$6$
+第3题图：底面为正三角形的三棱柱的正视图
+【解析】正三棱柱直立放置时，正视图是矩形：矩形的高等于侧棱长，矩形的宽等于底面正三角形在视线垂直方向上的投影宽度，矩形内的竖线是正对视线的侧棱（即三角形一个顶点所在的棱）。
+图中正视图宽 $2$（分为 $1$ 与 $1$）、高 $1$，竖线位于正中，说明底面正三角形的边长为 $2$（此时投影宽度恰等于边长）、侧棱长为 $1$。
+侧面积等于底面周长乘侧棱长：
+$$S_{\text{侧}}=3\times2\times1=6.$$
+逐项排除：$\sqrt3$ 是单个底面的面积，$2\sqrt3$ 是两个底面的面积和，$2$ 既非侧面积也非表面积；只有 $6$ 正确。（本题问侧面积；若问表面积则为 $6+2\sqrt3$，不在选项中。）
+故选 D。
+【答案】D。
+
+【条目 LC-03-068｜doc-011733｜2018 江苏 第17题｜gaokao/2018/2018_数学真题_江苏_含解析.md】
+【题目】某农场有一块农田，如图所示，它的边界由圆 $O$ 的一段圆弧 $MPN$（$P$ 为此圆弧的中点）和线段 $MN$ 构成。已知圆 $O$ 的半径为 40 米，点 $P$ 到 $MN$ 的距离为 50 米。现规划在此农田上修建两个温室大棚，大棚 I 内的地块形状为矩形 $ABCD$，大棚 II 内的地块形状为 $\triangle CDP$，要求 $A, B$ 均在线段 $MN$ 上，$C, D$ 均在圆弧上。设 $OC$ 与 $MN$ 所成的角为 $\theta$。
+
+（1） 用 $\theta$ 分别表示矩形 $ABCD$ 和 $\triangle CDP$ 的面积，并确定 $\sin\theta$ 的取值范围；
+
+（2） 若大棚 I 内种植甲种蔬菜，大棚 II 内种植乙种蔬菜，且甲、乙两种蔬菜的单位面积年产值之比为 $4 : 3$。求当 $\theta$ 为何值时，能使甲、乙两种蔬菜的年总产值最大。
+
+题图：农田大棚温室
+【解析】**(1) 解析**
+连结 $PO$ 并延长交线段 $MN$ 于点 $H$。
+由圆的对称性可知 $PH \perp MN$ 且 $H$ 为 $MN$ 的中点。
+因为圆 $O$ 的半径 $R = 40$ 米，点 $P$ 到 $MN$ 的距离为 $PH = 50$ 米，
+所以圆心 $O$ 到线段 $MN$ 的距离为：
+$$OH = PH - PO = 50 - 40 = 10\text{ 米}.$$
+过点 $O$ 作线段 $MN$ 的平行线 $l_O$，分别交 $BC, AD$ 于点 $E, F$。
+因为 $OC$ 与 $MN$ 所成的角为 $\theta$，所以 $\angle COE = \theta$。
+在 $\text{Rt}\triangle OCE$ 中，已知 $OC = 40$：
+$$OE = 40\cos\theta, \quad CE = 40\sin\theta.$$
+根据对称性，$CD = 2OE = 80\cos\theta$。
+矩形 $ABCD$ 的高为：
+$$BC = CE + EB = CE + OH = 40\sin\theta + 10.$$
+故矩形 $ABCD$ 的面积为：
+$$S_1 = CD \cdot BC = 80\cos\theta(40\sin\theta + 10) = 800(4\sin\theta\cos\theta + \cos\theta)\text{ 平方米}.$$
+对于 $\triangle CDP$，底边长为 $CD = 80\cos\theta$，
+点 $P$ 到底边 $CD$ 的距离（三角形的高）为：
+$$h = PO - CE = 40 - 40\sin\theta = 40(1 - \sin\theta).$$
+故 $\triangle CDP$ 的面积为：
+$$S_2 = \frac{1}{2} CD \cdot h = \frac{1}{2} \times 80\cos\theta \times 40(1 - \sin\theta) = 1600(\cos\theta - \sin\theta\cos\theta)\text{ 平方米}.$$
+确定 $\sin\theta$ 的取值范围：
+过点 $N$ 作 $GN \perp MN$ 交圆弧于点 $G$。
+此时矩形退化为两端垂线，在直角三角形中 $\sin\theta_0 = \dfrac{OH}{R} = \dfrac{10}{40} = \dfrac{1}{4}$；
+当点 $C$ 趋近于弧中点 $P$ 时，点 $C, D$ 趋近重合，$\sin\theta < 1$。
+故要使实际能搭建出满足条件的矩形 $ABCD$ 与 $\triangle CDP$，$\sin\theta$ 的取值范围为：
+$$\left[\frac{1}{4}, 1\right).$$
+
+**(2) 解析**
+已知甲、乙两种蔬菜的单位面积年产值之比为 $4 : 3$，
+设甲种蔬菜的单位面积年产值为 $4k$，乙种蔬菜的单位面积年产值为 $3k$（其中 $k > 0$ 为常数）。
+则两种蔬菜的年总产值为：
+$$\begin{aligned}
+W(\theta) &= 4k \cdot S_1 + 3k \cdot S_2 \\
+&= 4k \times 800(4\sin\theta\cos\theta + \cos\theta) + 3k \times 1600(\cos\theta - \sin\theta\cos\theta) \\
+&= 3200k(4\sin\theta\cos\theta + \cos\theta) + 4800k(\cos\theta - \sin\theta\cos\theta) \\
+&= 1600k \cos\theta \left[2(4\sin\theta + 1) + 3(1 - \sin\theta)\right] \\
+&= 1600k \cos\theta (5\sin\theta + 5) \\
+&= 8000k \cos\theta (\sin\theta + 1).
+\end{aligned}$$
+设函数 $f(\theta) = \cos\theta(\sin\theta + 1)$，其中 $\sin\theta \in \left[\dfrac{1}{4}, 1\right)$。
+求导数：
+$$\begin{aligned}
+f'(\theta) &= -\sin\theta(\sin\theta + 1) + \cos\theta \cdot \cos\theta \\
+&= -\sin^2\theta - \sin\theta + \cos^2\theta \\
+&= -\sin^2\theta - \sin\theta + (1 - \sin^2\theta) \\
+&= -2\sin^2\theta - \sin\theta + 1 \\
+&= -(2\sin\theta - 1)(\sin\theta + 1).
+\end{aligned}$$
+因为 $\sin\theta \in \left[\dfrac{1}{4}, 1\right)$，故 $\sin\theta + 1 > 0$。
+令 $f'(\theta) = 0$，解得：
+$$2\sin\theta - 1 = 0 \iff \sin\theta = \frac{1}{2} \iff \theta = \frac{\pi}{6}.$$
+- 当 $\theta \in \left[\theta_0, \dfrac{\pi}{6}\right)$ 时，$\sin\theta < \dfrac{1}{2}$，$f'(\theta) > 0$，$f(\theta)$ 单调递增；
+- 当 $\theta \in \left(\dfrac{\pi}{6}, \dfrac{\pi}{2}\right)$ 时，$\sin\theta > \dfrac{1}{2}$，$f'(\theta) < 0$，$f(\theta)$ 单调递减。
+因此，当 $\theta = \dfrac{\pi}{6}$ 时，$f(\theta)$ 取得最大值，年总产值 $W(\theta)$ 亦取得最大值。
+答：当 $\theta = \dfrac{\pi}{6}$ 时，能使甲、乙两种蔬菜的年总产值最大。
+【答案】（1）：矩形 $ABCD$ 的面积为 $800(4\sin\theta\cos\theta+\cos\theta)$ 平方米，$\triangle CDP$ 的面积为 $1600(\cos\theta-\sin\theta\cos\theta)$ 平方米，$\sin\theta$ 的取值范围是 $\left[\dfrac{1}{4}, 1\right)$。
+
+【条目 LC-03-069｜doc-005775｜2007 普通高考山东卷 第15题｜gaokao/2007/2007_数学真题_山东理_含解析.md】
+【题目】与直线 $x+y-2=0$ 和曲线 $x^2+y^2-12x-12y+54=0$ 都相切的半径最小的圆的标准方程是______。
+【解析】把已知圆配方：
+
+$$x^2+y^2-12x-12y+54=0\iff(x-6)^2+(y-6)^2=18,$$
+
+圆心 $C(6,6)$，半径 $R=3\sqrt2$。
+
+圆心到直线 $x+y-2=0$ 的距离为
+
+$$d=\frac{|6+6-2|}{\sqrt2}=\frac{10}{\sqrt2}=5\sqrt2.$$
+
+设所求圆半径为 $r$、圆心为 $O'$。它与直线相切，故 $O'$ 到直线的距离为 $r$；它与已知圆相切，且要使 $r$ 最小，应夹在直线与已知圆之间，故 $O'$ 到 $C$ 的距离为 $r+R$。由于 $O'$ 在 $C$ 到直线的垂线段上，
+
+$$r+(r+R)=d,\qquad 2r+3\sqrt2=5\sqrt2,\qquad r=\sqrt2.$$
+
+垂足为 $C$ 沿法向量方向移动 $d$：
+
+$$\text{垂足}=(6,6)-5(1,1)=(1,1).$$
+
+圆心 $O'$ 在垂足到 $C$ 的方向上距垂足 $r=\sqrt2$，即
+
+$$O'=(1,1)+\sqrt2\cdot\frac{(1,1)}{\sqrt2}=(2,2).$$
+
+故所求圆的标准方程为
+
+$$(x-2)^2+(y-2)^2=2.$$
+
+（判断要点：所求圆与已知圆外切且与直线相切，圆心必在过 $C$ 且垂直于直线的直线上；若误判为内切会得到不同的半径。）
+【答案】$(x-2)^2+(y-2)^2=2$。
+
+【条目 LC-03-070｜doc-010354｜2015 上海理 第14题｜gaokao/2015/2015_数学真题_上海理_含解析.md】
+【题目】在锐角三角形 \(ABC\) 中，\(\tan A=\dfrac{1}{2}\)，\(D\) 为边 \(BC\) 上的点，\(\triangle ABD\) 与 \(\triangle ACD\) 的面积分别为 2 和 4．过 \(D\) 作 \(DE\perp AB\) 于 \(E\)，\(DF\perp AC\) 于 \(F\)，则 \(\overrightarrow{DE}\cdot\overrightarrow{DF}=\)______．
+【解析】取 \(A\) 为原点，记 \(\hat{u}\)、\(\hat{v}\) 为 \(\overrightarrow{AB}\)、\(\overrightarrow{AC}\) 方向的单位向量，\(\alpha=\angle A\)。由 \(\tan\alpha=\dfrac{1}{2}\) 及 \(ABC\) 为锐角三角形得
+\[
+\cos\alpha=\frac{2}{\sqrt{5}},\qquad \sin\alpha=\frac{1}{\sqrt{5}}.
+\]
+
+\(\triangle ABD\) 与 \(\triangle ACD\) 分别以 \(BD\)、\(DC\) 为底且共用由 \(A\) 引出的高，故面积之比等于底长之比：
+\[
+BD:DC=[ABD]:[ACD]=2:4=1:2,
+\]
+即 \(D\) 是 \(BC\) 上满足 \(BD:DC=1:2\) 的分点，
+\[
+D=\frac{2B+C}{3}.
+\]
+记 \(AB=c\)、\(AC=b\)，则 \(B=c\hat{u}\)、\(C=b\hat{v}\)，故
+\[
+D=\frac{2c\hat{u}+b\hat{v}}{3}.
+\]
+
+\(E\) 是 \(D\) 在直线 \(AB\) 上的投影、\(F\) 是 \(D\) 在直线 \(AC\) 上的投影，由 \(\hat{u}\cdot\hat{v}=\cos\alpha\) 得
+\[
+E=\frac{2c+b\cos\alpha}{3}\hat{u},\qquad F=\frac{2c\cos\alpha+b}{3}\hat{v},
+\]
+于是
+\[
+\overrightarrow{DE}=E-D=\frac{b}{3}\left(\cos\alpha\,\hat{u}-\hat{v}\right),\qquad
+\overrightarrow{DF}=F-D=\frac{2c}{3}\left(\cos\alpha\,\hat{v}-\hat{u}\right).
+\]
+两者作内积，用 \(\hat{u}\cdot\hat{u}=\hat{v}\cdot\hat{v}=1\)、\(\hat{u}\cdot\hat{v}=\cos\alpha\) 化简得
+\[
+\overrightarrow{DE}\cdot\overrightarrow{DF}=\frac{2bc}{9}\left(\cos^{3}\alpha-\cos\alpha\right).
+\]
+
+再由 \([ABC]=[ABD]+[ACD]=2+4=6\) 及面积公式
+\[
+[ABC]=\frac{1}{2}bc\sin\alpha=6\ \Longrightarrow\ bc=\frac{12}{\sin\alpha}=12\sqrt{5}.
+\]
+代入 \(\cos\alpha=\dfrac{2}{\sqrt{5}}\)，得
+\[
+\cos^{3}\alpha-\cos\alpha=\frac{8}{5\sqrt{5}}-\frac{2}{\sqrt{5}}=-\frac{2}{5\sqrt{5}},
+\]
+故
+\[
+\overrightarrow{DE}\cdot\overrightarrow{DF}=\frac{2\times12\sqrt{5}}{9}\times\left(-\frac{2}{5\sqrt{5}}\right)=-\frac{16}{15}.
+\]
+（验证：取锐角情形 \(b=5\)、\(c=\dfrac{12\sqrt{5}}{5}\approx5.3666\)（满足 \(bc=12\sqrt{5}\)，此时三边长约为 \(2.408,5,5.367\)，确为锐角三角形），按坐标法算出 \(E,F\)，得 \(\overrightarrow{DE}\cdot\overrightarrow{DF}=-1.06666666=-\dfrac{16}{15}\)；再用另一条路径 \(\overrightarrow{DE}\cdot\overrightarrow{DF}=-|DE||DF|\cos\alpha=-\dfrac{b\sin\alpha}{3}\cdot\dfrac{2c\sin\alpha}{3}\cos\alpha=-\dfrac{2bc}{9}\sin^{2}\alpha\cos\alpha\) 复核，得同一数值；另取不同的 \((b,c)\)（保持乘积 \(bc=12\sqrt{5}\)）重算，结果同为 \(-1.06667\)，与 \(b,c\) 的具体取值无关。）
+【答案】\(-\dfrac{16}{15}\)
+
+【条目 LC-03-071｜doc-012113｜2021 全国甲卷（理科） 第8题｜gaokao/2021/2021_数学真题_全国甲理_含解析.md】
+【题目】2020 年 12 月 8 日，中国和尼泊尔联合公布珠穆朗玛峰最新高程为 $8848.86$（单位：m）。三角高程测量法是珠峰高程测量方法之一。如图是三角高程测量法的一个示意图，现有 $A$，$B$，$C$ 三点，且 $A$，$B$，$C$ 在同一水平面上的投影 $A'$，$B'$，$C'$ 满足 $\angle A'C'B'=45^\circ$，$\angle A'B'C'=60^\circ$。由 $C$ 点测得 $B$ 点的仰角为 $15^\circ$，$BB'$ 与 $CC'$ 的差为 $100$；由 $B$ 点测得 $A$ 点的仰角为 $45^\circ$，则 $A$，$C$ 两点到水平面 $A'B'C'$ 的高度差 $AA'-CC'$ 约为（$\sqrt3\approx1.732$）（　　）
+
+ A．$346$　　B．$373$　　C．$446$　　D．$473$
+【解析】设 $d=C'B'$。由 $C$ 到 $B$ 的仰角及高度差，
+$$
+\tan15^\circ=\frac{100}{d},\qquad d=100\cot15^\circ=100(2+\sqrt3).
+$$
+在水平投影三角形中，第三角为 $75^\circ$。正弦定理给出
+$$
+A'B'=d\frac{\sin45^\circ}{\sin75^\circ}
+=100(2+\sqrt3)(\sqrt3-1)=100(1+\sqrt3).
+$$
+由 $B$ 看向 $A$ 的仰角为 $45^\circ$，所以 $AA'-BB'=A'B'$。再加上 $BB'-CC'=100$：
+$$
+AA'-CC'=A'B'+100=100(2+\sqrt3)\approx373.2\text{ m}.
+$$
+按题目选项取 B。
+【答案】B
+
+【条目 LC-03-072｜doc-005062｜2006 春季上海卷 第11题｜gaokao/2006/2006_数学真题_春季上海_含解析.md】
+【题目】已知直线 $l$ 过点 $P(2,1)$，且与 $x$ 轴、$y$ 轴的正半轴分别交于 $A、B$ 两点，$O$ 为坐标原点，则三角形 $OAB$ 面积的最小值为 $\underline{\qquad}$。
+【解析】设直线 $l$ 与正半轴的截距分别为 $A=(u,0)$、$B=(0,v)$，其中 $u,v>0$。由截距式及 $P(2,1)\in l$，有 $\dfrac2u+\dfrac1v=1$，于是 $u>2$ 且 $v=\dfrac{u}{u-2}$。三角形面积
+\[
+S=\frac{uv}{2}=\frac{u^2}{2(u-2)}.
+\]
+由 $\dfrac{u^2}{u-2}-8=\dfrac{(u-4)^2}{u-2}\geq0$，得 $S\geq4$；当 $u=4$、$v=2$ 时取等号。
+【答案】$4$
+
+【条目 LC-03-073｜doc-007684｜2009 普通高考浙江卷 第7题｜gaokao/2009/2009_数学真题_浙江理_含解析.md】
+【题目】设向量 $\boldsymbol a$，$\boldsymbol b$ 满足：$|\boldsymbol a|=3$，$|\boldsymbol b|=4$，$\boldsymbol a\cdot\boldsymbol b=0$．以 $\boldsymbol a$，$\boldsymbol b$，$\boldsymbol a-\boldsymbol b$ 的模为边长构成三角形，则它的边与半径为 $1$ 的圆的公共点个数最多为（　）
+
+（A）$3$
+
+（B）$4$
+
+（C）$5$
+
+（D）$6$
+【解析】由 $\boldsymbol a\cdot\boldsymbol b=0$ 得 $|\boldsymbol a-\boldsymbol b|^2=|\boldsymbol a|^2+|\boldsymbol b|^2=9+16=25$，即 $|\boldsymbol a-\boldsymbol b|=5$。三边为 $3$，$4$，$5$，是直角三角形，其内切圆半径 $r=\dfrac{3+4-5}{2}=1$。
+
+半径为 $1$ 的圆与一条边所在直线交于两点，须圆心到该直线距离小于 $1$。若三条边的直线都被交于两点，圆心到三边距离就都小于 $1$；但三角形内到三边距离都不超过内切圆半径 $1$ 的点只有内心（三距离恰为 $1$），故三边不可能同时各交两点。于是至少有两条边各至多交两点、第三条边至多相切（$1$ 点）或不相交，公共点至多 $4$ 个。
+
+$4$ 个可以实现：以直角顶点为原点、两直角边为坐标轴，取圆心 $(0.9,0.9)$，圆与 $x$ 轴交于 $x=0.9\pm\sqrt{1-0.81}=0.9\pm0.4359$，即 $0.464$ 与 $1.336$，都在 $[0,4]$ 内；与 $y$ 轴交于 $0.464$ 与 $1.336$，都在 $[0,3]$ 内；而到斜边 $3x+4y=12$ 的距离为 $\dfrac{|2.7+3.6-12|}{5}=1.14>1$，不与斜边相交。共 $4$ 个公共点。
+【答案】B。
+
+【条目 LC-03-074｜doc-010972｜2016 全国2理 第19题｜gaokao/2016/2016_数学真题_全国2理_含解析.md】
+【题目】如图，菱形 \(ABCD\) 的对角线 \(AC\) 与 \(BD\) 交于点 \(O\)，\(AB=5,\ AC=6\)，点 \(E,F\) 分别在 \(AD,CD\) 上，\(AE=CF=\dfrac54\)，\(EF\) 交 \(BD\) 于点 \(H\)。将三角形 \(DEF\) 沿 \(EF\) 折到三角形 \(D'EF\) 的位置，\(OD'=\sqrt{10}\)。
+
+图稿
+
+ (1) 证明：\(D'H\perp\) 平面 \(ABCD\)；
+
+ (2) 求二面角 \(B-D'-A-C\) 的正弦值。
+【解析】#### (1)
+
+取底面位于 \(z=0\)，设
+\[
+O=(0,0,0),\quad A=(-3,0,0),\quad C=(3,0,0),\quad B=(0,4,0),\quad D=(0,-4,0).
+\]
+由 \(AE=CF=\frac54\)，得 \(E=(-\frac94,-1,0)\)、\(F=(\frac94,-1,0)\)，所以 \(EF\) 的中点 \(H=(0,-1,0)\)，且 \(DH=3\)、\(OH=1\)。折叠后 \(E,F\) 不动；由于 \(DE=DF\)，点 \(D'\) 在 \(EF\) 的垂直平分面内。该平面由 \(BD\) 与垂直于底面的方向张成。折叠保持长度，故 \(D'H=DH=3\)；又 \(OD'=\sqrt{10}\)，于是 \(OD'^2=OH^2+D'H^2\)，三角形 \(OHD'\) 在 \(H\) 处直角，故 \(D'H\perp BD\)。在上述垂直平分面内，垂直于 \(BD\) 的方向垂直于底面，因此 \(D'H\perp\) 平面 \(ABCD\)。
+
+#### (2)
+
+可取折后 \(D'=(0,-1,3)\)。平面 \(BD'A\)、\(D'AC\) 的法向量可分别取
+\[
+\boldsymbol n_1=(-4,3,5),\qquad \boldsymbol n_2=(0,3,1).
+\]
+其模分别为 \(\sqrt{50}\)、\(\sqrt{10}\)，内积绝对值为 14。故两平面夹角的余弦绝对值为
+\[
+\frac{|\boldsymbol n_1\cdot\boldsymbol n_2|}{\|\boldsymbol n_1\|\|\boldsymbol n_2\|}=\frac{14}{\sqrt{50}\sqrt{10}}=\frac7{5\sqrt5}.
+\]
+所求正弦为
+\[
+\sqrt{1-\frac{49}{125}}=\frac{2\sqrt{95}}{25}.
+\]
+【答案】（1）：\(D'H\perp\) 平面 \(ABCD\)

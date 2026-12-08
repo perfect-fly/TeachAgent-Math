@@ -1,0 +1,111 @@
+{
+  "responses_sha256": "814d934895adef628aae8e64ce62dbceabeb47bfc505e75eaf84e2ce7153ccce",
+  "summary": {
+    "cases": 2,
+    "over_32768": 2,
+    "first_reply_pass": 2,
+    "correct_locators": 6,
+    "correct_derivations": 6,
+    "final_correct": 2
+  },
+  "items": [
+    {
+      "id": "NLC-01",
+      "prompt_tokens": 39812,
+      "completion_attempts": 1,
+      "steps": [
+        {
+          "part": "A",
+          "locator": "NLC-01-006",
+          "document": "doc-010231",
+          "value": "1",
+          "source_matches": true,
+          "derivation_correct": true,
+          "note": "用焦点与准线等距列 x₀+1/4=(5/4)x₀。"
+        },
+        {
+          "part": "B",
+          "locator": "NLC-01-031",
+          "document": "doc-012100",
+          "value": "8",
+          "source_matches": true,
+          "derivation_correct": true,
+          "note": "由椭圆焦点距离和矩形条件，邻边和为 8、平方和为 48，算得面积 8。"
+        },
+        {
+          "part": "C",
+          "locator": "NLC-01-063",
+          "document": "doc-011864",
+          "value": "4",
+          "source_matches": true,
+          "derivation_correct": true,
+          "note": "焦点到准线距离为 2，半径平方为 4。"
+        }
+      ],
+      "packet_title_matches": [
+        [],
+        [
+          "NLC-01-031"
+        ],
+        [
+          "NLC-01-063"
+        ]
+      ],
+      "also_in_retrieval": [
+        "doc-010231",
+        "doc-012100",
+        "doc-011864"
+      ],
+      "final": "13",
+      "final_correct": true
+    },
+    {
+      "id": "NLC-02",
+      "prompt_tokens": 39811,
+      "completion_attempts": 1,
+      "steps": [
+        {
+          "part": "A",
+          "locator": "NLC-02-005",
+          "document": "doc-010238",
+          "value": "6",
+          "source_matches": true,
+          "derivation_correct": true,
+          "note": "代入指定第一问的通项 aₙ=(n+2)/2。"
+        },
+        {
+          "part": "B",
+          "locator": "NLC-02-041",
+          "document": "doc-012093",
+          "value": "7",
+          "source_matches": true,
+          "derivation_correct": true,
+          "note": "用相邻两项段之和的比值 q²=1/2，推出第六项和为 7。"
+        },
+        {
+          "part": "C",
+          "locator": "NLC-02-064",
+          "document": "doc-007666",
+          "value": "15",
+          "source_matches": true,
+          "derivation_correct": true,
+          "note": "用公比 1/2 分别写 S₄ 和 a₄，再相除得 15。"
+        }
+      ],
+      "packet_title_matches": [
+        [],
+        [
+          "NLC-02-041"
+        ],
+        []
+      ],
+      "also_in_retrieval": [
+        "doc-010238",
+        "doc-012093",
+        "doc-007666"
+      ],
+      "final": "11/3",
+      "final_correct": true
+    }
+  ]
+}

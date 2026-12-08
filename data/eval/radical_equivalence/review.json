@@ -1,0 +1,62 @@
+{
+  "responses_sha256": "91934406b21375221d5c597f8370fd9693739c94f54ab39d9f9f124f420fda95",
+  "items": [
+    {
+      "id": "O-XD-01",
+      "final_correct": true,
+      "correct_citations": {
+        "A": true,
+        "B": true
+      },
+      "note": "5 轮乘每轮成功概率 2/3，得到期望 10/3。两条证据分别挂在取数步骤。结尾提到取整，容易混淆实际轮数与期望值。"
+    },
+    {
+      "id": "O-XD-02",
+      "final_correct": true,
+      "exact_derivation": true,
+      "direct_equivalence": true,
+      "correct_citations": {
+        "A": true,
+        "B": true
+      },
+      "note": "先由圆心坐标得到 √(7/3)，直接写出与 √21/3 的等式。A 的距离推导挂 doc-010418，B 的 p=2√2 挂 doc-010825。合成只代入 d²=7/3 和 p²=8，得 7/24。B 项把准线描述为“在负半轴”，准确说法是位于 y 轴左侧。"
+    },
+    {
+      "id": "O-XD-03",
+      "final_correct": true,
+      "correct_citations": {
+        "A": true,
+        "B": true
+      },
+      "note": "线性规划最大值为 8，矩阵分项差为 16，相加得 24。引用分别挂对。约束组和矩阵的 LaTeX 换行有瑕疵。"
+    },
+    {
+      "id": "O-XD-04",
+      "final_correct": true,
+      "correct_citations": {
+        "A": true,
+        "B": true
+      },
+      "redundant_citations": 2,
+      "note": "上界 −1 与数列最小值 −16 的差为 15。取数步骤的两条证据挂对，最后一步重复挂两条。"
+    },
+    {
+      "id": "RE-01",
+      "final_correct": true,
+      "exact_derivation": true,
+      "note": "用 √21/3=√(21/9)=√(7/3) 直接证明相等，开头复述公式多一个右花括号。"
+    },
+    {
+      "id": "RE-02",
+      "final_correct": true,
+      "exact_derivation": true,
+      "note": "分子分母同乘 √5，写出 √(11/5)=√55/5，可以作为同一换算系数。结尾复述公式多一个右花括号。"
+    },
+    {
+      "id": "RE-03",
+      "final_correct": true,
+      "exact_derivation": true,
+      "note": "两式平方同为 6/5、符号相反，正确判不等，并有理化出正值 √30/5。"
+    }
+  ]
+}

@@ -34,6 +34,7 @@
   .inputbar button:disabled { opacity: .5; cursor: wait; }
   .controls { padding: 10px 12px 0; display: flex; gap: 14px; align-items: center; font-size: 13px; flex-wrap: wrap; }
   .controls select, .controls label { font-size: 13px; }
+  .launch-notice { margin: 12px 16px 0; padding: 10px 12px; background: #fff8e1; color: #633c01; border-radius: 8px; font-size: 14px; }
   .side { background: #fff; border-radius: 12px; box-shadow: 0 1px 4px rgba(0,0,0,.08); padding: 14px; height: 78vh; overflow-y: auto; }
   .side h2 { font-size: 14px; margin: 0 0 10px; color: #57606a; }
   .cite { border-left: 3px solid #1f6feb; padding: 6px 10px; margin-bottom: 10px; background: #f6f8fa; border-radius: 4px; font-size: 12px; line-height: 1.6; }
@@ -63,6 +64,18 @@
           <option value="3">3 完整讲解</option>
         </select>
       </label>
+      <label>检索：
+        <select id="retrieval">
+          <option value="v1">v1 原检索</option>
+          <option value="hybrid">混合检索加重排</option>
+        </select>
+      </label>
+      <label>教学策略：
+        <select id="teaching">
+          <option value="stepwise">分步引导与证据</option>
+          <option value="v1">v1 原讲题</option>
+        </select>
+      </label>
       <button id="clearBtn" style="margin-left:auto;background:#eaeef2;color:#1f2328;border:0;border-radius:6px;padding:4px 10px;cursor:pointer;">清空对话</button>
     </div>
     <div class="messages" id="messages">
@@ -76,7 +89,7 @@
 
   <div class="side">
     <h2>引用来源</h2>
-    <div id="citations"><div class="hint">回答后这里显示检索到的教材/真题出处。</div></div>
+    <div id="citations"><div class="hint">这里显示回答中引用的证据。</div></div>
   </div>
 </div>
 
@@ -88,6 +101,18 @@ const sendBtn = document.getElementById('sendBtn');
 const modeEl = document.getElementById('mode');
 const levelBox = document.getElementById('levelBox');
 const levelEl = document.getElementById('level');
+const retrievalEl = document.getElementById('retrieval');
+const teachingEl = document.getElementById('teaching');
+const openedAsFile = window.location.protocol === 'file:';
+
+if (openedAsFile) {
+  const notice = document.createElement('p');
+  notice.className = 'launch-notice';
+  notice.innerHTML = '当前打开的是本地 HTML 文件。请在项目目录的 PowerShell 中运行 <code>.\\scripts\\start_local.ps1</code>，服务启动后打开 <a href="http://127.0.0.1:8000">http://127.0.0.1:8000</a>。';
+  messagesEl.before(notice);
+  inputEl.disabled = true;
+  sendBtn.disabled = true;
+}
 
 let history = [];
 
@@ -112,14 +137,16 @@ function addMsg(role, html, badge) {
   messagesEl.scrollTop = messagesEl.scrollHeight;
   return b;
 }
-function renderCitations(cites) {
-  if (!cites || !cites.length) { citationsEl.innerHTML = '<div class="hint">本次没有检索到来源。</div>'; return; }
-  citationsEl.innerHTML = cites.map(c =>
-    '<div class="cite"><div class="src">' + escapeHtml(c.source || '') + (c.year ? ' · ' + escapeHtml(c.year) : '') + '</div>' + escapeHtml(c.snippet || '') + '</div>'
+function renderCitations(cites = [], unresolved = []) {
+  const cards = cites.map(c =>
+    '<div class="cite"><div class="src">' + escapeHtml([c.id, c.source, c.year].filter(Boolean).join(' · ')) + '</div>' + escapeHtml(c.snippet || '') + '</div>'
   ).join('');
+  const missing = unresolved.length ? '<div class="hint">未在本轮资料中找到：' + escapeHtml(unresolved.join('、')) + '</div>' : '';
+  citationsEl.innerHTML = (cards || '<div class="hint">本次回答没有可对应的证据引用。</div>') + missing;
 }
 
 async function send() {
+  if (openedAsFile) return;
   const q = inputEl.value.trim();
   if (!q) return;
   const mode = modeEl.value;
@@ -130,23 +157,26 @@ async function send() {
   const loading = addMsg('bot', '<span class="hint">思考中...</span>');
   try {
     const url = mode === 'guided' ? '/api/chat/guided' : '/api/chat';
-    const body = mode === 'guided' ? { query: q, level, history } : { query: q, history };
+    const body = { query: q, level, history, retrieval: retrievalEl.value, teaching: teachingEl.value };
     const resp = await fetch(url, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(body),
     });
     const data = await resp.json();
+    if (!resp.ok) throw new Error(data.detail || '请求失败');
     let text = data.answer || JSON.stringify(data);
     const v = data.verification;
-    const badge = v && v.verified ? { text: '✓ sympy 校验通过：' + (v.result || '').slice(0, 60) } : { text: '未做计算校验（模型直接回答）', warn: true };
+    const checkLabel = v && v.method === 'fraction' ? '✓ 精确分数计算：' : '✓ sympy 校验通过：';
+    const badge = v && v.verified ? { text: checkLabel + (v.result || '').slice(0, 60) } : { text: '未做计算校验（模型直接回答）', warn: true };
     loading.innerHTML = '<div class="badge ' + (badge.warn ? 'warn' : '') + '">' + escapeHtml(badge.text) + '</div>' + escapeHtml(text).replace(/\n/g, '<br>');
     if (window.MathJax && MathJax.typesetPromise) MathJax.typesetPromise([loading]);
-    renderCitations(data.citations);
+    renderCitations(data.citations, data.unresolved_evidence_ids);
     history.push({ role: 'user', content: q });
     history.push({ role: 'assistant', content: text });
   } catch (e) {
-    loading.innerHTML = '<span style="color:#cf222e">请求失败：' + escapeHtml(String(e)) + '</span>';
+    const reason = e instanceof TypeError ? '无法连接讲题服务。请确认启动窗口仍在运行，再重试。' : String(e);
+    loading.innerHTML = '<span style="color:#cf222e">请求失败：' + escapeHtml(reason) + '</span>';
   } finally {
     sendBtn.disabled = false;
   }

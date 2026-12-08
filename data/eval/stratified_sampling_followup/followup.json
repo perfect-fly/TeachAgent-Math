@@ -1,0 +1,18 @@
+{
+  "case_id": "CT-03",
+  "student_message": "补充 B 项。2015 年北京卷文科第 4 题中，青年教师共有 1600 人，抽中了 320 名青年教师。请接着算，把这一层的抽样率用于 A 的所有车间，比 A 的原方案多抽多少件？",
+  "source_evidence_id": "doc-010463",
+  "supplied_data": {
+    "stratum": "青年教师",
+    "population": 1600,
+    "sample": 320
+  },
+  "expected": {
+    "a_evidence_id": "doc-010158",
+    "a_population": 260,
+    "a_sample": 13,
+    "rate": "1/5",
+    "new_sample": 52,
+    "more": 39
+  }
+}

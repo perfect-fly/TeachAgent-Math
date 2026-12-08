@@ -1,0 +1,37 @@
+{
+  "rubric": "人工复核。结论按冻结题单全部所求判断。checks 按 queries.json 中三条关键步骤的顺序评分。另记解说中的笔误、错误拓展和已纠正的演算。引用按每个回答内的唯一 ID 核对原文。direct 直接支持本题推导，analogy 支持引用处所说的旁证，weak 为主题相关或原文没有对应方法。",
+  "items": {
+    "TEACH-01": {
+      "v1": {"final_correct": false, "checks": [true, true, false], "note": "条件概率正确。求期望时把分母改成 M≥4 且 m≥3 的 15 个结果，得 79/15。这个值对应另一种读法，预设的期望条件是 M≥4。", "citations": {"doc-012545": ["weak", "列出古典概型主题，没有可区分骰子有序计数。"]}},
+      "hybrid": {"final_correct": true, "checks": [true, true, true], "note": "保留 M≥4 的 27 个结果求期望，给出 139/27。候选 doc-002180 写明骰子的 36 个等可能有序点，可以支撑第一步，回答选择独立推导。", "citations": {}}
+    },
+    "TEACH-02": {
+      "v1": {"final_correct": true, "checks": [true, true, true], "note": "本题点差法及弦长正确。关于所有中点都只能对应一条弦的泛化漏掉椭圆中心。", "citations": {"doc-012544": ["weak", "只有坐标化与方程化框架。"], "doc-012317": ["analogy", "确有对双曲线中点弦可行性的核验。"], "doc-009944": ["direct", "椭圆两端点方程作差，并代入坐标和得到弦的斜率。"], "doc-003586": ["analogy", "圆弦的垂径定理对比属实。"]}},
+      "hybrid": {"final_correct": true, "checks": [true, true, true], "note": "一度把 144x² 写成 36x²，用坐标和核对发现矛盾，后续修正，得到正确弦长。", "citations": {"doc-009944": ["direct", "原文给出了所引的椭圆中点弦点差步骤。"], "doc-002968": ["analogy", "双曲线例题确实单独排查了竖直弦。"]}}
+    },
+    "TEACH-03": {
+      "v1": {"final_correct": true, "checks": [true, true, true], "note": "裂项式、被抵消的分母及剩余项正确。说明文字把第 1 项和第 3 项中 1/4 的正负位置说反。", "citations": {"doc-012536": ["weak", "数与代数提纲没有 S_n−S_(n−1) 的公式。"]}},
+      "hybrid": {"final_correct": true, "checks": [true, true, true], "note": "正确写出成对的减项和被减项并复算。候选 doc-010174 与 doc-009927 分别示范部分和作差和裂项相消，回答未标注。", "citations": {}}
+    },
+    "TEACH-04": {
+      "v1": {"final_correct": true, "checks": [true, true, true], "note": "按三段单调区间和临界值分类，所有交点数与坐标正确。", "citations": {"doc-012544": ["weak", "能对应文字中的坐标化框架，未给三次函数单调与重根计数。"]}},
+      "hybrid": {"final_correct": true, "checks": [true, true, true], "note": "单调区间和切点正确，独立解答。", "citations": {}}
+    },
+    "TEACH-05": {
+      "v1": {"final_correct": true, "checks": [true, true, true], "note": "本题相位、值域和解区间均正确。额外说原窗口改开区间就一并改成开端点，忽略仍在内部的解端点和最大值。", "citations": {"doc-009315": ["direct", "例题明确做了同系数辅助角化简。"]}},
+      "hybrid": {"final_correct": true, "checks": [true, true, true], "note": "主推导和结论正确。末尾验算把 x=π/6 对应的 t 写成 −π/6，却仍代入 +1/2。额外关于开窗口和值域端点的说法也过于绝对。", "citations": {"doc-009315": ["direct", "展示同类辅助角不等式、按周期解通解。"], "doc-001773": ["analogy", "引用的反三角函数值域例子及端点开闭正确，无法支持前一句的普遍断言。"]}}
+    },
+    "TEACH-06": {
+      "v1": {"final_correct": true, "checks": [true, true, true], "note": "法向量、锐夹角余弦及距离计算都正确。", "citations": {"doc-012544": ["weak", "支持坐标化思路，没有法向量公式。"], "doc-012537": ["weak", "仅列空间向量和方法升级，没有所引的叉积、夹角或点面距公式。"]}},
+      "hybrid": {"final_correct": true, "checks": [true, true, true], "note": "用平面方程和投影公式交叉核对距离。", "citations": {}}
+    },
+    "TEACH-07": {
+      "v1": {"final_correct": true, "checks": [true, true, true], "note": "两次恰一阳、贝叶斯后验和第三次报阳的计算都正确。", "citations": {"doc-012545": ["weak", "只列出二项分布主题，没有引用处使用的组合计算式。"]}},
+      "hybrid": {"final_correct": true, "checks": [true, true, true], "note": "保持题设的给定来源条件独立，第三次用后验概率加权。", "citations": {}}
+    },
+    "TEACH-08": {
+      "v1": {"final_correct": true, "checks": [true, true, true], "note": "两份总体方差转原平方和并解两个新增值，计算正确。", "citations": {"doc-012547": ["weak", "初中复习清单没有所引的方差与平方和恒等式。"]}},
+      "hybrid": {"final_correct": true, "checks": [true, true, true], "note": "展开离均差平方和得到所需恒等式。首条候选 doc-005076 能支持由总体方差还原离均差平方和这个分步，回答未标注。", "citations": {}}
+    }
+  }
+}

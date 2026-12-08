@@ -1,0 +1,102 @@
+{
+  "all": {
+    "v1": {
+      "ok": 25,
+      "errors": 0,
+      "recorded_failed_requests": 0,
+      "median_ms": 1610.54,
+      "p90_ms": 4115.25,
+      "median_retrieval_ms": 24.59,
+      "median_completion_ms": 1585.04
+    },
+    "current": {
+      "ok": 25,
+      "errors": 0,
+      "recorded_failed_requests": 0,
+      "median_ms": 1154.71,
+      "p90_ms": 3180.74,
+      "median_retrieval_ms": 186.22,
+      "median_completion_ms": 935.4
+    }
+  },
+  "fresh": {
+    "v1": {
+      "ok": 16,
+      "errors": 0,
+      "recorded_failed_requests": 0,
+      "median_ms": 2352.15,
+      "p90_ms": 4575.98,
+      "median_retrieval_ms": 24.14,
+      "median_completion_ms": 2325.65
+    },
+    "current": {
+      "ok": 16,
+      "errors": 0,
+      "recorded_failed_requests": 0,
+      "median_ms": 1191.36,
+      "p90_ms": 2297.18,
+      "median_retrieval_ms": 199.28,
+      "median_completion_ms": 949.15
+    }
+  },
+  "regression": {
+    "v1": {
+      "ok": 9,
+      "errors": 0,
+      "recorded_failed_requests": 0,
+      "median_ms": 1122.07,
+      "p90_ms": 3903.81,
+      "median_retrieval_ms": 24.87,
+      "median_completion_ms": 1093.91
+    },
+    "current": {
+      "ok": 9,
+      "errors": 0,
+      "recorded_failed_requests": 0,
+      "median_ms": 1075.42,
+      "p90_ms": 3292.43,
+      "median_retrieval_ms": 149.54,
+      "median_completion_ms": 923.45
+    }
+  },
+  "hard": {
+    "v1": {
+      "ok": 10,
+      "errors": 0,
+      "recorded_failed_requests": 0,
+      "median_ms": 987.1,
+      "p90_ms": 4115.25,
+      "median_retrieval_ms": 24.31,
+      "median_completion_ms": 959.4
+    },
+    "current": {
+      "ok": 10,
+      "errors": 0,
+      "recorded_failed_requests": 0,
+      "median_ms": 1240.44,
+      "p90_ms": 2297.18,
+      "median_retrieval_ms": 237.72,
+      "median_completion_ms": 929.91
+    }
+  },
+  "missing": {
+    "v1": {
+      "ok": 6,
+      "errors": 0,
+      "recorded_failed_requests": 0,
+      "median_ms": 3614.05,
+      "p90_ms": 4575.98,
+      "median_retrieval_ms": 24.02,
+      "median_completion_ms": 3587.85
+    },
+    "current": {
+      "ok": 6,
+      "errors": 0,
+      "recorded_failed_requests": 0,
+      "median_ms": 1143.47,
+      "p90_ms": 1701.12,
+      "median_retrieval_ms": 163.71,
+      "median_completion_ms": 964.19
+    }
+  }
+}

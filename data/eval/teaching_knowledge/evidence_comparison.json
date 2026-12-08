@@ -1,0 +1,244 @@
+{
+  "query_sha256": "fc969c80b2958c62faa4c4dc096fa24183b7bf92dfd2863f2eb872c50fc1050e",
+  "base_corpus_sha256": "fdb04152ea407d13667a2f9a365d379ee90f395b97249a0c32364ba03c759d5d",
+  "corpus_sha256": "7b706d59107fc889fbdec9b8ba99338922e650b6697c369722fa5cf4adaca7a4",
+  "items": {
+    "TEACH-03": {
+      "target_evidence_id": null,
+      "new_evidence_ranks": {},
+      "new_evidence_cited": [],
+      "before_retrieved": [
+        "doc-011265",
+        "doc-011125",
+        "doc-010404",
+        "doc-006104",
+        "doc-010174",
+        "doc-009927",
+        "doc-004964",
+        "doc-010515"
+      ],
+      "after_retrieved": [
+        "doc-011265",
+        "doc-011125",
+        "doc-010404",
+        "doc-006104",
+        "doc-010174",
+        "doc-009927",
+        "doc-004964",
+        "doc-010515"
+      ],
+      "before_cited": [],
+      "after_cited": []
+    },
+    "TEACH-01": {
+      "target_evidence_id": null,
+      "new_evidence_ranks": {},
+      "new_evidence_cited": [],
+      "before_retrieved": [
+        "doc-002180",
+        "doc-005280",
+        "doc-008403",
+        "doc-011232",
+        "doc-002158",
+        "doc-003738",
+        "doc-007723",
+        "doc-005778"
+      ],
+      "after_retrieved": [
+        "doc-002180",
+        "doc-005280",
+        "doc-008403",
+        "doc-011232",
+        "doc-002158",
+        "doc-003738",
+        "doc-007723",
+        "doc-005778"
+      ],
+      "before_cited": [],
+      "after_cited": [
+        "doc-002180",
+        "doc-002158"
+      ]
+    },
+    "TEACH-04": {
+      "target_evidence_id": null,
+      "new_evidence_ranks": {},
+      "new_evidence_cited": [],
+      "before_retrieved": [
+        "doc-010290",
+        "doc-002552",
+        "doc-009253",
+        "doc-005305",
+        "doc-002574",
+        "doc-009733",
+        "doc-002228",
+        "doc-009722"
+      ],
+      "after_retrieved": [
+        "doc-010290",
+        "doc-002552",
+        "doc-009253",
+        "doc-005305",
+        "doc-002574",
+        "doc-009733",
+        "doc-002228",
+        "doc-009722"
+      ],
+      "before_cited": [],
+      "after_cited": []
+    },
+    "TEACH-06": {
+      "target_evidence_id": null,
+      "new_evidence_ranks": {},
+      "new_evidence_cited": [],
+      "before_retrieved": [
+        "doc-002638",
+        "doc-003362",
+        "doc-005028",
+        "doc-009867",
+        "doc-004529",
+        "doc-009029",
+        "doc-006949",
+        "doc-009392"
+      ],
+      "after_retrieved": [
+        "doc-002638",
+        "doc-003362",
+        "doc-005028",
+        "doc-009867",
+        "doc-004529",
+        "doc-009029",
+        "doc-006949",
+        "doc-009392"
+      ],
+      "before_cited": [],
+      "after_cited": []
+    },
+    "TEACH-02": {
+      "target_evidence_id": null,
+      "new_evidence_ranks": {},
+      "new_evidence_cited": [],
+      "before_retrieved": [
+        "doc-009495",
+        "doc-002948",
+        "doc-009944",
+        "doc-005241",
+        "doc-002968",
+        "doc-002301",
+        "doc-012317",
+        "doc-012348"
+      ],
+      "after_retrieved": [
+        "doc-009495",
+        "doc-002948",
+        "doc-009944",
+        "doc-005241",
+        "doc-002968",
+        "doc-002301",
+        "doc-012317",
+        "doc-012348"
+      ],
+      "before_cited": [
+        "doc-009944",
+        "doc-002968"
+      ],
+      "after_cited": []
+    },
+    "TEACH-05": {
+      "target_evidence_id": null,
+      "new_evidence_ranks": {},
+      "new_evidence_cited": [],
+      "before_retrieved": [
+        "doc-001773",
+        "doc-003183",
+        "doc-005150",
+        "doc-004015",
+        "doc-004036",
+        "doc-004727",
+        "doc-005070",
+        "doc-009315"
+      ],
+      "after_retrieved": [
+        "doc-001773",
+        "doc-003183",
+        "doc-005150",
+        "doc-004015",
+        "doc-004036",
+        "doc-004727",
+        "doc-005070",
+        "doc-009315"
+      ],
+      "before_cited": [
+        "doc-009315",
+        "doc-001773"
+      ],
+      "after_cited": []
+    },
+    "TEACH-07": {
+      "target_evidence_id": "doc-012551",
+      "new_evidence_ranks": {
+        "doc-012551": 8
+      },
+      "new_evidence_cited": [
+        "doc-012551"
+      ],
+      "before_retrieved": [
+        "doc-006101",
+        "doc-005367",
+        "doc-004400",
+        "doc-005176",
+        "doc-007711",
+        "doc-005954",
+        "doc-005156",
+        "doc-005112"
+      ],
+      "after_retrieved": [
+        "doc-006101",
+        "doc-005367",
+        "doc-004400",
+        "doc-005176",
+        "doc-007711",
+        "doc-005954",
+        "doc-005156",
+        "doc-012551"
+      ],
+      "before_cited": [],
+      "after_cited": [
+        "doc-012551"
+      ]
+    },
+    "TEACH-08": {
+      "target_evidence_id": "doc-012550",
+      "new_evidence_ranks": {
+        "doc-012550": 1
+      },
+      "new_evidence_cited": [
+        "doc-012550"
+      ],
+      "before_retrieved": [
+        "doc-005076",
+        "doc-009206",
+        "doc-006268",
+        "doc-006288",
+        "doc-008336",
+        "doc-012406",
+        "doc-010239",
+        "doc-008749"
+      ],
+      "after_retrieved": [
+        "doc-012550",
+        "doc-005076",
+        "doc-009206",
+        "doc-006268",
+        "doc-006288",
+        "doc-008336",
+        "doc-012406",
+        "doc-008749"
+      ],
+      "before_cited": [],
+      "after_cited": [
+        "doc-012550"
+      ]
+    }
+  }
+}

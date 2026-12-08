@@ -1,0 +1,456 @@
+{
+  "benchmark_id": "teachagent-independent-retrieval-v1",
+  "corpus_sha256": "fdb04152ea407d13667a2f9a365d379ee90f395b97249a0c32364ba03c759d5d",
+  "items": [
+    {
+      "id": "RW-01",
+      "group": "student_rewrite",
+      "topic": "函数与方程",
+      "query": "四个备选是 |cos(2x)|、|sin(2x)|、cos(|x|)、sin(|x|)。哪一个能每隔半个 π 重复，并且从 π/4 到 π/2 一路上升？上升区间我容易看反。",
+      "anchor_id": "doc-011793"
+    },
+    {
+      "id": "RW-02",
+      "group": "student_rewrite",
+      "topic": "函数与方程",
+      "query": "画可行区域时我写成 y≤2−x、y≤x+2，同时 x 和 y 都至少是 −1。要让 y−4x 尽量大，该看哪里？",
+      "anchor_id": "doc-011895"
+    },
+    {
+      "id": "RW-03",
+      "group": "student_rewrite",
+      "topic": "函数与方程",
+      "query": "平方、立方根、倒数、平方根的倒数这四种函数，哪一种在 x 为正时随 x 变大而变大，而且把输入取反后输出也取反？",
+      "anchor_id": "doc-010681"
+    },
+    {
+      "id": "RW-04",
+      "group": "student_rewrite",
+      "topic": "函数与方程",
+      "query": "我想让 cos x−sin x 从 −a 一直到 a 都是下降的。区间左右要对称的话，a 最远能取多大？",
+      "anchor_id": "doc-011556"
+    },
+    {
+      "id": "RW-05",
+      "group": "student_rewrite",
+      "topic": "函数与方程",
+      "query": "有个波形是 y=7sin(x−π/6)。从 0 起每隔 π/2 分成四段，到 2π 为止，哪一整段是向上走的？",
+      "anchor_id": "doc-012132"
+    },
+    {
+      "id": "RW-06",
+      "group": "student_rewrite",
+      "topic": "三角函数",
+      "query": "同样是 sin(4x)，我想把相位改成 4x−π/3。原来的波形应该朝哪个方向挪，沿 x 轴挪多少？",
+      "anchor_id": "doc-010627"
+    },
+    {
+      "id": "RW-07",
+      "group": "student_rewrite",
+      "topic": "三角函数",
+      "query": "两个角 a、b 都是锐角，tan(a)=(1+sin b)/cos b。题里给了 2a±b 和 3a±b 四种组合，哪一个刚好是直角？",
+      "anchor_id": "doc-010253"
+    },
+    {
+      "id": "RW-08",
+      "group": "student_rewrite",
+      "topic": "三角函数",
+      "query": "锐角 a 的双倍角满足 tan(2a)=cos(a)/(2−sin(a))。我只想算 tan(a)，这式子从哪儿拆比较好？",
+      "anchor_id": "doc-012114"
+    },
+    {
+      "id": "RW-09",
+      "group": "student_rewrite",
+      "topic": "三角函数",
+      "query": "f(x)=sin(ωx)，ω 大于零；x=π/4 和 x=3π/4 是挨着的两个峰或谷位置。这个间隔怎么反推出 ω？",
+      "anchor_id": "doc-011769"
+    },
+    {
+      "id": "RW-10",
+      "group": "student_rewrite",
+      "topic": "三角函数",
+      "query": "把正弦的两倍减掉双角正弦，就是 2sin x−sin(2x)。横坐标从 0 到 2π，两个端点都算，图线一共有几处碰到 x 轴？",
+      "anchor_id": "doc-011812"
+    },
+    {
+      "id": "RW-11",
+      "group": "student_rewrite",
+      "topic": "数列",
+      "query": "一串等差项从正数起步，往后一项比一项小，公差是负的。随 n 增加，前 n 项总和有没有最高的一次，还是只会一直升或降？",
+      "anchor_id": "doc-010686"
+    },
+    {
+      "id": "RW-12",
+      "group": "student_rewrite",
+      "topic": "数列",
+      "query": "等差数列里第 2 项和第 6 项加起来是 10，第 4 项乘第 8 项得 45。我想求前 5 项的总和，能先抓住哪个中间项？",
+      "anchor_id": "doc-012356"
+    },
+    {
+      "id": "RW-13",
+      "group": "student_rewrite",
+      "topic": "数列",
+      "query": "对等比数列，‘公比为正’和‘前 n 项的累加值逐项变大’，前一件事是后一件事的充分条件、必要条件，还是两者都有？",
+      "anchor_id": "doc-012112"
+    },
+    {
+      "id": "RW-14",
+      "group": "student_rewrite",
+      "topic": "数列",
+      "query": "这组等比数每项都大于零，前四项相加是 15，第五项等于第三项的三倍再加首项的四倍。第三个数是多少？",
+      "anchor_id": "doc-011835"
+    },
+    {
+      "id": "RW-15",
+      "group": "student_rewrite",
+      "topic": "数列",
+      "query": "有一组正项等比数，第一个是 1。前五项的总和比前 3 项总和的五倍少 4。这样能确定前四项加起来是多少吗？",
+      "anchor_id": "doc-012379"
+    },
+    {
+      "id": "RW-16",
+      "group": "student_rewrite",
+      "topic": "解析几何",
+      "query": "横轴开口的标准双曲线，e=√5。它的一条渐近线穿过圆心 (2,3)、半径 1 的圆，留在圆里的那段直线有多长？",
+      "anchor_id": "doc-012382"
+    },
+    {
+      "id": "RW-17",
+      "group": "student_rewrite",
+      "topic": "解析几何",
+      "query": "在 y²=4x 的抛物线上挑点 A，焦点叫 F，x 轴上另有 B=(3,0)。如果 A 到 F 和 B 到 F 一样远，怎么求 A 到 B 的距离？",
+      "anchor_id": "doc-012187"
+    },
+    {
+      "id": "RW-18",
+      "group": "student_rewrite",
+      "topic": "解析几何",
+      "query": "y²=4x 的准线同时截到一条横向双曲线的两条渐近线。两截点相距原点到焦点距离的四倍，这条双曲线的 e 能算出来吗？",
+      "anchor_id": "doc-011899"
+    },
+    {
+      "id": "RW-19",
+      "group": "student_rewrite",
+      "topic": "解析几何",
+      "query": "长轴沿 x 轴，椭圆写作 x²/a²+y²/b²=1，a>b>0。如果焦点离中心的距离是 a 的一半，那 a² 和 b² 满足什么关系？",
+      "anchor_id": "doc-011877"
+    },
+    {
+      "id": "RW-20",
+      "group": "student_rewrite",
+      "topic": "解析几何",
+      "query": "x²/5+y²=1 的两个焦点是 F1、F2。椭圆上有个点 P，从 P 看两个焦点成直角。两条焦半径乘起来是多少？",
+      "anchor_id": "doc-012358"
+    },
+    {
+      "id": "RW-21",
+      "group": "student_rewrite",
+      "topic": "概率统计",
+      "query": "四个人都独立二选一，周六或周日参加。想知道两天都有人去的概率，只把四个人全挤在同一天的情况扣掉行不行？",
+      "anchor_id": "doc-010250"
+    },
+    {
+      "id": "RW-22",
+      "group": "student_rewrite",
+      "topic": "概率统计",
+      "query": "十个人各自独立，使用移动支付的机会都一样，人数 X 的方差是 2.4。知道恰好有 4 人用比恰好有 6 人用更少见，怎么从两个候选里定出个人概率 p？",
+      "anchor_id": "doc-011600"
+    },
+    {
+      "id": "RW-23",
+      "group": "student_rewrite",
+      "topic": "概率统计",
+      "query": "9 位评委打分，砍掉一个最高和一个最低以后还剩 7 个。平均数、方差、极差和中位数中，哪一个能保证完全没变？",
+      "anchor_id": "doc-011789"
+    },
+    {
+      "id": "RW-24",
+      "group": "student_rewrite",
+      "topic": "概率统计",
+      "query": "当地空气质量一天合格的机会是 0.75，两天接连都合格是 0.6。如果已经知道第一天合格，第二天也合格的概率是多少？",
+      "anchor_id": "doc-010298"
+    },
+    {
+      "id": "RW-25",
+      "group": "student_rewrite",
+      "topic": "概率统计",
+      "query": "同学中爱滑冰的占六成、爱滑雪的占一半，至少喜欢一项的占七成。只在爱滑雪的人里随机挑，碰到也爱滑冰的机会多大？",
+      "anchor_id": "doc-012380"
+    },
+    {
+      "id": "RW-26",
+      "group": "student_rewrite",
+      "topic": "向量与复数",
+      "query": "复数 z 到虚数点 i 的距离是 1。如果把 z 写成平面上的 (x,y)，这个轨迹方程该怎么写？",
+      "anchor_id": "doc-011955"
+    },
+    {
+      "id": "RW-27",
+      "group": "student_rewrite",
+      "topic": "向量与复数",
+      "query": "我知道 a 的长度是 1，a 和 b 的点积是 −1；现在要算 a 点乘 (2a−b)，可以直接把点积拆开吗，值是多少？",
+      "anchor_id": "doc-011527"
+    },
+    {
+      "id": "RW-28",
+      "group": "student_rewrite",
+      "topic": "向量与复数",
+      "query": "两个向量相加的长度是 √10，相减的长度是 √6。光靠这两个长度，能推出它们的点积吗？",
+      "anchor_id": "doc-010273"
+    },
+    {
+      "id": "RW-29",
+      "group": "student_rewrite",
+      "topic": "向量与复数",
+      "query": "一个复数的共轭除以 1−i 得到 i。要倒推原来的 z，最后一步是不是还得把虚部变号？",
+      "anchor_id": "doc-010625"
+    },
+    {
+      "id": "RW-30",
+      "group": "student_rewrite",
+      "topic": "向量与复数",
+      "query": "向量 a=(0,1)，b=(2,x)，并且 b 和 b−4a 正交。求其中未知的 x。",
+      "anchor_id": "doc-012432"
+    },
+    {
+      "id": "NEW-01",
+      "group": "unseen",
+      "topic": "函数与方程",
+      "query": "传感器读数由 Q(x)=|(x−1)(x−5)| 给出，输入范围为 0≤x≤6。问这一范围内的最高读数。",
+      "source_question_id": "TA-FUNC-01",
+      "evidence_need": "闭区间绝对值最大值，比较二次函数端点、顶点或等价界限"
+    },
+    {
+      "id": "NEW-02",
+      "group": "unseen",
+      "topic": "函数与方程",
+      "query": "某刻度换算需要满足 log₂(x−1)+log₂(x+2)=2，其中 log₂ 表示以 2 为底的对数。求符合定义域的 x。",
+      "source_question_id": "TA-FUNC-02",
+      "evidence_need": "同底对数合并与真数大于零筛根"
+    },
+    {
+      "id": "NEW-03",
+      "group": "unseen",
+      "topic": "函数与方程",
+      "query": "定义分段量 g(x)：当 x≤1 时 g(x)=3−x，当 x>1 时 g(x)=x²−1。水平线 y=2 与图像的所有交点横坐标之和为多少？",
+      "source_question_id": "TA-FUNC-03",
+      "evidence_need": "分段函数按分支解方程和筛掉不符合分段范围的根"
+    },
+    {
+      "id": "NEW-04",
+      "group": "unseen",
+      "topic": "函数与方程",
+      "query": "函数 f 为周期 6 的奇函数，已知 f(1)=2、f(2)=−3。定义 h(x)=f(x−1)+f(x+1)。求 h(8)+h(9)。",
+      "evidence_need": "先展开移位和，再用奇性和周期归约取值，特别核验半周期处的函数值",
+      "source": "原创补题，按题型同构复核替换"
+    },
+    {
+      "id": "NEW-05",
+      "group": "unseen",
+      "topic": "三角函数与解三角形",
+      "query": "角 θ 位于第二象限且 tan θ=−2。某校准量为 2sin(2θ)−cos(2θ)，求其值。",
+      "source_question_id": "TA-TRIG-01",
+      "evidence_need": "用 tan 表达 sin(2θ) 和 cos(2θ) 的二倍角公式"
+    },
+    {
+      "id": "NEW-06",
+      "group": "unseen",
+      "topic": "三角函数与解三角形",
+      "query": "把记录信号写成 s(x)=1+sin(2x+π/6)。观测区间为 π/6≤x≤π/2，问该区间内 s 的值域。",
+      "source_question_id": "TA-TRIG-02",
+      "evidence_need": "相位换元，按正弦在具体区间的极值求值域"
+    },
+    {
+      "id": "NEW-07",
+      "group": "unseen",
+      "topic": "三角函数与解三角形",
+      "query": "三角形两条边长分别是 5 和 7，夹角余弦是 3/5。以夹角所对的第三边为底，求对应高。",
+      "source_question_id": "TA-TRIG-03",
+      "evidence_need": "余弦定理、正弦面积公式和指定边上的高"
+    },
+    {
+      "id": "NEW-08",
+      "group": "unseen",
+      "topic": "三角函数与解三角形",
+      "query": "在区间 0≤x<2π 中，列出满足 2cos²x+3sin x=3 的所有不同的 x。它们的和为多少？",
+      "source_question_id": "TA-TRIG-05",
+      "evidence_need": "将 cos² 化为 1−sin²，并在一整个周期枚举相应角"
+    },
+    {
+      "id": "NEW-09",
+      "group": "unseen",
+      "topic": "数列与求和",
+      "query": "一组等差读数记作 a₁,a₂,…。仪器能确认 a₂+a₅=21 和 a₄=11。求前六项总和。",
+      "source_question_id": "TA-SEQ-01",
+      "evidence_need": "等差数列对称项和以及前 n 项求和"
+    },
+    {
+      "id": "NEW-10",
+      "group": "unseen",
+      "topic": "数列与求和",
+      "query": "等比数列首项为 3，第四项为 24。只读取第二、第四、第六项，这三项之和是多少？",
+      "source_question_id": "TA-SEQ-02",
+      "evidence_need": "利用两项求等比公比，并用通项求指定下标的项"
+    },
+    {
+      "id": "NEW-11",
+      "group": "unseen",
+      "topic": "数列与求和",
+      "query": "已知某数列的前 n 项和为 S_n=2n²−n。将前八项中所有偶数下标的项相加，得到多少？",
+      "source_question_id": "TA-SEQ-04",
+      "evidence_need": "以前缀和差 S_n−S_(n−1) 求通项和子序列求和"
+    },
+    {
+      "id": "NEW-12",
+      "group": "unseen",
+      "topic": "数列与求和",
+      "query": "记 u_n=1/[(2n+1)(2n+3)]，v_n=1/[(2n+3)(2n+5)]。从 n=1 加到 n=6，求 Σ(u_n−v_n)。",
+      "evidence_need": "识别 v_n=u_(n+1) 的移位关系，再用首尾抵消求差分和",
+      "source": "原创补题，按题型同构复核替换"
+    },
+    {
+      "id": "NEW-13",
+      "group": "unseen",
+      "topic": "平面解析几何",
+      "query": "一条测量线经过 (1,4) 与 (5,−2)。以 (3,2) 为圆心、半径 2 的圆被测量线截成一条弦，求弦长。",
+      "source_question_id": "TA-GEO-01",
+      "evidence_need": "点到直线的距离及弦长与半径的关系"
+    },
+    {
+      "id": "NEW-14",
+      "group": "unseen",
+      "topic": "平面解析几何",
+      "query": "椭圆 x²/25+y²/16=1 上第一象限的一点 P 的横坐标为 4。求 P 与椭圆右焦点之间的距离。",
+      "source_question_id": "TA-GEO-03",
+      "evidence_need": "标准椭圆焦点位置和点到焦点的距离"
+    },
+    {
+      "id": "NEW-15",
+      "group": "unseen",
+      "topic": "平面解析几何",
+      "query": "抛物线 y=x²+1 上两点 A、B 的弦中点为 (2,10)，A、B 的横坐标不同。求弦 AB 的长度。",
+      "source_question_id": "TA-GEO-04",
+      "evidence_need": "把弦中点坐标换成两交点坐标的和，用根或坐标差求弦长"
+    },
+    {
+      "id": "NEW-16",
+      "group": "unseen",
+      "topic": "平面解析几何",
+      "query": "圆 x²+y²=25 被过 (2,−1) 且方向向量为 (3,4) 的直线所截。问该弦中点 M 的坐标。",
+      "source_question_id": "TA-GEO-05",
+      "evidence_need": "由圆心向弦作垂线得到弦中点，或等价向量投影求坐标"
+    },
+    {
+      "id": "NEW-17",
+      "group": "unseen",
+      "topic": "平面解析几何",
+      "query": "点 P 在直线 y=2x−1 上移动。A=(1,3)，B=(5,−1)。求 PA²+PB² 的最小值。",
+      "source_question_id": "TA-GEO-06",
+      "evidence_need": "中点恒等式 PA²+PB²=2PM²+AB²/2，以及点线距离"
+    },
+    {
+      "id": "NEW-18",
+      "group": "unseen",
+      "topic": "概率与统计",
+      "query": "袋中放入 5 个红球和 3 个蓝球。不放回取出两个，已知至少有一个蓝球，问两个都是蓝球的条件概率。",
+      "source_question_id": "TA-PROB-01",
+      "evidence_need": "不放回抽样的组合数，以及条件事件下缩小分母"
+    },
+    {
+      "id": "NEW-19",
+      "group": "unseen",
+      "topic": "概率与统计",
+      "query": "甲乙两类物料按 2:3 混合。甲类次品率为 1/10，乙类次品率为 1/5。随机抽到一个次品，求它来自甲类的概率。",
+      "source_question_id": "TA-PROB-02",
+      "evidence_need": "贝叶斯反推来源，分母汇总两类次品的联合概率"
+    },
+    {
+      "id": "NEW-20",
+      "group": "unseen",
+      "topic": "概率与统计",
+      "query": "甲、乙、丙依次尝试启动，彼此独立，成功概率分别为 1/2、2/3、3/4。记录第一次成功的是哪一台。已知至少一台成功，求记录为乙的概率。",
+      "evidence_need": "按首次成功拆开独立事件，用对立事件算至少一次成功，再求条件概率",
+      "source": "原创补题，按题型同构复核替换"
+    },
+    {
+      "id": "NEW-21",
+      "group": "unseen",
+      "topic": "概率与统计",
+      "query": "五个读数的平均数为 7，以样本数为分母计算的方差为 4。再加入读数 13，仍以读数个数为分母，新方差为多少？",
+      "source_question_id": "TA-PROB-04",
+      "evidence_need": "添加一个读数时根据平方和、均值或离差平方和更新总体方差"
+    },
+    {
+      "id": "NEW-22",
+      "group": "unseen",
+      "topic": "概率与统计",
+      "query": "一个装置独立地两次从整数 1 至 5 中等概率抽取一个数，并显示两次中的较大值 M。求 M 的期望。",
+      "source_question_id": "TA-PROB-06",
+      "evidence_need": "用最大值的累积概率差建立离散分布，再求期望"
+    },
+    {
+      "id": "NEW-23",
+      "group": "unseen",
+      "topic": "导数与函数图像",
+      "query": "设 f(x)=x³−3x²−9x+4，仅观察 −2≤x≤4。求区间上最大值减去最小值的差。",
+      "source_question_id": "TA-CALC-01",
+      "evidence_need": "闭区间三次函数求极差，比较驻点与端点"
+    },
+    {
+      "id": "NEW-24",
+      "group": "unseen",
+      "topic": "导数与函数图像",
+      "query": "从点 (0,−6) 向抛物线 y=x²−4x+3 作两条实切线。求两条切线斜率的乘积。",
+      "source_question_id": "TA-CALC-02",
+      "evidence_need": "从定点向曲线作切线，先设切点再得到斜率"
+    },
+    {
+      "id": "NEW-25",
+      "group": "unseen",
+      "topic": "导数与函数图像",
+      "query": "设 f(x)=(x−1)·exp(2−x)，在闭区间 [1,4] 上观察 y=f(x)。水平线 y=1/2 与它有几个不同交点？",
+      "source_question_id": "TA-CALC-04",
+      "evidence_need": "用导数划分单调段并按端点函数值数方程根"
+    },
+    {
+      "id": "NEW-26",
+      "group": "unseen",
+      "topic": "导数与函数图像",
+      "query": "设多项式 F 满足 F′(x)=(x−1)(x−4) 且 F(1)=3。求 F(4)。",
+      "source_question_id": "TA-CALC-06",
+      "evidence_need": "根据已知导函数和一个函数值恢复多项式函数值"
+    },
+    {
+      "id": "NEW-27",
+      "group": "unseen",
+      "topic": "向量、立体几何与复数",
+      "query": "空间中两条有向线段可用 a=(2,−1,2)、b=(1,2,2) 表示。求两向量夹角的余弦。",
+      "source_question_id": "TA-VEC-01",
+      "evidence_need": "空间向量夹角余弦为点积除以两向量模的积"
+    },
+    {
+      "id": "NEW-28",
+      "group": "unseen",
+      "topic": "向量、立体几何与复数",
+      "query": "四面体的三个底面顶点为 A(0,0,0)、B(4,0,0)、C(0,3,0)，第四个顶点为 P(1,1,6)。问该四面体的体积。",
+      "source_question_id": "TA-VEC-02",
+      "evidence_need": "从三点坐标求底面积和点到平面的高，再用四面体体积公式"
+    },
+    {
+      "id": "NEW-29",
+      "group": "unseen",
+      "topic": "向量、立体几何与复数",
+      "query": "某复数 z=(3+4i)/(2−i)。将它写为 a+bi，其中 a,b 为实数，求 a+b。",
+      "source_question_id": "TA-VEC-03",
+      "evidence_need": "分母乘共轭做复数除法，并取实部与虚部"
+    },
+    {
+      "id": "NEW-30",
+      "group": "unseen",
+      "topic": "向量、立体几何与复数",
+      "query": "四点 A=(0,0,0)、B=(4,0,0)、C=(0,3,0)、D=(1,1,4) 共球。求球心到平面 z=1 的距离。",
+      "evidence_need": "用球心到各点等距写坐标方程，求球心并取它到水平面的距离",
+      "source": "原创补题，按题型同构复核替换"
+    }
+  ]
+}

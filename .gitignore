@@ -34,3 +34,6 @@ chroma_db/
 Thumbs.db
 .idea/
 .vscode/
+
+# Generated training and evaluation outputs
+outputs/

@@ -1,0 +1,29 @@
+{
+  "mathjax": null,
+  "results": [
+    {
+      "id": "LC-02-3",
+      "formulas": 0,
+      "fractions": [],
+      "math_errors": 0,
+      "bare_command_visible": false,
+      "rendering_ok": false,
+      "missing_expected_fractions": [
+        "1/4",
+        "1/12",
+        "1/24",
+        "1/8",
+        "1/1440"
+      ],
+      "missing_expected_text": [],
+      "expected_fractions_in_plain_text": [
+        "1/4",
+        "1/12",
+        "1/24",
+        "1/8",
+        "1/1440"
+      ],
+      "passed": false
+    }
+  ]
+}

@@ -1,45 +1,72 @@
-"""分析消融结果：base 错但 RAG 对的补救率、RAG 拖累率、两组都错的题。"""
+"""Summarize version comparisons by question ID, including incomplete runs."""
+
+import argparse
 import json
 from pathlib import Path
 
-BASE = Path(__file__).resolve().parents[1]
-data = json.loads((BASE / "data" / "eval" / "ablation_results.json").read_text(encoding="utf-8"))
-det = data["details"]
+from independent_eval_data import EVAL_DIR
 
-base = {i: d for i, d in enumerate(det["base"])}
-rag = {i: d for i, d in enumerate(det["rag"])}
-guided = {i: d for i, d in enumerate(det.get("guided", []))}
+RESULT_PATH = EVAL_DIR / "ablation_independent.json"
 
-n = len(base)
-base_ok = sum(1 for d in base.values() if d["ok"])
-rag_ok = sum(1 for d in rag.values() if d["ok"])
-both_ok = sum(1 for i in base if base[i]["ok"] and rag[i]["ok"])
-both_fail = sum(1 for i in base if not base[i]["ok"] and not rag[i]["ok"])
-rescue = sum(1 for i in base if not base[i]["ok"] and rag[i]["ok"])   # base错 RAG对
-harm = sum(1 for i in base if base[i]["ok"] and not rag[i]["ok"])     # base对 RAG错
 
-print(f"n = {n}")
-print(f"base 正确: {base_ok} ({base_ok/n:.4f})")
-print(f"rag  正确: {rag_ok} ({rag_ok/n:.4f})")
-print(f"两组都对: {both_ok}")
-print(f"两组都错: {both_fail}")
-print(f"base错 -> RAG对 (补救): {rescue}")
-print(f"base对 -> RAG错 (拖累): {harm}")
-print()
-print("=== 两组都错的题（前 8 道抽样）===")
-cnt = 0
-for i in base:
-    if not base[i]["ok"] and not rag[i]["ok"]:
-        print(f"[{i}] gold={base[i]['gold']} base_pred={base[i]['pred']} rag_pred={rag[i]['pred']}")
-        cnt += 1
-        if cnt >= 8:
-            break
+def index_rows(rows, mode):
+    indexed = {}
+    for row in rows:
+        qid = row.get("question_id")
+        if not qid:
+            raise ValueError(f"{mode} output lacks question IDs. Rerun the evaluation.")
+        if qid in indexed:
+            raise ValueError(f"Duplicate {mode} question ID: {qid}")
+        indexed[qid] = row
+    return indexed
 
-# 引导组：只统计是否给了引导性回答（非最终答案）
-if guided:
-    no_final = sum(1 for d in guided.values() if d["pred"] is None)
-    print()
-    print(f"=== 引导组 ===")
-    print(f"n = {len(guided)}")
-    print(f"未识别出最终选项（正常，引导不给答案）: {no_final} ({no_final/len(guided):.4f})")
-    print(f"有引用的比例: {sum(1 for d in guided.values() if d['cit'])/len(guided):.4f}")
+
+def summarize(details, expected_ids):
+    base = index_rows(details["base"], "base")
+    rag = index_rows(details["rag"], "rag")
+    expected = set(expected_ids)
+    if base.keys() != rag.keys() or not base.keys() <= expected:
+        raise ValueError("Base and RAG question IDs must match and belong to the benchmark.")
+    paired = [qid for qid in expected_ids if qid in base]
+    for qid in paired:
+        if base[qid]["gold"] != rag[qid]["gold"]:
+            raise ValueError(f"Mismatched gold answer for {qid}")
+    comparable = [qid for qid in paired if all(group[qid]["status"] != "error" for group in (base, rag))]
+    rescue = [qid for qid in comparable if not base[qid]["ok"] and rag[qid]["ok"]]
+    harm = [qid for qid in comparable if base[qid]["ok"] and not rag[qid]["ok"]]
+    runs = {}
+    for mode, indexed in (("base", base), ("rag", rag)):
+        n = len(comparable)
+        correct = sum(indexed[qid]["ok"] for qid in comparable)
+        runs[mode] = {
+            "correct": correct,
+            "accuracy_on_comparable_pairs": correct / n if n else None,
+            "unparsed_on_comparable_pairs": sum(indexed[qid]["status"] == "unparsed" for qid in comparable),
+            "errors": sum(row["status"] == "error" for row in indexed.values()),
+        }
+    return {
+        "expected": len(expected_ids),
+        "recorded_pairs": len(paired),
+        "comparable_pairs": len(comparable),
+        "unrecorded_question_ids": [qid for qid in expected_ids if qid not in base],
+        "excluded_error_question_ids": [qid for qid in paired if qid not in comparable],
+        "runs": runs,
+        "both_correct": sum(base[qid]["ok"] and rag[qid]["ok"] for qid in comparable),
+        "both_incorrect": sum(not base[qid]["ok"] and not rag[qid]["ok"] for qid in comparable),
+        "rescue_question_ids": rescue,
+        "harm_question_ids": harm,
+    }
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("result", nargs="?", type=Path, default=RESULT_PATH)
+    args = parser.parse_args()
+    data = json.loads(args.result.read_text(encoding="utf-8"))
+    if "question_ids" not in data:
+        parser.error("Historical output has no question IDs; it cannot support per-question comparisons.")
+    print(json.dumps(summarize(data["details"], data["question_ids"]), ensure_ascii=False, indent=2))
+
+
+if __name__ == "__main__":
+    main()

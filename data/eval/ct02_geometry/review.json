@@ -1,0 +1,39 @@
+{
+  "responses_sha256": "aaee82880a6250991a997cd6794cab1ca70e7914e9ab7dc3da2cd348a715df4d",
+  "source_run": "citation_synthesis/CT-02",
+  "checks": [
+    {
+      "id": "CT-02-1",
+      "model_calls": 1,
+      "same_query_candidates_and_reference_context": true,
+      "correct_vertical_horizontal_and_slant_lengths": true,
+      "horizontal_distance_named": false,
+      "slant_distance_named": false,
+      "geometry_labels_checked_manually": true,
+      "synthesis_citation_ids": [],
+      "answer": "37.04"
+    },
+    {
+      "id": "CT-02-2",
+      "model_calls": 1,
+      "same_query_candidates_and_reference_context": true,
+      "correct_vertical_horizontal_and_slant_lengths": true,
+      "horizontal_distance_named": true,
+      "slant_distance_named": false,
+      "geometry_labels_checked_manually": true,
+      "synthesis_citation_ids": [],
+      "answer": "37.04"
+    },
+    {
+      "id": "CT-02-3",
+      "model_calls": 1,
+      "same_query_candidates_and_reference_context": true,
+      "correct_vertical_horizontal_and_slant_lengths": true,
+      "horizontal_distance_named": true,
+      "slant_distance_named": false,
+      "geometry_labels_checked_manually": true,
+      "synthesis_citation_ids": [],
+      "answer": "37.04"
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "corpus_sha256": "fdb04152ea407d13667a2f9a365d379ee90f395b97249a0c32364ba03c759d5d",
+  "overlap": [
+    {
+      "question_id": "EX-01",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.11594,
+          "kind": "text_similarity",
+          "corpus_row": 12693,
+          "source_id": "O-XD-02",
+          "source": "data/eval/open_backend/cases.json",
+          "stem": "制图课要做无量纲校核。A 取 2015 年全国卷Ⅱ文科第 7 题所求的外接圆心到原点距离 d。B 取 2015 年陕西理科卷第 14 题的抛物线参数 p。规定校核值为 d²/p²，求这个值。"
+        },
+        {
+          "score": 0.11429,
+          "kind": "text_similarity",
+          "corpus_row": 12749,
+          "source_id": "CT-05",
+          "source": "data/eval/step_citations/cases.json",
+          "stem": "我想用两份交通题资料设置模拟。A 取 2017 年上海卷第 19 题共享单车模型里第 4 个月单月投放量减当月损失量，作为每家公司模拟发车的次数。B 取 2022 年全国甲卷文科第 17 题长途客车列联表，分别估计 A、B 公司每班准点的概率。用这些值算 A 公司比 B 公司预计多准点多少班。两家公司都用 A 项算出的相同班次数。"
+        },
+        {
+          "score": 0.10959,
+          "kind": "text_similarity",
+          "corpus_row": 12695,
+          "source_id": "O-XD-04",
+          "source": "data/eval/open_backend/cases.json",
+          "stem": "做两个临界值的对照。A 取 2017 年北京卷第 2 题复数落在第二象限时，参数允许范围的上界 U。B 取 2018 年全国卷Ⅱ文科第 17 题等差数列前 n 项和的最小值 V。我要把 U 减去 V，结果是多少？"
+        }
+      ]
+    },
+    {
+      "question_id": "EX-02",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.32,
+          "kind": "text_similarity",
+          "corpus_row": 12693,
+          "source_id": "O-XD-02",
+          "source": "data/eval/open_backend/cases.json",
+          "stem": "制图课要做无量纲校核。A 取 2015 年全国卷Ⅱ文科第 7 题所求的外接圆心到原点距离 d。B 取 2015 年陕西理科卷第 14 题的抛物线参数 p。规定校核值为 d²/p²，求这个值。"
+        },
+        {
+          "score": 0.28788,
+          "kind": "text_similarity",
+          "corpus_row": 12694,
+          "source_id": "O-XD-03",
+          "source": "data/eval/open_backend/cases.json",
+          "stem": "综合练习的总分由两个子项相加。A 的分数取 2015 年全国卷Ⅱ文科第 14 题的 z 最大值。B 的分数取 2015 年上海文科卷第 5 题增广矩阵算出的 c₁−c₂。我要核对这两个分数各是多少，合起来是多少？"
+        },
+        {
+          "score": 0.19718,
+          "kind": "text_similarity",
+          "corpus_row": 12706,
+          "source_id": "O-LC-01",
+          "source": "data/eval/open_backend/cases.json",
+          "stem": "给资料包里的三个数据做组合校核。A 取 2012 年陕西卷第 17 题指定的等比数列公比 q。B 取 2013 年全国卷Ⅰ文科第 10 题三角形的边长 b。C 取 2016 年天津文科卷第 13 题求出的弦段 CE 长。把三项代到 bq²+CE² 中，求结果。"
+        }
+      ]
+    },
+    {
+      "question_id": "EX-03",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.13423,
+          "kind": "text_similarity",
+          "corpus_row": 12694,
+          "source_id": "O-XD-03",
+          "source": "data/eval/open_backend/cases.json",
+          "stem": "综合练习的总分由两个子项相加。A 的分数取 2015 年全国卷Ⅱ文科第 14 题的 z 最大值。B 的分数取 2015 年上海文科卷第 5 题增广矩阵算出的 c₁−c₂。我要核对这两个分数各是多少，合起来是多少？"
+        },
+        {
+          "score": 0.12987,
+          "kind": "text_similarity",
+          "corpus_row": 12692,
+          "source_id": "O-XD-01",
+          "source": "data/eval/open_backend/cases.json",
+          "stem": "校庆做抽取试验。A 用 2015 年全国卷Ⅱ文科第 5 题中等差数列的前五项和，定为试验轮数。B 用 2013 年重庆文科卷第 13 题里甲乙相邻的概率，作为每轮成功率。每轮重新随机排队，预计一共成功多少轮？"
+        },
+        {
+          "score": 0.12308,
+          "kind": "text_similarity",
+          "corpus_row": 12693,
+          "source_id": "O-XD-02",
+          "source": "data/eval/open_backend/cases.json",
+          "stem": "制图课要做无量纲校核。A 取 2015 年全国卷Ⅱ文科第 7 题所求的外接圆心到原点距离 d。B 取 2015 年陕西理科卷第 14 题的抛物线参数 p。规定校核值为 d²/p²，求这个值。"
+        }
+      ]
+    },
+    {
+      "question_id": "EX-04",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.26891,
+          "kind": "text_similarity",
+          "corpus_row": 12693,
+          "source_id": "O-XD-02",
+          "source": "data/eval/open_backend/cases.json",
+          "stem": "制图课要做无量纲校核。A 取 2015 年全国卷Ⅱ文科第 7 题所求的外接圆心到原点距离 d。B 取 2015 年陕西理科卷第 14 题的抛物线参数 p。规定校核值为 d²/p²，求这个值。"
+        },
+        {
+          "score": 0.256,
+          "kind": "text_similarity",
+          "corpus_row": 12695,
+          "source_id": "O-XD-04",
+          "source": "data/eval/open_backend/cases.json",
+          "stem": "做两个临界值的对照。A 取 2017 年北京卷第 2 题复数落在第二象限时，参数允许范围的上界 U。B 取 2018 年全国卷Ⅱ文科第 17 题等差数列前 n 项和的最小值 V。我要把 U 减去 V，结果是多少？"
+        },
+        {
+          "score": 0.2381,
+          "kind": "text_similarity",
+          "corpus_row": 12694,
+          "source_id": "O-XD-03",
+          "source": "data/eval/open_backend/cases.json",
+          "stem": "综合练习的总分由两个子项相加。A 的分数取 2015 年全国卷Ⅱ文科第 14 题的 z 最大值。B 的分数取 2015 年上海文科卷第 5 题增广矩阵算出的 c₁−c₂。我要核对这两个分数各是多少，合起来是多少？"
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "O-XD-01",
+      "category": "retained",
+      "problem": "校庆做抽取试验。A 用 2015 年全国卷Ⅱ文科第 5 题中等差数列的前五项和，定为试验轮数。B 用 2013 年重庆文科卷第 13 题里甲乙相邻的概率，作为每轮成功率。每轮重新随机排队，预计一共成功多少轮？",
+      "sources": {
+        "A": "doc-010416",
+        "B": "doc-010213"
+      },
+      "expected": "A 由 a₁+a₃+a₅=3 得 a₃=1，S₅=5。B 随机排列 6 种、相邻 4 种，概率 2/3。期望 10/3。"
+    },
+    {
+      "id": "O-XD-02",
+      "category": "retained",
+      "problem": "制图课要做无量纲校核。A 取 2015 年全国卷Ⅱ文科第 7 题所求的外接圆心到原点距离 d。B 取 2015 年陕西理科卷第 14 题的抛物线参数 p。规定校核值为 d²/p²，求这个值。",
+      "sources": {
+        "A": "doc-010418",
+        "B": "doc-010825"
+      },
+      "expected": "A 圆心 (1,2/√3)，d²=7/3。B 准线 x=−p/2 经过左焦点 (−√2,0)，p²=8。比值 7/24。"
+    },
+    {
+      "id": "O-XD-03",
+      "category": "retained",
+      "problem": "综合练习的总分由两个子项相加。A 的分数取 2015 年全国卷Ⅱ文科第 14 题的 z 最大值。B 的分数取 2015 年上海文科卷第 5 题增广矩阵算出的 c₁−c₂。我要核对这两个分数各是多少，合起来是多少？",
+      "sources": {
+        "A": "doc-010425",
+        "B": "doc-010322"
+      },
+      "expected": "A 三个顶点 (1,1)、(2,3)、(3,2)，最大值8。B c₁=21、c₂=5，差16；总分24。"
+    },
+    {
+      "id": "O-XD-04",
+      "category": "retained",
+      "problem": "做两个临界值的对照。A 取 2017 年北京卷第 2 题复数落在第二象限时，参数允许范围的上界 U。B 取 2018 年全国卷Ⅱ文科第 17 题等差数列前 n 项和的最小值 V。我要把 U 减去 V，结果是多少？",
+      "sources": {
+        "A": "doc-011403",
+        "B": "doc-011540"
+      },
+      "expected": "A 实部 a+1<0，虚部1−a>0，U=−1。B 由首项−7和 S₃=−15 得 d=2，Sₙ=(n−4)²−16，V=−16；差15。"
+    },
+    {
+      "id": "EX-01",
+      "category": "new_complete",
+      "problem": "展板要显示一个集合运算的校验数。A 取 2015 年四川卷文科第 1 题两个集合并集对应区间的长度。B 取 2018 年江苏卷第 1 题交集内所有元素的和。求 A 与 B 的乘积。",
+      "sources": {
+        "A": "doc-010500",
+        "B": "doc-011717"
+      },
+      "expected": "A 的并集是 (−1,3)，长度 4。B 的交集为 {1,8}，和为 9。乘积 36。"
+    },
+    {
+      "id": "EX-02",
+      "category": "new_complete",
+      "problem": "我想给两份练习的结果做一个比值。A 是 2015 年全国卷Ⅱ文科第 9 题的等比数列第二项。B 是 2015 年上海文科卷第 7 题所求的抛物线参数。求 A 除以 B。",
+      "sources": {
+        "A": "doc-010420",
+        "B": "doc-010324"
+      },
+      "expected": "A 由 a₃a₅=a₄²=4(a₄−1) 得 a₄=2，公比为 2，a₂=1/2。B 焦点至顶点距离即最小值 p/2=1，p=2。比值 1/4。"
+    },
+    {
+      "id": "EX-03",
+      "category": "new_complete",
+      "problem": "做一项跨题计算。把 2015 年全国二卷理科第 13 题中使两向量平行的参数 λ 记作 A，再把 2018 年上海春季卷第 5 题所求的三个等差数列项之和记作 B。我需要核对 A×B。",
+      "sources": {
+        "A": "doc-010448",
+        "B": "doc-011700"
+      },
+      "expected": "A 由不平行基向量的系数成比例得 λ=1/2。B 由 a₂+a₈=2a₅=10 得 a₃+a₅+a₇=3a₅=15。乘积 15/2。"
+    },
+    {
+      "id": "EX-04",
+      "category": "new_partial",
+      "problem": "A 取 2015 年全国卷Ⅱ文科第 13 题的三次函数系数，B 取 2015 年北京文科卷第 25 题要求计算的数值。我想知道 A+B。请分别核对原题条件。",
+      "sources": {
+        "A": "doc-010424",
+        "B": null
+      },
+      "expected": "A 由过点 (−1,4) 得 −a+2=4，a=−2，并引用 A。库中没有指定 B，追问 B 原题或计算所需数据，不给总和值。"
+    }
+  ]
+}

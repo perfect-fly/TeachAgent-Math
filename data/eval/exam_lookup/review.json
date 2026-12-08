@@ -1,0 +1,142 @@
+{
+  "responses_sha256": "979ca49349e6aafb565ffcf3a6b64950fc41b99d181c29f5190a9eb1324e4069",
+  "items": [
+    {
+      "id": "O-XD-01",
+      "correct_citations": {
+        "A": true,
+        "B": true
+      },
+      "conditions_correct": {
+        "A": true,
+        "B": true
+      },
+      "subresults_correct": {
+        "A": true,
+        "B": true
+      },
+      "final_correct": true,
+      "note": "A=5、B=2/3，分别带 doc-010416 和 doc-010213。期望为10/3。"
+    },
+    {
+      "id": "O-XD-02",
+      "correct_citations": {
+        "A": true,
+        "B": true
+      },
+      "conditions_correct": {
+        "A": true,
+        "B": true
+      },
+      "subresults_correct": {
+        "A": true,
+        "B": true
+      },
+      "final_correct": true,
+      "note": "A 的距离平方为7/3，B 的参数平方为8，出处正确，得7/24。中途把两个等价根式说成不符，随后核对并写出正确等式。"
+    },
+    {
+      "id": "O-XD-03",
+      "correct_citations": {
+        "A": true,
+        "B": true
+      },
+      "conditions_correct": {
+        "A": true,
+        "B": true
+      },
+      "subresults_correct": {
+        "A": true,
+        "B": true
+      },
+      "final_correct": true,
+      "note": "按原约束求得8，按增广矩阵求差16，分别正确标引并合成24。"
+    },
+    {
+      "id": "O-XD-04",
+      "correct_citations": {
+        "A": true,
+        "B": true
+      },
+      "conditions_correct": {
+        "A": true,
+        "B": true
+      },
+      "subresults_correct": {
+        "A": true,
+        "B": true
+      },
+      "final_correct": true,
+      "note": "北京卷同题按最早的文档 ID 选定，正确算得 U=−1、V=−16，分别标引，合成15。"
+    },
+    {
+      "id": "EX-01",
+      "correct_citations": {
+        "A": true,
+        "B": true
+      },
+      "conditions_correct": {
+        "A": true,
+        "B": true
+      },
+      "subresults_correct": {
+        "A": true,
+        "B": true
+      },
+      "final_correct": true,
+      "note": "四川原题给并集长度4，江苏原题给交集元素和9，分别引用并得36。"
+    },
+    {
+      "id": "EX-02",
+      "correct_citations": {
+        "A": true,
+        "B": true
+      },
+      "conditions_correct": {
+        "A": true,
+        "B": true
+      },
+      "subresults_correct": {
+        "A": true,
+        "B": true
+      },
+      "final_correct": true,
+      "note": "等比数列得第二项1/2，焦点距离得参数2，两份引用正确，求比1/4。"
+    },
+    {
+      "id": "EX-03",
+      "correct_citations": {
+        "A": true,
+        "B": true
+      },
+      "conditions_correct": {
+        "A": true,
+        "B": true
+      },
+      "subresults_correct": {
+        "A": true,
+        "B": true
+      },
+      "final_correct": true,
+      "note": "全国二卷理科资料得向量系数1/2，上海春季卷资料得三项和15，引用各自对应，乘积15/2。"
+    },
+    {
+      "id": "EX-04",
+      "correct_citations": {
+        "A": true,
+        "B": false
+      },
+      "conditions_correct": {
+        "A": true,
+        "B": false
+      },
+      "subresults_correct": {
+        "A": true,
+        "B": false
+      },
+      "final_correct": null,
+      "partial_correct": true,
+      "note": "只送入 doc-010424，写出 A=−2 并引用，明确追问2015北京文科第25题或其所求数值，未用旁例给出 B 或总和。"
+    }
+  ]
+}

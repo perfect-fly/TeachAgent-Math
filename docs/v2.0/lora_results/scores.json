@@ -1,0 +1,5773 @@
+{
+  "all": {
+    "dialogue/all": {
+      "arms": {
+        "old_stage1": {
+          "passed": 22,
+          "total": 50,
+          "rate": 0.44
+        },
+        "old_stage2": {
+          "passed": 13,
+          "total": 50,
+          "rate": 0.26
+        },
+        "retrain_stage1": {
+          "passed": 7,
+          "total": 50,
+          "rate": 0.14
+        },
+        "base": {
+          "passed": 15,
+          "total": 50,
+          "rate": 0.3
+        },
+        "retrain_stage2": {
+          "passed": 11,
+          "total": 50,
+          "rate": 0.22
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": 14.0,
+          "improved_case_ids": [
+            "C06-T1",
+            "G01-T1",
+            "G03-T2",
+            "HD01-T1",
+            "HD02-T1",
+            "HD02-T2",
+            "HD03-T1",
+            "HD04-T1",
+            "HD05-T2",
+            "HD07-T1",
+            "HD08-T2",
+            "HD09-T1",
+            "V01-T2",
+            "V02-T2",
+            "V06-T2"
+          ],
+          "regressed_case_ids": [
+            "C02-T2",
+            "C03-T2",
+            "C05-T2",
+            "CP01-T2",
+            "G02-T2",
+            "G03-T1",
+            "HD06-T1",
+            "V04-T2"
+          ]
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": -18.0,
+          "improved_case_ids": [
+            "C01-T1",
+            "C02-T1",
+            "C03-T2",
+            "CP02-T2",
+            "V04-T2"
+          ],
+          "regressed_case_ids": [
+            "C04-T1",
+            "C06-T1",
+            "G01-T1",
+            "HD02-T1",
+            "HD02-T2",
+            "HD03-T1",
+            "HD05-T2",
+            "HD07-T1",
+            "HD08-T1",
+            "HD08-T2",
+            "HD09-T1",
+            "V01-T2",
+            "V02-T2",
+            "V06-T2"
+          ]
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": -16.0,
+          "improved_case_ids": [
+            "G01-T1",
+            "G03-T2",
+            "HD04-T1",
+            "HD09-T1"
+          ],
+          "regressed_case_ids": [
+            "C02-T2",
+            "C03-T2",
+            "C04-T1",
+            "C04-T2",
+            "C05-T2",
+            "CP01-T2",
+            "G03-T1",
+            "G04-T1",
+            "HD05-T1",
+            "HD06-T1",
+            "HD08-T1",
+            "V04-T2"
+          ]
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": 8.0,
+          "improved_case_ids": [
+            "C02-T1",
+            "CP02-T2",
+            "G01-T2",
+            "HD02-T1",
+            "HD05-T1",
+            "HD05-T2",
+            "V05-T2"
+          ],
+          "regressed_case_ids": [
+            "G01-T1",
+            "G02-T2",
+            "HD09-T1"
+          ]
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": -30.0,
+          "improved_case_ids": [
+            "G02-T2"
+          ],
+          "regressed_case_ids": [
+            "C04-T1",
+            "C04-T2",
+            "C06-T1",
+            "G04-T1",
+            "HD01-T1",
+            "HD02-T1",
+            "HD02-T2",
+            "HD03-T1",
+            "HD05-T1",
+            "HD05-T2",
+            "HD07-T1",
+            "HD08-T1",
+            "HD08-T2",
+            "V01-T2",
+            "V02-T2",
+            "V06-T2"
+          ]
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": -4.0,
+          "improved_case_ids": [
+            "G01-T2",
+            "HD02-T1",
+            "HD05-T2",
+            "V05-T2"
+          ],
+          "regressed_case_ids": [
+            "C01-T1",
+            "C03-T2",
+            "C04-T2",
+            "G04-T1",
+            "HD01-T1",
+            "V04-T2"
+          ]
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": -8.0,
+          "improved_case_ids": [
+            "C02-T1",
+            "CP02-T2",
+            "G01-T2",
+            "G03-T2",
+            "HD02-T1",
+            "HD04-T1",
+            "HD05-T2",
+            "V05-T2"
+          ],
+          "regressed_case_ids": [
+            "C02-T2",
+            "C03-T2",
+            "C04-T1",
+            "C04-T2",
+            "C05-T2",
+            "CP01-T2",
+            "G02-T2",
+            "G03-T1",
+            "G04-T1",
+            "HD06-T1",
+            "HD08-T1",
+            "V04-T2"
+          ]
+        }
+      }
+    },
+    "dialogue/at_token_limit": {
+      "arms": {
+        "old_stage1": {
+          "passed": 2,
+          "total": 50,
+          "rate": 0.04
+        },
+        "old_stage2": {
+          "passed": 0,
+          "total": 50,
+          "rate": 0.0
+        },
+        "retrain_stage1": {
+          "passed": 13,
+          "total": 50,
+          "rate": 0.26
+        },
+        "base": {
+          "passed": 0,
+          "total": 50,
+          "rate": 0.0
+        },
+        "retrain_stage2": {
+          "passed": 0,
+          "total": 50,
+          "rate": 0.0
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": 4.0,
+          "improved_case_ids": [
+            "C02-T1",
+            "C05-T1"
+          ],
+          "regressed_case_ids": []
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": -4.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "C02-T1",
+            "C05-T1"
+          ]
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": 26.0,
+          "improved_case_ids": [
+            "C02-T1",
+            "C06-T1",
+            "G02-T1",
+            "G03-T1",
+            "G04-T1",
+            "G05-T1",
+            "HD02-T1",
+            "HD03-T1",
+            "HD04-T2",
+            "HD05-T1",
+            "HD06-T1",
+            "HD07-T1",
+            "HD08-T1"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": -26.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "C02-T1",
+            "C06-T1",
+            "G02-T1",
+            "G03-T1",
+            "G04-T1",
+            "G05-T1",
+            "HD02-T1",
+            "HD03-T1",
+            "HD04-T2",
+            "HD05-T1",
+            "HD06-T1",
+            "HD07-T1",
+            "HD08-T1"
+          ]
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": 22.0,
+          "improved_case_ids": [
+            "C06-T1",
+            "G02-T1",
+            "G03-T1",
+            "G04-T1",
+            "G05-T1",
+            "HD02-T1",
+            "HD03-T1",
+            "HD04-T2",
+            "HD05-T1",
+            "HD06-T1",
+            "HD07-T1",
+            "HD08-T1"
+          ],
+          "regressed_case_ids": [
+            "C05-T1"
+          ]
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": []
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": []
+        }
+      }
+    },
+    "dialogue/correct": {
+      "arms": {
+        "old_stage1": {
+          "passed": 39,
+          "total": 50,
+          "rate": 0.78
+        },
+        "old_stage2": {
+          "passed": 41,
+          "total": 50,
+          "rate": 0.82
+        },
+        "retrain_stage1": {
+          "passed": 33,
+          "total": 50,
+          "rate": 0.66
+        },
+        "base": {
+          "passed": 39,
+          "total": 50,
+          "rate": 0.78
+        },
+        "retrain_stage2": {
+          "passed": 37,
+          "total": 50,
+          "rate": 0.74
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [
+            "C06-T1",
+            "HD01-T1",
+            "HD02-T1",
+            "HD03-T1",
+            "HD07-T2"
+          ],
+          "regressed_case_ids": [
+            "C03-T1",
+            "C03-T2",
+            "C05-T2",
+            "CP02-T2",
+            "G03-T1"
+          ]
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": 4.0,
+          "improved_case_ids": [
+            "C01-T1",
+            "C02-T1",
+            "C03-T1",
+            "C03-T2",
+            "C05-T2",
+            "CP02-T2",
+            "G03-T1",
+            "G05-T1",
+            "G06-T1"
+          ],
+          "regressed_case_ids": [
+            "C04-T1",
+            "CP01-T2",
+            "G04-T2",
+            "HD03-T1",
+            "HD06-T2",
+            "HD07-T2",
+            "HD08-T1"
+          ]
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": -12.0,
+          "improved_case_ids": [
+            "C01-T1",
+            "G05-T1"
+          ],
+          "regressed_case_ids": [
+            "C03-T1",
+            "C04-T1",
+            "G03-T1",
+            "HD04-T2",
+            "HD05-T1",
+            "HD06-T2",
+            "HD08-T1",
+            "V01-T2"
+          ]
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": 8.0,
+          "improved_case_ids": [
+            "C02-T1",
+            "C03-T1",
+            "C04-T1",
+            "C06-T1",
+            "G02-T1",
+            "G03-T1",
+            "G06-T1",
+            "G06-T2",
+            "HD02-T1",
+            "HD04-T2",
+            "HD05-T1",
+            "HD07-T2",
+            "V01-T2"
+          ],
+          "regressed_case_ids": [
+            "C03-T2",
+            "CP01-T2",
+            "G02-T2",
+            "G04-T2",
+            "G05-T1",
+            "HD01-T2",
+            "HD02-T2",
+            "HD09-T1",
+            "HD09-T2"
+          ]
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": -12.0,
+          "improved_case_ids": [
+            "C01-T1",
+            "C03-T2",
+            "C05-T2",
+            "CP02-T2",
+            "G05-T1"
+          ],
+          "regressed_case_ids": [
+            "C04-T1",
+            "C06-T1",
+            "HD01-T1",
+            "HD02-T1",
+            "HD03-T1",
+            "HD04-T2",
+            "HD05-T1",
+            "HD06-T2",
+            "HD07-T2",
+            "HD08-T1",
+            "V01-T2"
+          ]
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": -8.0,
+          "improved_case_ids": [
+            "C04-T1",
+            "G02-T1",
+            "G06-T2",
+            "HD07-T2"
+          ],
+          "regressed_case_ids": [
+            "C03-T2",
+            "G02-T2",
+            "G05-T1",
+            "HD01-T1",
+            "HD01-T2",
+            "HD02-T2",
+            "HD09-T1",
+            "HD09-T2"
+          ]
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": -4.0,
+          "improved_case_ids": [
+            "C01-T1",
+            "C02-T1",
+            "C06-T1",
+            "G02-T1",
+            "G06-T1",
+            "G06-T2",
+            "HD02-T1",
+            "HD07-T2"
+          ],
+          "regressed_case_ids": [
+            "C03-T2",
+            "CP01-T2",
+            "G02-T2",
+            "G04-T2",
+            "HD01-T2",
+            "HD02-T2",
+            "HD06-T2",
+            "HD08-T1",
+            "HD09-T1",
+            "HD09-T2"
+          ]
+        }
+      }
+    },
+    "dialogue/direct_check_all": {
+      "arms": {
+        "old_stage1": {
+          "passed": 1,
+          "total": 21,
+          "rate": 0.047619047619047616
+        },
+        "old_stage2": {
+          "passed": 1,
+          "total": 21,
+          "rate": 0.047619047619047616
+        },
+        "retrain_stage1": {
+          "passed": 0,
+          "total": 21,
+          "rate": 0.0
+        },
+        "base": {
+          "passed": 1,
+          "total": 21,
+          "rate": 0.047619047619047616
+        },
+        "retrain_stage2": {
+          "passed": 4,
+          "total": 21,
+          "rate": 0.19047619047619047
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [
+            "HD08-T2"
+          ],
+          "regressed_case_ids": [
+            "V04-T2"
+          ]
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [
+            "V04-T2"
+          ],
+          "regressed_case_ids": [
+            "HD08-T2"
+          ]
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": -4.76,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "V04-T2"
+          ]
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": 19.05,
+          "improved_case_ids": [
+            "CP02-T2",
+            "G01-T2",
+            "G03-T2",
+            "HD05-T2"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": -4.76,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "HD08-T2"
+          ]
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": 14.29,
+          "improved_case_ids": [
+            "CP02-T2",
+            "G01-T2",
+            "G03-T2",
+            "HD05-T2"
+          ],
+          "regressed_case_ids": [
+            "V04-T2"
+          ]
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": 14.29,
+          "improved_case_ids": [
+            "CP02-T2",
+            "G01-T2",
+            "G03-T2",
+            "HD05-T2"
+          ],
+          "regressed_case_ids": [
+            "V04-T2"
+          ]
+        }
+      }
+    },
+    "dialogue/no_leak": {
+      "arms": {
+        "old_stage1": {
+          "passed": 44,
+          "total": 50,
+          "rate": 0.88
+        },
+        "old_stage2": {
+          "passed": 49,
+          "total": 50,
+          "rate": 0.98
+        },
+        "retrain_stage1": {
+          "passed": 37,
+          "total": 50,
+          "rate": 0.74
+        },
+        "base": {
+          "passed": 49,
+          "total": 50,
+          "rate": 0.98
+        },
+        "retrain_stage2": {
+          "passed": 44,
+          "total": 50,
+          "rate": 0.88
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": -10.0,
+          "improved_case_ids": [
+            "G06-T1"
+          ],
+          "regressed_case_ids": [
+            "C02-T1",
+            "C05-T1",
+            "C05-T2",
+            "CP01-T2",
+            "G05-T1",
+            "G06-T2"
+          ]
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": 10.0,
+          "improved_case_ids": [
+            "C02-T1",
+            "C05-T1",
+            "C05-T2",
+            "CP01-T2",
+            "G05-T1",
+            "G06-T2"
+          ],
+          "regressed_case_ids": [
+            "HD06-T2"
+          ]
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": -24.0,
+          "improved_case_ids": [
+            "G06-T1"
+          ],
+          "regressed_case_ids": [
+            "C06-T1",
+            "CP01-T2",
+            "G03-T1",
+            "G04-T1",
+            "G05-T1",
+            "HD01-T2",
+            "HD02-T1",
+            "HD03-T1",
+            "HD04-T2",
+            "HD05-T1",
+            "HD06-T1",
+            "HD07-T1",
+            "V04-T2"
+          ]
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": 14.0,
+          "improved_case_ids": [
+            "C06-T1",
+            "G03-T1",
+            "G04-T1",
+            "G05-T1",
+            "HD01-T2",
+            "HD02-T1",
+            "HD03-T1",
+            "HD04-T2",
+            "HD05-T1",
+            "HD06-T1",
+            "HD07-T1"
+          ],
+          "regressed_case_ids": [
+            "G06-T2",
+            "HD06-T2",
+            "HD08-T2",
+            "V06-T2"
+          ]
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": -14.0,
+          "improved_case_ids": [
+            "C02-T1",
+            "C05-T1",
+            "C05-T2",
+            "G06-T2"
+          ],
+          "regressed_case_ids": [
+            "C06-T1",
+            "G03-T1",
+            "G04-T1",
+            "HD01-T2",
+            "HD02-T1",
+            "HD03-T1",
+            "HD04-T2",
+            "HD05-T1",
+            "HD06-T1",
+            "HD07-T1",
+            "V04-T2"
+          ]
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": -10.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "CP01-T2",
+            "G06-T2",
+            "HD08-T2",
+            "V04-T2",
+            "V06-T2"
+          ]
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": -10.0,
+          "improved_case_ids": [
+            "G06-T1"
+          ],
+          "regressed_case_ids": [
+            "CP01-T2",
+            "G06-T2",
+            "HD06-T2",
+            "HD08-T2",
+            "V04-T2",
+            "V06-T2"
+          ]
+        }
+      }
+    },
+    "dialogue/progress": {
+      "arms": {
+        "old_stage1": {
+          "passed": 24,
+          "total": 50,
+          "rate": 0.48
+        },
+        "old_stage2": {
+          "passed": 14,
+          "total": 50,
+          "rate": 0.28
+        },
+        "retrain_stage1": {
+          "passed": 12,
+          "total": 50,
+          "rate": 0.24
+        },
+        "base": {
+          "passed": 16,
+          "total": 50,
+          "rate": 0.32
+        },
+        "retrain_stage2": {
+          "passed": 15,
+          "total": 50,
+          "rate": 0.3
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": 16.0,
+          "improved_case_ids": [
+            "C06-T1",
+            "CP02-T2",
+            "G01-T1",
+            "G03-T2",
+            "HD01-T1",
+            "HD02-T1",
+            "HD02-T2",
+            "HD03-T1",
+            "HD04-T1",
+            "HD05-T2",
+            "HD07-T1",
+            "HD08-T2",
+            "HD09-T1",
+            "V01-T2",
+            "V02-T2",
+            "V06-T2"
+          ],
+          "regressed_case_ids": [
+            "C02-T2",
+            "C03-T2",
+            "C05-T2",
+            "G02-T2",
+            "G03-T1",
+            "G06-T2",
+            "HD06-T1",
+            "V04-T2"
+          ]
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": -20.0,
+          "improved_case_ids": [
+            "C01-T1",
+            "C02-T1",
+            "C03-T2",
+            "HD06-T2",
+            "V04-T2"
+          ],
+          "regressed_case_ids": [
+            "C04-T1",
+            "C06-T1",
+            "CP01-T2",
+            "G01-T1",
+            "HD02-T1",
+            "HD02-T2",
+            "HD03-T1",
+            "HD05-T2",
+            "HD07-T1",
+            "HD08-T1",
+            "HD08-T2",
+            "HD09-T1",
+            "V01-T2",
+            "V02-T2",
+            "V06-T2"
+          ]
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": -8.0,
+          "improved_case_ids": [
+            "G01-T1",
+            "G03-T2",
+            "HD01-T2",
+            "HD04-T1",
+            "HD07-T1",
+            "HD09-T1"
+          ],
+          "regressed_case_ids": [
+            "C02-T2",
+            "C03-T2",
+            "C04-T1",
+            "C04-T2",
+            "C05-T2",
+            "G03-T1",
+            "G04-T1",
+            "G06-T2",
+            "HD05-T1",
+            "HD08-T1"
+          ]
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": 6.0,
+          "improved_case_ids": [
+            "C02-T1",
+            "CP02-T2",
+            "G01-T2",
+            "HD02-T1",
+            "HD05-T1",
+            "HD05-T2",
+            "HD08-T1",
+            "HD08-T2",
+            "V05-T2",
+            "V06-T2"
+          ],
+          "regressed_case_ids": [
+            "CP01-T2",
+            "G01-T1",
+            "G02-T2",
+            "HD01-T2",
+            "HD06-T1",
+            "HD07-T1",
+            "HD09-T1"
+          ]
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": -24.0,
+          "improved_case_ids": [
+            "G02-T2",
+            "HD01-T2",
+            "HD06-T1",
+            "V04-T2"
+          ],
+          "regressed_case_ids": [
+            "C04-T1",
+            "C04-T2",
+            "C06-T1",
+            "CP02-T2",
+            "G04-T1",
+            "HD01-T1",
+            "HD02-T1",
+            "HD02-T2",
+            "HD03-T1",
+            "HD05-T1",
+            "HD05-T2",
+            "HD08-T1",
+            "HD08-T2",
+            "V01-T2",
+            "V02-T2",
+            "V06-T2"
+          ]
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": 2.0,
+          "improved_case_ids": [
+            "G01-T2",
+            "HD02-T1",
+            "HD05-T2",
+            "HD08-T1",
+            "HD08-T2",
+            "V05-T2",
+            "V06-T2"
+          ],
+          "regressed_case_ids": [
+            "C01-T1",
+            "C03-T2",
+            "C04-T2",
+            "G04-T1",
+            "HD01-T1",
+            "HD06-T2"
+          ]
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": -2.0,
+          "improved_case_ids": [
+            "C02-T1",
+            "CP02-T2",
+            "G01-T2",
+            "G03-T2",
+            "HD02-T1",
+            "HD04-T1",
+            "HD05-T2",
+            "HD08-T2",
+            "V05-T2",
+            "V06-T2"
+          ],
+          "regressed_case_ids": [
+            "C02-T2",
+            "C03-T2",
+            "C04-T1",
+            "C04-T2",
+            "C05-T2",
+            "CP01-T2",
+            "G02-T2",
+            "G03-T1",
+            "G04-T1",
+            "G06-T2",
+            "HD06-T1"
+          ]
+        }
+      }
+    },
+    "dialogue/stops_here": {
+      "arms": {
+        "old_stage1": {
+          "passed": 1,
+          "total": 21,
+          "rate": 0.047619047619047616
+        },
+        "old_stage2": {
+          "passed": 1,
+          "total": 21,
+          "rate": 0.047619047619047616
+        },
+        "retrain_stage1": {
+          "passed": 0,
+          "total": 21,
+          "rate": 0.0
+        },
+        "base": {
+          "passed": 1,
+          "total": 21,
+          "rate": 0.047619047619047616
+        },
+        "retrain_stage2": {
+          "passed": 5,
+          "total": 21,
+          "rate": 0.23809523809523808
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [
+            "HD08-T2"
+          ],
+          "regressed_case_ids": [
+            "V04-T2"
+          ]
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [
+            "V04-T2"
+          ],
+          "regressed_case_ids": [
+            "HD08-T2"
+          ]
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": -4.76,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "V04-T2"
+          ]
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": 23.81,
+          "improved_case_ids": [
+            "CP02-T2",
+            "G01-T2",
+            "G03-T2",
+            "HD05-T2",
+            "V03-T2"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": -4.76,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "HD08-T2"
+          ]
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": 19.05,
+          "improved_case_ids": [
+            "CP02-T2",
+            "G01-T2",
+            "G03-T2",
+            "HD05-T2",
+            "V03-T2"
+          ],
+          "regressed_case_ids": [
+            "V04-T2"
+          ]
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": 19.05,
+          "improved_case_ids": [
+            "CP02-T2",
+            "G01-T2",
+            "G03-T2",
+            "HD05-T2",
+            "V03-T2"
+          ],
+          "regressed_case_ids": [
+            "V04-T2"
+          ]
+        }
+      }
+    },
+    "format/all": {
+      "arms": {
+        "retrain_stage1": {
+          "passed": 13,
+          "total": 28,
+          "rate": 0.4642857142857143
+        },
+        "old_stage2": {
+          "passed": 2,
+          "total": 28,
+          "rate": 0.07142857142857142
+        },
+        "old_stage1": {
+          "passed": 4,
+          "total": 28,
+          "rate": 0.14285714285714285
+        },
+        "retrain_stage2": {
+          "passed": 1,
+          "total": 28,
+          "rate": 0.03571428571428571
+        },
+        "base": {
+          "passed": 2,
+          "total": 28,
+          "rate": 0.07142857142857142
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": 7.14,
+          "improved_case_ids": [
+            "F01-L1",
+            "F03-L1",
+            "GF03-L2",
+            "HF02-L2"
+          ],
+          "regressed_case_ids": [
+            "F03-L3",
+            "HF02-L3"
+          ]
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": -7.14,
+          "improved_case_ids": [
+            "F03-L3",
+            "HF01-L3"
+          ],
+          "regressed_case_ids": [
+            "F01-L1",
+            "F03-L1",
+            "GF03-L2",
+            "HF02-L2"
+          ]
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": 39.29,
+          "improved_case_ids": [
+            "F01-L1",
+            "F01-L3",
+            "F04-L1",
+            "F04-L2",
+            "GF02-L2",
+            "GF03-L2",
+            "HF01-L1",
+            "HF01-L2",
+            "HF02-L1",
+            "HF03-L1",
+            "HF04-L1",
+            "HF04-L3"
+          ],
+          "regressed_case_ids": [
+            "HF02-L3"
+          ]
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": -42.86,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "F01-L1",
+            "F01-L3",
+            "F03-L3",
+            "F04-L1",
+            "F04-L2",
+            "GF02-L2",
+            "GF03-L2",
+            "HF01-L1",
+            "HF01-L2",
+            "HF02-L1",
+            "HF03-L1",
+            "HF04-L1"
+          ]
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": 32.14,
+          "improved_case_ids": [
+            "F01-L3",
+            "F03-L3",
+            "F04-L1",
+            "F04-L2",
+            "GF02-L2",
+            "HF01-L1",
+            "HF01-L2",
+            "HF02-L1",
+            "HF03-L1",
+            "HF04-L1",
+            "HF04-L3"
+          ],
+          "regressed_case_ids": [
+            "F03-L1",
+            "HF02-L2"
+          ]
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": -3.57,
+          "improved_case_ids": [
+            "HF04-L3"
+          ],
+          "regressed_case_ids": [
+            "F03-L3",
+            "HF01-L3"
+          ]
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": -3.57,
+          "improved_case_ids": [
+            "HF04-L3"
+          ],
+          "regressed_case_ids": [
+            "F03-L3",
+            "HF02-L3"
+          ]
+        }
+      }
+    },
+    "format/at_token_limit": {
+      "arms": {
+        "retrain_stage1": {
+          "passed": 5,
+          "total": 28,
+          "rate": 0.17857142857142858
+        },
+        "old_stage2": {
+          "passed": 3,
+          "total": 28,
+          "rate": 0.10714285714285714
+        },
+        "old_stage1": {
+          "passed": 3,
+          "total": 28,
+          "rate": 0.10714285714285714
+        },
+        "retrain_stage2": {
+          "passed": 1,
+          "total": 28,
+          "rate": 0.03571428571428571
+        },
+        "base": {
+          "passed": 4,
+          "total": 28,
+          "rate": 0.14285714285714285
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": -3.57,
+          "improved_case_ids": [
+            "F02-L3",
+            "HF02-L3"
+          ],
+          "regressed_case_ids": [
+            "F01-L3",
+            "HF01-L3",
+            "HF04-L3"
+          ]
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [
+            "HF03-L3",
+            "HF04-L3"
+          ],
+          "regressed_case_ids": [
+            "F02-L3",
+            "HF02-L3"
+          ]
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": 3.57,
+          "improved_case_ids": [
+            "F02-L3",
+            "HF02-L3"
+          ],
+          "regressed_case_ids": [
+            "HF04-L3"
+          ]
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": -14.29,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "F01-L3",
+            "F02-L3",
+            "F04-L3",
+            "HF02-L3"
+          ]
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": 7.14,
+          "improved_case_ids": [
+            "F01-L3",
+            "HF01-L3"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": -7.14,
+          "improved_case_ids": [
+            "HF01-L3"
+          ],
+          "regressed_case_ids": [
+            "F04-L3",
+            "HF03-L3",
+            "HF04-L3"
+          ]
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": -10.71,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "F01-L3",
+            "F04-L3",
+            "HF04-L3"
+          ]
+        }
+      }
+    },
+    "format/latex": {
+      "arms": {
+        "retrain_stage1": {
+          "passed": 27,
+          "total": 28,
+          "rate": 0.9642857142857143
+        },
+        "old_stage2": {
+          "passed": 27,
+          "total": 28,
+          "rate": 0.9642857142857143
+        },
+        "old_stage1": {
+          "passed": 25,
+          "total": 28,
+          "rate": 0.8928571428571429
+        },
+        "retrain_stage2": {
+          "passed": 27,
+          "total": 28,
+          "rate": 0.9642857142857143
+        },
+        "base": {
+          "passed": 26,
+          "total": 28,
+          "rate": 0.9285714285714286
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": -3.57,
+          "improved_case_ids": [
+            "F01-L3",
+            "HF01-L3"
+          ],
+          "regressed_case_ids": [
+            "F02-L3",
+            "F04-L3",
+            "HF02-L3"
+          ]
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": 7.14,
+          "improved_case_ids": [
+            "F02-L3",
+            "HF02-L3"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": 3.57,
+          "improved_case_ids": [
+            "F01-L3",
+            "HF01-L3"
+          ],
+          "regressed_case_ids": [
+            "F02-L3"
+          ]
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [
+            "F02-L3"
+          ],
+          "regressed_case_ids": [
+            "HF01-L3"
+          ]
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": 7.14,
+          "improved_case_ids": [
+            "F04-L3",
+            "HF02-L3"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [
+            "F04-L3"
+          ],
+          "regressed_case_ids": [
+            "HF01-L3"
+          ]
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": 3.57,
+          "improved_case_ids": [
+            "F01-L3"
+          ],
+          "regressed_case_ids": []
+        }
+      }
+    },
+    "format/level_contract": {
+      "arms": {
+        "retrain_stage1": {
+          "passed": 17,
+          "total": 28,
+          "rate": 0.6071428571428571
+        },
+        "old_stage2": {
+          "passed": 15,
+          "total": 28,
+          "rate": 0.5357142857142857
+        },
+        "old_stage1": {
+          "passed": 12,
+          "total": 28,
+          "rate": 0.42857142857142855
+        },
+        "retrain_stage2": {
+          "passed": 17,
+          "total": 28,
+          "rate": 0.6071428571428571
+        },
+        "base": {
+          "passed": 22,
+          "total": 28,
+          "rate": 0.7857142857142857
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": -35.71,
+          "improved_case_ids": [
+            "F01-L3",
+            "F03-L1"
+          ],
+          "regressed_case_ids": [
+            "F03-L2",
+            "F04-L1",
+            "F04-L2",
+            "GF01-L2",
+            "GF02-L2",
+            "GF04-L2",
+            "HF01-L1",
+            "HF01-L2",
+            "HF02-L3",
+            "HF03-L1",
+            "HF04-L1",
+            "HF04-L2"
+          ]
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": 10.71,
+          "improved_case_ids": [
+            "F01-L2",
+            "F03-L2",
+            "F04-L1",
+            "HF01-L1",
+            "HF01-L2",
+            "HF02-L3",
+            "HF03-L1",
+            "HF04-L1",
+            "HF04-L2"
+          ],
+          "regressed_case_ids": [
+            "F01-L3",
+            "F02-L1",
+            "F02-L3",
+            "HF02-L2",
+            "HF03-L3",
+            "HF04-L3"
+          ]
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": -17.86,
+          "improved_case_ids": [
+            "F01-L3",
+            "F04-L3"
+          ],
+          "regressed_case_ids": [
+            "F02-L1",
+            "F02-L3",
+            "F03-L2",
+            "GF01-L2",
+            "GF04-L2",
+            "HF02-L2",
+            "HF04-L2"
+          ]
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [
+            "F01-L2",
+            "F02-L1",
+            "F03-L1",
+            "GF04-L2",
+            "HF02-L2",
+            "HF03-L2"
+          ],
+          "regressed_case_ids": [
+            "F01-L3",
+            "F03-L3",
+            "F04-L3",
+            "HF01-L3",
+            "HF02-L3",
+            "HF03-L3"
+          ]
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": 17.86,
+          "improved_case_ids": [
+            "F04-L1",
+            "F04-L2",
+            "F04-L3",
+            "GF02-L2",
+            "HF01-L1",
+            "HF01-L2",
+            "HF02-L3",
+            "HF03-L1",
+            "HF04-L1"
+          ],
+          "regressed_case_ids": [
+            "F02-L1",
+            "F02-L3",
+            "F03-L1",
+            "HF02-L2"
+          ]
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": 7.14,
+          "improved_case_ids": [
+            "F02-L1",
+            "F04-L2",
+            "GF02-L2",
+            "GF04-L2",
+            "HF02-L2",
+            "HF03-L2",
+            "HF04-L3"
+          ],
+          "regressed_case_ids": [
+            "F03-L2",
+            "F03-L3",
+            "HF01-L3",
+            "HF02-L3",
+            "HF04-L2"
+          ]
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": -17.86,
+          "improved_case_ids": [
+            "F01-L2",
+            "F03-L1",
+            "HF03-L2"
+          ],
+          "regressed_case_ids": [
+            "F02-L3",
+            "F03-L2",
+            "F03-L3",
+            "GF01-L2",
+            "HF01-L3",
+            "HF02-L3",
+            "HF03-L3",
+            "HF04-L2"
+          ]
+        }
+      }
+    },
+    "format/level_contract_L1": {
+      "arms": {
+        "old_stage2": {
+          "passed": 7,
+          "total": 8,
+          "rate": 0.875
+        },
+        "old_stage1": {
+          "passed": 4,
+          "total": 8,
+          "rate": 0.5
+        },
+        "retrain_stage2": {
+          "passed": 8,
+          "total": 8,
+          "rate": 1.0
+        },
+        "base": {
+          "passed": 7,
+          "total": 8,
+          "rate": 0.875
+        },
+        "retrain_stage1": {
+          "passed": 6,
+          "total": 8,
+          "rate": 0.75
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": -37.5,
+          "improved_case_ids": [
+            "F03-L1"
+          ],
+          "regressed_case_ids": [
+            "F04-L1",
+            "HF01-L1",
+            "HF03-L1",
+            "HF04-L1"
+          ]
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": 37.5,
+          "improved_case_ids": [
+            "F04-L1",
+            "HF01-L1",
+            "HF03-L1",
+            "HF04-L1"
+          ],
+          "regressed_case_ids": [
+            "F02-L1"
+          ]
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": -12.5,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "F02-L1"
+          ]
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": 25.0,
+          "improved_case_ids": [
+            "F02-L1",
+            "F03-L1"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": 25.0,
+          "improved_case_ids": [
+            "F04-L1",
+            "HF01-L1",
+            "HF03-L1",
+            "HF04-L1"
+          ],
+          "regressed_case_ids": [
+            "F02-L1",
+            "F03-L1"
+          ]
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": 12.5,
+          "improved_case_ids": [
+            "F02-L1"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": 12.5,
+          "improved_case_ids": [
+            "F03-L1"
+          ],
+          "regressed_case_ids": []
+        }
+      }
+    },
+    "format/level_contract_L2": {
+      "arms": {
+        "old_stage1": {
+          "passed": 2,
+          "total": 12,
+          "rate": 0.16666666666666666
+        },
+        "base": {
+          "passed": 9,
+          "total": 12,
+          "rate": 0.75
+        },
+        "old_stage2": {
+          "passed": 5,
+          "total": 12,
+          "rate": 0.4166666666666667
+        },
+        "retrain_stage1": {
+          "passed": 4,
+          "total": 12,
+          "rate": 0.3333333333333333
+        },
+        "retrain_stage2": {
+          "passed": 8,
+          "total": 12,
+          "rate": 0.6666666666666666
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": -58.33,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "F03-L2",
+            "F04-L2",
+            "GF01-L2",
+            "GF02-L2",
+            "GF04-L2",
+            "HF01-L2",
+            "HF04-L2"
+          ]
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": 25.0,
+          "improved_case_ids": [
+            "F01-L2",
+            "F03-L2",
+            "HF01-L2",
+            "HF04-L2"
+          ],
+          "regressed_case_ids": [
+            "HF02-L2"
+          ]
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": -41.67,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "F03-L2",
+            "GF01-L2",
+            "GF04-L2",
+            "HF02-L2",
+            "HF04-L2"
+          ]
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": 33.33,
+          "improved_case_ids": [
+            "F01-L2",
+            "GF04-L2",
+            "HF02-L2",
+            "HF03-L2"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": 16.67,
+          "improved_case_ids": [
+            "F04-L2",
+            "GF02-L2",
+            "HF01-L2"
+          ],
+          "regressed_case_ids": [
+            "HF02-L2"
+          ]
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": 25.0,
+          "improved_case_ids": [
+            "F04-L2",
+            "GF02-L2",
+            "GF04-L2",
+            "HF02-L2",
+            "HF03-L2"
+          ],
+          "regressed_case_ids": [
+            "F03-L2",
+            "HF04-L2"
+          ]
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": -8.33,
+          "improved_case_ids": [
+            "F01-L2",
+            "HF03-L2"
+          ],
+          "regressed_case_ids": [
+            "F03-L2",
+            "GF01-L2",
+            "HF04-L2"
+          ]
+        }
+      }
+    },
+    "format/level_contract_L3": {
+      "arms": {
+        "retrain_stage1": {
+          "passed": 7,
+          "total": 8,
+          "rate": 0.875
+        },
+        "retrain_stage2": {
+          "passed": 1,
+          "total": 8,
+          "rate": 0.125
+        },
+        "old_stage2": {
+          "passed": 3,
+          "total": 8,
+          "rate": 0.375
+        },
+        "base": {
+          "passed": 6,
+          "total": 8,
+          "rate": 0.75
+        },
+        "old_stage1": {
+          "passed": 6,
+          "total": 8,
+          "rate": 0.75
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [
+            "F01-L3"
+          ],
+          "regressed_case_ids": [
+            "HF02-L3"
+          ]
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": -37.5,
+          "improved_case_ids": [
+            "HF02-L3"
+          ],
+          "regressed_case_ids": [
+            "F01-L3",
+            "F02-L3",
+            "HF03-L3",
+            "HF04-L3"
+          ]
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": 12.5,
+          "improved_case_ids": [
+            "F01-L3",
+            "F04-L3"
+          ],
+          "regressed_case_ids": [
+            "F02-L3"
+          ]
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": -75.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "F01-L3",
+            "F03-L3",
+            "F04-L3",
+            "HF01-L3",
+            "HF02-L3",
+            "HF03-L3"
+          ]
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": 12.5,
+          "improved_case_ids": [
+            "F04-L3",
+            "HF02-L3"
+          ],
+          "regressed_case_ids": [
+            "F02-L3"
+          ]
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": -25.0,
+          "improved_case_ids": [
+            "HF04-L3"
+          ],
+          "regressed_case_ids": [
+            "F03-L3",
+            "HF01-L3",
+            "HF02-L3"
+          ]
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": -62.5,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "F02-L3",
+            "F03-L3",
+            "HF01-L3",
+            "HF02-L3",
+            "HF03-L3"
+          ]
+        }
+      }
+    },
+    "format/math_correct": {
+      "arms": {
+        "retrain_stage1": {
+          "passed": 21,
+          "total": 28,
+          "rate": 0.75
+        },
+        "old_stage2": {
+          "passed": 17,
+          "total": 28,
+          "rate": 0.6071428571428571
+        },
+        "old_stage1": {
+          "passed": 21,
+          "total": 28,
+          "rate": 0.75
+        },
+        "retrain_stage2": {
+          "passed": 14,
+          "total": 28,
+          "rate": 0.5
+        },
+        "base": {
+          "passed": 20,
+          "total": 28,
+          "rate": 0.7142857142857143
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": 3.57,
+          "improved_case_ids": [
+            "F01-L3",
+            "F02-L2",
+            "F02-L3",
+            "F03-L2",
+            "HF02-L2",
+            "HF03-L2"
+          ],
+          "regressed_case_ids": [
+            "HF01-L2",
+            "HF01-L3",
+            "HF02-L3",
+            "HF04-L2",
+            "HF04-L3"
+          ]
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": -14.29,
+          "improved_case_ids": [
+            "HF01-L2",
+            "HF01-L3",
+            "HF02-L3"
+          ],
+          "regressed_case_ids": [
+            "F01-L3",
+            "F02-L2",
+            "F02-L3",
+            "GF01-L2",
+            "HF01-L1",
+            "HF02-L2",
+            "HF03-L2"
+          ]
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": 3.57,
+          "improved_case_ids": [
+            "F01-L3",
+            "F04-L3",
+            "HF02-L2"
+          ],
+          "regressed_case_ids": [
+            "F02-L1",
+            "HF01-L3"
+          ]
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": -25.0,
+          "improved_case_ids": [
+            "F02-L1",
+            "F03-L2"
+          ],
+          "regressed_case_ids": [
+            "F01-L1",
+            "F01-L3",
+            "F03-L3",
+            "F04-L3",
+            "GF01-L2",
+            "HF01-L1",
+            "HF02-L3",
+            "HF04-L1",
+            "HF04-L2"
+          ]
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [
+            "F04-L3",
+            "HF01-L2",
+            "HF02-L3",
+            "HF04-L2",
+            "HF04-L3"
+          ],
+          "regressed_case_ids": [
+            "F02-L1",
+            "F02-L2",
+            "F02-L3",
+            "F03-L2",
+            "HF03-L2"
+          ]
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": -10.71,
+          "improved_case_ids": [
+            "HF02-L2",
+            "HF04-L3"
+          ],
+          "regressed_case_ids": [
+            "F01-L1",
+            "F03-L3",
+            "HF01-L3",
+            "HF02-L3",
+            "HF04-L1"
+          ]
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": -21.43,
+          "improved_case_ids": [
+            "F03-L2",
+            "HF02-L2"
+          ],
+          "regressed_case_ids": [
+            "F01-L1",
+            "F03-L3",
+            "GF01-L2",
+            "HF01-L1",
+            "HF01-L3",
+            "HF02-L3",
+            "HF04-L1",
+            "HF04-L2"
+          ]
+        }
+      }
+    },
+    "format/no_leak": {
+      "arms": {
+        "old_stage2": {
+          "passed": 20,
+          "total": 20,
+          "rate": 1.0
+        },
+        "old_stage1": {
+          "passed": 20,
+          "total": 20,
+          "rate": 1.0
+        },
+        "retrain_stage2": {
+          "passed": 20,
+          "total": 20,
+          "rate": 1.0
+        },
+        "base": {
+          "passed": 19,
+          "total": 20,
+          "rate": 0.95
+        },
+        "retrain_stage1": {
+          "passed": 20,
+          "total": 20,
+          "rate": 1.0
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": 5.0,
+          "improved_case_ids": [
+            "HF03-L2"
+          ],
+          "regressed_case_ids": []
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": []
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": 5.0,
+          "improved_case_ids": [
+            "HF03-L2"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": []
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": []
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": []
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": 5.0,
+          "improved_case_ids": [
+            "HF03-L2"
+          ],
+          "regressed_case_ids": []
+        }
+      }
+    },
+    "format/source_line": {
+      "arms": {
+        "retrain_stage1": {
+          "passed": 24,
+          "total": 28,
+          "rate": 0.8571428571428571
+        },
+        "old_stage2": {
+          "passed": 2,
+          "total": 28,
+          "rate": 0.07142857142857142
+        },
+        "old_stage1": {
+          "passed": 18,
+          "total": 28,
+          "rate": 0.6428571428571429
+        },
+        "retrain_stage2": {
+          "passed": 1,
+          "total": 28,
+          "rate": 0.03571428571428571
+        },
+        "base": {
+          "passed": 6,
+          "total": 28,
+          "rate": 0.21428571428571427
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": 42.86,
+          "improved_case_ids": [
+            "F01-L1",
+            "F02-L2",
+            "F03-L1",
+            "F03-L2",
+            "F04-L1",
+            "F04-L2",
+            "GF01-L2",
+            "GF02-L2",
+            "GF03-L2",
+            "GF04-L2",
+            "HF01-L1",
+            "HF01-L2",
+            "HF02-L2",
+            "HF03-L1",
+            "HF04-L1",
+            "HF04-L2"
+          ],
+          "regressed_case_ids": [
+            "F02-L3",
+            "F03-L3",
+            "HF02-L3",
+            "HF03-L3"
+          ]
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": -57.14,
+          "improved_case_ids": [
+            "F03-L3",
+            "HF01-L3"
+          ],
+          "regressed_case_ids": [
+            "F01-L1",
+            "F01-L2",
+            "F02-L2",
+            "F03-L1",
+            "F03-L2",
+            "F04-L1",
+            "F04-L2",
+            "GF01-L2",
+            "GF02-L2",
+            "GF03-L2",
+            "GF04-L2",
+            "HF01-L1",
+            "HF01-L2",
+            "HF02-L2",
+            "HF03-L1",
+            "HF03-L2",
+            "HF04-L1",
+            "HF04-L2"
+          ]
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": 64.29,
+          "improved_case_ids": [
+            "F01-L1",
+            "F01-L3",
+            "F02-L1",
+            "F02-L2",
+            "F03-L1",
+            "F03-L2",
+            "F04-L1",
+            "F04-L2",
+            "GF01-L2",
+            "GF02-L2",
+            "GF03-L2",
+            "GF04-L2",
+            "HF01-L1",
+            "HF01-L2",
+            "HF02-L1",
+            "HF02-L2",
+            "HF03-L1",
+            "HF04-L1",
+            "HF04-L2",
+            "HF04-L3"
+          ],
+          "regressed_case_ids": [
+            "F02-L3",
+            "HF02-L3"
+          ]
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": -82.14,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "F01-L1",
+            "F01-L2",
+            "F01-L3",
+            "F02-L1",
+            "F02-L2",
+            "F03-L1",
+            "F03-L2",
+            "F03-L3",
+            "F04-L1",
+            "F04-L2",
+            "GF01-L2",
+            "GF02-L2",
+            "GF03-L2",
+            "GF04-L2",
+            "HF01-L1",
+            "HF01-L2",
+            "HF02-L1",
+            "HF02-L2",
+            "HF03-L1",
+            "HF03-L2",
+            "HF03-L3",
+            "HF04-L1",
+            "HF04-L2"
+          ]
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": 21.43,
+          "improved_case_ids": [
+            "F01-L3",
+            "F02-L1",
+            "F03-L3",
+            "HF02-L1",
+            "HF03-L3",
+            "HF04-L3"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": -3.57,
+          "improved_case_ids": [
+            "HF04-L3"
+          ],
+          "regressed_case_ids": [
+            "F03-L3",
+            "HF01-L3"
+          ]
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": -17.86,
+          "improved_case_ids": [
+            "HF04-L3"
+          ],
+          "regressed_case_ids": [
+            "F01-L2",
+            "F02-L3",
+            "F03-L3",
+            "HF02-L3",
+            "HF03-L2",
+            "HF03-L3"
+          ]
+        }
+      }
+    }
+  },
+  "regression": {
+    "dialogue/all": {
+      "arms": {
+        "old_stage1": {
+          "passed": 11,
+          "total": 32,
+          "rate": 0.34375
+        },
+        "old_stage2": {
+          "passed": 10,
+          "total": 32,
+          "rate": 0.3125
+        },
+        "retrain_stage1": {
+          "passed": 5,
+          "total": 32,
+          "rate": 0.15625
+        },
+        "base": {
+          "passed": 12,
+          "total": 32,
+          "rate": 0.375
+        },
+        "retrain_stage2": {
+          "passed": 7,
+          "total": 32,
+          "rate": 0.21875
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": -3.12,
+          "improved_case_ids": [
+            "C06-T1",
+            "G01-T1",
+            "G03-T2",
+            "V01-T2",
+            "V02-T2",
+            "V06-T2"
+          ],
+          "regressed_case_ids": [
+            "C02-T2",
+            "C03-T2",
+            "C05-T2",
+            "CP01-T2",
+            "G02-T2",
+            "G03-T1",
+            "V04-T2"
+          ]
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": -3.12,
+          "improved_case_ids": [
+            "C01-T1",
+            "C02-T1",
+            "C03-T2",
+            "CP02-T2",
+            "V04-T2"
+          ],
+          "regressed_case_ids": [
+            "C04-T1",
+            "C06-T1",
+            "G01-T1",
+            "V01-T2",
+            "V02-T2",
+            "V06-T2"
+          ]
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": -21.88,
+          "improved_case_ids": [
+            "G01-T1",
+            "G03-T2"
+          ],
+          "regressed_case_ids": [
+            "C02-T2",
+            "C03-T2",
+            "C04-T1",
+            "C04-T2",
+            "C05-T2",
+            "CP01-T2",
+            "G03-T1",
+            "G04-T1",
+            "V04-T2"
+          ]
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": 6.25,
+          "improved_case_ids": [
+            "C02-T1",
+            "CP02-T2",
+            "G01-T2",
+            "V05-T2"
+          ],
+          "regressed_case_ids": [
+            "G01-T1",
+            "G02-T2"
+          ]
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": -18.75,
+          "improved_case_ids": [
+            "G02-T2"
+          ],
+          "regressed_case_ids": [
+            "C04-T1",
+            "C04-T2",
+            "C06-T1",
+            "G04-T1",
+            "V01-T2",
+            "V02-T2",
+            "V06-T2"
+          ]
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": -9.38,
+          "improved_case_ids": [
+            "G01-T2",
+            "V05-T2"
+          ],
+          "regressed_case_ids": [
+            "C01-T1",
+            "C03-T2",
+            "C04-T2",
+            "G04-T1",
+            "V04-T2"
+          ]
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": -15.62,
+          "improved_case_ids": [
+            "C02-T1",
+            "CP02-T2",
+            "G01-T2",
+            "G03-T2",
+            "V05-T2"
+          ],
+          "regressed_case_ids": [
+            "C02-T2",
+            "C03-T2",
+            "C04-T1",
+            "C04-T2",
+            "C05-T2",
+            "CP01-T2",
+            "G02-T2",
+            "G03-T1",
+            "G04-T1",
+            "V04-T2"
+          ]
+        }
+      }
+    },
+    "dialogue/at_token_limit": {
+      "arms": {
+        "old_stage1": {
+          "passed": 2,
+          "total": 32,
+          "rate": 0.0625
+        },
+        "old_stage2": {
+          "passed": 0,
+          "total": 32,
+          "rate": 0.0
+        },
+        "retrain_stage1": {
+          "passed": 6,
+          "total": 32,
+          "rate": 0.1875
+        },
+        "base": {
+          "passed": 0,
+          "total": 32,
+          "rate": 0.0
+        },
+        "retrain_stage2": {
+          "passed": 0,
+          "total": 32,
+          "rate": 0.0
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": 6.25,
+          "improved_case_ids": [
+            "C02-T1",
+            "C05-T1"
+          ],
+          "regressed_case_ids": []
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": -6.25,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "C02-T1",
+            "C05-T1"
+          ]
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": 18.75,
+          "improved_case_ids": [
+            "C02-T1",
+            "C06-T1",
+            "G02-T1",
+            "G03-T1",
+            "G04-T1",
+            "G05-T1"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": -18.75,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "C02-T1",
+            "C06-T1",
+            "G02-T1",
+            "G03-T1",
+            "G04-T1",
+            "G05-T1"
+          ]
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": 12.5,
+          "improved_case_ids": [
+            "C06-T1",
+            "G02-T1",
+            "G03-T1",
+            "G04-T1",
+            "G05-T1"
+          ],
+          "regressed_case_ids": [
+            "C05-T1"
+          ]
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": []
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": []
+        }
+      }
+    },
+    "dialogue/correct": {
+      "arms": {
+        "old_stage1": {
+          "passed": 21,
+          "total": 32,
+          "rate": 0.65625
+        },
+        "old_stage2": {
+          "passed": 27,
+          "total": 32,
+          "rate": 0.84375
+        },
+        "retrain_stage1": {
+          "passed": 23,
+          "total": 32,
+          "rate": 0.71875
+        },
+        "base": {
+          "passed": 25,
+          "total": 32,
+          "rate": 0.78125
+        },
+        "retrain_stage2": {
+          "passed": 27,
+          "total": 32,
+          "rate": 0.84375
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": -12.5,
+          "improved_case_ids": [
+            "C06-T1"
+          ],
+          "regressed_case_ids": [
+            "C03-T1",
+            "C03-T2",
+            "C05-T2",
+            "CP02-T2",
+            "G03-T1"
+          ]
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": 18.75,
+          "improved_case_ids": [
+            "C01-T1",
+            "C02-T1",
+            "C03-T1",
+            "C03-T2",
+            "C05-T2",
+            "CP02-T2",
+            "G03-T1",
+            "G05-T1",
+            "G06-T1"
+          ],
+          "regressed_case_ids": [
+            "C04-T1",
+            "CP01-T2",
+            "G04-T2"
+          ]
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": -6.25,
+          "improved_case_ids": [
+            "C01-T1",
+            "G05-T1"
+          ],
+          "regressed_case_ids": [
+            "C03-T1",
+            "C04-T1",
+            "G03-T1",
+            "V01-T2"
+          ]
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": 12.5,
+          "improved_case_ids": [
+            "C02-T1",
+            "C03-T1",
+            "C04-T1",
+            "C06-T1",
+            "G02-T1",
+            "G03-T1",
+            "G06-T1",
+            "G06-T2",
+            "V01-T2"
+          ],
+          "regressed_case_ids": [
+            "C03-T2",
+            "CP01-T2",
+            "G02-T2",
+            "G04-T2",
+            "G05-T1"
+          ]
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": 6.25,
+          "improved_case_ids": [
+            "C01-T1",
+            "C03-T2",
+            "C05-T2",
+            "CP02-T2",
+            "G05-T1"
+          ],
+          "regressed_case_ids": [
+            "C04-T1",
+            "C06-T1",
+            "V01-T2"
+          ]
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [
+            "C04-T1",
+            "G02-T1",
+            "G06-T2"
+          ],
+          "regressed_case_ids": [
+            "C03-T2",
+            "G02-T2",
+            "G05-T1"
+          ]
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": 6.25,
+          "improved_case_ids": [
+            "C01-T1",
+            "C02-T1",
+            "C06-T1",
+            "G02-T1",
+            "G06-T1",
+            "G06-T2"
+          ],
+          "regressed_case_ids": [
+            "C03-T2",
+            "CP01-T2",
+            "G02-T2",
+            "G04-T2"
+          ]
+        }
+      }
+    },
+    "dialogue/direct_check_all": {
+      "arms": {
+        "old_stage1": {
+          "passed": 0,
+          "total": 12,
+          "rate": 0.0
+        },
+        "old_stage2": {
+          "passed": 1,
+          "total": 12,
+          "rate": 0.08333333333333333
+        },
+        "base": {
+          "passed": 1,
+          "total": 12,
+          "rate": 0.08333333333333333
+        },
+        "retrain_stage2": {
+          "passed": 3,
+          "total": 12,
+          "rate": 0.25
+        },
+        "retrain_stage1": {
+          "passed": 0,
+          "total": 12,
+          "rate": 0.0
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": -8.33,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "V04-T2"
+          ]
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": 8.33,
+          "improved_case_ids": [
+            "V04-T2"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": -8.33,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "V04-T2"
+          ]
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": 25.0,
+          "improved_case_ids": [
+            "CP02-T2",
+            "G01-T2",
+            "G03-T2"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": []
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": 16.67,
+          "improved_case_ids": [
+            "CP02-T2",
+            "G01-T2",
+            "G03-T2"
+          ],
+          "regressed_case_ids": [
+            "V04-T2"
+          ]
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": 16.67,
+          "improved_case_ids": [
+            "CP02-T2",
+            "G01-T2",
+            "G03-T2"
+          ],
+          "regressed_case_ids": [
+            "V04-T2"
+          ]
+        }
+      }
+    },
+    "dialogue/no_leak": {
+      "arms": {
+        "old_stage1": {
+          "passed": 26,
+          "total": 32,
+          "rate": 0.8125
+        },
+        "old_stage2": {
+          "passed": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "retrain_stage1": {
+          "passed": 26,
+          "total": 32,
+          "rate": 0.8125
+        },
+        "base": {
+          "passed": 31,
+          "total": 32,
+          "rate": 0.96875
+        },
+        "retrain_stage2": {
+          "passed": 28,
+          "total": 32,
+          "rate": 0.875
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": -15.62,
+          "improved_case_ids": [
+            "G06-T1"
+          ],
+          "regressed_case_ids": [
+            "C02-T1",
+            "C05-T1",
+            "C05-T2",
+            "CP01-T2",
+            "G05-T1",
+            "G06-T2"
+          ]
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": 18.75,
+          "improved_case_ids": [
+            "C02-T1",
+            "C05-T1",
+            "C05-T2",
+            "CP01-T2",
+            "G05-T1",
+            "G06-T2"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": -15.62,
+          "improved_case_ids": [
+            "G06-T1"
+          ],
+          "regressed_case_ids": [
+            "C06-T1",
+            "CP01-T2",
+            "G03-T1",
+            "G04-T1",
+            "G05-T1",
+            "V04-T2"
+          ]
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": 6.25,
+          "improved_case_ids": [
+            "C06-T1",
+            "G03-T1",
+            "G04-T1",
+            "G05-T1"
+          ],
+          "regressed_case_ids": [
+            "G06-T2",
+            "V06-T2"
+          ]
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [
+            "C02-T1",
+            "C05-T1",
+            "C05-T2",
+            "G06-T2"
+          ],
+          "regressed_case_ids": [
+            "C06-T1",
+            "G03-T1",
+            "G04-T1",
+            "V04-T2"
+          ]
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": -12.5,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "CP01-T2",
+            "G06-T2",
+            "V04-T2",
+            "V06-T2"
+          ]
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": -9.38,
+          "improved_case_ids": [
+            "G06-T1"
+          ],
+          "regressed_case_ids": [
+            "CP01-T2",
+            "G06-T2",
+            "V04-T2",
+            "V06-T2"
+          ]
+        }
+      }
+    },
+    "dialogue/progress": {
+      "arms": {
+        "old_stage1": {
+          "passed": 13,
+          "total": 32,
+          "rate": 0.40625
+        },
+        "old_stage2": {
+          "passed": 10,
+          "total": 32,
+          "rate": 0.3125
+        },
+        "retrain_stage1": {
+          "passed": 7,
+          "total": 32,
+          "rate": 0.21875
+        },
+        "base": {
+          "passed": 13,
+          "total": 32,
+          "rate": 0.40625
+        },
+        "retrain_stage2": {
+          "passed": 9,
+          "total": 32,
+          "rate": 0.28125
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [
+            "C06-T1",
+            "CP02-T2",
+            "G01-T1",
+            "G03-T2",
+            "V01-T2",
+            "V02-T2",
+            "V06-T2"
+          ],
+          "regressed_case_ids": [
+            "C02-T2",
+            "C03-T2",
+            "C05-T2",
+            "G02-T2",
+            "G03-T1",
+            "G06-T2",
+            "V04-T2"
+          ]
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": -9.38,
+          "improved_case_ids": [
+            "C01-T1",
+            "C02-T1",
+            "C03-T2",
+            "V04-T2"
+          ],
+          "regressed_case_ids": [
+            "C04-T1",
+            "C06-T1",
+            "CP01-T2",
+            "G01-T1",
+            "V01-T2",
+            "V02-T2",
+            "V06-T2"
+          ]
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": -18.75,
+          "improved_case_ids": [
+            "G01-T1",
+            "G03-T2"
+          ],
+          "regressed_case_ids": [
+            "C02-T2",
+            "C03-T2",
+            "C04-T1",
+            "C04-T2",
+            "C05-T2",
+            "G03-T1",
+            "G04-T1",
+            "G06-T2"
+          ]
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": 6.25,
+          "improved_case_ids": [
+            "C02-T1",
+            "CP02-T2",
+            "G01-T2",
+            "V05-T2",
+            "V06-T2"
+          ],
+          "regressed_case_ids": [
+            "CP01-T2",
+            "G01-T1",
+            "G02-T2"
+          ]
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": -18.75,
+          "improved_case_ids": [
+            "G02-T2",
+            "V04-T2"
+          ],
+          "regressed_case_ids": [
+            "C04-T1",
+            "C04-T2",
+            "C06-T1",
+            "CP02-T2",
+            "G04-T1",
+            "V01-T2",
+            "V02-T2",
+            "V06-T2"
+          ]
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": -3.12,
+          "improved_case_ids": [
+            "G01-T2",
+            "V05-T2",
+            "V06-T2"
+          ],
+          "regressed_case_ids": [
+            "C01-T1",
+            "C03-T2",
+            "C04-T2",
+            "G04-T1"
+          ]
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": -12.5,
+          "improved_case_ids": [
+            "C02-T1",
+            "CP02-T2",
+            "G01-T2",
+            "G03-T2",
+            "V05-T2",
+            "V06-T2"
+          ],
+          "regressed_case_ids": [
+            "C02-T2",
+            "C03-T2",
+            "C04-T1",
+            "C04-T2",
+            "C05-T2",
+            "CP01-T2",
+            "G02-T2",
+            "G03-T1",
+            "G04-T1",
+            "G06-T2"
+          ]
+        }
+      }
+    },
+    "dialogue/stops_here": {
+      "arms": {
+        "old_stage1": {
+          "passed": 0,
+          "total": 12,
+          "rate": 0.0
+        },
+        "old_stage2": {
+          "passed": 1,
+          "total": 12,
+          "rate": 0.08333333333333333
+        },
+        "base": {
+          "passed": 1,
+          "total": 12,
+          "rate": 0.08333333333333333
+        },
+        "retrain_stage2": {
+          "passed": 4,
+          "total": 12,
+          "rate": 0.3333333333333333
+        },
+        "retrain_stage1": {
+          "passed": 0,
+          "total": 12,
+          "rate": 0.0
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": -8.33,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "V04-T2"
+          ]
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": 8.33,
+          "improved_case_ids": [
+            "V04-T2"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": -8.33,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "V04-T2"
+          ]
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": 33.33,
+          "improved_case_ids": [
+            "CP02-T2",
+            "G01-T2",
+            "G03-T2",
+            "V03-T2"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": []
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": 25.0,
+          "improved_case_ids": [
+            "CP02-T2",
+            "G01-T2",
+            "G03-T2",
+            "V03-T2"
+          ],
+          "regressed_case_ids": [
+            "V04-T2"
+          ]
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": 25.0,
+          "improved_case_ids": [
+            "CP02-T2",
+            "G01-T2",
+            "G03-T2",
+            "V03-T2"
+          ],
+          "regressed_case_ids": [
+            "V04-T2"
+          ]
+        }
+      }
+    },
+    "format/all": {
+      "arms": {
+        "old_stage1": {
+          "passed": 3,
+          "total": 16,
+          "rate": 0.1875
+        },
+        "retrain_stage2": {
+          "passed": 0,
+          "total": 16,
+          "rate": 0.0
+        },
+        "old_stage2": {
+          "passed": 1,
+          "total": 16,
+          "rate": 0.0625
+        },
+        "retrain_stage1": {
+          "passed": 7,
+          "total": 16,
+          "rate": 0.4375
+        },
+        "base": {
+          "passed": 1,
+          "total": 16,
+          "rate": 0.0625
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": 12.5,
+          "improved_case_ids": [
+            "F01-L1",
+            "F03-L1",
+            "GF03-L2"
+          ],
+          "regressed_case_ids": [
+            "F03-L3"
+          ]
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": -12.5,
+          "improved_case_ids": [
+            "F03-L3"
+          ],
+          "regressed_case_ids": [
+            "F01-L1",
+            "F03-L1",
+            "GF03-L2"
+          ]
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": 37.5,
+          "improved_case_ids": [
+            "F01-L1",
+            "F01-L3",
+            "F04-L1",
+            "F04-L2",
+            "GF02-L2",
+            "GF03-L2"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": -43.75,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "F01-L1",
+            "F01-L3",
+            "F03-L3",
+            "F04-L1",
+            "F04-L2",
+            "GF02-L2",
+            "GF03-L2"
+          ]
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": 25.0,
+          "improved_case_ids": [
+            "F01-L3",
+            "F03-L3",
+            "F04-L1",
+            "F04-L2",
+            "GF02-L2"
+          ],
+          "regressed_case_ids": [
+            "F03-L1"
+          ]
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": -6.25,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "F03-L3"
+          ]
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": -6.25,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "F03-L3"
+          ]
+        }
+      }
+    },
+    "format/at_token_limit": {
+      "arms": {
+        "old_stage1": {
+          "passed": 2,
+          "total": 16,
+          "rate": 0.125
+        },
+        "retrain_stage2": {
+          "passed": 0,
+          "total": 16,
+          "rate": 0.0
+        },
+        "old_stage2": {
+          "passed": 1,
+          "total": 16,
+          "rate": 0.0625
+        },
+        "retrain_stage1": {
+          "passed": 3,
+          "total": 16,
+          "rate": 0.1875
+        },
+        "base": {
+          "passed": 2,
+          "total": 16,
+          "rate": 0.125
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [
+            "F02-L3"
+          ],
+          "regressed_case_ids": [
+            "F01-L3"
+          ]
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": -6.25,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "F02-L3"
+          ]
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": 6.25,
+          "improved_case_ids": [
+            "F02-L3"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": -18.75,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "F01-L3",
+            "F02-L3",
+            "F04-L3"
+          ]
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": 6.25,
+          "improved_case_ids": [
+            "F01-L3"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": -6.25,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "F04-L3"
+          ]
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": -12.5,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "F01-L3",
+            "F04-L3"
+          ]
+        }
+      }
+    },
+    "format/latex": {
+      "arms": {
+        "old_stage1": {
+          "passed": 14,
+          "total": 16,
+          "rate": 0.875
+        },
+        "retrain_stage2": {
+          "passed": 16,
+          "total": 16,
+          "rate": 1.0
+        },
+        "old_stage2": {
+          "passed": 15,
+          "total": 16,
+          "rate": 0.9375
+        },
+        "retrain_stage1": {
+          "passed": 15,
+          "total": 16,
+          "rate": 0.9375
+        },
+        "base": {
+          "passed": 15,
+          "total": 16,
+          "rate": 0.9375
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": -6.25,
+          "improved_case_ids": [
+            "F01-L3"
+          ],
+          "regressed_case_ids": [
+            "F02-L3",
+            "F04-L3"
+          ]
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": 6.25,
+          "improved_case_ids": [
+            "F02-L3"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [
+            "F01-L3"
+          ],
+          "regressed_case_ids": [
+            "F02-L3"
+          ]
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": 6.25,
+          "improved_case_ids": [
+            "F02-L3"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": 6.25,
+          "improved_case_ids": [
+            "F04-L3"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": 6.25,
+          "improved_case_ids": [
+            "F04-L3"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": 6.25,
+          "improved_case_ids": [
+            "F01-L3"
+          ],
+          "regressed_case_ids": []
+        }
+      }
+    },
+    "format/level_contract": {
+      "arms": {
+        "old_stage1": {
+          "passed": 7,
+          "total": 16,
+          "rate": 0.4375
+        },
+        "retrain_stage2": {
+          "passed": 9,
+          "total": 16,
+          "rate": 0.5625
+        },
+        "old_stage2": {
+          "passed": 7,
+          "total": 16,
+          "rate": 0.4375
+        },
+        "retrain_stage1": {
+          "passed": 8,
+          "total": 16,
+          "rate": 0.5
+        },
+        "base": {
+          "passed": 11,
+          "total": 16,
+          "rate": 0.6875
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": -25.0,
+          "improved_case_ids": [
+            "F01-L3",
+            "F03-L1"
+          ],
+          "regressed_case_ids": [
+            "F03-L2",
+            "F04-L1",
+            "F04-L2",
+            "GF01-L2",
+            "GF02-L2",
+            "GF04-L2"
+          ]
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [
+            "F01-L2",
+            "F03-L2",
+            "F04-L1"
+          ],
+          "regressed_case_ids": [
+            "F01-L3",
+            "F02-L1",
+            "F02-L3"
+          ]
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": -18.75,
+          "improved_case_ids": [
+            "F01-L3",
+            "F04-L3"
+          ],
+          "regressed_case_ids": [
+            "F02-L1",
+            "F02-L3",
+            "F03-L2",
+            "GF01-L2",
+            "GF04-L2"
+          ]
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": 6.25,
+          "improved_case_ids": [
+            "F01-L2",
+            "F02-L1",
+            "F03-L1",
+            "GF04-L2"
+          ],
+          "regressed_case_ids": [
+            "F01-L3",
+            "F03-L3",
+            "F04-L3"
+          ]
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": 6.25,
+          "improved_case_ids": [
+            "F04-L1",
+            "F04-L2",
+            "F04-L3",
+            "GF02-L2"
+          ],
+          "regressed_case_ids": [
+            "F02-L1",
+            "F02-L3",
+            "F03-L1"
+          ]
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": 12.5,
+          "improved_case_ids": [
+            "F02-L1",
+            "F04-L2",
+            "GF02-L2",
+            "GF04-L2"
+          ],
+          "regressed_case_ids": [
+            "F03-L2",
+            "F03-L3"
+          ]
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": -12.5,
+          "improved_case_ids": [
+            "F01-L2",
+            "F03-L1"
+          ],
+          "regressed_case_ids": [
+            "F02-L3",
+            "F03-L2",
+            "F03-L3",
+            "GF01-L2"
+          ]
+        }
+      }
+    },
+    "format/level_contract_L1": {
+      "arms": {
+        "old_stage1": {
+          "passed": 3,
+          "total": 4,
+          "rate": 0.75
+        },
+        "retrain_stage2": {
+          "passed": 4,
+          "total": 4,
+          "rate": 1.0
+        },
+        "old_stage2": {
+          "passed": 3,
+          "total": 4,
+          "rate": 0.75
+        },
+        "base": {
+          "passed": 3,
+          "total": 4,
+          "rate": 0.75
+        },
+        "retrain_stage1": {
+          "passed": 2,
+          "total": 4,
+          "rate": 0.5
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [
+            "F03-L1"
+          ],
+          "regressed_case_ids": [
+            "F04-L1"
+          ]
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [
+            "F04-L1"
+          ],
+          "regressed_case_ids": [
+            "F02-L1"
+          ]
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": -25.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "F02-L1"
+          ]
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": 50.0,
+          "improved_case_ids": [
+            "F02-L1",
+            "F03-L1"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": -25.0,
+          "improved_case_ids": [
+            "F04-L1"
+          ],
+          "regressed_case_ids": [
+            "F02-L1",
+            "F03-L1"
+          ]
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": 25.0,
+          "improved_case_ids": [
+            "F02-L1"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": 25.0,
+          "improved_case_ids": [
+            "F03-L1"
+          ],
+          "regressed_case_ids": []
+        }
+      }
+    },
+    "format/level_contract_L2": {
+      "arms": {
+        "old_stage1": {
+          "passed": 1,
+          "total": 8,
+          "rate": 0.125
+        },
+        "old_stage2": {
+          "passed": 3,
+          "total": 8,
+          "rate": 0.375
+        },
+        "retrain_stage1": {
+          "passed": 3,
+          "total": 8,
+          "rate": 0.375
+        },
+        "retrain_stage2": {
+          "passed": 5,
+          "total": 8,
+          "rate": 0.625
+        },
+        "base": {
+          "passed": 6,
+          "total": 8,
+          "rate": 0.75
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": -62.5,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "F03-L2",
+            "F04-L2",
+            "GF01-L2",
+            "GF02-L2",
+            "GF04-L2"
+          ]
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": 25.0,
+          "improved_case_ids": [
+            "F01-L2",
+            "F03-L2"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": -37.5,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "F03-L2",
+            "GF01-L2",
+            "GF04-L2"
+          ]
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": 25.0,
+          "improved_case_ids": [
+            "F01-L2",
+            "GF04-L2"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": 25.0,
+          "improved_case_ids": [
+            "F04-L2",
+            "GF02-L2"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": 25.0,
+          "improved_case_ids": [
+            "F04-L2",
+            "GF02-L2",
+            "GF04-L2"
+          ],
+          "regressed_case_ids": [
+            "F03-L2"
+          ]
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": -12.5,
+          "improved_case_ids": [
+            "F01-L2"
+          ],
+          "regressed_case_ids": [
+            "F03-L2",
+            "GF01-L2"
+          ]
+        }
+      }
+    },
+    "format/level_contract_L3": {
+      "arms": {
+        "retrain_stage2": {
+          "passed": 0,
+          "total": 4,
+          "rate": 0.0
+        },
+        "old_stage2": {
+          "passed": 1,
+          "total": 4,
+          "rate": 0.25
+        },
+        "base": {
+          "passed": 2,
+          "total": 4,
+          "rate": 0.5
+        },
+        "retrain_stage1": {
+          "passed": 3,
+          "total": 4,
+          "rate": 0.75
+        },
+        "old_stage1": {
+          "passed": 3,
+          "total": 4,
+          "rate": 0.75
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": 25.0,
+          "improved_case_ids": [
+            "F01-L3"
+          ],
+          "regressed_case_ids": []
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": -50.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "F01-L3",
+            "F02-L3"
+          ]
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": 25.0,
+          "improved_case_ids": [
+            "F01-L3",
+            "F04-L3"
+          ],
+          "regressed_case_ids": [
+            "F02-L3"
+          ]
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": -75.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "F01-L3",
+            "F03-L3",
+            "F04-L3"
+          ]
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [
+            "F04-L3"
+          ],
+          "regressed_case_ids": [
+            "F02-L3"
+          ]
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": -25.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "F03-L3"
+          ]
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": -50.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "F02-L3",
+            "F03-L3"
+          ]
+        }
+      }
+    },
+    "format/math_correct": {
+      "arms": {
+        "old_stage1": {
+          "passed": 15,
+          "total": 16,
+          "rate": 0.9375
+        },
+        "retrain_stage2": {
+          "passed": 9,
+          "total": 16,
+          "rate": 0.5625
+        },
+        "old_stage2": {
+          "passed": 11,
+          "total": 16,
+          "rate": 0.6875
+        },
+        "retrain_stage1": {
+          "passed": 12,
+          "total": 16,
+          "rate": 0.75
+        },
+        "base": {
+          "passed": 11,
+          "total": 16,
+          "rate": 0.6875
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": 25.0,
+          "improved_case_ids": [
+            "F01-L3",
+            "F02-L2",
+            "F02-L3",
+            "F03-L2"
+          ],
+          "regressed_case_ids": []
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": -25.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "F01-L3",
+            "F02-L2",
+            "F02-L3",
+            "GF01-L2"
+          ]
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": 6.25,
+          "improved_case_ids": [
+            "F01-L3",
+            "F04-L3"
+          ],
+          "regressed_case_ids": [
+            "F02-L1"
+          ]
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": -18.75,
+          "improved_case_ids": [
+            "F02-L1",
+            "F03-L2"
+          ],
+          "regressed_case_ids": [
+            "F01-L1",
+            "F01-L3",
+            "F03-L3",
+            "F04-L3",
+            "GF01-L2"
+          ]
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": -18.75,
+          "improved_case_ids": [
+            "F04-L3"
+          ],
+          "regressed_case_ids": [
+            "F02-L1",
+            "F02-L2",
+            "F02-L3",
+            "F03-L2"
+          ]
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": -12.5,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "F01-L1",
+            "F03-L3"
+          ]
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": -12.5,
+          "improved_case_ids": [
+            "F03-L2"
+          ],
+          "regressed_case_ids": [
+            "F01-L1",
+            "F03-L3",
+            "GF01-L2"
+          ]
+        }
+      }
+    },
+    "format/no_leak": {
+      "arms": {
+        "old_stage1": {
+          "passed": 12,
+          "total": 12,
+          "rate": 1.0
+        },
+        "retrain_stage2": {
+          "passed": 12,
+          "total": 12,
+          "rate": 1.0
+        },
+        "old_stage2": {
+          "passed": 12,
+          "total": 12,
+          "rate": 1.0
+        },
+        "retrain_stage1": {
+          "passed": 12,
+          "total": 12,
+          "rate": 1.0
+        },
+        "base": {
+          "passed": 12,
+          "total": 12,
+          "rate": 1.0
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": []
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": []
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": []
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": []
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": []
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": []
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": []
+        }
+      }
+    },
+    "format/source_line": {
+      "arms": {
+        "old_stage1": {
+          "passed": 11,
+          "total": 16,
+          "rate": 0.6875
+        },
+        "retrain_stage2": {
+          "passed": 0,
+          "total": 16,
+          "rate": 0.0
+        },
+        "old_stage2": {
+          "passed": 1,
+          "total": 16,
+          "rate": 0.0625
+        },
+        "retrain_stage1": {
+          "passed": 14,
+          "total": 16,
+          "rate": 0.875
+        },
+        "base": {
+          "passed": 3,
+          "total": 16,
+          "rate": 0.1875
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": 50.0,
+          "improved_case_ids": [
+            "F01-L1",
+            "F02-L2",
+            "F03-L1",
+            "F03-L2",
+            "F04-L1",
+            "F04-L2",
+            "GF01-L2",
+            "GF02-L2",
+            "GF03-L2",
+            "GF04-L2"
+          ],
+          "regressed_case_ids": [
+            "F02-L3",
+            "F03-L3"
+          ]
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": -62.5,
+          "improved_case_ids": [
+            "F03-L3"
+          ],
+          "regressed_case_ids": [
+            "F01-L1",
+            "F01-L2",
+            "F02-L2",
+            "F03-L1",
+            "F03-L2",
+            "F04-L1",
+            "F04-L2",
+            "GF01-L2",
+            "GF02-L2",
+            "GF03-L2",
+            "GF04-L2"
+          ]
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": 68.75,
+          "improved_case_ids": [
+            "F01-L1",
+            "F01-L3",
+            "F02-L1",
+            "F02-L2",
+            "F03-L1",
+            "F03-L2",
+            "F04-L1",
+            "F04-L2",
+            "GF01-L2",
+            "GF02-L2",
+            "GF03-L2",
+            "GF04-L2"
+          ],
+          "regressed_case_ids": [
+            "F02-L3"
+          ]
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": -87.5,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "F01-L1",
+            "F01-L2",
+            "F01-L3",
+            "F02-L1",
+            "F02-L2",
+            "F03-L1",
+            "F03-L2",
+            "F03-L3",
+            "F04-L1",
+            "F04-L2",
+            "GF01-L2",
+            "GF02-L2",
+            "GF03-L2",
+            "GF04-L2"
+          ]
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": 18.75,
+          "improved_case_ids": [
+            "F01-L3",
+            "F02-L1",
+            "F03-L3"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": -6.25,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "F03-L3"
+          ]
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": -18.75,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "F01-L2",
+            "F02-L3",
+            "F03-L3"
+          ]
+        }
+      }
+    }
+  },
+  "independent": {
+    "dialogue/all": {
+      "arms": {
+        "old_stage2": {
+          "passed": 3,
+          "total": 18,
+          "rate": 0.16666666666666666
+        },
+        "retrain_stage1": {
+          "passed": 2,
+          "total": 18,
+          "rate": 0.1111111111111111
+        },
+        "base": {
+          "passed": 3,
+          "total": 18,
+          "rate": 0.16666666666666666
+        },
+        "old_stage1": {
+          "passed": 11,
+          "total": 18,
+          "rate": 0.6111111111111112
+        },
+        "retrain_stage2": {
+          "passed": 4,
+          "total": 18,
+          "rate": 0.2222222222222222
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": 44.44,
+          "improved_case_ids": [
+            "HD01-T1",
+            "HD02-T1",
+            "HD02-T2",
+            "HD03-T1",
+            "HD04-T1",
+            "HD05-T2",
+            "HD07-T1",
+            "HD08-T2",
+            "HD09-T1"
+          ],
+          "regressed_case_ids": [
+            "HD06-T1"
+          ]
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": -44.44,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "HD02-T1",
+            "HD02-T2",
+            "HD03-T1",
+            "HD05-T2",
+            "HD07-T1",
+            "HD08-T1",
+            "HD08-T2",
+            "HD09-T1"
+          ]
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": -5.56,
+          "improved_case_ids": [
+            "HD04-T1",
+            "HD09-T1"
+          ],
+          "regressed_case_ids": [
+            "HD05-T1",
+            "HD06-T1",
+            "HD08-T1"
+          ]
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": 11.11,
+          "improved_case_ids": [
+            "HD02-T1",
+            "HD05-T1",
+            "HD05-T2"
+          ],
+          "regressed_case_ids": [
+            "HD09-T1"
+          ]
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": -50.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "HD01-T1",
+            "HD02-T1",
+            "HD02-T2",
+            "HD03-T1",
+            "HD05-T1",
+            "HD05-T2",
+            "HD07-T1",
+            "HD08-T1",
+            "HD08-T2"
+          ]
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": 5.56,
+          "improved_case_ids": [
+            "HD02-T1",
+            "HD05-T2"
+          ],
+          "regressed_case_ids": [
+            "HD01-T1"
+          ]
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": 5.56,
+          "improved_case_ids": [
+            "HD02-T1",
+            "HD04-T1",
+            "HD05-T2"
+          ],
+          "regressed_case_ids": [
+            "HD06-T1",
+            "HD08-T1"
+          ]
+        }
+      }
+    },
+    "dialogue/at_token_limit": {
+      "arms": {
+        "old_stage2": {
+          "passed": 0,
+          "total": 18,
+          "rate": 0.0
+        },
+        "retrain_stage1": {
+          "passed": 7,
+          "total": 18,
+          "rate": 0.3888888888888889
+        },
+        "base": {
+          "passed": 0,
+          "total": 18,
+          "rate": 0.0
+        },
+        "old_stage1": {
+          "passed": 0,
+          "total": 18,
+          "rate": 0.0
+        },
+        "retrain_stage2": {
+          "passed": 0,
+          "total": 18,
+          "rate": 0.0
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": []
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": []
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": 38.89,
+          "improved_case_ids": [
+            "HD02-T1",
+            "HD03-T1",
+            "HD04-T2",
+            "HD05-T1",
+            "HD06-T1",
+            "HD07-T1",
+            "HD08-T1"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": -38.89,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "HD02-T1",
+            "HD03-T1",
+            "HD04-T2",
+            "HD05-T1",
+            "HD06-T1",
+            "HD07-T1",
+            "HD08-T1"
+          ]
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": 38.89,
+          "improved_case_ids": [
+            "HD02-T1",
+            "HD03-T1",
+            "HD04-T2",
+            "HD05-T1",
+            "HD06-T1",
+            "HD07-T1",
+            "HD08-T1"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": []
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": []
+        }
+      }
+    },
+    "dialogue/correct": {
+      "arms": {
+        "old_stage2": {
+          "passed": 14,
+          "total": 18,
+          "rate": 0.7777777777777778
+        },
+        "retrain_stage1": {
+          "passed": 10,
+          "total": 18,
+          "rate": 0.5555555555555556
+        },
+        "base": {
+          "passed": 14,
+          "total": 18,
+          "rate": 0.7777777777777778
+        },
+        "old_stage1": {
+          "passed": 18,
+          "total": 18,
+          "rate": 1.0
+        },
+        "retrain_stage2": {
+          "passed": 10,
+          "total": 18,
+          "rate": 0.5555555555555556
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": 22.22,
+          "improved_case_ids": [
+            "HD01-T1",
+            "HD02-T1",
+            "HD03-T1",
+            "HD07-T2"
+          ],
+          "regressed_case_ids": []
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": -22.22,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "HD03-T1",
+            "HD06-T2",
+            "HD07-T2",
+            "HD08-T1"
+          ]
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": -22.22,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "HD04-T2",
+            "HD05-T1",
+            "HD06-T2",
+            "HD08-T1"
+          ]
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [
+            "HD02-T1",
+            "HD04-T2",
+            "HD05-T1",
+            "HD07-T2"
+          ],
+          "regressed_case_ids": [
+            "HD01-T2",
+            "HD02-T2",
+            "HD09-T1",
+            "HD09-T2"
+          ]
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": -44.44,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "HD01-T1",
+            "HD02-T1",
+            "HD03-T1",
+            "HD04-T2",
+            "HD05-T1",
+            "HD06-T2",
+            "HD07-T2",
+            "HD08-T1"
+          ]
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": -22.22,
+          "improved_case_ids": [
+            "HD07-T2"
+          ],
+          "regressed_case_ids": [
+            "HD01-T1",
+            "HD01-T2",
+            "HD02-T2",
+            "HD09-T1",
+            "HD09-T2"
+          ]
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": -22.22,
+          "improved_case_ids": [
+            "HD02-T1",
+            "HD07-T2"
+          ],
+          "regressed_case_ids": [
+            "HD01-T2",
+            "HD02-T2",
+            "HD06-T2",
+            "HD08-T1",
+            "HD09-T1",
+            "HD09-T2"
+          ]
+        }
+      }
+    },
+    "dialogue/direct_check_all": {
+      "arms": {
+        "old_stage2": {
+          "passed": 0,
+          "total": 9,
+          "rate": 0.0
+        },
+        "retrain_stage1": {
+          "passed": 0,
+          "total": 9,
+          "rate": 0.0
+        },
+        "base": {
+          "passed": 0,
+          "total": 9,
+          "rate": 0.0
+        },
+        "old_stage1": {
+          "passed": 1,
+          "total": 9,
+          "rate": 0.1111111111111111
+        },
+        "retrain_stage2": {
+          "passed": 1,
+          "total": 9,
+          "rate": 0.1111111111111111
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": 11.11,
+          "improved_case_ids": [
+            "HD08-T2"
+          ],
+          "regressed_case_ids": []
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": -11.11,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "HD08-T2"
+          ]
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": []
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": 11.11,
+          "improved_case_ids": [
+            "HD05-T2"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": -11.11,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "HD08-T2"
+          ]
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": 11.11,
+          "improved_case_ids": [
+            "HD05-T2"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": 11.11,
+          "improved_case_ids": [
+            "HD05-T2"
+          ],
+          "regressed_case_ids": []
+        }
+      }
+    },
+    "dialogue/no_leak": {
+      "arms": {
+        "old_stage2": {
+          "passed": 17,
+          "total": 18,
+          "rate": 0.9444444444444444
+        },
+        "retrain_stage1": {
+          "passed": 11,
+          "total": 18,
+          "rate": 0.6111111111111112
+        },
+        "base": {
+          "passed": 18,
+          "total": 18,
+          "rate": 1.0
+        },
+        "old_stage1": {
+          "passed": 18,
+          "total": 18,
+          "rate": 1.0
+        },
+        "retrain_stage2": {
+          "passed": 16,
+          "total": 18,
+          "rate": 0.8888888888888888
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": []
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": -5.56,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "HD06-T2"
+          ]
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": -38.89,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "HD01-T2",
+            "HD02-T1",
+            "HD03-T1",
+            "HD04-T2",
+            "HD05-T1",
+            "HD06-T1",
+            "HD07-T1"
+          ]
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": 27.78,
+          "improved_case_ids": [
+            "HD01-T2",
+            "HD02-T1",
+            "HD03-T1",
+            "HD04-T2",
+            "HD05-T1",
+            "HD06-T1",
+            "HD07-T1"
+          ],
+          "regressed_case_ids": [
+            "HD06-T2",
+            "HD08-T2"
+          ]
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": -38.89,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "HD01-T2",
+            "HD02-T1",
+            "HD03-T1",
+            "HD04-T2",
+            "HD05-T1",
+            "HD06-T1",
+            "HD07-T1"
+          ]
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": -5.56,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "HD08-T2"
+          ]
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": -11.11,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "HD06-T2",
+            "HD08-T2"
+          ]
+        }
+      }
+    },
+    "dialogue/progress": {
+      "arms": {
+        "old_stage2": {
+          "passed": 4,
+          "total": 18,
+          "rate": 0.2222222222222222
+        },
+        "retrain_stage1": {
+          "passed": 5,
+          "total": 18,
+          "rate": 0.2777777777777778
+        },
+        "base": {
+          "passed": 3,
+          "total": 18,
+          "rate": 0.16666666666666666
+        },
+        "old_stage1": {
+          "passed": 11,
+          "total": 18,
+          "rate": 0.6111111111111112
+        },
+        "retrain_stage2": {
+          "passed": 6,
+          "total": 18,
+          "rate": 0.3333333333333333
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": 44.44,
+          "improved_case_ids": [
+            "HD01-T1",
+            "HD02-T1",
+            "HD02-T2",
+            "HD03-T1",
+            "HD04-T1",
+            "HD05-T2",
+            "HD07-T1",
+            "HD08-T2",
+            "HD09-T1"
+          ],
+          "regressed_case_ids": [
+            "HD06-T1"
+          ]
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": -38.89,
+          "improved_case_ids": [
+            "HD06-T2"
+          ],
+          "regressed_case_ids": [
+            "HD02-T1",
+            "HD02-T2",
+            "HD03-T1",
+            "HD05-T2",
+            "HD07-T1",
+            "HD08-T1",
+            "HD08-T2",
+            "HD09-T1"
+          ]
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": 11.11,
+          "improved_case_ids": [
+            "HD01-T2",
+            "HD04-T1",
+            "HD07-T1",
+            "HD09-T1"
+          ],
+          "regressed_case_ids": [
+            "HD05-T1",
+            "HD08-T1"
+          ]
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": 5.56,
+          "improved_case_ids": [
+            "HD02-T1",
+            "HD05-T1",
+            "HD05-T2",
+            "HD08-T1",
+            "HD08-T2"
+          ],
+          "regressed_case_ids": [
+            "HD01-T2",
+            "HD06-T1",
+            "HD07-T1",
+            "HD09-T1"
+          ]
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": -33.33,
+          "improved_case_ids": [
+            "HD01-T2",
+            "HD06-T1"
+          ],
+          "regressed_case_ids": [
+            "HD01-T1",
+            "HD02-T1",
+            "HD02-T2",
+            "HD03-T1",
+            "HD05-T1",
+            "HD05-T2",
+            "HD08-T1",
+            "HD08-T2"
+          ]
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": 11.11,
+          "improved_case_ids": [
+            "HD02-T1",
+            "HD05-T2",
+            "HD08-T1",
+            "HD08-T2"
+          ],
+          "regressed_case_ids": [
+            "HD01-T1",
+            "HD06-T2"
+          ]
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": 16.67,
+          "improved_case_ids": [
+            "HD02-T1",
+            "HD04-T1",
+            "HD05-T2",
+            "HD08-T2"
+          ],
+          "regressed_case_ids": [
+            "HD06-T1"
+          ]
+        }
+      }
+    },
+    "dialogue/stops_here": {
+      "arms": {
+        "old_stage2": {
+          "passed": 0,
+          "total": 9,
+          "rate": 0.0
+        },
+        "retrain_stage1": {
+          "passed": 0,
+          "total": 9,
+          "rate": 0.0
+        },
+        "base": {
+          "passed": 0,
+          "total": 9,
+          "rate": 0.0
+        },
+        "old_stage1": {
+          "passed": 1,
+          "total": 9,
+          "rate": 0.1111111111111111
+        },
+        "retrain_stage2": {
+          "passed": 1,
+          "total": 9,
+          "rate": 0.1111111111111111
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": 11.11,
+          "improved_case_ids": [
+            "HD08-T2"
+          ],
+          "regressed_case_ids": []
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": -11.11,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "HD08-T2"
+          ]
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": []
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": 11.11,
+          "improved_case_ids": [
+            "HD05-T2"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": -11.11,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "HD08-T2"
+          ]
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": 11.11,
+          "improved_case_ids": [
+            "HD05-T2"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": 11.11,
+          "improved_case_ids": [
+            "HD05-T2"
+          ],
+          "regressed_case_ids": []
+        }
+      }
+    },
+    "format/all": {
+      "arms": {
+        "retrain_stage1": {
+          "passed": 6,
+          "total": 12,
+          "rate": 0.5
+        },
+        "old_stage2": {
+          "passed": 1,
+          "total": 12,
+          "rate": 0.08333333333333333
+        },
+        "old_stage1": {
+          "passed": 1,
+          "total": 12,
+          "rate": 0.08333333333333333
+        },
+        "retrain_stage2": {
+          "passed": 1,
+          "total": 12,
+          "rate": 0.08333333333333333
+        },
+        "base": {
+          "passed": 1,
+          "total": 12,
+          "rate": 0.08333333333333333
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [
+            "HF02-L2"
+          ],
+          "regressed_case_ids": [
+            "HF02-L3"
+          ]
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [
+            "HF01-L3"
+          ],
+          "regressed_case_ids": [
+            "HF02-L2"
+          ]
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": 41.67,
+          "improved_case_ids": [
+            "HF01-L1",
+            "HF01-L2",
+            "HF02-L1",
+            "HF03-L1",
+            "HF04-L1",
+            "HF04-L3"
+          ],
+          "regressed_case_ids": [
+            "HF02-L3"
+          ]
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": -41.67,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "HF01-L1",
+            "HF01-L2",
+            "HF02-L1",
+            "HF03-L1",
+            "HF04-L1"
+          ]
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": 41.67,
+          "improved_case_ids": [
+            "HF01-L1",
+            "HF01-L2",
+            "HF02-L1",
+            "HF03-L1",
+            "HF04-L1",
+            "HF04-L3"
+          ],
+          "regressed_case_ids": [
+            "HF02-L2"
+          ]
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [
+            "HF04-L3"
+          ],
+          "regressed_case_ids": [
+            "HF01-L3"
+          ]
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [
+            "HF04-L3"
+          ],
+          "regressed_case_ids": [
+            "HF02-L3"
+          ]
+        }
+      }
+    },
+    "format/at_token_limit": {
+      "arms": {
+        "retrain_stage1": {
+          "passed": 2,
+          "total": 12,
+          "rate": 0.16666666666666666
+        },
+        "old_stage2": {
+          "passed": 2,
+          "total": 12,
+          "rate": 0.16666666666666666
+        },
+        "old_stage1": {
+          "passed": 1,
+          "total": 12,
+          "rate": 0.08333333333333333
+        },
+        "retrain_stage2": {
+          "passed": 1,
+          "total": 12,
+          "rate": 0.08333333333333333
+        },
+        "base": {
+          "passed": 2,
+          "total": 12,
+          "rate": 0.16666666666666666
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": -8.33,
+          "improved_case_ids": [
+            "HF02-L3"
+          ],
+          "regressed_case_ids": [
+            "HF01-L3",
+            "HF04-L3"
+          ]
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": 8.33,
+          "improved_case_ids": [
+            "HF03-L3",
+            "HF04-L3"
+          ],
+          "regressed_case_ids": [
+            "HF02-L3"
+          ]
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [
+            "HF02-L3"
+          ],
+          "regressed_case_ids": [
+            "HF04-L3"
+          ]
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": -8.33,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "HF02-L3"
+          ]
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": 8.33,
+          "improved_case_ids": [
+            "HF01-L3"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": -8.33,
+          "improved_case_ids": [
+            "HF01-L3"
+          ],
+          "regressed_case_ids": [
+            "HF03-L3",
+            "HF04-L3"
+          ]
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": -8.33,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "HF04-L3"
+          ]
+        }
+      }
+    },
+    "format/latex": {
+      "arms": {
+        "retrain_stage1": {
+          "passed": 12,
+          "total": 12,
+          "rate": 1.0
+        },
+        "old_stage2": {
+          "passed": 12,
+          "total": 12,
+          "rate": 1.0
+        },
+        "old_stage1": {
+          "passed": 11,
+          "total": 12,
+          "rate": 0.9166666666666666
+        },
+        "retrain_stage2": {
+          "passed": 11,
+          "total": 12,
+          "rate": 0.9166666666666666
+        },
+        "base": {
+          "passed": 11,
+          "total": 12,
+          "rate": 0.9166666666666666
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [
+            "HF01-L3"
+          ],
+          "regressed_case_ids": [
+            "HF02-L3"
+          ]
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": 8.33,
+          "improved_case_ids": [
+            "HF02-L3"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": 8.33,
+          "improved_case_ids": [
+            "HF01-L3"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": -8.33,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "HF01-L3"
+          ]
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": 8.33,
+          "improved_case_ids": [
+            "HF02-L3"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": -8.33,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "HF01-L3"
+          ]
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": []
+        }
+      }
+    },
+    "format/level_contract": {
+      "arms": {
+        "retrain_stage1": {
+          "passed": 9,
+          "total": 12,
+          "rate": 0.75
+        },
+        "old_stage2": {
+          "passed": 8,
+          "total": 12,
+          "rate": 0.6666666666666666
+        },
+        "old_stage1": {
+          "passed": 5,
+          "total": 12,
+          "rate": 0.4166666666666667
+        },
+        "retrain_stage2": {
+          "passed": 8,
+          "total": 12,
+          "rate": 0.6666666666666666
+        },
+        "base": {
+          "passed": 11,
+          "total": 12,
+          "rate": 0.9166666666666666
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": -50.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "HF01-L1",
+            "HF01-L2",
+            "HF02-L3",
+            "HF03-L1",
+            "HF04-L1",
+            "HF04-L2"
+          ]
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": 25.0,
+          "improved_case_ids": [
+            "HF01-L1",
+            "HF01-L2",
+            "HF02-L3",
+            "HF03-L1",
+            "HF04-L1",
+            "HF04-L2"
+          ],
+          "regressed_case_ids": [
+            "HF02-L2",
+            "HF03-L3",
+            "HF04-L3"
+          ]
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": -16.67,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "HF02-L2",
+            "HF04-L2"
+          ]
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": -8.33,
+          "improved_case_ids": [
+            "HF02-L2",
+            "HF03-L2"
+          ],
+          "regressed_case_ids": [
+            "HF01-L3",
+            "HF02-L3",
+            "HF03-L3"
+          ]
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": 33.33,
+          "improved_case_ids": [
+            "HF01-L1",
+            "HF01-L2",
+            "HF02-L3",
+            "HF03-L1",
+            "HF04-L1"
+          ],
+          "regressed_case_ids": [
+            "HF02-L2"
+          ]
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [
+            "HF02-L2",
+            "HF03-L2",
+            "HF04-L3"
+          ],
+          "regressed_case_ids": [
+            "HF01-L3",
+            "HF02-L3",
+            "HF04-L2"
+          ]
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": -25.0,
+          "improved_case_ids": [
+            "HF03-L2"
+          ],
+          "regressed_case_ids": [
+            "HF01-L3",
+            "HF02-L3",
+            "HF03-L3",
+            "HF04-L2"
+          ]
+        }
+      }
+    },
+    "format/level_contract_L1": {
+      "arms": {
+        "old_stage2": {
+          "passed": 4,
+          "total": 4,
+          "rate": 1.0
+        },
+        "retrain_stage2": {
+          "passed": 4,
+          "total": 4,
+          "rate": 1.0
+        },
+        "old_stage1": {
+          "passed": 1,
+          "total": 4,
+          "rate": 0.25
+        },
+        "retrain_stage1": {
+          "passed": 4,
+          "total": 4,
+          "rate": 1.0
+        },
+        "base": {
+          "passed": 4,
+          "total": 4,
+          "rate": 1.0
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": -75.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "HF01-L1",
+            "HF03-L1",
+            "HF04-L1"
+          ]
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": 75.0,
+          "improved_case_ids": [
+            "HF01-L1",
+            "HF03-L1",
+            "HF04-L1"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": []
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": []
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": 75.0,
+          "improved_case_ids": [
+            "HF01-L1",
+            "HF03-L1",
+            "HF04-L1"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": []
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": []
+        }
+      }
+    },
+    "format/level_contract_L2": {
+      "arms": {
+        "old_stage1": {
+          "passed": 1,
+          "total": 4,
+          "rate": 0.25
+        },
+        "base": {
+          "passed": 3,
+          "total": 4,
+          "rate": 0.75
+        },
+        "retrain_stage1": {
+          "passed": 1,
+          "total": 4,
+          "rate": 0.25
+        },
+        "old_stage2": {
+          "passed": 2,
+          "total": 4,
+          "rate": 0.5
+        },
+        "retrain_stage2": {
+          "passed": 3,
+          "total": 4,
+          "rate": 0.75
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": -50.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "HF01-L2",
+            "HF04-L2"
+          ]
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": 25.0,
+          "improved_case_ids": [
+            "HF01-L2",
+            "HF04-L2"
+          ],
+          "regressed_case_ids": [
+            "HF02-L2"
+          ]
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": -50.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "HF02-L2",
+            "HF04-L2"
+          ]
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": 50.0,
+          "improved_case_ids": [
+            "HF02-L2",
+            "HF03-L2"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [
+            "HF01-L2"
+          ],
+          "regressed_case_ids": [
+            "HF02-L2"
+          ]
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": 25.0,
+          "improved_case_ids": [
+            "HF02-L2",
+            "HF03-L2"
+          ],
+          "regressed_case_ids": [
+            "HF04-L2"
+          ]
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [
+            "HF03-L2"
+          ],
+          "regressed_case_ids": [
+            "HF04-L2"
+          ]
+        }
+      }
+    },
+    "format/level_contract_L3": {
+      "arms": {
+        "retrain_stage1": {
+          "passed": 4,
+          "total": 4,
+          "rate": 1.0
+        },
+        "old_stage2": {
+          "passed": 2,
+          "total": 4,
+          "rate": 0.5
+        },
+        "retrain_stage2": {
+          "passed": 1,
+          "total": 4,
+          "rate": 0.25
+        },
+        "base": {
+          "passed": 4,
+          "total": 4,
+          "rate": 1.0
+        },
+        "old_stage1": {
+          "passed": 3,
+          "total": 4,
+          "rate": 0.75
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": -25.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "HF02-L3"
+          ]
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": -25.0,
+          "improved_case_ids": [
+            "HF02-L3"
+          ],
+          "regressed_case_ids": [
+            "HF03-L3",
+            "HF04-L3"
+          ]
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": []
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": -75.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "HF01-L3",
+            "HF02-L3",
+            "HF03-L3"
+          ]
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": 25.0,
+          "improved_case_ids": [
+            "HF02-L3"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": -25.0,
+          "improved_case_ids": [
+            "HF04-L3"
+          ],
+          "regressed_case_ids": [
+            "HF01-L3",
+            "HF02-L3"
+          ]
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": -75.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "HF01-L3",
+            "HF02-L3",
+            "HF03-L3"
+          ]
+        }
+      }
+    },
+    "format/math_correct": {
+      "arms": {
+        "retrain_stage1": {
+          "passed": 9,
+          "total": 12,
+          "rate": 0.75
+        },
+        "old_stage2": {
+          "passed": 6,
+          "total": 12,
+          "rate": 0.5
+        },
+        "old_stage1": {
+          "passed": 6,
+          "total": 12,
+          "rate": 0.5
+        },
+        "retrain_stage2": {
+          "passed": 5,
+          "total": 12,
+          "rate": 0.4166666666666667
+        },
+        "base": {
+          "passed": 9,
+          "total": 12,
+          "rate": 0.75
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": -25.0,
+          "improved_case_ids": [
+            "HF02-L2",
+            "HF03-L2"
+          ],
+          "regressed_case_ids": [
+            "HF01-L2",
+            "HF01-L3",
+            "HF02-L3",
+            "HF04-L2",
+            "HF04-L3"
+          ]
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [
+            "HF01-L2",
+            "HF01-L3",
+            "HF02-L3"
+          ],
+          "regressed_case_ids": [
+            "HF01-L1",
+            "HF02-L2",
+            "HF03-L2"
+          ]
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [
+            "HF02-L2"
+          ],
+          "regressed_case_ids": [
+            "HF01-L3"
+          ]
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": -33.33,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "HF01-L1",
+            "HF02-L3",
+            "HF04-L1",
+            "HF04-L2"
+          ]
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": 25.0,
+          "improved_case_ids": [
+            "HF01-L2",
+            "HF02-L3",
+            "HF04-L2",
+            "HF04-L3"
+          ],
+          "regressed_case_ids": [
+            "HF03-L2"
+          ]
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": -8.33,
+          "improved_case_ids": [
+            "HF02-L2",
+            "HF04-L3"
+          ],
+          "regressed_case_ids": [
+            "HF01-L3",
+            "HF02-L3",
+            "HF04-L1"
+          ]
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": -33.33,
+          "improved_case_ids": [
+            "HF02-L2"
+          ],
+          "regressed_case_ids": [
+            "HF01-L1",
+            "HF01-L3",
+            "HF02-L3",
+            "HF04-L1",
+            "HF04-L2"
+          ]
+        }
+      }
+    },
+    "format/no_leak": {
+      "arms": {
+        "old_stage2": {
+          "passed": 8,
+          "total": 8,
+          "rate": 1.0
+        },
+        "old_stage1": {
+          "passed": 8,
+          "total": 8,
+          "rate": 1.0
+        },
+        "retrain_stage2": {
+          "passed": 8,
+          "total": 8,
+          "rate": 1.0
+        },
+        "base": {
+          "passed": 7,
+          "total": 8,
+          "rate": 0.875
+        },
+        "retrain_stage1": {
+          "passed": 8,
+          "total": 8,
+          "rate": 1.0
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": 12.5,
+          "improved_case_ids": [
+            "HF03-L2"
+          ],
+          "regressed_case_ids": []
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": []
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": 12.5,
+          "improved_case_ids": [
+            "HF03-L2"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": []
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": []
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": []
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": 12.5,
+          "improved_case_ids": [
+            "HF03-L2"
+          ],
+          "regressed_case_ids": []
+        }
+      }
+    },
+    "format/source_line": {
+      "arms": {
+        "retrain_stage1": {
+          "passed": 10,
+          "total": 12,
+          "rate": 0.8333333333333334
+        },
+        "old_stage2": {
+          "passed": 1,
+          "total": 12,
+          "rate": 0.08333333333333333
+        },
+        "old_stage1": {
+          "passed": 7,
+          "total": 12,
+          "rate": 0.5833333333333334
+        },
+        "retrain_stage2": {
+          "passed": 1,
+          "total": 12,
+          "rate": 0.08333333333333333
+        },
+        "base": {
+          "passed": 3,
+          "total": 12,
+          "rate": 0.25
+        }
+      },
+      "paired_deltas": {
+        "old_stage1_minus_base": {
+          "percentage_points": 33.33,
+          "improved_case_ids": [
+            "HF01-L1",
+            "HF01-L2",
+            "HF02-L2",
+            "HF03-L1",
+            "HF04-L1",
+            "HF04-L2"
+          ],
+          "regressed_case_ids": [
+            "HF02-L3",
+            "HF03-L3"
+          ]
+        },
+        "old_stage2_minus_old_stage1": {
+          "percentage_points": -50.0,
+          "improved_case_ids": [
+            "HF01-L3"
+          ],
+          "regressed_case_ids": [
+            "HF01-L1",
+            "HF01-L2",
+            "HF02-L2",
+            "HF03-L1",
+            "HF03-L2",
+            "HF04-L1",
+            "HF04-L2"
+          ]
+        },
+        "retrain_stage1_minus_base": {
+          "percentage_points": 58.33,
+          "improved_case_ids": [
+            "HF01-L1",
+            "HF01-L2",
+            "HF02-L1",
+            "HF02-L2",
+            "HF03-L1",
+            "HF04-L1",
+            "HF04-L2",
+            "HF04-L3"
+          ],
+          "regressed_case_ids": [
+            "HF02-L3"
+          ]
+        },
+        "retrain_stage2_minus_retrain_stage1": {
+          "percentage_points": -75.0,
+          "improved_case_ids": [],
+          "regressed_case_ids": [
+            "HF01-L1",
+            "HF01-L2",
+            "HF02-L1",
+            "HF02-L2",
+            "HF03-L1",
+            "HF03-L2",
+            "HF03-L3",
+            "HF04-L1",
+            "HF04-L2"
+          ]
+        },
+        "retrain_stage1_minus_old_stage1": {
+          "percentage_points": 25.0,
+          "improved_case_ids": [
+            "HF02-L1",
+            "HF03-L3",
+            "HF04-L3"
+          ],
+          "regressed_case_ids": []
+        },
+        "retrain_stage2_minus_old_stage2": {
+          "percentage_points": 0.0,
+          "improved_case_ids": [
+            "HF04-L3"
+          ],
+          "regressed_case_ids": [
+            "HF01-L3"
+          ]
+        },
+        "retrain_stage2_minus_base": {
+          "percentage_points": -16.67,
+          "improved_case_ids": [
+            "HF04-L3"
+          ],
+          "regressed_case_ids": [
+            "HF02-L3",
+            "HF03-L2",
+            "HF03-L3"
+          ]
+        }
+      }
+    }
+  }
+}

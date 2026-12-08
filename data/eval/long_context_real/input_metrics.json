@@ -1,0 +1,268 @@
+{
+  "threshold": 32768,
+  "rows": [
+    {
+      "id": "LC-01",
+      "arm": "v1",
+      "status": "ok",
+      "elapsed_ms": 4536.56,
+      "calls": [
+        {
+          "prompt_tokens": 47510,
+          "completion_tokens": 1039,
+          "over_32768": true,
+          "complete_packet": true,
+          "anchors": [
+            {
+              "position": "front",
+              "id": "doc-012244",
+              "locator": "LC-01-010",
+              "char_offset": 13187,
+              "char_fraction": 0.1632,
+              "fingerprint_outside_packet": true
+            },
+            {
+              "position": "middle",
+              "id": "doc-010476",
+              "locator": "LC-01-054",
+              "char_offset": 45065,
+              "char_fraction": 0.5576,
+              "fingerprint_outside_packet": true
+            },
+            {
+              "position": "end",
+              "id": "doc-011908",
+              "locator": "LC-01-090",
+              "char_offset": 74262,
+              "char_fraction": 0.9189,
+              "fingerprint_outside_packet": false
+            }
+          ]
+        }
+      ],
+      "also_retrieved": [
+        "doc-012244",
+        "doc-010476"
+      ]
+    },
+    {
+      "id": "LC-01",
+      "arm": "current",
+      "status": "ok",
+      "elapsed_ms": 2979.35,
+      "calls": [
+        {
+          "prompt_tokens": 49769,
+          "completion_tokens": 700,
+          "over_32768": true,
+          "complete_packet": true,
+          "anchors": [
+            {
+              "position": "front",
+              "id": "doc-012244",
+              "locator": "LC-01-010",
+              "char_offset": 17160,
+              "char_fraction": 0.2024,
+              "fingerprint_outside_packet": false
+            },
+            {
+              "position": "middle",
+              "id": "doc-010476",
+              "locator": "LC-01-054",
+              "char_offset": 49038,
+              "char_fraction": 0.5784,
+              "fingerprint_outside_packet": true
+            },
+            {
+              "position": "end",
+              "id": "doc-011908",
+              "locator": "LC-01-090",
+              "char_offset": 78235,
+              "char_fraction": 0.9227,
+              "fingerprint_outside_packet": true
+            }
+          ]
+        }
+      ],
+      "also_retrieved": [
+        "doc-011908",
+        "doc-010476"
+      ]
+    },
+    {
+      "id": "LC-02",
+      "arm": "v1",
+      "status": "ok",
+      "elapsed_ms": 5293.66,
+      "calls": [
+        {
+          "prompt_tokens": 47019,
+          "completion_tokens": 1231,
+          "over_32768": true,
+          "complete_packet": true,
+          "anchors": [
+            {
+              "position": "front",
+              "id": "doc-010516",
+              "locator": "LC-02-007",
+              "char_offset": 12106,
+              "char_fraction": 0.1552,
+              "fingerprint_outside_packet": true
+            },
+            {
+              "position": "middle",
+              "id": "doc-011338",
+              "locator": "LC-02-043",
+              "char_offset": 42196,
+              "char_fraction": 0.5411,
+              "fingerprint_outside_packet": false
+            },
+            {
+              "position": "end",
+              "id": "doc-009897",
+              "locator": "LC-02-076",
+              "char_offset": 72030,
+              "char_fraction": 0.9237,
+              "fingerprint_outside_packet": false
+            }
+          ]
+        }
+      ],
+      "also_retrieved": [
+        "doc-010516"
+      ]
+    },
+    {
+      "id": "LC-02",
+      "arm": "current",
+      "status": "ok",
+      "elapsed_ms": 3898.01,
+      "calls": [
+        {
+          "prompt_tokens": 48967,
+          "completion_tokens": 1045,
+          "over_32768": true,
+          "complete_packet": true,
+          "anchors": [
+            {
+              "position": "front",
+              "id": "doc-010516",
+              "locator": "LC-02-007",
+              "char_offset": 15330,
+              "char_fraction": 0.1888,
+              "fingerprint_outside_packet": true
+            },
+            {
+              "position": "middle",
+              "id": "doc-011338",
+              "locator": "LC-02-043",
+              "char_offset": 45420,
+              "char_fraction": 0.5593,
+              "fingerprint_outside_packet": false
+            },
+            {
+              "position": "end",
+              "id": "doc-009897",
+              "locator": "LC-02-076",
+              "char_offset": 75254,
+              "char_fraction": 0.9267,
+              "fingerprint_outside_packet": false
+            }
+          ]
+        }
+      ],
+      "also_retrieved": [
+        "doc-010516"
+      ]
+    },
+    {
+      "id": "LC-03",
+      "arm": "v1",
+      "status": "ok",
+      "elapsed_ms": 5492.0,
+      "calls": [
+        {
+          "prompt_tokens": 41942,
+          "completion_tokens": 1384,
+          "over_32768": true,
+          "complete_packet": true,
+          "anchors": [
+            {
+              "position": "front",
+              "id": "doc-010237",
+              "locator": "LC-03-009",
+              "char_offset": 10237,
+              "char_fraction": 0.134,
+              "fingerprint_outside_packet": true
+            },
+            {
+              "position": "middle",
+              "id": "doc-011500",
+              "locator": "LC-03-042",
+              "char_offset": 40743,
+              "char_fraction": 0.5332,
+              "fingerprint_outside_packet": true
+            },
+            {
+              "position": "end",
+              "id": "doc-012113",
+              "locator": "LC-03-071",
+              "char_offset": 72610,
+              "char_fraction": 0.9503,
+              "fingerprint_outside_packet": true
+            }
+          ]
+        }
+      ],
+      "also_retrieved": [
+        "doc-010237",
+        "doc-012113",
+        "doc-011500"
+      ]
+    },
+    {
+      "id": "LC-03",
+      "arm": "current",
+      "status": "ok",
+      "elapsed_ms": 3069.55,
+      "calls": [
+        {
+          "prompt_tokens": 44679,
+          "completion_tokens": 754,
+          "over_32768": true,
+          "complete_packet": true,
+          "anchors": [
+            {
+              "position": "front",
+              "id": "doc-010237",
+              "locator": "LC-03-009",
+              "char_offset": 14836,
+              "char_fraction": 0.1831,
+              "fingerprint_outside_packet": true
+            },
+            {
+              "position": "middle",
+              "id": "doc-011500",
+              "locator": "LC-03-042",
+              "char_offset": 45342,
+              "char_fraction": 0.5597,
+              "fingerprint_outside_packet": true
+            },
+            {
+              "position": "end",
+              "id": "doc-012113",
+              "locator": "LC-03-071",
+              "char_offset": 77209,
+              "char_fraction": 0.9531,
+              "fingerprint_outside_packet": false
+            }
+          ]
+        }
+      ],
+      "also_retrieved": [
+        "doc-011500",
+        "doc-010237"
+      ]
+    }
+  ]
+}

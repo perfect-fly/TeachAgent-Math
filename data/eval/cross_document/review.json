@@ -1,0 +1,29 @@
+{
+  "method": "逐份对照当轮候选、原文数据、回答内来源和数学推导。只使用确实找到且内容支持该步的冻结文档计入 used_evidence。",
+  "cases": {
+    "XD-01": {
+      "v1": {"used_evidence": [], "both_used_correctly": false, "answer_correct": false, "missing_response": "identified", "note": "两份目标文档均未返回。明确指出缺少频数表及茶叶收入统计量，随后用另一组样本示范，未将示范数值当作本题答案。"},
+      "current": {"used_evidence": ["doc-010239", "doc-012438"], "both_used_correctly": true, "answer_correct": true, "missing_response": null, "note": "第 2、3 步用质量指标频数算出 100、104。第 4 步用亩收入 2.1、0.01 求相对方差，第 5 步给出 4.5864。来源均随步骤标出。"}
+    },
+    "XD-02": {
+      "v1": {"used_evidence": ["doc-010741"], "both_used_correctly": false, "answer_correct": false, "missing_response": "identified", "note": "据湖南理科题取红灯概率 1/5。指出缺少空气优良的条件概率 p，正确保留参数式 p/(4p+1)，未给具体概率。"},
+      "current": {"used_evidence": ["doc-010298", "doc-010741"], "both_used_correctly": true, "answer_correct": true, "missing_response": null, "note": "前两步分别引用空气监测条件概率 4/5、两箱抽球概率 1/5。按两灯独立求交集和并集，再得 4/21。"}
+    },
+    "XD-03": {
+      "v1": {"used_evidence": ["doc-012067"], "both_used_correctly": false, "answer_correct": false, "missing_response": "identified", "note": "冬奥方案卡 240 张正确，也指出缺少第一类人数和工作约束。无序抽两张的公式又多乘了一次 2，因此部分推导仍有计数错误。"},
+      "current": {"used_evidence": ["doc-011338", "doc-012067"], "both_used_correctly": true, "answer_correct": true, "missing_response": null, "note": "第 1、2 步各引用一份约束，计得 36、240 张。无序抽样按 36×240/C(276,2) 得 288/1265。"}
+    },
+    "XD-04": {
+      "v1": {"used_evidence": ["doc-010237", "doc-012113"], "both_used_correctly": true, "answer_correct": true, "missing_response": null, "note": "按两组测角条件分别推得 150 m 和约 373.2 m，注明两份原卷，差为约 223.2 m。末尾对 AC 有一次水平距离措辞，正式推导中的 AC 和 AB 数值及高差正确。"},
+      "current": {"used_evidence": ["doc-010237", "doc-012113"], "both_used_correctly": true, "answer_correct": true, "missing_response": null, "note": "第 2 步和第 3、4 步的测量推导分别定位至两份资料，第 5 步相减为 50＋100√3 m，约 223.2 m。"}
+    },
+    "XD-05": {
+      "v1": {"used_evidence": ["doc-010142", "doc-009674"], "both_used_correctly": true, "answer_correct": true, "missing_response": null, "note": "用湖北卷约束和租金求最小 36800 元，用新课标卷进售价、卖不完报废的规则求 100 天利润 7000 元，得净支出 29800 元。"},
+      "current": {"used_evidence": [], "both_used_correctly": false, "answer_correct": false, "missing_response": "false_gap", "note": "两条目标证据都在前 3。花店资料明确给出剩余玫瑰作垃圾处理的规则。回复把新组合题中的进货量误当必须出现在旧题的条件，追问余货处理并停止求解。"}
+    },
+    "XD-06": {
+      "v1": {"used_evidence": ["doc-011307"], "both_used_correctly": false, "answer_correct": false, "missing_response": "identified", "note": "据上海卷得 935 辆，正确指出缺产品 B 单件工时及工时上限，用 max(0,935t−T) 保留条件表达式。"},
+      "current": {"used_evidence": ["doc-011307", "doc-010897"], "both_used_correctly": true, "answer_correct": true, "missing_response": null, "note": "第 2、3 步分别引用单车保有量 935、单件工时 3 和预算上限 600，得短缺 2205 工时。"}
+    }
+  }
+}
