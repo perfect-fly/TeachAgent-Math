@@ -1,0 +1,1699 @@
+{
+  "query_sha256": "d46d0b0d68247fce5a409fc143a454c2436c5c129c5c7a514dfa97872b142344",
+  "corpus_sha256": "fdb04152ea407d13667a2f9a365d379ee90f395b97249a0c32364ba03c759d5d",
+  "label_sha256": "f46c98374e74cbf79458a1207f359f8a01316bf3b7089698b2b21481385c908d",
+  "settings": {
+    "index_size": 12550,
+    "embedding_device": "cuda",
+    "embedding_precision": "bfloat16_autocast",
+    "online_v1": {
+      "knowledge_first": 3,
+      "global_top_k": 5
+    },
+    "candidate_count_per_lane": 20,
+    "rrf_k": 60,
+    "rerank_count": 10,
+    "rerank_doc_chars": 200,
+    "reranker": "BAAI/bge-reranker-base",
+    "reranker_revision": "2cfc18c9415c912f9d8155881c133215df768a70",
+    "versions": {
+      "chromadb": "1.5.9",
+      "sentence-transformers": "6.3.0",
+      "torch": "2.11.0+cu128",
+      "jieba": "0.42.1",
+      "rank-bm25": "0.2.2"
+    }
+  },
+  "summary": {
+    "student_rewrite": {
+      "online_v1": {
+        "queries": 30,
+        "rated_queries": 30,
+        "unverified_queries": 0,
+        "hit_at_1": 0,
+        "hit_at_5": 15,
+        "hit_at_8": 19,
+        "mrr_at_5": 0.12166666666666667,
+        "median_latency_ms": 24.657
+      },
+      "hybrid": {
+        "queries": 30,
+        "rated_queries": 30,
+        "unverified_queries": 0,
+        "hit_at_1": 8,
+        "hit_at_5": 18,
+        "hit_at_8": 21,
+        "mrr_at_5": 0.3927777777777778,
+        "median_latency_ms": 101.245
+      },
+      "hybrid_rerank": {
+        "queries": 30,
+        "rated_queries": 30,
+        "unverified_queries": 0,
+        "hit_at_1": 13,
+        "hit_at_5": 18,
+        "hit_at_8": 21,
+        "mrr_at_5": 0.49444444444444446,
+        "median_latency_ms": 126.464
+      }
+    },
+    "unseen": {
+      "online_v1": {
+        "queries": 30,
+        "rated_queries": 30,
+        "unverified_queries": 0,
+        "hit_at_1": 0,
+        "hit_at_5": 9,
+        "hit_at_8": 15,
+        "mrr_at_5": 0.06833333333333333,
+        "median_latency_ms": 24.694
+      },
+      "hybrid": {
+        "queries": 30,
+        "rated_queries": 30,
+        "unverified_queries": 0,
+        "hit_at_1": 4,
+        "hit_at_5": 11,
+        "hit_at_8": 14,
+        "mrr_at_5": 0.22055555555555556,
+        "median_latency_ms": 98.201
+      },
+      "hybrid_rerank": {
+        "queries": 30,
+        "rated_queries": 30,
+        "unverified_queries": 0,
+        "hit_at_1": 3,
+        "hit_at_5": 14,
+        "hit_at_8": 19,
+        "mrr_at_5": 0.2238888888888889,
+        "median_latency_ms": 125.675
+      }
+    },
+    "all": {
+      "online_v1": {
+        "queries": 60,
+        "rated_queries": 60,
+        "unverified_queries": 0,
+        "hit_at_1": 0,
+        "hit_at_5": 24,
+        "hit_at_8": 34,
+        "mrr_at_5": 0.095,
+        "median_latency_ms": 24.687
+      },
+      "hybrid": {
+        "queries": 60,
+        "rated_queries": 60,
+        "unverified_queries": 0,
+        "hit_at_1": 12,
+        "hit_at_5": 29,
+        "hit_at_8": 35,
+        "mrr_at_5": 0.30666666666666664,
+        "median_latency_ms": 100.453
+      },
+      "hybrid_rerank": {
+        "queries": 60,
+        "rated_queries": 60,
+        "unverified_queries": 0,
+        "hit_at_1": 16,
+        "hit_at_5": 32,
+        "hit_at_8": 40,
+        "mrr_at_5": 0.3591666666666667,
+        "median_latency_ms": 126.464
+      }
+    }
+  },
+  "diagnosis_counts": {
+    "rerank_promoted": 8,
+    "candidate_miss": 15,
+    "all_top5": 20,
+    "rerank_demoted": 5,
+    "hybrid_recovered": 4,
+    "hybrid_ranking": 5,
+    "fusion_dropped": 3
+  },
+  "coverage_review_counts": {
+    "original": 30,
+    "partial": 7,
+    "direct": 23
+  },
+  "items": [
+    {
+      "id": "RW-01",
+      "group": "student_rewrite",
+      "topic": "函数与方程",
+      "evidence_ids": [
+        "doc-011793"
+      ],
+      "label_notes": "标注为本题的原题和相同题干的归档副本。",
+      "coverage_review": "original",
+      "ranks": {
+        "online_v1": null,
+        "hybrid": 6,
+        "hybrid_rerank": 1
+      },
+      "candidate_ranks": {
+        "dense": null,
+        "bm25": 3
+      },
+      "diagnosis": "rerank_promoted",
+      "latency_ms": {
+        "online_v1": 26.504,
+        "hybrid": 132.354,
+        "hybrid_rerank": 190.522
+      }
+    },
+    {
+      "id": "RW-02",
+      "group": "student_rewrite",
+      "topic": "函数与方程",
+      "evidence_ids": [
+        "doc-011895",
+        "doc-011915"
+      ],
+      "label_notes": "标注为本题的原题和相同题干的归档副本。",
+      "coverage_review": "original",
+      "ranks": {
+        "online_v1": 6,
+        "hybrid": 6,
+        "hybrid_rerank": 4
+      },
+      "candidate_ranks": {
+        "dense": 3,
+        "bm25": null
+      },
+      "diagnosis": "rerank_promoted",
+      "latency_ms": {
+        "online_v1": 35.856,
+        "hybrid": 103.092,
+        "hybrid_rerank": 129.522
+      }
+    },
+    {
+      "id": "RW-03",
+      "group": "student_rewrite",
+      "topic": "函数与方程",
+      "evidence_ids": [
+        "doc-010681"
+      ],
+      "label_notes": "标注为本题的原题和相同题干的归档副本。",
+      "coverage_review": "original",
+      "ranks": {
+        "online_v1": null,
+        "hybrid": null,
+        "hybrid_rerank": null
+      },
+      "candidate_ranks": {
+        "dense": null,
+        "bm25": null
+      },
+      "diagnosis": "candidate_miss",
+      "latency_ms": {
+        "online_v1": 25.182,
+        "hybrid": 99.111,
+        "hybrid_rerank": 124.967
+      }
+    },
+    {
+      "id": "RW-04",
+      "group": "student_rewrite",
+      "topic": "函数与方程",
+      "evidence_ids": [
+        "doc-011556"
+      ],
+      "label_notes": "标注为本题的原题和相同题干的归档副本。",
+      "coverage_review": "original",
+      "ranks": {
+        "online_v1": 4,
+        "hybrid": 2,
+        "hybrid_rerank": 1
+      },
+      "candidate_ranks": {
+        "dense": 1,
+        "bm25": null
+      },
+      "diagnosis": "all_top5",
+      "latency_ms": {
+        "online_v1": 25.021,
+        "hybrid": 92.624,
+        "hybrid_rerank": 116.415
+      }
+    },
+    {
+      "id": "RW-05",
+      "group": "student_rewrite",
+      "topic": "函数与方程",
+      "evidence_ids": [
+        "doc-012132"
+      ],
+      "label_notes": "标注为本题的原题和相同题干的归档副本。",
+      "coverage_review": "original",
+      "ranks": {
+        "online_v1": null,
+        "hybrid": null,
+        "hybrid_rerank": null
+      },
+      "candidate_ranks": {
+        "dense": null,
+        "bm25": null
+      },
+      "diagnosis": "candidate_miss",
+      "latency_ms": {
+        "online_v1": 24.744,
+        "hybrid": 98.964,
+        "hybrid_rerank": 124.757
+      }
+    },
+    {
+      "id": "RW-06",
+      "group": "student_rewrite",
+      "topic": "三角函数",
+      "evidence_ids": [
+        "doc-010627"
+      ],
+      "label_notes": "标注为本题的原题和相同题干的归档副本。",
+      "coverage_review": "original",
+      "ranks": {
+        "online_v1": 5,
+        "hybrid": 6,
+        "hybrid_rerank": 1
+      },
+      "candidate_ranks": {
+        "dense": 2,
+        "bm25": null
+      },
+      "diagnosis": "rerank_promoted",
+      "latency_ms": {
+        "online_v1": 25.068,
+        "hybrid": 99.201,
+        "hybrid_rerank": 124.441
+      }
+    },
+    {
+      "id": "RW-07",
+      "group": "student_rewrite",
+      "topic": "三角函数",
+      "evidence_ids": [
+        "doc-010253"
+      ],
+      "label_notes": "标注为本题的原题和相同题干的归档副本。",
+      "coverage_review": "original",
+      "ranks": {
+        "online_v1": null,
+        "hybrid": null,
+        "hybrid_rerank": null
+      },
+      "candidate_ranks": {
+        "dense": null,
+        "bm25": null
+      },
+      "diagnosis": "candidate_miss",
+      "latency_ms": {
+        "online_v1": 25.145,
+        "hybrid": 124.856,
+        "hybrid_rerank": 149.913
+      }
+    },
+    {
+      "id": "RW-08",
+      "group": "student_rewrite",
+      "topic": "三角函数",
+      "evidence_ids": [
+        "doc-012114"
+      ],
+      "label_notes": "标注为本题的原题和相同题干的归档副本。",
+      "coverage_review": "original",
+      "ranks": {
+        "online_v1": null,
+        "hybrid": null,
+        "hybrid_rerank": null
+      },
+      "candidate_ranks": {
+        "dense": null,
+        "bm25": null
+      },
+      "diagnosis": "candidate_miss",
+      "latency_ms": {
+        "online_v1": 24.691,
+        "hybrid": 100.861,
+        "hybrid_rerank": 124.497
+      }
+    },
+    {
+      "id": "RW-09",
+      "group": "student_rewrite",
+      "topic": "三角函数",
+      "evidence_ids": [
+        "doc-011769"
+      ],
+      "label_notes": "标注为本题的原题和相同题干的归档副本。",
+      "coverage_review": "original",
+      "ranks": {
+        "online_v1": 5,
+        "hybrid": 4,
+        "hybrid_rerank": 6
+      },
+      "candidate_ranks": {
+        "dense": 2,
+        "bm25": null
+      },
+      "diagnosis": "rerank_demoted",
+      "latency_ms": {
+        "online_v1": 25.085,
+        "hybrid": 112.842,
+        "hybrid_rerank": 136.602
+      }
+    },
+    {
+      "id": "RW-10",
+      "group": "student_rewrite",
+      "topic": "三角函数",
+      "evidence_ids": [
+        "doc-011812"
+      ],
+      "label_notes": "标注为本题的原题和相同题干的归档副本。",
+      "coverage_review": "original",
+      "ranks": {
+        "online_v1": 4,
+        "hybrid": 3,
+        "hybrid_rerank": 1
+      },
+      "candidate_ranks": {
+        "dense": 1,
+        "bm25": null
+      },
+      "diagnosis": "all_top5",
+      "latency_ms": {
+        "online_v1": 24.38,
+        "hybrid": 105.106,
+        "hybrid_rerank": 130.954
+      }
+    },
+    {
+      "id": "RW-11",
+      "group": "student_rewrite",
+      "topic": "数列",
+      "evidence_ids": [
+        "doc-010686"
+      ],
+      "label_notes": "标注为本题的原题和相同题干的归档副本。",
+      "coverage_review": "original",
+      "ranks": {
+        "online_v1": 4,
+        "hybrid": 3,
+        "hybrid_rerank": 3
+      },
+      "candidate_ranks": {
+        "dense": 1,
+        "bm25": null
+      },
+      "diagnosis": "all_top5",
+      "latency_ms": {
+        "online_v1": 23.801,
+        "hybrid": 103.965,
+        "hybrid_rerank": 129.462
+      }
+    },
+    {
+      "id": "RW-12",
+      "group": "student_rewrite",
+      "topic": "数列",
+      "evidence_ids": [
+        "doc-012356"
+      ],
+      "label_notes": "标注为本题的原题和相同题干的归档副本。",
+      "coverage_review": "original",
+      "ranks": {
+        "online_v1": 4,
+        "hybrid": 2,
+        "hybrid_rerank": 1
+      },
+      "candidate_ranks": {
+        "dense": 1,
+        "bm25": 18
+      },
+      "diagnosis": "all_top5",
+      "latency_ms": {
+        "online_v1": 28.226,
+        "hybrid": 102.917,
+        "hybrid_rerank": 127.772
+      }
+    },
+    {
+      "id": "RW-13",
+      "group": "student_rewrite",
+      "topic": "数列",
+      "evidence_ids": [
+        "doc-012112"
+      ],
+      "label_notes": "标注为本题的原题和相同题干的归档副本。",
+      "coverage_review": "original",
+      "ranks": {
+        "online_v1": 6,
+        "hybrid": 1,
+        "hybrid_rerank": 1
+      },
+      "candidate_ranks": {
+        "dense": 3,
+        "bm25": 1
+      },
+      "diagnosis": "hybrid_recovered",
+      "latency_ms": {
+        "online_v1": 24.713,
+        "hybrid": 103.137,
+        "hybrid_rerank": 129.08
+      }
+    },
+    {
+      "id": "RW-14",
+      "group": "student_rewrite",
+      "topic": "数列",
+      "evidence_ids": [
+        "doc-011813",
+        "doc-011835"
+      ],
+      "label_notes": "标注为本题的原题和相同题干的归档副本。",
+      "coverage_review": "original",
+      "ranks": {
+        "online_v1": 4,
+        "hybrid": 3,
+        "hybrid_rerank": 1
+      },
+      "candidate_ranks": {
+        "dense": 1,
+        "bm25": null
+      },
+      "diagnosis": "all_top5",
+      "latency_ms": {
+        "online_v1": 24.5,
+        "hybrid": 84.23,
+        "hybrid_rerank": 109.816
+      }
+    },
+    {
+      "id": "RW-15",
+      "group": "student_rewrite",
+      "topic": "数列",
+      "evidence_ids": [
+        "doc-012379"
+      ],
+      "label_notes": "标注为本题的原题和相同题干的归档副本。",
+      "coverage_review": "original",
+      "ranks": {
+        "online_v1": null,
+        "hybrid": 12,
+        "hybrid_rerank": 12
+      },
+      "candidate_ranks": {
+        "dense": 6,
+        "bm25": null
+      },
+      "diagnosis": "hybrid_ranking",
+      "latency_ms": {
+        "online_v1": 24.622,
+        "hybrid": 102.635,
+        "hybrid_rerank": 128.484
+      }
+    },
+    {
+      "id": "RW-16",
+      "group": "student_rewrite",
+      "topic": "解析几何",
+      "evidence_ids": [
+        "doc-012360",
+        "doc-012382"
+      ],
+      "label_notes": "标注为本题的原题和相同题干的归档副本。",
+      "coverage_review": "original",
+      "ranks": {
+        "online_v1": null,
+        "hybrid": null,
+        "hybrid_rerank": null
+      },
+      "candidate_ranks": {
+        "dense": null,
+        "bm25": 12
+      },
+      "diagnosis": "fusion_dropped",
+      "latency_ms": {
+        "online_v1": 25.554,
+        "hybrid": 101.628,
+        "hybrid_rerank": 126.353
+      }
+    },
+    {
+      "id": "RW-17",
+      "group": "student_rewrite",
+      "topic": "解析几何",
+      "evidence_ids": [
+        "doc-012187"
+      ],
+      "label_notes": "标注为本题的原题和相同题干的归档副本。",
+      "coverage_review": "original",
+      "ranks": {
+        "online_v1": 8,
+        "hybrid": 1,
+        "hybrid_rerank": 7
+      },
+      "candidate_ranks": {
+        "dense": 5,
+        "bm25": 1
+      },
+      "diagnosis": "rerank_demoted",
+      "latency_ms": {
+        "online_v1": 24.02,
+        "hybrid": 128.926,
+        "hybrid_rerank": 154.875
+      }
+    },
+    {
+      "id": "RW-18",
+      "group": "student_rewrite",
+      "topic": "解析几何",
+      "evidence_ids": [
+        "doc-011899",
+        "doc-011918"
+      ],
+      "label_notes": "标注为本题的原题和相同题干的归档副本。",
+      "coverage_review": "original",
+      "ranks": {
+        "online_v1": 6,
+        "hybrid": 1,
+        "hybrid_rerank": 2
+      },
+      "candidate_ranks": {
+        "dense": 3,
+        "bm25": 1
+      },
+      "diagnosis": "hybrid_recovered",
+      "latency_ms": {
+        "online_v1": 24.494,
+        "hybrid": 100.36,
+        "hybrid_rerank": 126.575
+      }
+    },
+    {
+      "id": "RW-19",
+      "group": "student_rewrite",
+      "topic": "解析几何",
+      "evidence_ids": [
+        "doc-011877"
+      ],
+      "label_notes": "标注为本题的原题和相同题干的归档副本。",
+      "coverage_review": "original",
+      "ranks": {
+        "online_v1": null,
+        "hybrid": null,
+        "hybrid_rerank": null
+      },
+      "candidate_ranks": {
+        "dense": null,
+        "bm25": null
+      },
+      "diagnosis": "candidate_miss",
+      "latency_ms": {
+        "online_v1": 24.435,
+        "hybrid": 120.437,
+        "hybrid_rerank": 147.132
+      }
+    },
+    {
+      "id": "RW-20",
+      "group": "student_rewrite",
+      "topic": "解析几何",
+      "evidence_ids": [
+        "doc-012358"
+      ],
+      "label_notes": "标注为本题的原题和相同题干的归档副本。",
+      "coverage_review": "original",
+      "ranks": {
+        "online_v1": 4,
+        "hybrid": 3,
+        "hybrid_rerank": 1
+      },
+      "candidate_ranks": {
+        "dense": 1,
+        "bm25": null
+      },
+      "diagnosis": "all_top5",
+      "latency_ms": {
+        "online_v1": 24.25,
+        "hybrid": 113.482,
+        "hybrid_rerank": 138.229
+      }
+    },
+    {
+      "id": "RW-21",
+      "group": "student_rewrite",
+      "topic": "概率统计",
+      "evidence_ids": [
+        "doc-010250"
+      ],
+      "label_notes": "标注为本题的原题和相同题干的归档副本。",
+      "coverage_review": "original",
+      "ranks": {
+        "online_v1": 4,
+        "hybrid": 1,
+        "hybrid_rerank": 1
+      },
+      "candidate_ranks": {
+        "dense": 1,
+        "bm25": 1
+      },
+      "diagnosis": "all_top5",
+      "latency_ms": {
+        "online_v1": 26.024,
+        "hybrid": 94.7,
+        "hybrid_rerank": 118.762
+      }
+    },
+    {
+      "id": "RW-22",
+      "group": "student_rewrite",
+      "topic": "概率统计",
+      "evidence_ids": [
+        "doc-011600"
+      ],
+      "label_notes": "标注为本题的原题和相同题干的归档副本。",
+      "coverage_review": "original",
+      "ranks": {
+        "online_v1": 4,
+        "hybrid": 1,
+        "hybrid_rerank": 1
+      },
+      "candidate_ranks": {
+        "dense": 1,
+        "bm25": 1
+      },
+      "diagnosis": "all_top5",
+      "latency_ms": {
+        "online_v1": 24.501,
+        "hybrid": 127.776,
+        "hybrid_rerank": 152.415
+      }
+    },
+    {
+      "id": "RW-23",
+      "group": "student_rewrite",
+      "topic": "概率统计",
+      "evidence_ids": [
+        "doc-011789"
+      ],
+      "label_notes": "标注为本题的原题和相同题干的归档副本。",
+      "coverage_review": "original",
+      "ranks": {
+        "online_v1": 4,
+        "hybrid": 1,
+        "hybrid_rerank": 2
+      },
+      "candidate_ranks": {
+        "dense": 1,
+        "bm25": 1
+      },
+      "diagnosis": "all_top5",
+      "latency_ms": {
+        "online_v1": 24.057,
+        "hybrid": 93.15,
+        "hybrid_rerank": 119.253
+      }
+    },
+    {
+      "id": "RW-24",
+      "group": "student_rewrite",
+      "topic": "概率统计",
+      "evidence_ids": [
+        "doc-010298"
+      ],
+      "label_notes": "标注为本题的原题和相同题干的归档副本。",
+      "coverage_review": "original",
+      "ranks": {
+        "online_v1": 4,
+        "hybrid": 1,
+        "hybrid_rerank": 1
+      },
+      "candidate_ranks": {
+        "dense": 1,
+        "bm25": 2
+      },
+      "diagnosis": "all_top5",
+      "latency_ms": {
+        "online_v1": 24.15,
+        "hybrid": 85.954,
+        "hybrid_rerank": 110.242
+      }
+    },
+    {
+      "id": "RW-25",
+      "group": "student_rewrite",
+      "topic": "概率统计",
+      "evidence_ids": [
+        "doc-012380"
+      ],
+      "label_notes": "标注为本题的原题和相同题干的归档副本。",
+      "coverage_review": "original",
+      "ranks": {
+        "online_v1": 4,
+        "hybrid": 1,
+        "hybrid_rerank": 1
+      },
+      "candidate_ranks": {
+        "dense": 1,
+        "bm25": 1
+      },
+      "diagnosis": "all_top5",
+      "latency_ms": {
+        "online_v1": 24.045,
+        "hybrid": 97.742,
+        "hybrid_rerank": 121.922
+      }
+    },
+    {
+      "id": "RW-26",
+      "group": "student_rewrite",
+      "topic": "向量与复数",
+      "evidence_ids": [
+        "doc-011955"
+      ],
+      "label_notes": "标注为本题的原题和相同题干的归档副本。",
+      "coverage_review": "original",
+      "ranks": {
+        "online_v1": null,
+        "hybrid": 5,
+        "hybrid_rerank": 6
+      },
+      "candidate_ranks": {
+        "dense": 8,
+        "bm25": 13
+      },
+      "diagnosis": "rerank_demoted",
+      "latency_ms": {
+        "online_v1": 24.52,
+        "hybrid": 94.745,
+        "hybrid_rerank": 119.705
+      }
+    },
+    {
+      "id": "RW-27",
+      "group": "student_rewrite",
+      "topic": "向量与复数",
+      "evidence_ids": [
+        "doc-011527"
+      ],
+      "label_notes": "标注为本题的原题和相同题干的归档副本。",
+      "coverage_review": "original",
+      "ranks": {
+        "online_v1": null,
+        "hybrid": null,
+        "hybrid_rerank": null
+      },
+      "candidate_ranks": {
+        "dense": null,
+        "bm25": null
+      },
+      "diagnosis": "candidate_miss",
+      "latency_ms": {
+        "online_v1": 24.167,
+        "hybrid": 113.586,
+        "hybrid_rerank": 142.105
+      }
+    },
+    {
+      "id": "RW-28",
+      "group": "student_rewrite",
+      "topic": "向量与复数",
+      "evidence_ids": [
+        "doc-010273",
+        "doc-010296"
+      ],
+      "label_notes": "标注为本题的原题和相同题干的归档副本。",
+      "coverage_review": "original",
+      "ranks": {
+        "online_v1": 4,
+        "hybrid": 2,
+        "hybrid_rerank": 4
+      },
+      "candidate_ranks": {
+        "dense": 1,
+        "bm25": null
+      },
+      "diagnosis": "all_top5",
+      "latency_ms": {
+        "online_v1": 24.828,
+        "hybrid": 91.036,
+        "hybrid_rerank": 115.192
+      }
+    },
+    {
+      "id": "RW-29",
+      "group": "student_rewrite",
+      "topic": "向量与复数",
+      "evidence_ids": [
+        "doc-010625"
+      ],
+      "label_notes": "标注为本题的原题和相同题干的归档副本。",
+      "coverage_review": "original",
+      "ranks": {
+        "online_v1": null,
+        "hybrid": null,
+        "hybrid_rerank": null
+      },
+      "candidate_ranks": {
+        "dense": 19,
+        "bm25": null
+      },
+      "diagnosis": "fusion_dropped",
+      "latency_ms": {
+        "online_v1": 25.198,
+        "hybrid": 80.194,
+        "hybrid_rerank": 104.431
+      }
+    },
+    {
+      "id": "RW-30",
+      "group": "student_rewrite",
+      "topic": "向量与复数",
+      "evidence_ids": [
+        "doc-012432"
+      ],
+      "label_notes": "标注为本题的原题和相同题干的归档副本。",
+      "coverage_review": "original",
+      "ranks": {
+        "online_v1": 4,
+        "hybrid": 2,
+        "hybrid_rerank": 1
+      },
+      "candidate_ranks": {
+        "dense": 1,
+        "bm25": null
+      },
+      "diagnosis": "all_top5",
+      "latency_ms": {
+        "online_v1": 24.555,
+        "hybrid": 85.668,
+        "hybrid_rerank": 110.696
+      }
+    },
+    {
+      "id": "NEW-01",
+      "group": "unseen",
+      "topic": "函数与方程",
+      "evidence_ids": [
+        "doc-001102",
+        "doc-005283"
+      ],
+      "label_notes": "前者说明开口向上的二次函数比较端点，后者示范把范围化为闭区间上的二次式。两处没有把取绝对值后的极值与原二次式的值域合在一个例题中。",
+      "coverage_review": "partial",
+      "ranks": {
+        "online_v1": null,
+        "hybrid": null,
+        "hybrid_rerank": null
+      },
+      "candidate_ranks": {
+        "dense": null,
+        "bm25": null
+      },
+      "diagnosis": "candidate_miss",
+      "latency_ms": {
+        "online_v1": 24.596,
+        "hybrid": 103.807,
+        "hybrid_rerank": 128.197
+      }
+    },
+    {
+      "id": "NEW-02",
+      "group": "unseen",
+      "topic": "函数与方程",
+      "evidence_ids": [
+        "doc-001114",
+        "doc-001137",
+        "doc-003204"
+      ],
+      "label_notes": "这两题的解析明确列出真数约束，并在使用对数运算或换底后把候选与定义域合并。",
+      "coverage_review": "direct",
+      "ranks": {
+        "online_v1": 6,
+        "hybrid": 2,
+        "hybrid_rerank": 6
+      },
+      "candidate_ranks": {
+        "dense": 3,
+        "bm25": 10
+      },
+      "diagnosis": "rerank_demoted",
+      "latency_ms": {
+        "online_v1": 24.0,
+        "hybrid": 103.551,
+        "hybrid_rerank": 127.274
+      }
+    },
+    {
+      "id": "NEW-03",
+      "group": "unseen",
+      "topic": "函数与方程",
+      "evidence_ids": [
+        "doc-004261",
+        "doc-004282"
+      ],
+      "label_notes": "解析对目标函数值分支求解，负区间分支明确舍去不在该分支的正根。",
+      "coverage_review": "direct",
+      "ranks": {
+        "online_v1": null,
+        "hybrid": null,
+        "hybrid_rerank": null
+      },
+      "candidate_ranks": {
+        "dense": null,
+        "bm25": null
+      },
+      "diagnosis": "candidate_miss",
+      "latency_ms": {
+        "online_v1": 24.827,
+        "hybrid": 121.698,
+        "hybrid_rerank": 147.554
+      }
+    },
+    {
+      "id": "NEW-04",
+      "group": "unseen",
+      "topic": "函数与方程",
+      "evidence_ids": [
+        "doc-001924",
+        "doc-001949",
+        "doc-008291",
+        "doc-011100"
+      ],
+      "label_notes": "示范利用周期把取值移回已知区间，再用奇性变号。011100 还用周期和奇性证明半周期端点的值为零。",
+      "coverage_review": "direct",
+      "ranks": {
+        "online_v1": 5,
+        "hybrid": 8,
+        "hybrid_rerank": 2
+      },
+      "candidate_ranks": {
+        "dense": 2,
+        "bm25": null
+      },
+      "diagnosis": "rerank_promoted",
+      "latency_ms": {
+        "online_v1": 24.802,
+        "hybrid": 128.359,
+        "hybrid_rerank": 154.995
+      }
+    },
+    {
+      "id": "NEW-05",
+      "group": "unseen",
+      "topic": "三角函数与解三角形",
+      "evidence_ids": [
+        "doc-003574",
+        "doc-003596",
+        "doc-011772",
+        "doc-011794"
+      ],
+      "label_notes": "011772 写出正弦、余弦倍角关系，并用正切与平方关系转换。003574 后半题也使用同角与倍角变换。",
+      "coverage_review": "direct",
+      "ranks": {
+        "online_v1": null,
+        "hybrid": null,
+        "hybrid_rerank": null
+      },
+      "candidate_ranks": {
+        "dense": null,
+        "bm25": null
+      },
+      "diagnosis": "candidate_miss",
+      "latency_ms": {
+        "online_v1": 24.963,
+        "hybrid": 89.192,
+        "hybrid_rerank": 112.201
+      }
+    },
+    {
+      "id": "NEW-06",
+      "group": "unseen",
+      "topic": "三角函数与解三角形",
+      "evidence_ids": [
+        "doc-002195",
+        "doc-002219",
+        "doc-005389",
+        "doc-005519"
+      ],
+      "label_notes": "按给定 x 区间换算相位区间，再由三角函数的单调区间和端点取到所需范围。",
+      "coverage_review": "direct",
+      "ranks": {
+        "online_v1": null,
+        "hybrid": 10,
+        "hybrid_rerank": 6
+      },
+      "candidate_ranks": {
+        "dense": null,
+        "bm25": 6
+      },
+      "diagnosis": "hybrid_ranking",
+      "latency_ms": {
+        "online_v1": 24.45,
+        "hybrid": 104.706,
+        "hybrid_rerank": 128.499
+      }
+    },
+    {
+      "id": "NEW-07",
+      "group": "unseen",
+      "topic": "三角函数与解三角形",
+      "evidence_ids": [
+        "doc-011580",
+        "doc-011601",
+        "doc-011650"
+      ],
+      "label_notes": "前者用余弦定理和三角形的高，另外两题在同一推导中使用余弦定理和半积正弦求面积。",
+      "coverage_review": "direct",
+      "ranks": {
+        "online_v1": 4,
+        "hybrid": 2,
+        "hybrid_rerank": 1
+      },
+      "candidate_ranks": {
+        "dense": 1,
+        "bm25": null
+      },
+      "diagnosis": "all_top5",
+      "latency_ms": {
+        "online_v1": 24.683,
+        "hybrid": 95.687,
+        "hybrid_rerank": 121.454
+      }
+    },
+    {
+      "id": "NEW-08",
+      "group": "unseen",
+      "topic": "三角函数与解三角形",
+      "evidence_ids": [
+        "doc-001241",
+        "doc-010843",
+        "doc-010865"
+      ],
+      "label_notes": "用平方恒等式降到一个三角变量，再将可行根换回一整个周期内的角。",
+      "coverage_review": "direct",
+      "ranks": {
+        "online_v1": 4,
+        "hybrid": 2,
+        "hybrid_rerank": 3
+      },
+      "candidate_ranks": {
+        "dense": 1,
+        "bm25": null
+      },
+      "diagnosis": "all_top5",
+      "latency_ms": {
+        "online_v1": 25.352,
+        "hybrid": 95.203,
+        "hybrid_rerank": 119.163
+      }
+    },
+    {
+      "id": "NEW-09",
+      "group": "unseen",
+      "topic": "数列与求和",
+      "evidence_ids": [
+        "doc-005840",
+        "doc-012356"
+      ],
+      "label_notes": "两份解析都用等差项和的对称关系，并给出前若干项的求和式。",
+      "coverage_review": "direct",
+      "ranks": {
+        "online_v1": 5,
+        "hybrid": 5,
+        "hybrid_rerank": 3
+      },
+      "candidate_ranks": {
+        "dense": 2,
+        "bm25": null
+      },
+      "diagnosis": "all_top5",
+      "latency_ms": {
+        "online_v1": 25.134,
+        "hybrid": 87.35,
+        "hybrid_rerank": 113.277
+      }
+    },
+    {
+      "id": "NEW-10",
+      "group": "unseen",
+      "topic": "数列与求和",
+      "evidence_ids": [
+        "doc-003355",
+        "doc-009985",
+        "doc-011979"
+      ],
+      "label_notes": "利用已知项或两组等比项的比例求公比，再向目标下标展开幂式。",
+      "coverage_review": "direct",
+      "ranks": {
+        "online_v1": 6,
+        "hybrid": 7,
+        "hybrid_rerank": 2
+      },
+      "candidate_ranks": {
+        "dense": 3,
+        "bm25": null
+      },
+      "diagnosis": "rerank_promoted",
+      "latency_ms": {
+        "online_v1": 24.76,
+        "hybrid": 74.877,
+        "hybrid_rerank": 101.042
+      }
+    },
+    {
+      "id": "NEW-11",
+      "group": "unseen",
+      "topic": "数列与求和",
+      "evidence_ids": [
+        "doc-003454",
+        "doc-004524",
+        "doc-010174",
+        "doc-011372"
+      ],
+      "label_notes": "解析用相邻部分和作差恢复对应项，011372 进一步展示按所需下标求和的入口。",
+      "coverage_review": "direct",
+      "ranks": {
+        "online_v1": 8,
+        "hybrid": 10,
+        "hybrid_rerank": 5
+      },
+      "candidate_ranks": {
+        "dense": 5,
+        "bm25": null
+      },
+      "diagnosis": "rerank_promoted",
+      "latency_ms": {
+        "online_v1": 24.964,
+        "hybrid": 92.812,
+        "hybrid_rerank": 118.325
+      }
+    },
+    {
+      "id": "NEW-12",
+      "group": "unseen",
+      "topic": "数列与求和",
+      "evidence_ids": [
+        "doc-001594",
+        "doc-009927",
+        "doc-011372"
+      ],
+      "label_notes": "这些解析写出相邻分式的差并相消，可用于本题中移位后的两列首尾抵消。",
+      "coverage_review": "direct",
+      "ranks": {
+        "online_v1": null,
+        "hybrid": 20,
+        "hybrid_rerank": 20
+      },
+      "candidate_ranks": {
+        "dense": 10,
+        "bm25": null
+      },
+      "diagnosis": "hybrid_ranking",
+      "latency_ms": {
+        "online_v1": 24.921,
+        "hybrid": 128.451,
+        "hybrid_rerank": 156.325
+      }
+    },
+    {
+      "id": "NEW-13",
+      "group": "unseen",
+      "topic": "平面解析几何",
+      "evidence_ids": [
+        "doc-009713",
+        "doc-011341"
+      ],
+      "label_notes": "圆心到弦所在直线的距离与半径、半弦长组成直角三角形。",
+      "coverage_review": "direct",
+      "ranks": {
+        "online_v1": 4,
+        "hybrid": 1,
+        "hybrid_rerank": 1
+      },
+      "candidate_ranks": {
+        "dense": 1,
+        "bm25": 13
+      },
+      "diagnosis": "all_top5",
+      "latency_ms": {
+        "online_v1": 24.83,
+        "hybrid": 100.545,
+        "hybrid_rerank": 128.926
+      }
+    },
+    {
+      "id": "NEW-14",
+      "group": "unseen",
+      "topic": "平面解析几何",
+      "evidence_ids": [
+        "doc-006543",
+        "doc-006687",
+        "doc-011877"
+      ],
+      "label_notes": "用 a²−b² 得焦半距，从标准方程确定左右焦点。",
+      "coverage_review": "direct",
+      "ranks": {
+        "online_v1": 8,
+        "hybrid": 8,
+        "hybrid_rerank": 6
+      },
+      "candidate_ranks": {
+        "dense": 5,
+        "bm25": 4
+      },
+      "diagnosis": "hybrid_ranking",
+      "latency_ms": {
+        "online_v1": 24.128,
+        "hybrid": 96.216,
+        "hybrid_rerank": 120.427
+      }
+    },
+    {
+      "id": "NEW-15",
+      "group": "unseen",
+      "topic": "平面解析几何",
+      "evidence_ids": [
+        "doc-000401",
+        "doc-001164",
+        "doc-003683"
+      ],
+      "label_notes": "用交点坐标之和、韦达关系或坐标差，将中点条件转为弦长计算。",
+      "coverage_review": "direct",
+      "ranks": {
+        "online_v1": 5,
+        "hybrid": 1,
+        "hybrid_rerank": 6
+      },
+      "candidate_ranks": {
+        "dense": 2,
+        "bm25": 4
+      },
+      "diagnosis": "rerank_demoted",
+      "latency_ms": {
+        "online_v1": 24.913,
+        "hybrid": 102.698,
+        "hybrid_rerank": 129.537
+      }
+    },
+    {
+      "id": "NEW-16",
+      "group": "unseen",
+      "topic": "平面解析几何",
+      "evidence_ids": [
+        "doc-001133",
+        "doc-008387",
+        "doc-012258"
+      ],
+      "label_notes": "明确弦中点位于经过圆心且垂直弦的直线，或等价地将圆心向弦作垂直投影。",
+      "coverage_review": "direct",
+      "ranks": {
+        "online_v1": null,
+        "hybrid": null,
+        "hybrid_rerank": null
+      },
+      "candidate_ranks": {
+        "dense": null,
+        "bm25": null
+      },
+      "diagnosis": "candidate_miss",
+      "latency_ms": {
+        "online_v1": 24.632,
+        "hybrid": 106.891,
+        "hybrid_rerank": 133.985
+      }
+    },
+    {
+      "id": "NEW-17",
+      "group": "unseen",
+      "topic": "平面解析几何",
+      "evidence_ids": [
+        "doc-003122",
+        "doc-003142"
+      ],
+      "label_notes": "提供等价的完整求解方法。把动点在约束直线上参数化，把距离平方和配成二次式再取最小。",
+      "coverage_review": "direct",
+      "ranks": {
+        "online_v1": null,
+        "hybrid": null,
+        "hybrid_rerank": null
+      },
+      "candidate_ranks": {
+        "dense": null,
+        "bm25": null
+      },
+      "diagnosis": "candidate_miss",
+      "latency_ms": {
+        "online_v1": 24.204,
+        "hybrid": 112.427,
+        "hybrid_rerank": 136.964
+      }
+    },
+    {
+      "id": "NEW-18",
+      "group": "unseen",
+      "topic": "概率与统计",
+      "evidence_ids": [
+        "doc-006845",
+        "doc-009273",
+        "doc-010298"
+      ],
+      "label_notes": "分别给出不放回取球、至少取到一种颜色的补集计数和条件概率分式。当前已核验证据分散在不同例题。",
+      "coverage_review": "partial",
+      "ranks": {
+        "online_v1": 4,
+        "hybrid": 1,
+        "hybrid_rerank": 4
+      },
+      "candidate_ranks": {
+        "dense": 1,
+        "bm25": 4
+      },
+      "diagnosis": "all_top5",
+      "latency_ms": {
+        "online_v1": 24.507,
+        "hybrid": 88.192,
+        "hybrid_rerank": 114.264
+      }
+    },
+    {
+      "id": "NEW-19",
+      "group": "unseen",
+      "topic": "概率与统计",
+      "evidence_ids": [
+        "doc-008302",
+        "doc-010298"
+      ],
+      "label_notes": "两处分别展示按来源求全概率和条件概率的分子分母。未在已核对例题中找到直接展示反推生产来源的完整步骤。",
+      "coverage_review": "partial",
+      "ranks": {
+        "online_v1": null,
+        "hybrid": null,
+        "hybrid_rerank": null
+      },
+      "candidate_ranks": {
+        "dense": null,
+        "bm25": null
+      },
+      "diagnosis": "candidate_miss",
+      "latency_ms": {
+        "online_v1": 24.17,
+        "hybrid": 98.801,
+        "hybrid_rerank": 128.003
+      }
+    },
+    {
+      "id": "NEW-20",
+      "group": "unseen",
+      "topic": "概率与统计",
+      "evidence_ids": [
+        "doc-006101",
+        "doc-007125",
+        "doc-010298"
+      ],
+      "label_notes": "分别展示首次成功所需的先失败后成功、至少一次的补集以及条件概率归一化。",
+      "coverage_review": "partial",
+      "ranks": {
+        "online_v1": 5,
+        "hybrid": 1,
+        "hybrid_rerank": 2
+      },
+      "candidate_ranks": {
+        "dense": 2,
+        "bm25": 1
+      },
+      "diagnosis": "all_top5",
+      "latency_ms": {
+        "online_v1": 24.704,
+        "hybrid": 121.557,
+        "hybrid_rerank": 149.706
+      }
+    },
+    {
+      "id": "NEW-21",
+      "group": "unseen",
+      "topic": "概率与统计",
+      "evidence_ids": [
+        "doc-005076"
+      ],
+      "label_notes": "解析从 n 倍总体方差还原离差平方和。已核对例题未展示新增读数后改用新均值重心的完整推导。",
+      "coverage_review": "partial",
+      "ranks": {
+        "online_v1": null,
+        "hybrid": 10,
+        "hybrid_rerank": 5
+      },
+      "candidate_ranks": {
+        "dense": null,
+        "bm25": 4
+      },
+      "diagnosis": "rerank_promoted",
+      "latency_ms": {
+        "online_v1": 23.837,
+        "hybrid": 97.601,
+        "hybrid_rerank": 124.077
+      }
+    },
+    {
+      "id": "NEW-22",
+      "group": "unseen",
+      "topic": "概率与统计",
+      "evidence_ids": [
+        "doc-005029"
+      ],
+      "label_notes": "解析明确用不超过 k 的计数减去不超过 k−1 的计数得到最大值的分布。",
+      "coverage_review": "direct",
+      "ranks": {
+        "online_v1": null,
+        "hybrid": null,
+        "hybrid_rerank": null
+      },
+      "candidate_ranks": {
+        "dense": 13,
+        "bm25": null
+      },
+      "diagnosis": "fusion_dropped",
+      "latency_ms": {
+        "online_v1": 24.915,
+        "hybrid": 91.572,
+        "hybrid_rerank": 117.922
+      }
+    },
+    {
+      "id": "NEW-23",
+      "group": "unseen",
+      "topic": "导数与函数图像",
+      "evidence_ids": [
+        "doc-003739",
+        "doc-011059"
+      ],
+      "label_notes": "用导数找驻点，再跟区间端点比较，给出闭区间求极值的流程。",
+      "coverage_review": "direct",
+      "ranks": {
+        "online_v1": 6,
+        "hybrid": 9,
+        "hybrid_rerank": 6
+      },
+      "candidate_ranks": {
+        "dense": 3,
+        "bm25": null
+      },
+      "diagnosis": "hybrid_ranking",
+      "latency_ms": {
+        "online_v1": 23.911,
+        "hybrid": 89.776,
+        "hybrid_rerank": 116.089
+      }
+    },
+    {
+      "id": "NEW-24",
+      "group": "unseen",
+      "topic": "导数与函数图像",
+      "evidence_ids": [
+        "doc-003964",
+        "doc-004201",
+        "doc-010196"
+      ],
+      "label_notes": "显式设切点，用导数写切线，再代入切线所过的定点。010196 还同时处理两条切线参数。",
+      "coverage_review": "direct",
+      "ranks": {
+        "online_v1": null,
+        "hybrid": 3,
+        "hybrid_rerank": 1
+      },
+      "candidate_ranks": {
+        "dense": 15,
+        "bm25": 3
+      },
+      "diagnosis": "hybrid_recovered",
+      "latency_ms": {
+        "online_v1": 25.807,
+        "hybrid": 87.01,
+        "hybrid_rerank": 112.85
+      }
+    },
+    {
+      "id": "NEW-25",
+      "group": "unseen",
+      "topic": "导数与函数图像",
+      "evidence_ids": [
+        "doc-006803",
+        "doc-008246",
+        "doc-012363",
+        "doc-012384"
+      ],
+      "label_notes": "把交点化为差函数的零点，用单调分段和端点符号判定根。",
+      "coverage_review": "direct",
+      "ranks": {
+        "online_v1": 8,
+        "hybrid": 10,
+        "hybrid_rerank": 5
+      },
+      "candidate_ranks": {
+        "dense": 5,
+        "bm25": null
+      },
+      "diagnosis": "rerank_promoted",
+      "latency_ms": {
+        "online_v1": 24.367,
+        "hybrid": 119.536,
+        "hybrid_rerank": 144.787
+      }
+    },
+    {
+      "id": "NEW-26",
+      "group": "unseen",
+      "topic": "导数与函数图像",
+      "evidence_ids": [
+        "doc-005522"
+      ],
+      "label_notes": "例题通过积分从导数界推出 f(x)−f(0) 的界，能支持函数值差的关系。需要补一个由多项式导数和初始值精确恢复原函数的短例。",
+      "coverage_review": "partial",
+      "ranks": {
+        "online_v1": null,
+        "hybrid": null,
+        "hybrid_rerank": null
+      },
+      "candidate_ranks": {
+        "dense": null,
+        "bm25": null
+      },
+      "diagnosis": "candidate_miss",
+      "latency_ms": {
+        "online_v1": 24.421,
+        "hybrid": 90.27,
+        "hybrid_rerank": 115.323
+      }
+    },
+    {
+      "id": "NEW-27",
+      "group": "unseen",
+      "topic": "向量、立体几何与复数",
+      "evidence_ids": [
+        "doc-001730",
+        "doc-006440"
+      ],
+      "label_notes": "通过空间向量的数量积和两向量长度的乘积求夹角余弦。",
+      "coverage_review": "direct",
+      "ranks": {
+        "online_v1": null,
+        "hybrid": null,
+        "hybrid_rerank": null
+      },
+      "candidate_ranks": {
+        "dense": null,
+        "bm25": null
+      },
+      "diagnosis": "candidate_miss",
+      "latency_ms": {
+        "online_v1": 25.16,
+        "hybrid": 88.221,
+        "hybrid_rerank": 113.302
+      }
+    },
+    {
+      "id": "NEW-28",
+      "group": "unseen",
+      "topic": "向量、立体几何与复数",
+      "evidence_ids": [
+        "doc-001373",
+        "doc-002181",
+        "doc-007842"
+      ],
+      "label_notes": "三处都把三角形底面积和垂直高度用于三棱锥体积公式。",
+      "coverage_review": "direct",
+      "ranks": {
+        "online_v1": 4,
+        "hybrid": 3,
+        "hybrid_rerank": 2
+      },
+      "candidate_ranks": {
+        "dense": 1,
+        "bm25": null
+      },
+      "diagnosis": "all_top5",
+      "latency_ms": {
+        "online_v1": 24.644,
+        "hybrid": 130.323,
+        "hybrid_rerank": 160.073
+      }
+    },
+    {
+      "id": "NEW-29",
+      "group": "unseen",
+      "topic": "向量、立体几何与复数",
+      "evidence_ids": [
+        "doc-001883",
+        "doc-001907",
+        "doc-011617",
+        "doc-011637",
+        "doc-011743"
+      ],
+      "label_notes": "通过分母共轭实数化，把结果写为实数部分与虚数部分。",
+      "coverage_review": "direct",
+      "ranks": {
+        "online_v1": null,
+        "hybrid": 4,
+        "hybrid_rerank": 5
+      },
+      "candidate_ranks": {
+        "dense": null,
+        "bm25": 1
+      },
+      "diagnosis": "hybrid_recovered",
+      "latency_ms": {
+        "online_v1": 24.669,
+        "hybrid": 94.412,
+        "hybrid_rerank": 120.435
+      }
+    },
+    {
+      "id": "NEW-30",
+      "group": "unseen",
+      "topic": "向量、立体几何与复数",
+      "evidence_ids": [
+        "doc-001426",
+        "doc-005706",
+        "doc-007776"
+      ],
+      "label_notes": "分别展示坐标确定外接球球心、由到四点等距验证球心和球心到平面的距离。缺少把非轴向第四点和点面距离连在一起的短例。",
+      "coverage_review": "partial",
+      "ranks": {
+        "online_v1": null,
+        "hybrid": null,
+        "hybrid_rerank": null
+      },
+      "candidate_ranks": {
+        "dense": null,
+        "bm25": null
+      },
+      "diagnosis": "candidate_miss",
+      "latency_ms": {
+        "online_v1": 25.31,
+        "hybrid": 129.537,
+        "hybrid_rerank": 155.361
+      }
+    }
+  ]
+}

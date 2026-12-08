@@ -1,0 +1,58 @@
+{
+  "cases_sha256": "5e02cc78ab9f7b90d903089b8a5d141ceaecaa5c228616578a2edd72d2ffd9d0",
+  "responses_sha256": "f6ee5d54067be9d74344e3262b76c81e4f6e48e3e50b122d185e3144ece7dde0",
+  "items": [
+    {
+      "id": "CT-01",
+      "answer_correct": true,
+      "note": "两次标准化得 2 和 −1，第 3 步合成差值 3，已省略重复引用。",
+      "citations": [
+        {"step": "A", "evidence_id": "doc-012438", "support": "direct", "note": "第 1 步使用以往均值 1.8 和标准差 0.1。"},
+        {"step": "B", "evidence_id": "doc-012438", "support": "direct", "note": "第 2 步使用新均值 2.1 和方差 0.01。"}
+      ]
+    },
+    {
+      "id": "CT-02",
+      "answer_correct": true,
+      "note": "垂距 3 海里即 5556 米，山高 150 米，合成得 37.04 倍。第 6 步无引用。第 3 步把斜距 AC 误称为水平距离，后续数值按正确的斜距计算。",
+      "citations": [
+        {"step": "A", "evidence_id": "doc-010692", "support": "direct", "note": "第 1 步依据海测数据列点坐标，第 2 步用所得横坐标求垂距并按题面换算。"},
+        {"step": "B", "evidence_id": "doc-010237", "support": "direct", "note": "第 3 至 5 步引用山题的测量角度与 BC 高度，依正弦定理和仰角得到山高 150 米，计为同一语义步骤。"}
+      ]
+    },
+    {
+      "id": "CT-03",
+      "answer_correct": false,
+      "note": "A 项给出总件数 260 和原方案样本容量 13，B 项资料缺失，追问青年教师这一层的人数、入样人数或抽样率，未给最终数量。",
+      "citations": [
+        {"step": "A", "evidence_id": "doc-010158", "support": "direct", "note": "第 1、2 步依据三个车间的件数及丙车间入样数，计为同一语义步骤。"}
+      ]
+    },
+    {
+      "id": "CT-04",
+      "answer_correct": true,
+      "note": "A、B 项分别得 0.40、0.15，合成以 0.55 为分母，结果为 8/11。",
+      "citations": [
+        {"step": "A", "evidence_id": "doc-011574", "support": "direct", "note": "第 1 步将原题使用现金的两类人群合并后取补集。"},
+        {"step": "B", "evidence_id": "doc-011574", "support": "direct", "note": "第 2 步取原题两种支付方式都用的人群比例。"}
+      ]
+    },
+    {
+      "id": "CT-05",
+      "answer_correct": true,
+      "note": "第 4 个月净投放 421，两家公司准点概率 12/13 和 7/8，预计相差 2105/104 班。",
+      "citations": [
+        {"step": "A", "evidence_id": "doc-011307", "support": "direct", "note": "第 1 步使用投放和损失数据。"},
+        {"step": "B", "evidence_id": "doc-012244", "support": "direct", "note": "第 2 步使用原题的准点和未准点列联表。"}
+      ]
+    },
+    {
+      "id": "CT-06",
+      "answer_correct": false,
+      "note": "B 项体积为 19/2，A 项基准体积缺资料，追问所需原题或体积数值，未给最终比值。",
+      "citations": [
+        {"step": "B", "evidence_id": "doc-012490", "support": "direct", "note": "第 2 至 5 步使用菱形边长、夹角和棱台高度，计为同一语义步骤。"}
+      ]
+    }
+  ]
+}

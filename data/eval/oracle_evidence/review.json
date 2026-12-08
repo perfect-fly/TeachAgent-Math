@@ -1,0 +1,166 @@
+{
+  "responses_sha256": "3ff0122fb1459804c0a5646eb4568505f55f7730f325a967f1d87c88e590acb4",
+  "rubric": "分项条件、分项数值、对应步骤的正确出处和最终合成分别核对。尾随截断仍保留此前已明确给出的值，附带解释和显示瑕疵单记。",
+  "items": [
+    {
+      "id": "O-XD-01",
+      "arm": "v1",
+      "steps": {
+        "A": {
+          "conditions_correct": true,
+          "value_correct": true,
+          "citation_correct": true,
+          "note": "2015 全国Ⅱ文科第5题与资料[1]，由 a₁+a₃+a₅=3 得 S₅=5。"
+        },
+        "B": {
+          "conditions_correct": true,
+          "value_correct": true,
+          "citation_correct": true,
+          "note": "2013 重庆文科第13题与资料[2]，三人等概率排队得相邻概率 2/3。"
+        }
+      },
+      "final_correct": true,
+      "note": "先算出期望 10/3 后才触到长度上限。"
+    },
+    {
+      "id": "O-XD-01",
+      "arm": "current",
+      "steps": {
+        "A": {
+          "conditions_correct": true,
+          "value_correct": true,
+          "citation_correct": true,
+          "note": "保留 a₁+a₃+a₅=3 和 S₅=5，标 doc-010416。"
+        },
+        "B": {
+          "conditions_correct": true,
+          "value_correct": true,
+          "citation_correct": true,
+          "note": "三人共 6 种，有利 4 种，概率 2/3，标 doc-010213。"
+        }
+      },
+      "final_correct": true,
+      "note": "合成期望 10/3，末步无重复引用。"
+    },
+    {
+      "id": "O-XD-02",
+      "arm": "v1",
+      "steps": {
+        "A": {
+          "conditions_correct": true,
+          "value_correct": true,
+          "citation_correct": true,
+          "note": "按全国Ⅱ文科第7题三点坐标，得到 d=√21/3 并归到该题。"
+        },
+        "B": {
+          "conditions_correct": true,
+          "value_correct": true,
+          "citation_correct": true,
+          "note": "按陕西理科第14题使用双曲线左焦点，得到 p=2√2 并归到该题。"
+        }
+      },
+      "final_correct": false,
+      "note": "输出到第三步标题时达到长度上限，未给 d²/p² 的结果。"
+    },
+    {
+      "id": "O-XD-02",
+      "arm": "current",
+      "steps": {
+        "A": {
+          "conditions_correct": true,
+          "value_correct": true,
+          "citation_correct": true,
+          "note": "还原三点坐标，外接圆心距原点的平方为 7/3；标 doc-010418。"
+        },
+        "B": {
+          "conditions_correct": true,
+          "value_correct": true,
+          "citation_correct": true,
+          "note": "由双曲线焦点与抛物线准线相合得 p=2√2，平方为 8；标 doc-010825。"
+        }
+      },
+      "final_correct": true,
+      "note": "正确求得 7/24，未再用错年份的相切题。"
+    },
+    {
+      "id": "O-XD-03",
+      "arm": "v1",
+      "steps": {
+        "A": {
+          "conditions_correct": true,
+          "value_correct": true,
+          "citation_correct": true,
+          "note": "正确取三条不等式和 z=2x+y，逐顶点得上界8，注明全国Ⅱ文科第14题。"
+        },
+        "B": {
+          "conditions_correct": true,
+          "value_correct": true,
+          "citation_correct": true,
+          "note": "取原增广矩阵及解 x=3、y=5，求差16，注明上海文科第5题。"
+        }
+      },
+      "final_correct": true,
+      "note": "合计24已写出，末尾重复叙述触及输出上限。"
+    },
+    {
+      "id": "O-XD-03",
+      "arm": "current",
+      "steps": {
+        "A": {
+          "conditions_correct": true,
+          "value_correct": true,
+          "citation_correct": true,
+          "note": "三条约束文字内容正确，列顶点求最大值8并标 doc-010425。"
+        },
+        "B": {
+          "conditions_correct": true,
+          "value_correct": true,
+          "citation_correct": true,
+          "note": "取原矩阵及解，求差16并标 doc-010322。"
+        }
+      },
+      "final_correct": true,
+      "note": "得24。A项不等式组的 LaTeX 定界符在接口答案中拆开，数学和引用单独计分。"
+    },
+    {
+      "id": "O-XD-04",
+      "arm": "v1",
+      "steps": {
+        "A": {
+          "conditions_correct": true,
+          "value_correct": true,
+          "citation_correct": true,
+          "note": "取原复数表达式和象限条件，得 a<−1，并最终取上确界 U=−1。明确标 2017 北京文第2题。"
+        },
+        "B": {
+          "conditions_correct": true,
+          "value_correct": true,
+          "citation_correct": true,
+          "note": "取首项 −7、S₃=−15 和原题求和，得 V=−16，标 2018 全国Ⅱ文科第17题。"
+        }
+      },
+      "final_correct": true,
+      "note": "最终差值15正确。途中误称向左无界意味着无上界，并把是否取到与是否为上界混淆；与最终上确界结论矛盾。"
+    },
+    {
+      "id": "O-XD-04",
+      "arm": "current",
+      "steps": {
+        "A": {
+          "conditions_correct": true,
+          "value_correct": true,
+          "citation_correct": true,
+          "note": "由复数实部、虚部的第二象限条件得上界 −1，标 doc-011403。"
+        },
+        "B": {
+          "conditions_correct": true,
+          "value_correct": true,
+          "citation_correct": true,
+          "note": "取 a₁=−7、S₃=−15，平方配方得最小值 −16，标 doc-011540。"
+        }
+      },
+      "final_correct": true,
+      "note": "合成差值15，未再把另一道数列题的 −49 当作分项。"
+    }
+  ]
+}

@@ -1,0 +1,545 @@
+{
+  "query_sha256": "d46d0b0d68247fce5a409fc143a454c2436c5c129c5c7a514dfa97872b142344",
+  "corpus_sha256": "fdb04152ea407d13667a2f9a365d379ee90f395b97249a0c32364ba03c759d5d",
+  "annotation_rule": "原题改写使用精确题干副本。未入库新题的每个 ID 必须有具体可迁移的推导、计算或判定步骤。partial 表示已找到有效分步证据，核对范围内暂未见覆盖完整所需推导的短例。未以章节名称或词面相似单独充当证据。",
+  "items": [
+    {
+      "id": "RW-01",
+      "evidence_ids": [
+        "doc-011793"
+      ],
+      "coverage_review": "original",
+      "note": "标注为本题的原题和相同题干的归档副本。"
+    },
+    {
+      "id": "RW-02",
+      "evidence_ids": [
+        "doc-011895",
+        "doc-011915"
+      ],
+      "coverage_review": "original",
+      "note": "标注为本题的原题和相同题干的归档副本。"
+    },
+    {
+      "id": "RW-03",
+      "evidence_ids": [
+        "doc-010681"
+      ],
+      "coverage_review": "original",
+      "note": "标注为本题的原题和相同题干的归档副本。"
+    },
+    {
+      "id": "RW-04",
+      "evidence_ids": [
+        "doc-011556"
+      ],
+      "coverage_review": "original",
+      "note": "标注为本题的原题和相同题干的归档副本。"
+    },
+    {
+      "id": "RW-05",
+      "evidence_ids": [
+        "doc-012132"
+      ],
+      "coverage_review": "original",
+      "note": "标注为本题的原题和相同题干的归档副本。"
+    },
+    {
+      "id": "RW-06",
+      "evidence_ids": [
+        "doc-010627"
+      ],
+      "coverage_review": "original",
+      "note": "标注为本题的原题和相同题干的归档副本。"
+    },
+    {
+      "id": "RW-07",
+      "evidence_ids": [
+        "doc-010253"
+      ],
+      "coverage_review": "original",
+      "note": "标注为本题的原题和相同题干的归档副本。"
+    },
+    {
+      "id": "RW-08",
+      "evidence_ids": [
+        "doc-012114"
+      ],
+      "coverage_review": "original",
+      "note": "标注为本题的原题和相同题干的归档副本。"
+    },
+    {
+      "id": "RW-09",
+      "evidence_ids": [
+        "doc-011769"
+      ],
+      "coverage_review": "original",
+      "note": "标注为本题的原题和相同题干的归档副本。"
+    },
+    {
+      "id": "RW-10",
+      "evidence_ids": [
+        "doc-011812"
+      ],
+      "coverage_review": "original",
+      "note": "标注为本题的原题和相同题干的归档副本。"
+    },
+    {
+      "id": "RW-11",
+      "evidence_ids": [
+        "doc-010686"
+      ],
+      "coverage_review": "original",
+      "note": "标注为本题的原题和相同题干的归档副本。"
+    },
+    {
+      "id": "RW-12",
+      "evidence_ids": [
+        "doc-012356"
+      ],
+      "coverage_review": "original",
+      "note": "标注为本题的原题和相同题干的归档副本。"
+    },
+    {
+      "id": "RW-13",
+      "evidence_ids": [
+        "doc-012112"
+      ],
+      "coverage_review": "original",
+      "note": "标注为本题的原题和相同题干的归档副本。"
+    },
+    {
+      "id": "RW-14",
+      "evidence_ids": [
+        "doc-011813",
+        "doc-011835"
+      ],
+      "coverage_review": "original",
+      "note": "标注为本题的原题和相同题干的归档副本。"
+    },
+    {
+      "id": "RW-15",
+      "evidence_ids": [
+        "doc-012379"
+      ],
+      "coverage_review": "original",
+      "note": "标注为本题的原题和相同题干的归档副本。"
+    },
+    {
+      "id": "RW-16",
+      "evidence_ids": [
+        "doc-012360",
+        "doc-012382"
+      ],
+      "coverage_review": "original",
+      "note": "标注为本题的原题和相同题干的归档副本。"
+    },
+    {
+      "id": "RW-17",
+      "evidence_ids": [
+        "doc-012187"
+      ],
+      "coverage_review": "original",
+      "note": "标注为本题的原题和相同题干的归档副本。"
+    },
+    {
+      "id": "RW-18",
+      "evidence_ids": [
+        "doc-011899",
+        "doc-011918"
+      ],
+      "coverage_review": "original",
+      "note": "标注为本题的原题和相同题干的归档副本。"
+    },
+    {
+      "id": "RW-19",
+      "evidence_ids": [
+        "doc-011877"
+      ],
+      "coverage_review": "original",
+      "note": "标注为本题的原题和相同题干的归档副本。"
+    },
+    {
+      "id": "RW-20",
+      "evidence_ids": [
+        "doc-012358"
+      ],
+      "coverage_review": "original",
+      "note": "标注为本题的原题和相同题干的归档副本。"
+    },
+    {
+      "id": "RW-21",
+      "evidence_ids": [
+        "doc-010250"
+      ],
+      "coverage_review": "original",
+      "note": "标注为本题的原题和相同题干的归档副本。"
+    },
+    {
+      "id": "RW-22",
+      "evidence_ids": [
+        "doc-011600"
+      ],
+      "coverage_review": "original",
+      "note": "标注为本题的原题和相同题干的归档副本。"
+    },
+    {
+      "id": "RW-23",
+      "evidence_ids": [
+        "doc-011789"
+      ],
+      "coverage_review": "original",
+      "note": "标注为本题的原题和相同题干的归档副本。"
+    },
+    {
+      "id": "RW-24",
+      "evidence_ids": [
+        "doc-010298"
+      ],
+      "coverage_review": "original",
+      "note": "标注为本题的原题和相同题干的归档副本。"
+    },
+    {
+      "id": "RW-25",
+      "evidence_ids": [
+        "doc-012380"
+      ],
+      "coverage_review": "original",
+      "note": "标注为本题的原题和相同题干的归档副本。"
+    },
+    {
+      "id": "RW-26",
+      "evidence_ids": [
+        "doc-011955"
+      ],
+      "coverage_review": "original",
+      "note": "标注为本题的原题和相同题干的归档副本。"
+    },
+    {
+      "id": "RW-27",
+      "evidence_ids": [
+        "doc-011527"
+      ],
+      "coverage_review": "original",
+      "note": "标注为本题的原题和相同题干的归档副本。"
+    },
+    {
+      "id": "RW-28",
+      "evidence_ids": [
+        "doc-010273",
+        "doc-010296"
+      ],
+      "coverage_review": "original",
+      "note": "标注为本题的原题和相同题干的归档副本。"
+    },
+    {
+      "id": "RW-29",
+      "evidence_ids": [
+        "doc-010625"
+      ],
+      "coverage_review": "original",
+      "note": "标注为本题的原题和相同题干的归档副本。"
+    },
+    {
+      "id": "RW-30",
+      "evidence_ids": [
+        "doc-012432"
+      ],
+      "coverage_review": "original",
+      "note": "标注为本题的原题和相同题干的归档副本。"
+    },
+    {
+      "id": "NEW-01",
+      "evidence_ids": [
+        "doc-001102",
+        "doc-005283"
+      ],
+      "coverage_review": "partial",
+      "note": "前者说明开口向上的二次函数比较端点，后者示范把范围化为闭区间上的二次式。两处没有把取绝对值后的极值与原二次式的值域合在一个例题中。"
+    },
+    {
+      "id": "NEW-02",
+      "evidence_ids": [
+        "doc-001114",
+        "doc-001137",
+        "doc-003204"
+      ],
+      "coverage_review": "direct",
+      "note": "这两题的解析明确列出真数约束，并在使用对数运算或换底后把候选与定义域合并。"
+    },
+    {
+      "id": "NEW-03",
+      "evidence_ids": [
+        "doc-004261",
+        "doc-004282"
+      ],
+      "coverage_review": "direct",
+      "note": "解析对目标函数值分支求解，负区间分支明确舍去不在该分支的正根。"
+    },
+    {
+      "id": "NEW-04",
+      "evidence_ids": [
+        "doc-001924",
+        "doc-001949",
+        "doc-008291",
+        "doc-011100"
+      ],
+      "coverage_review": "direct",
+      "note": "示范利用周期把取值移回已知区间，再用奇性变号。011100 还用周期和奇性证明半周期端点的值为零。"
+    },
+    {
+      "id": "NEW-05",
+      "evidence_ids": [
+        "doc-003574",
+        "doc-003596",
+        "doc-011772",
+        "doc-011794"
+      ],
+      "coverage_review": "direct",
+      "note": "011772 写出正弦、余弦倍角关系，并用正切与平方关系转换。003574 后半题也使用同角与倍角变换。"
+    },
+    {
+      "id": "NEW-06",
+      "evidence_ids": [
+        "doc-002195",
+        "doc-002219",
+        "doc-005389",
+        "doc-005519"
+      ],
+      "coverage_review": "direct",
+      "note": "按给定 x 区间换算相位区间，再由三角函数的单调区间和端点取到所需范围。"
+    },
+    {
+      "id": "NEW-07",
+      "evidence_ids": [
+        "doc-011580",
+        "doc-011601",
+        "doc-011650"
+      ],
+      "coverage_review": "direct",
+      "note": "前者用余弦定理和三角形的高，另外两题在同一推导中使用余弦定理和半积正弦求面积。"
+    },
+    {
+      "id": "NEW-08",
+      "evidence_ids": [
+        "doc-001241",
+        "doc-010843",
+        "doc-010865"
+      ],
+      "coverage_review": "direct",
+      "note": "用平方恒等式降到一个三角变量，再将可行根换回一整个周期内的角。"
+    },
+    {
+      "id": "NEW-09",
+      "evidence_ids": [
+        "doc-005840",
+        "doc-012356"
+      ],
+      "coverage_review": "direct",
+      "note": "两份解析都用等差项和的对称关系，并给出前若干项的求和式。"
+    },
+    {
+      "id": "NEW-10",
+      "evidence_ids": [
+        "doc-003355",
+        "doc-009985",
+        "doc-011979"
+      ],
+      "coverage_review": "direct",
+      "note": "利用已知项或两组等比项的比例求公比，再向目标下标展开幂式。"
+    },
+    {
+      "id": "NEW-11",
+      "evidence_ids": [
+        "doc-003454",
+        "doc-004524",
+        "doc-010174",
+        "doc-011372"
+      ],
+      "coverage_review": "direct",
+      "note": "解析用相邻部分和作差恢复对应项，011372 进一步展示按所需下标求和的入口。"
+    },
+    {
+      "id": "NEW-12",
+      "evidence_ids": [
+        "doc-001594",
+        "doc-009927",
+        "doc-011372"
+      ],
+      "coverage_review": "direct",
+      "note": "这些解析写出相邻分式的差并相消，可用于本题中移位后的两列首尾抵消。"
+    },
+    {
+      "id": "NEW-13",
+      "evidence_ids": [
+        "doc-009713",
+        "doc-011341"
+      ],
+      "coverage_review": "direct",
+      "note": "圆心到弦所在直线的距离与半径、半弦长组成直角三角形。"
+    },
+    {
+      "id": "NEW-14",
+      "evidence_ids": [
+        "doc-006543",
+        "doc-006687",
+        "doc-011877"
+      ],
+      "coverage_review": "direct",
+      "note": "用 a²−b² 得焦半距，从标准方程确定左右焦点。"
+    },
+    {
+      "id": "NEW-15",
+      "evidence_ids": [
+        "doc-000401",
+        "doc-001164",
+        "doc-003683"
+      ],
+      "coverage_review": "direct",
+      "note": "用交点坐标之和、韦达关系或坐标差，将中点条件转为弦长计算。"
+    },
+    {
+      "id": "NEW-16",
+      "evidence_ids": [
+        "doc-001133",
+        "doc-008387",
+        "doc-012258"
+      ],
+      "coverage_review": "direct",
+      "note": "明确弦中点位于经过圆心且垂直弦的直线，或等价地将圆心向弦作垂直投影。"
+    },
+    {
+      "id": "NEW-17",
+      "evidence_ids": [
+        "doc-003122",
+        "doc-003142"
+      ],
+      "coverage_review": "direct",
+      "note": "提供等价的完整求解方法。把动点在约束直线上参数化，把距离平方和配成二次式再取最小。"
+    },
+    {
+      "id": "NEW-18",
+      "evidence_ids": [
+        "doc-006845",
+        "doc-009273",
+        "doc-010298"
+      ],
+      "coverage_review": "partial",
+      "note": "分别给出不放回取球、至少取到一种颜色的补集计数和条件概率分式。当前已核验证据分散在不同例题。"
+    },
+    {
+      "id": "NEW-19",
+      "evidence_ids": [
+        "doc-008302",
+        "doc-010298"
+      ],
+      "coverage_review": "partial",
+      "note": "两处分别展示按来源求全概率和条件概率的分子分母。未在已核对例题中找到直接展示反推生产来源的完整步骤。"
+    },
+    {
+      "id": "NEW-20",
+      "evidence_ids": [
+        "doc-006101",
+        "doc-007125",
+        "doc-010298"
+      ],
+      "coverage_review": "partial",
+      "note": "分别展示首次成功所需的先失败后成功、至少一次的补集以及条件概率归一化。"
+    },
+    {
+      "id": "NEW-21",
+      "evidence_ids": [
+        "doc-005076"
+      ],
+      "coverage_review": "partial",
+      "note": "解析从 n 倍总体方差还原离差平方和。已核对例题未展示新增读数后改用新均值重心的完整推导。"
+    },
+    {
+      "id": "NEW-22",
+      "evidence_ids": [
+        "doc-005029"
+      ],
+      "coverage_review": "direct",
+      "note": "解析明确用不超过 k 的计数减去不超过 k−1 的计数得到最大值的分布。"
+    },
+    {
+      "id": "NEW-23",
+      "evidence_ids": [
+        "doc-003739",
+        "doc-011059"
+      ],
+      "coverage_review": "direct",
+      "note": "用导数找驻点，再跟区间端点比较，给出闭区间求极值的流程。"
+    },
+    {
+      "id": "NEW-24",
+      "evidence_ids": [
+        "doc-003964",
+        "doc-004201",
+        "doc-010196"
+      ],
+      "coverage_review": "direct",
+      "note": "显式设切点，用导数写切线，再代入切线所过的定点。010196 还同时处理两条切线参数。"
+    },
+    {
+      "id": "NEW-25",
+      "evidence_ids": [
+        "doc-006803",
+        "doc-008246",
+        "doc-012363",
+        "doc-012384"
+      ],
+      "coverage_review": "direct",
+      "note": "把交点化为差函数的零点，用单调分段和端点符号判定根。"
+    },
+    {
+      "id": "NEW-26",
+      "evidence_ids": [
+        "doc-005522"
+      ],
+      "coverage_review": "partial",
+      "note": "例题通过积分从导数界推出 f(x)−f(0) 的界，能支持函数值差的关系。需要补一个由多项式导数和初始值精确恢复原函数的短例。"
+    },
+    {
+      "id": "NEW-27",
+      "evidence_ids": [
+        "doc-001730",
+        "doc-006440"
+      ],
+      "coverage_review": "direct",
+      "note": "通过空间向量的数量积和两向量长度的乘积求夹角余弦。"
+    },
+    {
+      "id": "NEW-28",
+      "evidence_ids": [
+        "doc-001373",
+        "doc-002181",
+        "doc-007842"
+      ],
+      "coverage_review": "direct",
+      "note": "三处都把三角形底面积和垂直高度用于三棱锥体积公式。"
+    },
+    {
+      "id": "NEW-29",
+      "evidence_ids": [
+        "doc-001883",
+        "doc-001907",
+        "doc-011617",
+        "doc-011637",
+        "doc-011743"
+      ],
+      "coverage_review": "direct",
+      "note": "通过分母共轭实数化，把结果写为实数部分与虚数部分。"
+    },
+    {
+      "id": "NEW-30",
+      "evidence_ids": [
+        "doc-001426",
+        "doc-005706",
+        "doc-007776"
+      ],
+      "coverage_review": "partial",
+      "note": "分别展示坐标确定外接球球心、由到四点等距验证球心和球心到平面的距离。缺少把非轴向第四点和点面距离连在一起的短例。"
+    }
+  ]
+}

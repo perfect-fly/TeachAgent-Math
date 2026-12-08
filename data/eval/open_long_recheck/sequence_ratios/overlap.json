@@ -1,0 +1,79 @@
+{
+  "cases_sha256": "1e35ab851f4101259ade412892690893fb39d133aebc6f2915b0f9c8e1ad7076",
+  "items": [
+    {
+      "question_id": "NGR-01",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.14194,
+          "kind": "text_similarity",
+          "corpus_row": 12632,
+          "source_id": null,
+          "source": "exam_lookup/audit.json",
+          "stem": "给资料包里的三个数据做组合校核。A 取 2012 年陕西卷第 17 题指定的等比数列公比 q。B 取 2013 年全国卷Ⅰ文科第 10 题三角形的边长 b。C 取 2016 年天津文科卷第 13 题求出的弦段 CE 长。把三项代到 bq²+CE² 中，求结果。"
+        },
+        {
+          "score": 0.14194,
+          "kind": "text_similarity",
+          "corpus_row": 12828,
+          "source_id": "O-LC-01",
+          "source": "open_backend/cases.json",
+          "stem": "给资料包里的三个数据做组合校核。A 取 2012 年陕西卷第 17 题指定的等比数列公比 q。B 取 2013 年全国卷Ⅰ文科第 10 题三角形的边长 b。C 取 2016 年天津文科卷第 13 题求出的弦段 CE 长。把三项代到 bq²+CE² 中，求结果。"
+        },
+        {
+          "score": 0.13924,
+          "kind": "text_similarity",
+          "corpus_row": 12831,
+          "source_id": "NLC-02",
+          "source": "open_long_recheck/fresh/cases.json",
+          "stem": "核对数列练习卡的三个格子。A 取 2014 年全国Ⅰ卷文科第 17 题第一小问给出的通项在 n=10 时的值。B 取 2021 年全国甲卷文科第 9 题所求的前六项和。C 用 2009 年浙江文科卷第 11 题中的前四项和除以第四项。三格核对完后计算 (B+C)/A。"
+        }
+      ]
+    },
+    {
+      "question_id": "NGR-02",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.09756,
+          "kind": "text_similarity",
+          "corpus_row": 12646,
+          "source_id": "EX-04",
+          "source": "exam_lookup/audit.json",
+          "stem": "A 取 2015 年全国卷Ⅱ文科第 13 题的三次函数系数，B 取 2015 年北京文科卷第 25 题要求计算的数值。我想知道 A+B。请分别核对原题条件。"
+        },
+        {
+          "score": 0.09756,
+          "kind": "text_similarity",
+          "corpus_row": 12650,
+          "source_id": "EX-04",
+          "source": "exam_lookup/new_cases.json",
+          "stem": "A 取 2015 年全国卷Ⅱ文科第 13 题的三次函数系数，B 取 2015 年北京文科卷第 25 题要求计算的数值。我想知道 A+B。请分别核对原题条件。"
+        },
+        {
+          "score": 0.09302,
+          "kind": "text_similarity",
+          "corpus_row": 12644,
+          "source_id": "EX-02",
+          "source": "exam_lookup/audit.json",
+          "stem": "我想给两份练习的结果做一个比值。A 是 2015 年全国卷Ⅱ文科第 9 题的等比数列第二项。B 是 2015 年上海文科卷第 7 题所求的抛物线参数。求 A 除以 B。"
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "doc-008237",
+      "source": "gaokao/2010/2010_数学真题_天津文_含解析.md",
+      "qno": "15",
+      "text_sha256": "ae6c9603cf87d962abebc7ff9cfccda8c9859f099a4d95e19873641bde6af9d6"
+    },
+    {
+      "id": "doc-008979",
+      "source": "gaokao/2011/2011_数学真题_北京理_含解析.md",
+      "qno": "11",
+      "text_sha256": "d6ba17143b83c8a694c03c91419410caa6feb14cb3a8fd55c90fd106235e8977"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "mathjax": "3.2.2",
+  "results": [
+    {
+      "id": "LC-02-1",
+      "formulas": 56,
+      "fractions": [
+        "1/4",
+        "1/3",
+        "1/12",
+        "1/2",
+        "1/24",
+        "1/8",
+        "12/24",
+        "1/36",
+        "1/20",
+        "1/720",
+        "1/1440"
+      ],
+      "math_errors": 0,
+      "bare_command_visible": false,
+      "rendering_ok": true,
+      "missing_expected_fractions": [],
+      "missing_expected_text": [],
+      "passed": true
+    },
+    {
+      "id": "LC-02-2",
+      "formulas": 38,
+      "fractions": [
+        "1/4",
+        "1/3",
+        "1/12",
+        "1/2",
+        "1/24",
+        "1/8",
+        "1/36",
+        "1/20",
+        "1/720",
+        "1/1440"
+      ],
+      "math_errors": 0,
+      "bare_command_visible": false,
+      "rendering_ok": true,
+      "missing_expected_fractions": [],
+      "missing_expected_text": [],
+      "passed": true
+    },
+    {
+      "id": "LC-02-3",
+      "passed": false,
+      "error": "No typeset math in LC-02-3"
+    },
+    {
+      "id": "XD-05",
+      "formulas": 33,
+      "fractions": [],
+      "math_errors": 0,
+      "bare_command_visible": false,
+      "rendering_ok": true,
+      "missing_expected_fractions": [],
+      "missing_expected_text": [],
+      "existing_formulas_preserved": true,
+      "passed": true
+    }
+  ]
+}

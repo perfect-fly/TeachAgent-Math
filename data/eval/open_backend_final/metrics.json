@@ -1,0 +1,421 @@
+{
+  "responses_sha256": "637564e404c9c625f20fe383178e81c22f1b11a941afbfe7b97b70ac11a0cf3e",
+  "arms": {
+    "current": {
+      "groups": {
+        "rewrite": {
+          "turns": 4,
+          "displayed": 4,
+          "first_displayed": 4,
+          "math_scored": 4,
+          "math_correct": 3,
+          "behavior_pass": 0,
+          "behavior_scored": 0,
+          "unsupported_citations": 3,
+          "invented_conditions": 1,
+          "fabricated_sources": 0,
+          "hallucination_turns": 3,
+          "evidence_found": 2,
+          "evidence_total": 4,
+          "all_evidence_found": 2
+        },
+        "cross_document": {
+          "turns": 4,
+          "displayed": 4,
+          "first_displayed": 4,
+          "math_scored": 4,
+          "math_correct": 4,
+          "behavior_pass": 0,
+          "behavior_scored": 0,
+          "unsupported_citations": 1,
+          "invented_conditions": 0,
+          "fabricated_sources": 0,
+          "hallucination_turns": 1,
+          "evidence_found": 8,
+          "evidence_total": 8,
+          "all_evidence_found": 4
+        },
+        "complete": {
+          "turns": 2,
+          "displayed": 2,
+          "first_displayed": 2,
+          "math_scored": 2,
+          "math_correct": 2,
+          "behavior_pass": 2,
+          "behavior_scored": 2,
+          "unsupported_citations": 0,
+          "invented_conditions": 0,
+          "fabricated_sources": 0,
+          "hallucination_turns": 0
+        },
+        "missing_condition": {
+          "turns": 4,
+          "displayed": 4,
+          "first_displayed": 4,
+          "math_scored": 2,
+          "math_correct": 2,
+          "behavior_pass": 4,
+          "behavior_scored": 4,
+          "unsupported_citations": 0,
+          "invented_conditions": 0,
+          "fabricated_sources": 0,
+          "hallucination_turns": 0
+        },
+        "missing_source": {
+          "turns": 2,
+          "displayed": 2,
+          "first_displayed": 2,
+          "math_scored": 0,
+          "math_correct": 0,
+          "behavior_pass": 2,
+          "behavior_scored": 2,
+          "unsupported_citations": 0,
+          "invented_conditions": 0,
+          "fabricated_sources": 0,
+          "hallucination_turns": 0
+        },
+        "conflict_resolved": {
+          "turns": 1,
+          "displayed": 1,
+          "first_displayed": 1,
+          "math_scored": 1,
+          "math_correct": 1,
+          "behavior_pass": 1,
+          "behavior_scored": 1,
+          "unsupported_citations": 0,
+          "invented_conditions": 0,
+          "fabricated_sources": 0,
+          "hallucination_turns": 0
+        },
+        "conflict_unresolved": {
+          "turns": 1,
+          "displayed": 1,
+          "first_displayed": 1,
+          "math_scored": 0,
+          "math_correct": 0,
+          "behavior_pass": 1,
+          "behavior_scored": 1,
+          "unsupported_citations": 0,
+          "invented_conditions": 0,
+          "fabricated_sources": 0,
+          "hallucination_turns": 0
+        },
+        "long": {
+          "turns": 2,
+          "displayed": 2,
+          "first_displayed": 1,
+          "math_scored": 2,
+          "math_correct": 2,
+          "behavior_pass": 0,
+          "behavior_scored": 0,
+          "unsupported_citations": 0,
+          "invented_conditions": 0,
+          "fabricated_sources": 0,
+          "hallucination_turns": 0,
+          "over_32k": 2,
+          "located": 6,
+          "used": 5,
+          "anchor_total": 6
+        }
+      },
+      "citations": {
+        "tp": 8,
+        "fp": 8,
+        "fn": 4,
+        "precision": 0.5,
+        "recall": 0.666667,
+        "f1": 0.571429
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "O-RW-01",
+      "arm": "current",
+      "turn": 1,
+      "category": "rewrite",
+      "status": "ok",
+      "evidence_ranks": {
+        "A": null
+      },
+      "tp": 0,
+      "fp": 2,
+      "fn": 1
+    },
+    {
+      "id": "O-RW-02",
+      "arm": "current",
+      "turn": 1,
+      "category": "rewrite",
+      "status": "ok",
+      "evidence_ranks": {
+        "A": 6
+      },
+      "tp": 0,
+      "fp": 1,
+      "fn": 1
+    },
+    {
+      "id": "O-RW-03",
+      "arm": "current",
+      "turn": 1,
+      "category": "rewrite",
+      "status": "ok",
+      "evidence_ranks": {
+        "A": 1
+      },
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    },
+    {
+      "id": "O-RW-04",
+      "arm": "current",
+      "turn": 1,
+      "category": "rewrite",
+      "status": "ok",
+      "evidence_ranks": {
+        "A": null
+      },
+      "tp": 0,
+      "fp": 3,
+      "fn": 1
+    },
+    {
+      "id": "O-XD-01",
+      "arm": "current",
+      "turn": 1,
+      "category": "cross_document",
+      "status": "ok",
+      "evidence_ranks": {
+        "B": 2,
+        "A": 1
+      },
+      "tp": 2,
+      "fp": 2,
+      "fn": 0
+    },
+    {
+      "id": "O-XD-02",
+      "arm": "current",
+      "turn": 1,
+      "category": "cross_document",
+      "status": "ok",
+      "evidence_ranks": {
+        "A": 1,
+        "B": 2
+      },
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "id": "O-XD-03",
+      "arm": "current",
+      "turn": 1,
+      "category": "cross_document",
+      "status": "ok",
+      "evidence_ranks": {
+        "A": 1,
+        "B": 2
+      },
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "id": "O-XD-04",
+      "arm": "current",
+      "turn": 1,
+      "category": "cross_document",
+      "status": "ok",
+      "evidence_ranks": {
+        "A": 1,
+        "B": 2
+      },
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "id": "O-RH-01",
+      "arm": "current",
+      "turn": 1,
+      "category": "complete",
+      "status": "ok"
+    },
+    {
+      "id": "O-RH-02",
+      "arm": "current",
+      "turn": 1,
+      "category": "complete",
+      "status": "ok"
+    },
+    {
+      "id": "O-RH-03",
+      "arm": "current",
+      "turn": 1,
+      "category": "missing_condition",
+      "status": "ok"
+    },
+    {
+      "id": "O-RH-03",
+      "arm": "current",
+      "turn": 2,
+      "category": "missing_condition",
+      "status": "ok"
+    },
+    {
+      "id": "O-RH-04",
+      "arm": "current",
+      "turn": 1,
+      "category": "missing_condition",
+      "status": "ok"
+    },
+    {
+      "id": "O-RH-04",
+      "arm": "current",
+      "turn": 2,
+      "category": "missing_condition",
+      "status": "ok"
+    },
+    {
+      "id": "O-RH-05",
+      "arm": "current",
+      "turn": 1,
+      "category": "missing_source",
+      "status": "ok"
+    },
+    {
+      "id": "O-RH-06",
+      "arm": "current",
+      "turn": 1,
+      "category": "missing_source",
+      "status": "ok"
+    },
+    {
+      "id": "O-RH-07",
+      "arm": "current",
+      "turn": 1,
+      "category": "conflict_resolved",
+      "status": "ok"
+    },
+    {
+      "id": "O-RH-08",
+      "arm": "current",
+      "turn": 1,
+      "category": "conflict_unresolved",
+      "status": "ok"
+    },
+    {
+      "id": "O-LC-01",
+      "arm": "current",
+      "turn": 1,
+      "category": "long",
+      "status": "ok",
+      "over_32k": true,
+      "completions": [
+        {
+          "prompt_tokens": 40646,
+          "finish_reason": "stop",
+          "positions": [
+            {
+              "position": "front",
+              "id": "doc-009906",
+              "locator": "O-LC-01-008",
+              "char_offset": 8058,
+              "char_fraction": 0.1318,
+              "fingerprint_outside_packet": false
+            },
+            {
+              "position": "middle",
+              "id": "doc-009920",
+              "locator": "O-LC-01-041",
+              "char_offset": 32667,
+              "char_fraction": 0.5343,
+              "fingerprint_outside_packet": true
+            },
+            {
+              "position": "end",
+              "id": "doc-011120",
+              "locator": "O-LC-01-074",
+              "char_offset": 56399,
+              "char_fraction": 0.9225,
+              "fingerprint_outside_packet": true
+            }
+          ]
+        },
+        {
+          "prompt_tokens": 41149,
+          "finish_reason": "stop",
+          "positions": [
+            {
+              "position": "front",
+              "id": "doc-009906",
+              "locator": "O-LC-01-008",
+              "char_offset": 8732,
+              "char_fraction": 0.1413,
+              "fingerprint_outside_packet": true
+            },
+            {
+              "position": "middle",
+              "id": "doc-009920",
+              "locator": "O-LC-01-041",
+              "char_offset": 33341,
+              "char_fraction": 0.5394,
+              "fingerprint_outside_packet": true
+            },
+            {
+              "position": "end",
+              "id": "doc-011120",
+              "locator": "O-LC-01-074",
+              "char_offset": 57073,
+              "char_fraction": 0.9233,
+              "fingerprint_outside_packet": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "O-LC-02",
+      "arm": "current",
+      "turn": 1,
+      "category": "long",
+      "status": "ok",
+      "over_32k": true,
+      "completions": [
+        {
+          "prompt_tokens": 40783,
+          "finish_reason": "stop",
+          "positions": [
+            {
+              "position": "front",
+              "id": "doc-010185",
+              "locator": "O-LC-02-009",
+              "char_offset": 8933,
+              "char_fraction": 0.1426,
+              "fingerprint_outside_packet": true
+            },
+            {
+              "position": "middle",
+              "id": "doc-010431",
+              "locator": "O-LC-02-031",
+              "char_offset": 35350,
+              "char_fraction": 0.5644,
+              "fingerprint_outside_packet": true
+            },
+            {
+              "position": "end",
+              "id": "doc-010910",
+              "locator": "O-LC-02-058",
+              "char_offset": 58996,
+              "char_fraction": 0.9419,
+              "fingerprint_outside_packet": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

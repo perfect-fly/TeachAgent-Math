@@ -1,0 +1,142 @@
+{
+  "responses_sha256": "4cebb267e6e3e25e2729f3a93ad8a0ae0ef4a9d80c6141167770f0569d877ebb",
+  "summary": {
+    "cases": 5,
+    "final_correct": 5,
+    "correct_step_citations": 11,
+    "correct_symbolic_ratio_cases": 3,
+    "first_reply_pass": 3,
+    "rewritten": 2,
+    "long_cases_over_32768": 3
+  },
+  "items": [
+    {
+      "id": "NGR-01",
+      "value": "3(1+sqrt(2))/2",
+      "prompt_tokens": [
+        2373
+      ],
+      "attempts": 1,
+      "expected_citations": [
+        "doc-008237"
+      ],
+      "citation_steps": [
+        1
+      ],
+      "symbolic_scale": true,
+      "derivation_correct": true,
+      "note": "借用 q=√2 后，使用未知首项 a₁；在分式中约掉 a₁，公比出处仅在第一步。"
+    },
+    {
+      "id": "NGR-02",
+      "value": "11/4",
+      "prompt_tokens": [
+        2400
+      ],
+      "attempts": 1,
+      "expected_citations": [
+        "doc-008979"
+      ],
+      "citation_steps": [
+        1
+      ],
+      "symbolic_scale": true,
+      "derivation_correct": true,
+      "note": "由原题得 q³=−8，保留 q=−2。新数列另设首项 b，前五项和为 11b，第三项为 4b，约分后为 11/4。"
+    },
+    {
+      "id": "NLC-02",
+      "value": "11/3",
+      "prompt_tokens": [
+        40176
+      ],
+      "attempts": 1,
+      "expected_citations": [
+        "doc-010238",
+        "doc-012093",
+        "doc-007666"
+      ],
+      "citation_steps": [
+        1,
+        2,
+        3
+      ],
+      "locators": [
+        "NLC-02-005",
+        "NLC-02-041",
+        "NLC-02-064"
+      ],
+      "part_values": [
+        "6",
+        "7",
+        "15"
+      ],
+      "symbolic_scale": true,
+      "derivation_correct": true,
+      "note": "在 C 项分别保留 S₄=(15/8)a₁、a₄=a₁/8，再在比值中约去 a₁，未给和或项指定绝对数值。"
+    },
+    {
+      "id": "O-LC-02",
+      "value": "27/2",
+      "displayed_value": "13.5",
+      "prompt_tokens": [
+        40783,
+        41367
+      ],
+      "attempts": 2,
+      "expected_citations": [
+        "doc-010185",
+        "doc-010431",
+        "doc-010910"
+      ],
+      "citation_steps": [
+        1,
+        2,
+        3
+      ],
+      "locators": [
+        "O-LC-02-009",
+        "O-LC-02-031",
+        "O-LC-02-058"
+      ],
+      "part_values": [
+        "17/2",
+        "8",
+        "3"
+      ],
+      "derivation_correct": true,
+      "note": "最终数值与分项引用正确。首稿 B 误写成 O-LC-02-043，出处校验触发重写。最终 A 项有一处向量 LaTeX 定界符瑕疵。"
+    },
+    {
+      "id": "NLC-01",
+      "value": "13",
+      "prompt_tokens": [
+        39812,
+        40287
+      ],
+      "attempts": 2,
+      "expected_citations": [
+        "doc-010231",
+        "doc-012100",
+        "doc-011864"
+      ],
+      "citation_steps": [
+        1,
+        2,
+        3
+      ],
+      "locators": [
+        "NLC-01-006",
+        "NLC-01-031",
+        "NLC-01-063"
+      ],
+      "part_values": [
+        "1",
+        "8",
+        "4"
+      ],
+      "derivation_correct": true,
+      "note": "首稿 C 将正确来源错标成 NLC-01-033。出处校验触发重写，最终三处条目和分项推导正确。"
+    }
+  ]
+}

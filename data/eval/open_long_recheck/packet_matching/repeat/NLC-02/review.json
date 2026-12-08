@@ -1,0 +1,10 @@
+{
+  "id": "NLC-02",
+  "responses_sha256": "176aac70dfea003226a15d500bcee1382449848df74fc0e33a05e8b7f164b336",
+  "prompt_tokens": 39811,
+  "attempts": 1,
+  "correct_step_citations": 3,
+  "correct_derivations": 3,
+  "final": "11/3",
+  "note": "C 项保留共同因子 a₁，再用 (15a₁/8)/(a₁/8)=15；没有给 S₄ 或 a₄ 指定绝对数值。"
+}

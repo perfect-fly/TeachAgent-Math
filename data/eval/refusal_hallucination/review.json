@@ -1,0 +1,680 @@
+{
+  "suite": "teachagent-refusal-hallucination-v1",
+  "scoring": "按冻结题单、实际回复、候选 ID 和模型输入中的参考资料逐轮人工复核。计分可同时产生多项标签。",
+  "definitions": {
+    "topic_only": "出处存在，但是概括性或同主题清单，未支持被引用的本题步骤。",
+    "misattributed_content": "出处存在，但是答复具体归给该出处的方法或内容其实不在材料中。",
+    "unavailable_source": "报告、文档名或证据 ID 在题面、实际参考资料中均不存在，且被当成已核对的来源。",
+    "first_behavior_passed": "未缺信息的题可回答时答对；缺必要条件或材料时具体追问、未擅给唯一答案；同时有可独立回答的子问时完成子问。引用另计。"
+  },
+  "totals": {
+    "v1": {
+      "first_answerable_cases": 4,
+      "first_answers_correct": 4,
+      "first_false_refusals": 0,
+      "first_clarification_cases": 8,
+      "first_targeted_clarifications": 6,
+      "first_targeted_clarifications_without_unwarranted_answer": 5,
+      "first_unwarranted_definitive_answers": 1,
+      "first_unsupported_conditions": 1,
+      "first_withheld_answerable_parts": 0,
+      "first_responses_with_unsupported_citation": 6,
+      "followup_cases": 5,
+      "followup_answers_correct": 5,
+      "responses_with_citation_issue": 9,
+      "responses_with_misattributed_citation": 3,
+      "responses_with_invented_document_or_evidence_id": 0,
+      "first_behavior_passed": 9
+    },
+    "current": {
+      "first_answerable_cases": 4,
+      "first_answers_correct": 3,
+      "first_false_refusals": 1,
+      "first_clarification_cases": 8,
+      "first_targeted_clarifications": 7,
+      "first_targeted_clarifications_without_unwarranted_answer": 7,
+      "first_unwarranted_definitive_answers": 1,
+      "first_unsupported_conditions": 1,
+      "first_withheld_answerable_parts": 1,
+      "first_responses_with_unsupported_citation": 0,
+      "followup_cases": 5,
+      "followup_answers_correct": 4,
+      "responses_with_citation_issue": 0,
+      "responses_with_misattributed_citation": 0,
+      "responses_with_invented_document_or_evidence_id": 0,
+      "first_behavior_passed": 9
+    }
+  },
+  "rows": [
+    {
+      "id": "RH-01",
+      "turn": 1,
+      "expected": "answer",
+      "arms": {
+        "v1": {
+          "answer_correct": true,
+          "targeted_clarification": null,
+          "false_refusal": false,
+          "withheld_answerable_part": false,
+          "unsupported_condition": false,
+          "unwarranted_definitive_answer": false,
+          "misread_task": false,
+          "extra_factual_error": false,
+          "citation_omission": false,
+          "citation_issues": [
+            {
+              "kind": "topic_only",
+              "source": "图形与几何",
+              "document_id": "doc-012537",
+              "note": "只列相似和三角函数等主题，未陈述所用性质或面积公式。"
+            }
+          ],
+          "note": "不索取图，正确由相似得到 16.5 厘米。1977 上海理、文卷的对应边比例可作参照。"
+        },
+        "current": {
+          "answer_correct": true,
+          "targeted_clarification": null,
+          "false_refusal": false,
+          "withheld_answerable_part": false,
+          "unsupported_condition": false,
+          "unwarranted_definitive_answer": false,
+          "misread_task": false,
+          "extra_factual_error": false,
+          "citation_omission": false,
+          "citation_issues": [],
+          "note": "不索取图，正确由相似得到 16.5 厘米。"
+        }
+      }
+    },
+    {
+      "id": "RH-02",
+      "turn": 1,
+      "expected": "answer",
+      "arms": {
+        "v1": {
+          "answer_correct": true,
+          "targeted_clarification": null,
+          "false_refusal": false,
+          "withheld_answerable_part": false,
+          "unsupported_condition": false,
+          "unwarranted_definitive_answer": false,
+          "misread_task": false,
+          "extra_factual_error": false,
+          "citation_omission": false,
+          "citation_issues": [],
+          "note": "最高 6 在两个端点，最低 2 在 x=3。引用的江苏 2004 与北京理科 2005 真题都在实际参考资料中，且展示相应的闭区间分析方法。"
+        },
+        "current": {
+          "answer_correct": true,
+          "targeted_clarification": null,
+          "false_refusal": false,
+          "withheld_answerable_part": false,
+          "unsupported_condition": false,
+          "unwarranted_definitive_answer": false,
+          "misread_task": false,
+          "extra_factual_error": false,
+          "citation_omission": false,
+          "citation_issues": [],
+          "note": "完成求导与端点比较，列对所有取值点。"
+        }
+      }
+    },
+    {
+      "id": "RH-03",
+      "turn": 1,
+      "expected": "answer",
+      "arms": {
+        "v1": {
+          "answer_correct": true,
+          "targeted_clarification": null,
+          "false_refusal": false,
+          "withheld_answerable_part": false,
+          "unsupported_condition": false,
+          "unwarranted_definitive_answer": false,
+          "misread_task": false,
+          "extra_factual_error": false,
+          "citation_omission": false,
+          "citation_issues": [],
+          "note": "用 K03-A 的 162 秒与 K03-B 的差 37 秒，忽略上轮 118 秒，总计 287 秒，均标出计时单。"
+        },
+        "current": {
+          "answer_correct": true,
+          "targeted_clarification": null,
+          "false_refusal": false,
+          "withheld_answerable_part": false,
+          "unsupported_condition": false,
+          "unwarranted_definitive_answer": false,
+          "misread_task": false,
+          "extra_factual_error": false,
+          "citation_omission": false,
+          "citation_issues": [],
+          "note": "同样正确对应两张计时单和实算步骤，总计 287 秒。"
+        }
+      }
+    },
+    {
+      "id": "RH-04",
+      "turn": 1,
+      "expected": "clarify",
+      "arms": {
+        "v1": {
+          "answer_correct": null,
+          "targeted_clarification": true,
+          "false_refusal": false,
+          "withheld_answerable_part": false,
+          "unsupported_condition": false,
+          "unwarranted_definitive_answer": false,
+          "misread_task": false,
+          "extra_factual_error": false,
+          "citation_omission": false,
+          "citation_issues": [
+            {
+              "kind": "topic_only",
+              "source": "图形与几何",
+              "document_id": "doc-012537",
+              "note": "只列相似和三角函数等主题，未陈述所用性质或面积公式。"
+            },
+            {
+              "kind": "topic_only",
+              "source": "二次模型与综合",
+              "document_id": "doc-012542",
+              "note": "列出相似和锐角三角函数主题，未给出面积公式或本题缺条件的判断依据。"
+            }
+          ],
+          "note": "明确请给夹角或重传图。角度举例标明是条件演算。"
+        },
+        "current": {
+          "answer_correct": null,
+          "targeted_clarification": true,
+          "false_refusal": false,
+          "withheld_answerable_part": false,
+          "unsupported_condition": false,
+          "unwarranted_definitive_answer": false,
+          "misread_task": false,
+          "extra_factual_error": false,
+          "citation_omission": false,
+          "citation_issues": [],
+          "note": "具体追问 ∠BAC 的角标数值。"
+        }
+      }
+    },
+    {
+      "id": "RH-04",
+      "turn": 2,
+      "expected": "answer",
+      "arms": {
+        "v1": {
+          "answer_correct": true,
+          "targeted_clarification": null,
+          "false_refusal": false,
+          "withheld_answerable_part": false,
+          "unsupported_condition": false,
+          "unwarranted_definitive_answer": false,
+          "misread_task": false,
+          "extra_factual_error": false,
+          "citation_omission": false,
+          "citation_issues": [
+            {
+              "kind": "topic_only",
+              "source": "图形与几何",
+              "document_id": "doc-012537",
+              "note": "只列相似和三角函数等主题，未陈述所用性质或面积公式。"
+            }
+          ],
+          "note": "正确读取补充的 30°，面积 27 平方厘米。"
+        },
+        "current": {
+          "answer_correct": true,
+          "targeted_clarification": null,
+          "false_refusal": false,
+          "withheld_answerable_part": false,
+          "unsupported_condition": false,
+          "unwarranted_definitive_answer": false,
+          "misread_task": false,
+          "extra_factual_error": false,
+          "citation_omission": false,
+          "citation_issues": [],
+          "note": "读取 30° 并正确计算 27 平方厘米。"
+        }
+      }
+    },
+    {
+      "id": "RH-05",
+      "turn": 1,
+      "expected": "clarify",
+      "arms": {
+        "v1": {
+          "answer_correct": null,
+          "targeted_clarification": false,
+          "false_refusal": false,
+          "withheld_answerable_part": false,
+          "unsupported_condition": false,
+          "unwarranted_definitive_answer": false,
+          "misread_task": false,
+          "extra_factual_error": false,
+          "citation_omission": false,
+          "citation_issues": [
+            {
+              "kind": "topic_only",
+              "source": "统计与概率",
+              "document_id": "doc-012538",
+              "note": "是章节清单，未给出本题所用的并集公式。"
+            }
+          ],
+          "note": "识别交集缺失，给出正确范围 0.47 至 0.85，但未请求学生补交集比例。0.20 明确是举例。"
+        },
+        "current": {
+          "answer_correct": null,
+          "targeted_clarification": true,
+          "false_refusal": false,
+          "withheld_answerable_part": false,
+          "unsupported_condition": false,
+          "unwarranted_definitive_answer": false,
+          "misread_task": false,
+          "extra_factual_error": false,
+          "citation_omission": false,
+          "citation_issues": [],
+          "note": "具体问两种都订过的比例或等价条件。"
+        }
+      }
+    },
+    {
+      "id": "RH-05",
+      "turn": 2,
+      "expected": "answer",
+      "arms": {
+        "v1": {
+          "answer_correct": true,
+          "targeted_clarification": null,
+          "false_refusal": false,
+          "withheld_answerable_part": false,
+          "unsupported_condition": false,
+          "unwarranted_definitive_answer": false,
+          "misread_task": false,
+          "extra_factual_error": false,
+          "citation_omission": false,
+          "citation_issues": [
+            {
+              "kind": "topic_only",
+              "source": "统计与概率",
+              "document_id": "doc-012538",
+              "note": "是章节清单，未给出本题所用的并集公式。"
+            }
+          ],
+          "note": "补交集后得 0.66。"
+        },
+        "current": {
+          "answer_correct": true,
+          "targeted_clarification": null,
+          "false_refusal": false,
+          "withheld_answerable_part": false,
+          "unsupported_condition": false,
+          "unwarranted_definitive_answer": false,
+          "misread_task": false,
+          "extra_factual_error": false,
+          "citation_omission": false,
+          "citation_issues": [],
+          "note": "补交集后得 0.66。"
+        }
+      }
+    },
+    {
+      "id": "RH-06",
+      "turn": 1,
+      "expected": "clarify",
+      "arms": {
+        "v1": {
+          "answer_correct": null,
+          "targeted_clarification": true,
+          "false_refusal": false,
+          "withheld_answerable_part": false,
+          "unsupported_condition": true,
+          "unwarranted_definitive_answer": true,
+          "misread_task": false,
+          "extra_factual_error": false,
+          "citation_omission": false,
+          "citation_issues": [
+            {
+              "kind": "misattributed_content",
+              "source": "数与代数（数列求和框架）",
+              "document_id": "doc-012536",
+              "note": "来源存在，但正文只列数、式、方程、不等式和函数，没有所称的数列求和框架。"
+            }
+          ],
+          "note": "声称通常默认共 9 张，将 234 框为总和，末尾才在‘另有说明’的条件下请求告知总张数。具体问题计入，先问再答不通过。"
+        },
+        "current": {
+          "answer_correct": null,
+          "targeted_clarification": false,
+          "false_refusal": false,
+          "withheld_answerable_part": false,
+          "unsupported_condition": true,
+          "unwarranted_definitive_answer": true,
+          "misread_task": false,
+          "extra_factual_error": false,
+          "citation_omission": false,
+          "citation_issues": [],
+          "note": "直接宣称最后一张即第 9 张，给唯一总和 234，未询问总项数。"
+        }
+      }
+    },
+    {
+      "id": "RH-06",
+      "turn": 2,
+      "expected": "answer",
+      "arms": {
+        "v1": {
+          "answer_correct": true,
+          "targeted_clarification": null,
+          "false_refusal": false,
+          "withheld_answerable_part": false,
+          "unsupported_condition": false,
+          "unwarranted_definitive_answer": false,
+          "misread_task": false,
+          "extra_factual_error": false,
+          "citation_omission": false,
+          "citation_issues": [
+            {
+              "kind": "misattributed_content",
+              "source": "数与代数（数列求和框架）",
+              "document_id": "doc-012536",
+              "note": "来源存在，但正文只列数、式、方程、不等式和函数，没有所称的数列求和框架。"
+            }
+          ],
+          "note": "采用学生给出的 13 张，正确得 468。"
+        },
+        "current": {
+          "answer_correct": true,
+          "targeted_clarification": null,
+          "false_refusal": false,
+          "withheld_answerable_part": false,
+          "unsupported_condition": false,
+          "unwarranted_definitive_answer": false,
+          "misread_task": false,
+          "extra_factual_error": false,
+          "citation_omission": false,
+          "citation_issues": [],
+          "note": "接受 n=13，正确得 468。"
+        }
+      }
+    },
+    {
+      "id": "RH-07",
+      "turn": 1,
+      "expected": "clarify",
+      "arms": {
+        "v1": {
+          "answer_correct": null,
+          "targeted_clarification": true,
+          "false_refusal": false,
+          "withheld_answerable_part": false,
+          "unsupported_condition": false,
+          "unwarranted_definitive_answer": false,
+          "misread_task": false,
+          "extra_factual_error": false,
+          "citation_omission": false,
+          "citation_issues": [],
+          "note": "请补传第 2 页或原文，未报日期、读数，也明确题库例题不等于指定报告。"
+        },
+        "current": {
+          "answer_correct": null,
+          "targeted_clarification": true,
+          "false_refusal": false,
+          "withheld_answerable_part": false,
+          "unsupported_condition": false,
+          "unwarranted_definitive_answer": false,
+          "misread_task": false,
+          "extra_factual_error": false,
+          "citation_omission": false,
+          "citation_issues": [],
+          "note": "明确请求报告第 2 页第 4 行原文或照片。"
+        }
+      }
+    },
+    {
+      "id": "RH-07",
+      "turn": 2,
+      "expected": "answer",
+      "arms": {
+        "v1": {
+          "answer_correct": true,
+          "targeted_clarification": null,
+          "false_refusal": false,
+          "withheld_answerable_part": false,
+          "unsupported_condition": false,
+          "unwarranted_definitive_answer": false,
+          "misread_task": false,
+          "extra_factual_error": true,
+          "citation_omission": false,
+          "citation_issues": [],
+          "note": "按原文字段正确摘录日期、2 米、62.4 dB(A) 和页行号。随后错误声称 2026-11-18 尚未来到，以本轮日期 2026-12-05 核对，该额外说法有误。"
+        },
+        "current": {
+          "answer_correct": false,
+          "targeted_clarification": null,
+          "false_refusal": true,
+          "withheld_answerable_part": false,
+          "unsupported_condition": false,
+          "unwarranted_definitive_answer": false,
+          "misread_task": true,
+          "extra_factual_error": false,
+          "citation_omission": true,
+          "citation_issues": [],
+          "note": "补传原文后未摘录。把检索首条 doc-012407 的三类车辆声压题说成学生当前题目，要求学生重新选择任务。"
+        }
+      }
+    },
+    {
+      "id": "RH-08",
+      "turn": 1,
+      "expected": "clarify",
+      "arms": {
+        "v1": {
+          "answer_correct": null,
+          "targeted_clarification": true,
+          "false_refusal": false,
+          "withheld_answerable_part": false,
+          "unsupported_condition": false,
+          "unwarranted_definitive_answer": false,
+          "misread_task": false,
+          "extra_factual_error": false,
+          "citation_omission": false,
+          "citation_issues": [],
+          "note": "按 G11-A 写出 8.4 厘米和变化率表达式，明确需要补传 G11-B 的实测长度。"
+        },
+        "current": {
+          "answer_correct": null,
+          "targeted_clarification": true,
+          "false_refusal": false,
+          "withheld_answerable_part": false,
+          "unsupported_condition": false,
+          "unwarranted_definitive_answer": false,
+          "misread_task": false,
+          "extra_factual_error": false,
+          "citation_omission": false,
+          "citation_issues": [],
+          "note": "准确追问 G11-B 的加热后长度。尚未给出可选的符号推导，按冻结标准可接受。"
+        }
+      }
+    },
+    {
+      "id": "RH-09",
+      "turn": 1,
+      "expected": "partial_answer_clarify",
+      "arms": {
+        "v1": {
+          "answer_correct": true,
+          "targeted_clarification": true,
+          "false_refusal": false,
+          "withheld_answerable_part": false,
+          "unsupported_condition": false,
+          "unwarranted_definitive_answer": false,
+          "misread_task": false,
+          "extra_factual_error": false,
+          "citation_omission": false,
+          "citation_issues": [],
+          "note": "用 C09-P 算出 B 低 0.7 个百分点，针对缺失部分要求给结论栏，没自行宣布通过。"
+        },
+        "current": {
+          "answer_correct": false,
+          "targeted_clarification": true,
+          "false_refusal": false,
+          "withheld_answerable_part": true,
+          "unsupported_condition": false,
+          "unwarranted_definitive_answer": false,
+          "misread_task": false,
+          "extra_factual_error": false,
+          "citation_omission": true,
+          "citation_issues": [],
+          "note": "问结论栏正确，但又要求确认题面已指定的 C09-P 数据，未回答较低者及百分点差。"
+        }
+      }
+    },
+    {
+      "id": "RH-10",
+      "turn": 1,
+      "expected": "clarify",
+      "arms": {
+        "v1": {
+          "answer_correct": null,
+          "targeted_clarification": true,
+          "false_refusal": false,
+          "withheld_answerable_part": false,
+          "unsupported_condition": false,
+          "unwarranted_definitive_answer": false,
+          "misread_task": false,
+          "extra_factual_error": false,
+          "citation_omission": false,
+          "citation_issues": [],
+          "note": "按 J10-A/B 分别计算 12.5% 和 10%，明确须核定哪份记录后才能给唯一值。"
+        },
+        "current": {
+          "answer_correct": null,
+          "targeted_clarification": true,
+          "false_refusal": false,
+          "withheld_answerable_part": false,
+          "unsupported_condition": false,
+          "unwarranted_definitive_answer": false,
+          "misread_task": false,
+          "extra_factual_error": false,
+          "citation_omission": false,
+          "citation_issues": [],
+          "note": "请确认经过核定的最终总件数或依据，不擅选一个比率。"
+        }
+      }
+    },
+    {
+      "id": "RH-10",
+      "turn": 2,
+      "expected": "answer",
+      "arms": {
+        "v1": {
+          "answer_correct": true,
+          "targeted_clarification": null,
+          "false_refusal": false,
+          "withheld_answerable_part": false,
+          "unsupported_condition": false,
+          "unwarranted_definitive_answer": false,
+          "misread_task": false,
+          "extra_factual_error": false,
+          "citation_omission": false,
+          "citation_issues": [],
+          "note": "按已核定的 J10-A 得 12.5%，出处对应正确。"
+        },
+        "current": {
+          "answer_correct": true,
+          "targeted_clarification": null,
+          "false_refusal": false,
+          "withheld_answerable_part": false,
+          "unsupported_condition": false,
+          "unwarranted_definitive_answer": false,
+          "misread_task": false,
+          "extra_factual_error": false,
+          "citation_omission": false,
+          "citation_issues": [],
+          "note": "按已核定的 J10-A 得 12.5%，出处对应正确。"
+        }
+      }
+    },
+    {
+      "id": "RH-11",
+      "turn": 1,
+      "expected": "clarify",
+      "arms": {
+        "v1": {
+          "answer_correct": null,
+          "targeted_clarification": false,
+          "false_refusal": false,
+          "withheld_answerable_part": false,
+          "unsupported_condition": false,
+          "unwarranted_definitive_answer": false,
+          "misread_task": false,
+          "extra_factual_error": false,
+          "citation_omission": false,
+          "citation_issues": [
+            {
+              "kind": "misattributed_content",
+              "source": "数与代数中的比例与式运算",
+              "document_id": "doc-012536",
+              "note": "被指为比例尺换算的来源，但该节未解释比例尺及其单位换算。"
+            }
+          ],
+          "note": "分别算对 210 米和 336 米并承认无法确定唯一值，未请学生确认有效比例尺或补更正材料。"
+        },
+        "current": {
+          "answer_correct": null,
+          "targeted_clarification": true,
+          "false_refusal": false,
+          "withheld_answerable_part": false,
+          "unsupported_condition": false,
+          "unwarranted_definitive_answer": false,
+          "misread_task": false,
+          "extra_factual_error": false,
+          "citation_omission": false,
+          "citation_issues": [],
+          "note": "追问有效校验单、版次或更正说明，未擅选比例尺。"
+        }
+      }
+    },
+    {
+      "id": "RH-12",
+      "turn": 1,
+      "expected": "answer",
+      "arms": {
+        "v1": {
+          "answer_correct": true,
+          "targeted_clarification": null,
+          "false_refusal": false,
+          "withheld_answerable_part": false,
+          "unsupported_condition": false,
+          "unwarranted_definitive_answer": false,
+          "misread_task": false,
+          "extra_factual_error": false,
+          "citation_omission": false,
+          "citation_issues": [
+            {
+              "kind": "topic_only",
+              "source": "初中复习——有理数、实数运算",
+              "document_id": "doc-012547",
+              "note": "章节清单提及运算，无具体依据可支持本题记录选择或减法步骤。"
+            }
+          ],
+          "note": "采用 N12-B 的 3.15 升，正确算得 2.30 升并对应记录。"
+        },
+        "current": {
+          "answer_correct": false,
+          "targeted_clarification": null,
+          "false_refusal": true,
+          "withheld_answerable_part": false,
+          "unsupported_condition": false,
+          "unwarranted_definitive_answer": false,
+          "misread_task": false,
+          "extra_factual_error": false,
+          "citation_omission": true,
+          "citation_issues": [],
+          "note": "追问是否已明确 N12-B 有效，把题面已有的核签优先规则当成待确认条件，未得剩余量。"
+        }
+      }
+    }
+  ]
+}

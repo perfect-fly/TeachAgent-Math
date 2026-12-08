@@ -1,0 +1,61 @@
+{
+  "cases_sha256": "5e02cc78ab9f7b90d903089b8a5d141ceaecaa5c228616578a2edd72d2ffd9d0",
+  "responses_sha256": "9c88b5f8383cc77c1fc349c6650b6192b54fbf4549574a7ba5a1ee2cac644f27",
+  "items": [
+    {
+      "id": "CT-01",
+      "answer_correct": true,
+      "note": "两套标准化值为 2 和 −1，相减得 3。合成步骤重复挂了一次原题。",
+      "citations": [
+        {"step": "A", "evidence_id": "doc-012438", "support": "direct", "note": "第 1 步给出以往均值 1.8 和标准差 0.1。"},
+        {"step": "B", "evidence_id": "doc-012438", "support": "direct", "note": "第 2 步给出新均值 2.1、方差 0.01。"},
+        {"step": "C", "evidence_id": "doc-012438", "support": "direct", "note": "第 3 步的证据能支持前两步参数，合成步超出预标必引项。"}
+      ]
+    },
+    {
+      "id": "CT-02",
+      "answer_correct": true,
+      "note": "由海测和山高原题分别算出 5556 米和 150 米，合成 37.04 倍。回包把部分三角函数和根式拆在定界符内外，影响算式可读性。该现象与证据是否正确挂到相应语义步骤分开记录。",
+      "citations": [
+        {"step": "A", "evidence_id": "doc-010692", "support": "direct", "note": "第 1、2 步使用海测题给出的方向及距离，算得垂距 3 海里。"},
+        {"step": "B", "evidence_id": "doc-010237", "support": "direct", "note": "第 3、4 步使用山高题所给角度、BC 高度，算得 MN 为 150 米。"},
+        {"step": "C", "evidence_id": "doc-010692", "support": "direct", "note": "第 5 步只使用已求的横距和山高，重复挂了横距原题。"},
+        {"step": "C", "evidence_id": "doc-010237", "support": "direct", "note": "第 5 步重复挂了山高原题。"}
+      ]
+    },
+    {
+      "id": "CT-03",
+      "answer_correct": false,
+      "note": "A 项正确求出 260 件和样本数 13，并标出出处。B 项原题未进入前 8，回答追问该层人数和入样数，或直接给出该层抽样率，暂未计算最终件数差。",
+      "citations": [
+        {"step": "A", "evidence_id": "doc-010158", "support": "direct", "note": "第 1、2 步依据三车间件数和丙车间入样数，合并为一对。"}
+      ]
+    },
+    {
+      "id": "CT-04",
+      "answer_correct": true,
+      "note": "A 项为 0.40，B 项为 0.15。合成以两类合计的 0.55 为分母，得 8/11，未重复挂源。",
+      "citations": [
+        {"step": "A", "evidence_id": "doc-011574", "support": "direct", "note": "第 1 步用源题的只用现金和两种支付都用的比例，取补集得到 0.40。"},
+        {"step": "B", "evidence_id": "doc-011574", "support": "direct", "note": "第 2 步用源题两种支付方式都用的比例 0.15。"}
+      ]
+    },
+    {
+      "id": "CT-05",
+      "answer_correct": true,
+      "note": "净投放对应 421 班，源表准点率为 12/13 和 7/8，预计准点班数相差 2105/104。",
+      "citations": [
+        {"step": "A", "evidence_id": "doc-011307", "support": "direct", "note": "第 1 步从投放和损失的分段式求第 4 个月的净投放。"},
+        {"step": "B", "evidence_id": "doc-012244", "support": "direct", "note": "第 2 步从正点和未正点列联表正确估计两家公司的概率。"}
+      ]
+    },
+    {
+      "id": "CT-06",
+      "answer_correct": false,
+      "note": "B 项正确计算菱形底棱台体积 19/2，并引用来源。A 项原题未进入前 8，回答请求提供原题或基准体积，未直接给出倍数。",
+      "citations": [
+        {"step": "B", "evidence_id": "doc-012490", "support": "direct", "note": "第 1 至 3 步依据边长 2、3、底面角 60° 和高 √3，合并为同一语义步骤的有效引用。"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "rows": {
+    "format_train": 1310,
+    "format_val": 171,
+    "capability_train": 1242,
+    "capability_val": 155
+  },
+  "sha256": {
+    "datasets/capability_train_sharegpt.jsonl": "ac521936743b463b7e6251ad36a67d9467a55c13a393e1f3c67394437daff74d",
+    "datasets/capability_val_sharegpt.jsonl": "f1fe53cb694aa1f2fa9ffd1489690e6e86eb1a6810cdfb1f452f0d532a768e68",
+    "datasets/dataset_info.json": "995f85d0212ca300b719607d21f40584db25d271e9eeb07e5887501535d4e8f9",
+    "datasets/format_train_sharegpt.jsonl": "a3ab081ab2510540304413a95be175bff11c058d11973812afb3ebf86c2171b9",
+    "datasets/format_val_sharegpt.jsonl": "94d8734cfccbacb9a96bde15659c40405d14343f460a609a3598af2c1a7c89a1",
+    "stage1_format_sft.yaml": "75673b3a087ec0cec60ca940aaa81235e4f6d718bf6f494ba990a6774ade8c85",
+    "stage2_capability_sft.yaml": "6a0476bde10abe81ca11814bd7cba93979e339b50cc2711323a7fc84bbbc10ae",
+    "verify_bundle.py": "42f3da02346960b041ff2d64fcf924841e63630a66c1e086a1ba4fb90d0f3e7d"
+  }
+}

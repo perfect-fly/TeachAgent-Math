@@ -1,0 +1,95 @@
+{
+  "cases_sha256": "d9d40b3d8993e4f5c248708b32f7cc4eec747dd759e8d8a713951e24694c5fbf",
+  "items": [
+    {
+      "question_id": "SUB-01",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.24176,
+          "kind": "text_similarity",
+          "corpus_row": 9639,
+          "source_id": "gaokao-2012-全国大纲卷-5",
+          "source": "gaokao/2012/2012_数学真题_全国大纲理_含解析.md",
+          "stem": "已知等差数列 $\\{a_n\\}$ 前 $n$ 项和为 $S_n$．$a_5=5$，$S_5=15$，则数列 $\\left\\{\\dfrac1{a_na_{n+1}}\\right\\}$ 的前 $100$ 项和为（　　）\n\n（A）$\\dfrac{100}{101}$　（B）$\\dfrac{99}{101}$　（C）$\\dfrac{99}{100}$　（D）$\\dfrac{101}{100}$"
+        },
+        {
+          "score": 0.24,
+          "kind": "text_similarity",
+          "corpus_row": 12554,
+          "source_id": "HARD-03",
+          "source": "previous eval",
+          "stem": "等差数列的前 n 项和记为 S_n，已知 S_4=32、S_7=98。求 a_n，并求从 n=1 到 5 的 Σ 1/(a_n a_(n+2))，说明裂项后保留了哪些项。"
+        },
+        {
+          "score": 0.20253,
+          "kind": "text_similarity",
+          "corpus_row": 11985,
+          "source_id": "gaokao-2020-全国 I 卷 · 文科-16",
+          "source": "gaokao/2020/2020_数学真题_文_含解析.md",
+          "stem": "数列 $\\left\\{a_n\\right\\}$ 满足 $a_{n+2}+(-1)^{n}a_n=3n-1$，前 $16$ 项和为 $540$，则 $a_1=$ \\_\\_\\_\\_\\_\\_．"
+        }
+      ]
+    },
+    {
+      "question_id": "SUB-02",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.12245,
+          "kind": "text_similarity",
+          "corpus_row": 12561,
+          "source_id": "TEL-03",
+          "source": "previous eval",
+          "stem": "求当 k 从 4 加到 9 时 1/(k+2)−1/(k−1) 的和。请先把两批项换到同一个分母下标上，写出消去哪些、最后留下哪些，再求和。"
+        },
+        {
+          "score": 0.12195,
+          "kind": "text_similarity",
+          "corpus_row": 11046,
+          "source_id": "gaokao-2016-北京理-1",
+          "source": "gaokao/2016/2016_数学真题_北京理_含解析.md",
+          "stem": "已知集合 \\(A=\\{x\\mid |x|<2\\}\\)，\\(B=\\{-1,0,1,2,3\\}\\)，则 \\(A\\cap B=\\)（　）\n\n（A）\\(\\{0,1\\}\\)　（B）\\(\\{0,1,2\\}\\)　（C）\\(\\{-1,0,1\\}\\)　（D）\\(\\{-1,0,1,2\\}\\)"
+        },
+        {
+          "score": 0.10526,
+          "kind": "text_similarity",
+          "corpus_row": 9396,
+          "source_id": "gaokao-2011-福建卷-1",
+          "source": "gaokao/2011/2011_数学真题_福建文_含解析.md",
+          "stem": "若集合 $M=\\{-1,0,1\\}$，$N=\\{0,1,2\\}$，则 $M\\cap N$ 等于（　　）\n\n（A）$\\{0,1\\}$\n\n（B）$\\{-1,0,1\\}$\n\n（C）$\\{0,1,2\\}$\n\n（D）$\\{-1,0,1,2\\}$"
+        }
+      ]
+    },
+    {
+      "question_id": "SUB-03",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.06977,
+          "kind": "text_similarity",
+          "corpus_row": 321,
+          "source_id": "gaokao-1977-安徽卷（文科）-7",
+          "source": "gaokao/1977/1977_数学真题_安徽文_含解析.md",
+          "stem": "（本题8分）：\n\n求下列等式里的实数 $x$ 和 $y$ 的值：\n\n$$\n(3xi+2x)+(yi-4)=(2y+5i)-(3+xi).\n$$"
+        },
+        {
+          "score": 0.05797,
+          "kind": "text_similarity",
+          "corpus_row": 2057,
+          "source_id": "gaokao-1998-普通高考上海卷-4",
+          "source": "gaokao/1998/1998_数学真题_上海文_含解析.md",
+          "stem": "函数 $f(x)=(x-1)^{1/3}+2$ 的反函数是 $f^{-1}(x)=$ ______。"
+        },
+        {
+          "score": 0.05797,
+          "kind": "text_similarity",
+          "corpus_row": 2079,
+          "source_id": "gaokao-1998-普通高考上海卷-4",
+          "source": "gaokao/1998/1998_数学真题_上海理_含解析.md",
+          "stem": "函数 $f(x)=(x-1)^{1/3}+2$ 的反函数是 $f^{-1}(x)=$ ______。"
+        }
+      ]
+    }
+  ]
+}

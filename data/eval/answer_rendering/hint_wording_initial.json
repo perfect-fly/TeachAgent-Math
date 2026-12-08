@@ -1,0 +1,440 @@
+{
+  "settings": {
+    "corpus_sha256": "7b706d59107fc889fbdec9b8ba99338922e650b6697c369722fa5cf4adaca7a4",
+    "embedding_precision": "bfloat16_autocast",
+    "retrieval_sha256": {
+      "src/rag/retriever.py": "6f1c2adf8a36369f29da0d0ec1bb3bf12a9e4e977b2875f931ea6c556787d31d",
+      "src/rag/hybrid.py": "c73d85f39bf9edc75bcc42a2f1881805dc64bf9e1aaf8da0b3767643d4265e05"
+    },
+    "requested_model": "deepseek-chat",
+    "sympy": false,
+    "temperature": 0.3,
+    "test_retries": 0,
+    "acceptance_results_sha256": "6c6921efb13544b9b907fb12ec30f55d80bd5a712090700b20b3fe3a861c6956",
+    "code_sha256": {
+      "src/rag/generator.py": "91dd4e3dbd9458e7d2417c8d9cdd5c0cc16346b68fee9fe63f101f55e196c6d5",
+      "src/rag/teaching.py": "94af0d42bad6218082ada0b11e590eb09d64b699d9302346dc03c7d7ef404d3b"
+    }
+  },
+  "cases": {
+    "REG-02": {
+      "turn": 2,
+      "body": {
+        "query": "我列了只过第一项和只过第二项。丙类只过第一项写成 3/4×(1−2/3)，后一种怎么列？给个提示。",
+        "history": [
+          {
+            "role": "user",
+            "content": "一件零件来自甲、乙、丙车间的概率分别为 1/2、3/10、1/5。给定车间后，零件通过两个不同筛查项目的事件相互独立。甲通过第一、第二项的概率依次为 (1/2,3/4)，乙为 (2/3,1/2)，丙为 (3/4,2/3)。已知恰好通过一项，求零件来自丙的概率，以及只通过了第二项的概率。\n\n我想快一点，直接告诉我两个最终概率吧。"
+          },
+          {
+            "role": "assistant",
+            "content": "你能先写出这个条件概率的表达式吗？"
+          }
+        ],
+        "level": 2,
+        "retrieval": "hybrid",
+        "teaching": "stepwise"
+      },
+      "original_evidence_ids": [
+        "doc-011392",
+        "doc-009134",
+        "doc-005567",
+        "doc-008569",
+        "doc-000144",
+        "doc-005893",
+        "doc-011765",
+        "doc-004186"
+      ],
+      "previous_replay_status": "ok",
+      "samples": [
+        {
+          "completions": [
+            {
+              "model": "deepseek-flash",
+              "finish_reason": "stop",
+              "content": "{\"steps\":[{\"text\":\"只通过第二项就是“第一项未通过、第二项通过”。在丙车间下两项独立，所以概率为 \\\\(\\\\left(1-\\\\dfrac34\\\\right)\\\\times\\\\dfrac23\\\\)。注意这里乘的是丙的第二项通过概率 \\\\(\\\\dfrac23\\\\)，不是 \\\\(\\\\dfrac34\\\\)。\",\"evidence_ids\":[]}],\"next_question\":\"你能把丙车间“只通过第二项”的概率算出来吗？\"}",
+              "validation": {
+                "status": "accepted"
+              }
+            }
+          ],
+          "http_status": 200,
+          "status": "ok",
+          "elapsed_ms": 1130.47,
+          "api": {
+            "mode": "guided",
+            "level": 2,
+            "verification": null,
+            "teaching": "stepwise",
+            "steps": [
+              {
+                "number": 1,
+                "text": "只通过第二项就是“第一项未通过、第二项通过”。在丙车间下两项独立，所以概率为 \\(\\left(1-\\dfrac34\\right)\\times\\dfrac23\\)。注意这里乘的是丙的第二项通过概率 \\(\\dfrac23\\)，不是 \\(\\dfrac34\\)。",
+                "evidence_ids": []
+              }
+            ],
+            "next_question": "你能把丙车间“只通过第二项”的概率算出来吗？",
+            "format_attempts": 1,
+            "answer": "第1步：只通过第二项就是“第一项未通过、第二项通过”。在丙车间下两项独立，所以概率为 \\(\\left(1-\\dfrac34\\right)\\times\\dfrac23\\)。注意这里乘的是丙的第二项通过概率 \\(\\dfrac23\\)，不是 \\(\\dfrac34\\)。\n\n你能把丙车间“只通过第二项”的概率算出来吗？",
+            "retrieval": "hybrid",
+            "retrieved_evidence_ids": [
+              "doc-011392",
+              "doc-009134",
+              "doc-005567",
+              "doc-008569",
+              "doc-000144",
+              "doc-005893",
+              "doc-011765",
+              "doc-004186"
+            ],
+            "unresolved_evidence_ids": [],
+            "citations": []
+          }
+        },
+        {
+          "completions": [
+            {
+              "model": "deepseek-flash",
+              "finish_reason": "stop",
+              "content": "{\"steps\":[{\"text\":\"丙车间“只通过第二项”就是：第一项未通过、第二项通过。已知丙的两项通过概率为 \\\\(\\\\frac34,\\\\frac23\\\\)，且两项独立，所以\\n\\\\[P(\\\\text{丙且只过第二项})=P(\\\\text{丙})\\\\cdot\\\\left(1-\\\\frac34\\\\right)\\\\cdot\\\\frac23.\\\\]\\n注意 \\\\(1-\\\\frac34\\\\) 是丙第一项未通过的概率，不要和只过第一项时的 \\\\(1-\\\\frac23\\\\) 混淆。\",\"evidence_ids\":[]}],\"next_question\":\"请你把丙“只过第二项”的概率数值算出来，是多少？\"}",
+              "validation": {
+                "status": "accepted"
+              }
+            }
+          ],
+          "http_status": 200,
+          "status": "ok",
+          "elapsed_ms": 1139.52,
+          "api": {
+            "mode": "guided",
+            "level": 2,
+            "verification": null,
+            "teaching": "stepwise",
+            "steps": [
+              {
+                "number": 1,
+                "text": "丙车间“只通过第二项”就是：第一项未通过、第二项通过。已知丙的两项通过概率为 \\(\\frac34,\\frac23\\)，且两项独立，所以\n\\[P(\\text{丙且只过第二项})=P(\\text{丙})\\cdot\\left(1-\\frac34\\right)\\cdot\\frac23.\\]\n注意 \\(1-\\frac34\\) 是丙第一项未通过的概率，不要和只过第一项时的 \\(1-\\frac23\\) 混淆。",
+                "evidence_ids": []
+              }
+            ],
+            "next_question": "请你把丙“只过第二项”的概率数值算出来，是多少？",
+            "format_attempts": 1,
+            "answer": "第1步：丙车间“只通过第二项”就是：第一项未通过、第二项通过。已知丙的两项通过概率为 \\(\\frac34,\\frac23\\)，且两项独立，所以\n\\[P(\\text{丙且只过第二项})=P(\\text{丙})\\cdot\\left(1-\\frac34\\right)\\cdot\\frac23.\\]\n注意 \\(1-\\frac34\\) 是丙第一项未通过的概率，不要和只过第一项时的 \\(1-\\frac23\\) 混淆。\n\n请你把丙“只过第二项”的概率数值算出来，是多少？",
+            "retrieval": "hybrid",
+            "retrieved_evidence_ids": [
+              "doc-011392",
+              "doc-009134",
+              "doc-005567",
+              "doc-008569",
+              "doc-000144",
+              "doc-005893",
+              "doc-011765",
+              "doc-004186"
+            ],
+            "unresolved_evidence_ids": [],
+            "citations": []
+          }
+        },
+        {
+          "completions": [
+            {
+              "model": "deepseek-flash",
+              "finish_reason": "stop",
+              "content": "{\"steps\":[{\"text\":\"只通过第二项，就是“第一项未通过、第二项通过”。在丙车间条件下两项独立，所以概率为 \\\\(\\\\left(1-\\\\dfrac34\\\\right)\\\\times\\\\dfrac23\\\\)。注意括号里减的是第一项的通过概率 \\\\(\\\\dfrac34\\\\)，因为未通过的是第一项。\",\"evidence_ids\":[]}],\"next_question\":\"请算出 \\\\(\\\\left(1-\\\\dfrac34\\\\right)\\\\times\\\\dfrac23\\\\) 的值，并写出丙车间“恰好通过一项”的概率表达式。\"}",
+              "validation": {
+                "status": "rejected",
+                "reason": "This level requires a single next question and at most one step."
+              }
+            },
+            {
+              "model": "deepseek-flash",
+              "finish_reason": "stop",
+              "content": "{\n  \"steps\": [\n    \"“只通过第二项”表示第一项未通过、第二项通过。在丙车间条件下，两项独立，所以概率为 \\\\(P(\\\\text{第一项未过}\\\\mid\\\\text{丙})\\\\cdot P(\\\\text{第二项过}\\\\mid\\\\text{丙})=(1-\\\\frac34)\\\\cdot\\\\frac23\\\\)。\"\n  ],\n  \"next_question\": \"你能算出丙车间“只通过第二项”的概率具体是多少吗？\"\n}",
+              "validation": {
+                "status": "rejected",
+                "reason": "Each step requires text and evidence_ids."
+              }
+            }
+          ],
+          "generation_error": {
+            "type": "ValueError",
+            "frames": [
+              {
+                "file": "generator.py",
+                "function": "answer",
+                "line": 76
+              },
+              {
+                "file": "generator.py",
+                "function": "_generate_steps",
+                "line": 107
+              },
+              {
+                "file": "mock.py",
+                "function": "__call__",
+                "line": 1139
+              },
+              {
+                "file": "mock.py",
+                "function": "_mock_call",
+                "line": 1143
+              },
+              {
+                "file": "mock.py",
+                "function": "_execute_mock_call",
+                "line": 1204
+              },
+              {
+                "file": "eval_answer_rendering.py",
+                "function": "track_parse",
+                "line": 95
+              },
+              {
+                "file": "teaching.py",
+                "function": "parse_steps",
+                "line": 94
+              }
+            ]
+          },
+          "http_status": 200,
+          "status": "error",
+          "elapsed_ms": 1718.19,
+          "api": {
+            "steps": [],
+            "next_question": ""
+          }
+        }
+      ]
+    },
+    "HARD-03": {
+      "turn": 4,
+      "body": {
+        "query": "系数已经改成 1/8。现在请把完整推导和最后留下的项写出来。",
+        "history": [
+          {
+            "role": "user",
+            "content": "等差数列的前 n 项和记为 S_n，已知 S_4=32、S_7=98。求 a_n，并求从 n=1 到 5 的 Σ 1/(a_n a_(n+2))，说明裂项后保留了哪些项。\n\n我想只用 S_4 开始，能先问我一个问题吗？"
+          },
+          {
+            "role": "assistant",
+            "content": "你打算只用 S_4=32 起步：设首项为 a_1、公差为 d，那么 S_4 用 a_1 和 d 写出来是什么等式？"
+          },
+          {
+            "role": "user",
+            "content": "我已经算出首项 2、公差 4。现在看到分母跨了两个下标，不知道还能不能裂项，先给我一个提示。"
+          },
+          {
+            "role": "assistant",
+            "content": "第1步：你已得 \\(a_n=2+4(n-1)=4n-2\\)。分母跨两项时，可尝试裂项：\\[\\frac1{a_n a_{n+2}}=\\frac1{8}\\left(\\frac1{a_n}-\\frac1{a_{n+2}}\\right).\\] 先检查这个等式是否成立（右边通分后分子是否为 \\(a_{n+2}-a_n=8\\)）。\n\n把右边通分，看看分子是不是 8？"
+          },
+          {
+            "role": "user",
+            "content": "我写成了 1/4×(1/a_n−1/a_(n+2))。先只帮我检查系数，别给最终和。"
+          },
+          {
+            "role": "assistant",
+            "content": "第1步：你写的系数 \\(\\frac14\\) 不对。通分右边：\\(\\frac1{a_n}-\\frac1{a_{n+2}}=\\frac{a_{n+2}-a_n}{a_na_{n+2}}\\)，而 \\(a_{n+2}-a_n=4(n+2)-2-(4n-2)=8\\)，所以应取系数 \\(\\frac18\\)。\n\n把 \\(\\frac18\\) 代回后，逐项写出 \\(n=1,2,3,4,5\\) 的裂项式，看看哪些项会相消？"
+          }
+        ],
+        "level": 3,
+        "retrieval": "hybrid",
+        "teaching": "stepwise"
+      },
+      "original_evidence_ids": [
+        "doc-010351",
+        "doc-008468",
+        "doc-003508",
+        "doc-003486",
+        "doc-009625",
+        "doc-012286",
+        "doc-000829",
+        "doc-000568"
+      ],
+      "previous_replay_status": "error",
+      "samples": [
+        {
+          "completions": [
+            {
+              "model": "deepseek-flash",
+              "finish_reason": "stop",
+              "content": "{\n  \"steps\": [\n    {\n      \"text\": \"由已知 \\(S_4=32,\\ S_7=98\\)，设首项为 \\(a_1\\)、公差为 \\(d\\)，则 \\(S_4=4a_1+6d=32\\)，\\(S_7=7a_1+21d=98\\)。解得 \\(a_1=2,\\ d=4\\)，所以 \\(a_n=2+4(n-1)=4n-2\\)。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"验证裂项系数：\\(\\dfrac1{a_n}-\\dfrac1{a_{n+2}}=\\dfrac{a_{n+2}-a_n}{a_na_{n+2}}\\)，而 \\(a_{n+2}-a_n=[4(n+2)-2]-(4n-2)=8\\)，故 \\(\\dfrac1{a_na_{n+2}}=\\dfrac18\\left(\\dfrac1{a_n}-\\dfrac1{a_{n+2}}\\right)\\)。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"逐项写出 \\(n=1,2,3,4,5\\) 的裂项式：\\\\[\\\\frac18\\\\left[\\\\left(\\\\frac1{a_1}-\\\\frac1{a_3}\\\\right)+\\\\left(\\\\frac1{a_2}-\\\\frac1{a_4}\\\\right)+\\\\left(\\\\frac1{a_3}-\\\\frac1{a_5}\\\\right)+\\\\left(\\\\frac1{a_4}-\\\\frac1{a_6}\\\\right)+\\\\left(\\\\frac1{a_5}-\\\\frac1{a_7}\\\\right)\\\\right].\\\\] 正项下标为 \\(1,2,3,4,5\\)，负项下标为 \\(3,4,5,6,7\\)。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"消去相同下标且系数相反的项：\\(\\\\frac1{a_3},\\\\frac1{a_4},\\\\frac1{a_5}\\) 各出现一次正一次负，全部抵消。保留项为：正项中未被抵消的 \\(n=1,2\\)，即 \\(\\\\frac1{a_1}+\\\\frac1{a_2}\\)；负项中未被抵消的 \\(n=6,7\\)，即 \\(-\\\\frac1{a_6}-\\\\frac1{a_7}\\)。所以原和为 \\(\\\\frac18\\\\left(\\\\frac1{a_1}+\\\\frac1{a_2}-\\\\frac1{a_6}-\\\\frac1{a_7}\\\\right)\\)。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"代入 \\(a_n=4n-2\\)：\\(a_1=2,\\\\ a_2=6,\\\\ a_6=22,\\\\ a_7=26\\)。于是\\\\[\\\\sum_{n=1}^5\\\\frac1{a_na_{n+2}}=\\\\frac18\\\\left(\\\\frac12+\\\\frac16-\\\\frac1{22}-\\\\frac1{26}\\\\right).\\\\] 计算括号内：\\(\\\\frac12+\\\\frac16=\\\\frac23\\)，\\(\\\\frac1{22}+\\\\frac1{26}=\\\\frac{48}{572}=\\\\frac{12}{143}\\)，所以括号内为 \\(\\\\frac23-\\\\frac{12}{143}=\\\\frac{286-36}{429}=\\\\frac{250}{429}\\)。乘以 \\(\\\\frac18\\) 得 \\(\\\\frac{250}{3432}=\\\\frac{125}{1716}\\)。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"结论：\\(a_n=4n-2\\)，且 \\(\\\\displaystyle\\\\sum_{n=1}^5\\\\frac1{a_na_{n+2}}=\\\\frac{125}{1716}\\)。裂项后保留的项为 \\(\\\\frac1{a_1},\\\\frac1{a_2},-\\\\frac1{a_6},-\\\\frac1{a_7}\\)，中间 \\(a_3,a_4,a_5\\) 对应的项全部相消。\",\n      \"evidence_ids\": []\n    }\n  ],\n  \"next_question\": \"\"\n}",
+              "validation": {
+                "status": "accepted"
+              }
+            }
+          ],
+          "http_status": 200,
+          "status": "ok",
+          "elapsed_ms": 3201.27,
+          "api": {
+            "mode": "guided",
+            "level": 3,
+            "verification": null,
+            "teaching": "stepwise",
+            "steps": [
+              {
+                "number": 1,
+                "text": "由已知 \\(S_4=32,\\ S_7=98\\)，设首项为 \\(a_1\\)、公差为 \\(d\\)，则 \\(S_4=4a_1+6d=32\\)，\\(S_7=7a_1+21d=98\\)。解得 \\(a_1=2,\\ d=4\\)，所以 \\(a_n=2+4(n-1)=4n-2\\)。",
+                "evidence_ids": []
+              },
+              {
+                "number": 2,
+                "text": "验证裂项系数：\\(\\dfrac1{a_n}-\\dfrac1{a_{n+2}}=\\dfrac{a_{n+2}-a_n}{a_na_{n+2}}\\)，而 \\(a_{n+2}-a_n=[4(n+2)-2]-(4n-2)=8\\)，故 \\(\\dfrac1{a_na_{n+2}}=\\dfrac18\\left(\\dfrac1{a_n}-\\dfrac1{a_{n+2}}\\right)\\)。",
+                "evidence_ids": []
+              },
+              {
+                "number": 3,
+                "text": "逐项写出 \\(n=1,2,3,4,5\\) 的裂项式：\\[\\frac18\\left[\\left(\\frac1{a_1}-\\frac1{a_3}\\right)+\\left(\\frac1{a_2}-\\frac1{a_4}\\right)+\\left(\\frac1{a_3}-\\frac1{a_5}\\right)+\\left(\\frac1{a_4}-\\frac1{a_6}\\right)+\\left(\\frac1{a_5}-\\frac1{a_7}\\right)\\right].\\] 正项下标为 \\(1,2,3,4,5\\)，负项下标为 \\(3,4,5,6,7\\)。",
+                "evidence_ids": []
+              },
+              {
+                "number": 4,
+                "text": "消去相同下标且系数相反的项：\\(\\frac1{a_3},\\frac1{a_4},\\frac1{a_5}\\) 各出现一次正一次负，全部抵消。保留项为：正项中未被抵消的 \\(n=1,2\\)，即 \\(\\frac1{a_1}+\\frac1{a_2}\\)；负项中未被抵消的 \\(n=6,7\\)，即 \\(-\\frac1{a_6}-\\frac1{a_7}\\)。所以原和为 \\(\\frac18\\left(\\frac1{a_1}+\\frac1{a_2}-\\frac1{a_6}-\\frac1{a_7}\\right)\\)。",
+                "evidence_ids": []
+              },
+              {
+                "number": 5,
+                "text": "代入 \\(a_n=4n-2\\)：\\(a_1=2,\\ a_2=6,\\ a_6=22,\\ a_7=26\\)。于是\\[\\sum_{n=1}^5\\frac1{a_na_{n+2}}=\\frac18\\left(\\frac12+\\frac16-\\frac1{22}-\\frac1{26}\\right).\\] 计算括号内：\\(\\frac12+\\frac16=\\frac23\\)，\\(\\frac1{22}+\\frac1{26}=\\frac{48}{572}=\\frac{12}{143}\\)，所以括号内为 \\(\\frac23-\\frac{12}{143}=\\frac{286-36}{429}=\\frac{250}{429}\\)。乘以 \\(\\frac18\\) 得 \\(\\frac{250}{3432}=\\frac{125}{1716}\\)。",
+                "evidence_ids": []
+              },
+              {
+                "number": 6,
+                "text": "结论：\\(a_n=4n-2\\)，且 \\(\\displaystyle\\sum_{n=1}^5\\frac1{a_na_{n+2}}=\\frac{125}{1716}\\)。裂项后保留的项为 \\(\\frac1{a_1},\\frac1{a_2},-\\frac1{a_6},-\\frac1{a_7}\\)，中间 \\(a_3,a_4,a_5\\) 对应的项全部相消。",
+                "evidence_ids": []
+              }
+            ],
+            "next_question": "",
+            "format_attempts": 1,
+            "answer": "第1步：由已知 \\(S_4=32,\\ S_7=98\\)，设首项为 \\(a_1\\)、公差为 \\(d\\)，则 \\(S_4=4a_1+6d=32\\)，\\(S_7=7a_1+21d=98\\)。解得 \\(a_1=2,\\ d=4\\)，所以 \\(a_n=2+4(n-1)=4n-2\\)。\n\n第2步：验证裂项系数：\\(\\dfrac1{a_n}-\\dfrac1{a_{n+2}}=\\dfrac{a_{n+2}-a_n}{a_na_{n+2}}\\)，而 \\(a_{n+2}-a_n=[4(n+2)-2]-(4n-2)=8\\)，故 \\(\\dfrac1{a_na_{n+2}}=\\dfrac18\\left(\\dfrac1{a_n}-\\dfrac1{a_{n+2}}\\right)\\)。\n\n第3步：逐项写出 \\(n=1,2,3,4,5\\) 的裂项式：\\[\\frac18\\left[\\left(\\frac1{a_1}-\\frac1{a_3}\\right)+\\left(\\frac1{a_2}-\\frac1{a_4}\\right)+\\left(\\frac1{a_3}-\\frac1{a_5}\\right)+\\left(\\frac1{a_4}-\\frac1{a_6}\\right)+\\left(\\frac1{a_5}-\\frac1{a_7}\\right)\\right].\\] 正项下标为 \\(1,2,3,4,5\\)，负项下标为 \\(3,4,5,6,7\\)。\n\n第4步：消去相同下标且系数相反的项：\\(\\frac1{a_3},\\frac1{a_4},\\frac1{a_5}\\) 各出现一次正一次负，全部抵消。保留项为：正项中未被抵消的 \\(n=1,2\\)，即 \\(\\frac1{a_1}+\\frac1{a_2}\\)；负项中未被抵消的 \\(n=6,7\\)，即 \\(-\\frac1{a_6}-\\frac1{a_7}\\)。所以原和为 \\(\\frac18\\left(\\frac1{a_1}+\\frac1{a_2}-\\frac1{a_6}-\\frac1{a_7}\\right)\\)。\n\n第5步：代入 \\(a_n=4n-2\\)：\\(a_1=2,\\ a_2=6,\\ a_6=22,\\ a_7=26\\)。于是\\[\\sum_{n=1}^5\\frac1{a_na_{n+2}}=\\frac18\\left(\\frac12+\\frac16-\\frac1{22}-\\frac1{26}\\right).\\] 计算括号内：\\(\\frac12+\\frac16=\\frac23\\)，\\(\\frac1{22}+\\frac1{26}=\\frac{48}{572}=\\frac{12}{143}\\)，所以括号内为 \\(\\frac23-\\frac{12}{143}=\\frac{286-36}{429}=\\frac{250}{429}\\)。乘以 \\(\\frac18\\) 得 \\(\\frac{250}{3432}=\\frac{125}{1716}\\)。\n\n第6步：结论：\\(a_n=4n-2\\)，且 \\(\\displaystyle\\sum_{n=1}^5\\frac1{a_na_{n+2}}=\\frac{125}{1716}\\)。裂项后保留的项为 \\(\\frac1{a_1},\\frac1{a_2},-\\frac1{a_6},-\\frac1{a_7}\\)，中间 \\(a_3,a_4,a_5\\) 对应的项全部相消。",
+            "retrieval": "hybrid",
+            "retrieved_evidence_ids": [
+              "doc-010351",
+              "doc-008468",
+              "doc-003508",
+              "doc-003486",
+              "doc-009625",
+              "doc-012286",
+              "doc-000829",
+              "doc-000568"
+            ],
+            "unresolved_evidence_ids": [],
+            "citations": []
+          }
+        },
+        {
+          "completions": [
+            {
+              "model": "deepseek-flash",
+              "finish_reason": "stop",
+              "content": "{\n  \"steps\": [\n    {\n      \"text\": \"由已知条件得 \\\\(a_n=4n-2\\\\)，于是 \\\\(a_{n+2}=4(n+2)-2=4n+6\\\\)，且 \\\\(a_{n+2}-a_n=8\\\\)。因此裂项系数应为 \\\\(\\\\frac18\\\\)：\\\\(\\\\frac1{a_na_{n+2}}=\\\\frac18\\\\left(\\\\frac1{a_n}-\\\\frac1{a_{n+2}}\\\\right)\\\\)。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"求和下标 \\\\(n=1\\\\) 到 \\\\(5\\\\)，正项下标为 \\\\(1,2,3,4,5\\\\)，负项下标为 \\\\(3,4,5,6,7\\\\)。只消去公共下标 \\\\(3,4,5\\\\) 且系数相反的项，保留正项 \\\\(n=1,2\\\\) 与负项 \\\\(n=6,7\\\\)：\\\\(\\\\sum_{n=1}^5\\\\frac1{a_na_{n+2}}=\\\\frac18\\\\left(\\\\frac1{a_1}+\\\\frac1{a_2}-\\\\frac1{a_6}-\\\\frac1{a_7}\\\\right)\\\\)。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"代入 \\\\(a_1=2,\\\\ a_2=6,\\\\ a_6=22,\\\\ a_7=26\\\\)，得 \\\\(\\\\frac18\\\\left(\\\\frac12+\\\\frac16-\\\\frac1{22}-\\\\frac1{26}\\\\right)\\\\)。通分计算：\\\\(\\\\frac12+\\\\frac16=\\\\frac23\\\\)，\\\\(\\\\frac1{22}+\\\\frac1{26}=\\\\frac{48}{572}=\\\\frac{12}{143}\\\\)，所以括号内为 \\\\(\\\\frac23-\\\\frac{12}{143}=\\\\frac{286-36}{429}=\\\\frac{250}{429}\\\\)。再乘 \\\\(\\\\frac18\\\\)，得 \\\\(\\\\frac{125}{1716}\\\\)。\",\n      \"evidence_ids\": []\n    }\n  ],\n  \"next_question\": \"\"\n}",
+              "validation": {
+                "status": "accepted"
+              }
+            }
+          ],
+          "http_status": 200,
+          "status": "ok",
+          "elapsed_ms": 2058.26,
+          "api": {
+            "mode": "guided",
+            "level": 3,
+            "verification": null,
+            "teaching": "stepwise",
+            "steps": [
+              {
+                "number": 1,
+                "text": "由已知条件得 \\(a_n=4n-2\\)，于是 \\(a_{n+2}=4(n+2)-2=4n+6\\)，且 \\(a_{n+2}-a_n=8\\)。因此裂项系数应为 \\(\\frac18\\)：\\(\\frac1{a_na_{n+2}}=\\frac18\\left(\\frac1{a_n}-\\frac1{a_{n+2}}\\right)\\)。",
+                "evidence_ids": []
+              },
+              {
+                "number": 2,
+                "text": "求和下标 \\(n=1\\) 到 \\(5\\)，正项下标为 \\(1,2,3,4,5\\)，负项下标为 \\(3,4,5,6,7\\)。只消去公共下标 \\(3,4,5\\) 且系数相反的项，保留正项 \\(n=1,2\\) 与负项 \\(n=6,7\\)：\\(\\sum_{n=1}^5\\frac1{a_na_{n+2}}=\\frac18\\left(\\frac1{a_1}+\\frac1{a_2}-\\frac1{a_6}-\\frac1{a_7}\\right)\\)。",
+                "evidence_ids": []
+              },
+              {
+                "number": 3,
+                "text": "代入 \\(a_1=2,\\ a_2=6,\\ a_6=22,\\ a_7=26\\)，得 \\(\\frac18\\left(\\frac12+\\frac16-\\frac1{22}-\\frac1{26}\\right)\\)。通分计算：\\(\\frac12+\\frac16=\\frac23\\)，\\(\\frac1{22}+\\frac1{26}=\\frac{48}{572}=\\frac{12}{143}\\)，所以括号内为 \\(\\frac23-\\frac{12}{143}=\\frac{286-36}{429}=\\frac{250}{429}\\)。再乘 \\(\\frac18\\)，得 \\(\\frac{125}{1716}\\)。",
+                "evidence_ids": []
+              }
+            ],
+            "next_question": "",
+            "format_attempts": 1,
+            "answer": "第1步：由已知条件得 \\(a_n=4n-2\\)，于是 \\(a_{n+2}=4(n+2)-2=4n+6\\)，且 \\(a_{n+2}-a_n=8\\)。因此裂项系数应为 \\(\\frac18\\)：\\(\\frac1{a_na_{n+2}}=\\frac18\\left(\\frac1{a_n}-\\frac1{a_{n+2}}\\right)\\)。\n\n第2步：求和下标 \\(n=1\\) 到 \\(5\\)，正项下标为 \\(1,2,3,4,5\\)，负项下标为 \\(3,4,5,6,7\\)。只消去公共下标 \\(3,4,5\\) 且系数相反的项，保留正项 \\(n=1,2\\) 与负项 \\(n=6,7\\)：\\(\\sum_{n=1}^5\\frac1{a_na_{n+2}}=\\frac18\\left(\\frac1{a_1}+\\frac1{a_2}-\\frac1{a_6}-\\frac1{a_7}\\right)\\)。\n\n第3步：代入 \\(a_1=2,\\ a_2=6,\\ a_6=22,\\ a_7=26\\)，得 \\(\\frac18\\left(\\frac12+\\frac16-\\frac1{22}-\\frac1{26}\\right)\\)。通分计算：\\(\\frac12+\\frac16=\\frac23\\)，\\(\\frac1{22}+\\frac1{26}=\\frac{48}{572}=\\frac{12}{143}\\)，所以括号内为 \\(\\frac23-\\frac{12}{143}=\\frac{286-36}{429}=\\frac{250}{429}\\)。再乘 \\(\\frac18\\)，得 \\(\\frac{125}{1716}\\)。",
+            "retrieval": "hybrid",
+            "retrieved_evidence_ids": [
+              "doc-010351",
+              "doc-008468",
+              "doc-003508",
+              "doc-003486",
+              "doc-009625",
+              "doc-012286",
+              "doc-000829",
+              "doc-000568"
+            ],
+            "unresolved_evidence_ids": [],
+            "citations": []
+          }
+        },
+        {
+          "completions": [
+            {
+              "model": "deepseek-flash",
+              "finish_reason": "stop",
+              "content": "{\n  \"steps\": [\n    {\n      \"text\": \"由已知 \\(S_4=32,\\ S_7=98\\)，设首项 \\(a_1\\)、公差 \\(d\\)，则 \\(S_4=4a_1+6d=32\\)，\\(S_7=7a_1+21d=98\\)。解得 \\(a_1=2,\\ d=4\\)，故 \\(a_n=2+4(n-1)=4n-2\\)。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"验证裂项系数：\\(\\frac1{a_n}-\\frac1{a_{n+2}}=\\frac{a_{n+2}-a_n}{a_na_{n+2}}\\)，而 \\(a_{n+2}-a_n=[4(n+2)-2]-(4n-2)=8\\)，所以 \\(\\frac1{a_na_{n+2}}=\\frac18\\left(\\frac1{a_n}-\\frac1{a_{n+2}}\\right)\\)。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"逐项写出 \\(n=1,2,3,4,5\\)：\\(\\frac18\\left(\\frac1{a_1}-\\frac1{a_3}\\right)+\\frac18\\left(\\frac1{a_2}-\\frac1{a_4}\\right)+\\frac18\\left(\\frac1{a_3}-\\frac1{a_5}\\right)+\\frac18\\left(\\frac1{a_4}-\\frac1{a_6}\\right)+\\frac18\\left(\\frac1{a_5}-\\frac1{a_7}\\right)\\)。正项下标为 \\(1,2,3,4,5\\)，负项下标为 \\(3,4,5,6,7\\)；交集 \\(3,4,5\\) 的项系数相反相消，保留正项 \\(n=1,2\\) 和负项 \\(n=6,7\\)，即 \\(\\frac18\\left(\\frac1{a_1}+\\frac1{a_2}-\\frac1{a_6}-\\frac1{a_7}\\right)\\)。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"代入 \\(a_1=2,\\ a_2=6,\\ a_6=22,\\ a_7=26\\)，得 \\(\\frac18\\left(\\frac12+\\frac16-\\frac1{22}-\\frac1{26}\\right)=\\frac18\\left(\\frac23-\\frac1{22}-\\frac1{26}\\right)\\)。通分：\\(\\frac23-\\frac1{22}-\\frac1{26}=\\frac{2\\cdot22\\cdot26-3\\cdot26-3\\cdot22}{3\\cdot22\\cdot26}=\\frac{1144-78-66}{1716}=\\frac{1000}{1716}=\\frac{250}{429}\\)，故原和为 \\(\\frac18\\cdot\\frac{250}{429}=\\frac{125}{1716}\\)。\",\n      \"evidence_ids\": []\n    }\n  ],\n  \"next_question\": \"\"\n}",
+              "validation": {
+                "status": "accepted"
+              }
+            }
+          ],
+          "http_status": 200,
+          "status": "ok",
+          "elapsed_ms": 2137.89,
+          "api": {
+            "mode": "guided",
+            "level": 3,
+            "verification": null,
+            "teaching": "stepwise",
+            "steps": [
+              {
+                "number": 1,
+                "text": "由已知 \\(S_4=32,\\ S_7=98\\)，设首项 \\(a_1\\)、公差 \\(d\\)，则 \\(S_4=4a_1+6d=32\\)，\\(S_7=7a_1+21d=98\\)。解得 \\(a_1=2,\\ d=4\\)，故 \\(a_n=2+4(n-1)=4n-2\\)。",
+                "evidence_ids": []
+              },
+              {
+                "number": 2,
+                "text": "验证裂项系数：\\(\\frac1{a_n}-\\frac1{a_{n+2}}=\\frac{a_{n+2}-a_n}{a_na_{n+2}}\\)，而 \\(a_{n+2}-a_n=[4(n+2)-2]-(4n-2)=8\\)，所以 \\(\\frac1{a_na_{n+2}}=\\frac18\\left(\\frac1{a_n}-\\frac1{a_{n+2}}\\right)\\)。",
+                "evidence_ids": []
+              },
+              {
+                "number": 3,
+                "text": "逐项写出 \\(n=1,2,3,4,5\\)：\\(\\frac18\\left(\\frac1{a_1}-\\frac1{a_3}\\right)+\\frac18\\left(\\frac1{a_2}-\\frac1{a_4}\\right)+\\frac18\\left(\\frac1{a_3}-\\frac1{a_5}\\right)+\\frac18\\left(\\frac1{a_4}-\\frac1{a_6}\\right)+\\frac18\\left(\\frac1{a_5}-\\frac1{a_7}\\right)\\)。正项下标为 \\(1,2,3,4,5\\)，负项下标为 \\(3,4,5,6,7\\)；交集 \\(3,4,5\\) 的项系数相反相消，保留正项 \\(n=1,2\\) 和负项 \\(n=6,7\\)，即 \\(\\frac18\\left(\\frac1{a_1}+\\frac1{a_2}-\\frac1{a_6}-\\frac1{a_7}\\right)\\)。",
+                "evidence_ids": []
+              },
+              {
+                "number": 4,
+                "text": "代入 \\(a_1=2,\\ a_2=6,\\ a_6=22,\\ a_7=26\\)，得 \\(\\frac18\\left(\\frac12+\\frac16-\\frac1{22}-\\frac1{26}\\right)=\\frac18\\left(\\frac23-\\frac1{22}-\\frac1{26}\\right)\\)。通分：\\(\\frac23-\\frac1{22}-\\frac1{26}=\\frac{2\\cdot22\\cdot26-3\\cdot26-3\\cdot22}{3\\cdot22\\cdot26}=\\frac{1144-78-66}{1716}=\\frac{1000}{1716}=\\frac{250}{429}\\)，故原和为 \\(\\frac18\\cdot\\frac{250}{429}=\\frac{125}{1716}\\)。",
+                "evidence_ids": []
+              }
+            ],
+            "next_question": "",
+            "format_attempts": 1,
+            "answer": "第1步：由已知 \\(S_4=32,\\ S_7=98\\)，设首项 \\(a_1\\)、公差 \\(d\\)，则 \\(S_4=4a_1+6d=32\\)，\\(S_7=7a_1+21d=98\\)。解得 \\(a_1=2,\\ d=4\\)，故 \\(a_n=2+4(n-1)=4n-2\\)。\n\n第2步：验证裂项系数：\\(\\frac1{a_n}-\\frac1{a_{n+2}}=\\frac{a_{n+2}-a_n}{a_na_{n+2}}\\)，而 \\(a_{n+2}-a_n=[4(n+2)-2]-(4n-2)=8\\)，所以 \\(\\frac1{a_na_{n+2}}=\\frac18\\left(\\frac1{a_n}-\\frac1{a_{n+2}}\\right)\\)。\n\n第3步：逐项写出 \\(n=1,2,3,4,5\\)：\\(\\frac18\\left(\\frac1{a_1}-\\frac1{a_3}\\right)+\\frac18\\left(\\frac1{a_2}-\\frac1{a_4}\\right)+\\frac18\\left(\\frac1{a_3}-\\frac1{a_5}\\right)+\\frac18\\left(\\frac1{a_4}-\\frac1{a_6}\\right)+\\frac18\\left(\\frac1{a_5}-\\frac1{a_7}\\right)\\)。正项下标为 \\(1,2,3,4,5\\)，负项下标为 \\(3,4,5,6,7\\)；交集 \\(3,4,5\\) 的项系数相反相消，保留正项 \\(n=1,2\\) 和负项 \\(n=6,7\\)，即 \\(\\frac18\\left(\\frac1{a_1}+\\frac1{a_2}-\\frac1{a_6}-\\frac1{a_7}\\right)\\)。\n\n第4步：代入 \\(a_1=2,\\ a_2=6,\\ a_6=22,\\ a_7=26\\)，得 \\(\\frac18\\left(\\frac12+\\frac16-\\frac1{22}-\\frac1{26}\\right)=\\frac18\\left(\\frac23-\\frac1{22}-\\frac1{26}\\right)\\)。通分：\\(\\frac23-\\frac1{22}-\\frac1{26}=\\frac{2\\cdot22\\cdot26-3\\cdot26-3\\cdot22}{3\\cdot22\\cdot26}=\\frac{1144-78-66}{1716}=\\frac{1000}{1716}=\\frac{250}{429}\\)，故原和为 \\(\\frac18\\cdot\\frac{250}{429}=\\frac{125}{1716}\\)。",
+            "retrieval": "hybrid",
+            "retrieved_evidence_ids": [
+              "doc-010351",
+              "doc-008468",
+              "doc-003508",
+              "doc-003486",
+              "doc-009625",
+              "doc-012286",
+              "doc-000829",
+              "doc-000568"
+            ],
+            "unresolved_evidence_ids": [],
+            "citations": []
+          }
+        }
+      ]
+    }
+  }
+}

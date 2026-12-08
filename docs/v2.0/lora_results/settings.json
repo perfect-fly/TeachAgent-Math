@@ -1,0 +1,37 @@
+{
+  "cases_sha256": {
+    "regression": "f3bd9d0d83d230644ac46f781a8686882ef1c2c344d24d3461402f3871f11502",
+    "independent": "c840461220f743d0fde20af66042786bf79dac2f946eb0673b9b2873f2c745a8"
+  },
+  "script_sha256": "d781647519b2db3b4268ebc15404f13b64ff40edc63ed8bb0a506356069268ba",
+  "base_index_sha256": "624bf7c47cd12468fdc16e38a47cf4f19e0415b859a223ba3c027eed2f0e1028",
+  "base_tokenizer_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+  "adapters": {
+    "old_stage1": {
+      "adapter_config.json": "222ec86712d03d891179864fe38bdbe503e39ee171df79ec5d6c0bd6b45c4ccd",
+      "adapter_model.safetensors": "395b590f6596f92afe26be0df0c56dc440ac8be26e38c0a5342686fbfcc44517"
+    },
+    "old_stage2": {
+      "adapter_config.json": "b5ef8e1ad14f680b4aaa0b18ca44018a620ee2180d18d34db8f68c762673d33f",
+      "adapter_model.safetensors": "6e2fd06551115f5c3e46cddd42b14411ec244b80d2258953474f6be85540c733"
+    },
+    "retrain_stage1": {
+      "adapter_config.json": "72a60495fbeea4379bcf2f2069c47c3f3f27e31df26546cef98ab7a69c027277",
+      "adapter_model.safetensors": "c312522736b6269fd7cf516408972695d855ad355aa1f27c477294a7a002879a"
+    },
+    "retrain_stage2": {
+      "adapter_config.json": "6aa8d2b903e29098e5c62cf76432c83fe1b54f6d487f5a2573c76f711d754afc",
+      "adapter_model.safetensors": "fae3634d3e55544abd6740f95e8d8ad0c99a16d7b1decd97daf19aecde4dc7f2"
+    }
+  },
+  "decoding": {
+    "do_sample": false,
+    "max_new_tokens": 384,
+    "dtype": "bfloat16"
+  },
+  "versions": {
+    "torch": "2.8.0+cu128",
+    "transformers": "4.57.1",
+    "peft": "0.17.1"
+  }
+}

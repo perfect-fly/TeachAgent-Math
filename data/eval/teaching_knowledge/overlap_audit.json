@@ -1,0 +1,126 @@
+{
+  "query_sha256": "fc969c80b2958c62faa4c4dc096fa24183b7bf92dfd2863f2eb872c50fc1050e",
+  "base_corpus_sha256": "fdb04152ea407d13667a2f9a365d379ee90f395b97249a0c32364ba03c759d5d",
+  "corpus_sha256": "7b706d59107fc889fbdec9b8ba99338922e650b6697c369722fa5cf4adaca7a4",
+  "threshold": 0.62,
+  "corpus": [
+    {
+      "question_id": "doc-012550",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.03419,
+          "kind": "text_similarity",
+          "corpus_row": 1178,
+          "source_id": "gaokao-1989-广东卷-14",
+          "source": "gaokao/1989/1989_数学真题_广东理_含解析.md",
+          "stem": "设 $\\{a_n\\}$ 是公差为 $-2$ 的等差数列，如果 $a_1+a_4+a_7+\\cdots+a_{97}=50$，那么 $a_3+a_6+a_9+\\cdots+a_{99}=$（　）。\n\nA．$-182$　B．$-78$　C．$-148$　D．$-82$"
+        },
+        {
+          "score": 0.03306,
+          "kind": "text_similarity",
+          "corpus_row": 55,
+          "source_id": "gaokao-1955-甲-8",
+          "source": "gaokao/1955/1955_数学真题_含解析.md",
+          "stem": "（五）一三角形三边的长成等差级数，其周长为 $12$ 尺，面积为 $6$ 平方尺，求证这三角形为一直角三角形．"
+        },
+        {
+          "score": 0.03101,
+          "kind": "text_similarity",
+          "corpus_row": 5076,
+          "source_id": "gaokao-2006-江苏卷-3",
+          "source": "gaokao/2006/2006_数学真题_江苏_含解析.md",
+          "stem": "某人 5 次上班途中所花的时间（单位：分钟）分别为 $x,y,10,11,9$。已知这组数据的平均数为 $10$，方差为 $2$，则 $|x-y|$ 的值为（　　）\n\n（A）$1$　（B）$2$　（C）$3$　（D）$4$"
+        }
+      ]
+    },
+    {
+      "question_id": "doc-012551",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.05063,
+          "kind": "text_similarity",
+          "corpus_row": 889,
+          "source_id": "gaokao-1986-上海卷-4",
+          "source": "gaokao/1986/1986_数学真题_上海理_含解析.md",
+          "stem": "（本题满分 7 分）设 $x>0,\\ y>0$，证明不等式\n\n$$\n(x^2+y^2)^{1/2}>(x^3+y^3)^{1/3}.\n$$"
+        },
+        {
+          "score": 0.03922,
+          "kind": "text_similarity",
+          "corpus_row": 8541,
+          "source_id": "gaokao-2010-湖北文-13",
+          "source": "gaokao/2010/2010_数学真题_湖北文_含解析.md",
+          "stem": "一个病人服用某种新药后被治愈的概率为 $0.9$。则服用这种新药的 4 个病人中至少 3 人被治愈的概率为 $\\underline{\\qquad}$。（用数字作答）"
+        },
+        {
+          "score": 0.0303,
+          "kind": "text_similarity",
+          "corpus_row": 7068,
+          "source_id": "gaokao-2008-普通高考重庆卷-5",
+          "source": "gaokao/2008/2008_数学真题_重庆理_含解析.md",
+          "stem": "已知随机变量 $\\xi$ 服从正态分布 $N(3,\\sigma^2)$，则 $P(\\xi<3)=$（　）\n\n（A）$\\dfrac15$\n\n（B）$\\dfrac14$\n\n（C）$\\dfrac13$\n\n（D）$\\dfrac12$"
+        }
+      ]
+    }
+  ],
+  "frozen_and_development": {
+    "independent_v1_1/questions.json": [
+      {
+        "id": "doc-012550",
+        "closest_question_id": "TA-PROB-04",
+        "similarity": 0.064,
+        "accepted": true
+      },
+      {
+        "id": "doc-012551",
+        "closest_question_id": "TA-PROB-03",
+        "similarity": 0.04317,
+        "accepted": true
+      }
+    ],
+    "independent_retrieval/queries.json": [
+      {
+        "id": "doc-012550",
+        "closest_question_id": "NEW-21",
+        "similarity": 0.064,
+        "accepted": true
+      },
+      {
+        "id": "doc-012551",
+        "closest_question_id": "NEW-19",
+        "similarity": 0.04225,
+        "accepted": true
+      }
+    ],
+    "retrieval_followup/development.json": [
+      {
+        "id": "doc-012550",
+        "closest_question_id": "DEV-RW-06",
+        "similarity": 0.03306,
+        "accepted": true
+      },
+      {
+        "id": "doc-012551",
+        "closest_question_id": "DEV-NEW-09",
+        "similarity": 0.0155,
+        "accepted": true
+      }
+    ],
+    "teaching_retrieval/queries.json": [
+      {
+        "id": "doc-012550",
+        "closest_question_id": "TEACH-08",
+        "similarity": 0.04969,
+        "accepted": true
+      },
+      {
+        "id": "doc-012551",
+        "closest_question_id": "TEACH-07",
+        "similarity": 0.05825,
+        "accepted": true
+      }
+    ]
+  }
+}

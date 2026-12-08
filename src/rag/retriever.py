@@ -1,10 +1,13 @@
 """检索模块：BGE-M3 编码 + ChromaDB 稠密检索。"""
 import os
+from contextlib import nullcontext
+from threading import Lock
 
 os.environ.setdefault("HF_ENDPOINT", "https://hf-mirror.com")
 os.environ.setdefault("HF_HUB_DISABLE_XET", "1")
 
 import chromadb  # noqa: E402
+import torch  # noqa: E402
 from sentence_transformers import SentenceTransformer  # noqa: E402
 
 from config import (  # noqa: E402
@@ -13,8 +16,10 @@ from config import (  # noqa: E402
     COLLECTION_NAME,
     EMBEDDING_DEVICE,
     EMBEDDING_MODEL,
+    EMBEDDING_PRECISION,
     TOP_K,
 )
+from .exam_lookup import exam_references, find_exam_documents  # noqa: E402
 
 _LOCAL_MODEL = BASE_DIR / "models" / "bge-m3"
 MODEL_PATH = str(_LOCAL_MODEL) if (_LOCAL_MODEL / "config.json").exists() else EMBEDDING_MODEL
@@ -25,6 +30,8 @@ class Retriever:
         self.client = chromadb.PersistentClient(path=str(CHROMA_DIR))
         self.col = self.client.get_collection(COLLECTION_NAME)
         self.model = SentenceTransformer(MODEL_PATH, device=EMBEDDING_DEVICE)
+        self._search_lock = Lock()
+        self._hybrid = None
 
     @staticmethod
     def _to_chunks(res):
@@ -47,9 +54,25 @@ class Retriever:
             })
         return out
 
-    def search(self, query: str, top_k: int = TOP_K):
-        emb = self.model.encode([query], normalize_embeddings=True).tolist()
+    def search(self, query: str, top_k: int | None = None, *, strategy: str = "v1"):
+        if strategy not in ("v1", "hybrid"):
+            raise ValueError(f"Unknown retrieval strategy: {strategy}")
+        if strategy == "hybrid" and (references := exam_references(query)):
+            chunks = find_exam_documents(self.col, references)
+            return chunks if top_k is None else chunks[:max(0, top_k)]
+        use_bf16 = EMBEDDING_DEVICE.startswith("cuda") and EMBEDDING_PRECISION == "bfloat16_autocast"
+        precision = torch.autocast(device_type="cuda", dtype=torch.bfloat16) if use_bf16 else nullcontext()
+        with self._search_lock, precision:
+            emb = self.model.encode([query], normalize_embeddings=True).tolist()
+            if strategy == "hybrid":
+                from .hybrid import HybridSearch, VISIBLE_COUNT
 
+                if self._hybrid is None:
+                    self._hybrid = HybridSearch(self.col)
+                return self._hybrid.search(query, emb, VISIBLE_COUNT if top_k is None else top_k)
+            return self._search_v1(emb, TOP_K if top_k is None else top_k)
+
+    def _search_v1(self, emb, top_k):
         # 1) 知识点优先（双路检索第一路）
         knowledge = []
         try:

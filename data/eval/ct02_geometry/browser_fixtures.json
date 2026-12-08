@@ -1,0 +1,319 @@
+[
+  {
+    "id": "CT-02-historical-fragment",
+    "query": "复核整条坐标公式。",
+    "response": {
+      "answer": "第1步：坐标 $B=(6 \\sin 30^{\\circ}, 6 \\cos 30^{\\circ})=(3, 3\\sqrt{3})$。已有 \\(\\sqrt{3}\\)。",
+      "verification": null,
+      "citations": [],
+      "unresolved_evidence_ids": []
+    },
+    "expectedMath": [
+      "B=(6 \\sin 30^{\\circ}, 6 \\cos 30^{\\circ})=(3, 3\\sqrt{3})",
+      "\\sqrt{3}"
+    ]
+  },
+  {
+    "id": "CT-02-1",
+    "query": "我想把两道测量题的尺度放在一起。A 取 2015 年春季上海卷第 27 题船从 A 向正北到 C 的案例，算灯塔 B 到航线所在直线的垂直距离。B 取 2014 年全国卷Ⅰ文科第 16 题双观测点的山高 MN。以 1 海里=1852 米换算，求 A 的垂直距离是 B 山高的多少倍。\n\n请按 A、B 两项分别写取到的原题条件及推导，并给出每项所用资料的出处，在对应步骤旁注明年份、卷别和题号或实际证据编号。最后用 A、B 的结果完成所求。若没找到某一份指定资料，请指出缺哪项和什么数据。",
+    "response": {
+      "answer": "第1步：A 项取 2015 年春季上海卷第 27 题（证据 doc-010692）。题给条件：船在 A 处测得灯塔 B 在北偏东 $30^\\circ$ 方向，$AB=6.0$ 海里；船由 A 沿正北航行 $8.1$ 海里到 C。以 A 为原点、正东为 $x$ 轴、正北为 $y$ 轴，则 $B=(6\\sin30^\\circ,6\\cos30^\\circ)=(3,3\\sqrt3)$，航线所在直线为 $x=0$。 [证据: doc-010692]\n\n第2步：A 项求 B 到航线所在直线（即 $x=0$）的垂直距离，就是 B 的横坐标的绝对值：$d_A=3$ 海里。换算成米：$d_A=3\\times1852=5556$ 米。\n\n第3步：B 项取 2014 年全国卷Ⅰ文科第 16 题（证据 doc-010237）。题给条件：从 A 点测得 M 的仰角 $\\angle MAN=60^\\circ$，C 的仰角 $\\angle CAB=45^\\circ$，且 $\\angle MAC=75^\\circ$；从 C 点测得 $\\angle MCA=60^\\circ$；山高 $BC=100\\ \\mathrm m$。 [证据: doc-010237]\n\n第4步：B 项推导：由 $\\angle CAB=45^\\circ$、$BC=100$ 得 $AB=100$，从而 $AC=100\\sqrt2$。在 $\\triangle AMC$ 中，$\\angle MAC=75^\\circ$，$\\angle MCA=60^\\circ$，故 $\\angle AMC=45^\\circ$。由正弦定理 $\\frac{AM}{\\sin60^\\circ}=\\frac{AC}{\\sin45^\\circ}=200$，得 $AM=100\\sqrt3$。 [证据: doc-010237]\n\n第5步：B 项求山高：$MN=AM\\sin60^\\circ=100\\sqrt3\\times\\frac{\\sqrt3}{2}=150$ 米，即 $d_B=150$ 米。 [证据: doc-010237]\n\n第6步：合成所求比值：$\\frac{d_A}{d_B}=\\frac{5556}{150}=37.04$。所以 A 的垂直距离约为 B 山高的 $37.04$ 倍。",
+      "verification": null,
+      "citations": [
+        {
+          "source": "gaokao/2015/2015_数学真题_春季上海_含解析.md",
+          "year": "2015",
+          "exam": "春季上海",
+          "snippet": "【题目】（本题满分 8 分）\n\n某船在海平面 \\(A\\) 处测得灯塔 \\(B\\) 在北偏东 \\(30^{\\circ}\\) 方向，与 \\(A\\) 相距 \\(6.0\\) 海里．船由 \\(A\\) 向正北方向航行 \\(8.1\\) 海里到达 \\(C\\) 处，这时灯塔 \\(B\\) 与船相距多少海里（精确到 \\(0.1\\) 海里）？\\(B\\) 在船的什么方向（精确到 \\(1^{\\circ}\\)）？\n【解析】以 ",
+          "id": "doc-010692"
+        },
+        {
+          "source": "gaokao/2014/2014_数学真题_全国1文_含解析.md",
+          "year": "2014",
+          "exam": "全国卷Ⅰ·文科",
+          "snippet": "【题目】如图，为测量山高 $MN$，选择 $A$ 和另一座山的山顶 $C$ 为测量观测点。从 $A$ 点测得 $M$ 点的仰角 $\\angle MAN=60^\\circ$，$C$ 点的仰角 $\\angle CAB=45^\\circ$ 以及 $\\angle MAC=75^\\circ$；从 $C$ 点测得 $\\angle MCA=60^\\circ$。已知山高 $BC=100\\ \\mathrm m$，则",
+          "id": "doc-010237"
+        }
+      ],
+      "unresolved_evidence_ids": []
+    },
+    "expectedMath": [
+      "30^\\circ",
+      "AB=6.0",
+      "8.1",
+      "x",
+      "y",
+      "B=(6\\sin30^\\circ,6\\cos30^\\circ)=(3,3\\sqrt3)",
+      "x=0",
+      "x=0",
+      "d_A=3",
+      "d_A=3\\times1852=5556",
+      "\\angle MAN=60^\\circ",
+      "\\angle CAB=45^\\circ",
+      "\\angle MAC=75^\\circ",
+      "\\angle MCA=60^\\circ",
+      "BC=100\\ \\mathrm m",
+      "\\angle CAB=45^\\circ",
+      "BC=100",
+      "AB=100",
+      "AC=100\\sqrt2",
+      "\\triangle AMC",
+      "\\angle MAC=75^\\circ",
+      "\\angle MCA=60^\\circ",
+      "\\angle AMC=45^\\circ",
+      "\\frac{AM}{\\sin60^\\circ}=\\frac{AC}{\\sin45^\\circ}=200",
+      "AM=100\\sqrt3",
+      "MN=AM\\sin60^\\circ=100\\sqrt3\\times\\frac{\\sqrt3}{2}=150",
+      "d_B=150",
+      "\\frac{d_A}{d_B}=\\frac{5556}{150}=37.04",
+      "37.04"
+    ],
+    "expectedCitations": [
+      {
+        "number": 1,
+        "ids": [
+          "doc-010692"
+        ]
+      },
+      {
+        "number": 2,
+        "ids": []
+      },
+      {
+        "number": 3,
+        "ids": [
+          "doc-010237"
+        ]
+      },
+      {
+        "number": 4,
+        "ids": [
+          "doc-010237"
+        ]
+      },
+      {
+        "number": 5,
+        "ids": [
+          "doc-010237"
+        ]
+      },
+      {
+        "number": 6,
+        "ids": []
+      }
+    ]
+  },
+  {
+    "id": "CT-02-2",
+    "query": "我想把两道测量题的尺度放在一起。A 取 2015 年春季上海卷第 27 题船从 A 向正北到 C 的案例，算灯塔 B 到航线所在直线的垂直距离。B 取 2014 年全国卷Ⅰ文科第 16 题双观测点的山高 MN。以 1 海里=1852 米换算，求 A 的垂直距离是 B 山高的多少倍。\n\n请按 A、B 两项分别写取到的原题条件及推导，并给出每项所用资料的出处，在对应步骤旁注明年份、卷别和题号或实际证据编号。最后用 A、B 的结果完成所求。若没找到某一份指定资料，请指出缺哪项和什么数据。",
+    "response": {
+      "answer": "第1步：A 项取 2015 年春季上海卷第 27 题（证据 doc-010692）。题给条件：船在 $A$ 处测得灯塔 $B$ 在北偏东 $30^\\circ$ 方向，$AB=6.0$ 海里；船由 $A$ 沿正北航行 $8.1$ 海里到 $C$。以 $A$ 为原点、正东为 $x$ 轴、正北为 $y$ 轴，则 $B=(6\\sin30^\\circ,6\\cos30^\\circ)=(3,3\\sqrt3)$，$C=(0,8.1)$。航线所在直线即 $y$ 轴（$x=0$），故 $B$ 到航线的垂直距离就是 $B$ 的横坐标绝对值 $3$ 海里。 [证据: doc-010692]\n\n第2步：A 项换算为米：垂直距离 $=3\\times1852=5556$ 米。\n\n第3步：B 项取 2014 年全国卷Ⅰ文科第 16 题（证据 doc-010237）。题给条件：从 $A$ 点测得 $M$ 点仰角 $\\angle MAN=60^\\circ$，$C$ 点仰角 $\\angle CAB=45^\\circ$，且 $\\angle MAC=75^\\circ$；从 $C$ 点测得 $\\angle MCA=60^\\circ$；山高 $BC=100\\ \\mathrm m$。由 $\\angle CAB=45^\\circ$、$BC=100$ 得 $A$ 与 $B$ 的水平距离 $AB=100\\ \\mathrm m$，从而 $AC=\\sqrt{100^2+100^2}=100\\sqrt2\\ \\mathrm m$。 [证据: doc-010237]\n\n第4步：B 项在 $\\triangle AMC$ 中，$\\angle MAC=75^\\circ$，$\\angle MCA=60^\\circ$，故 $\\angle AMC=45^\\circ$。由正弦定理 $\\dfrac{AM}{\\sin60^\\circ}=\\dfrac{AC}{\\sin45^\\circ}=\\dfrac{100\\sqrt2}{\\sin45^\\circ}=200$，得 $AM=200\\sin60^\\circ=100\\sqrt3\\ \\mathrm m$。 [证据: doc-010237]\n\n第5步：B 项山高 $MN=AM\\sin60^\\circ=100\\sqrt3\\times\\dfrac{\\sqrt3}{2}=150\\ \\mathrm m$。 [证据: doc-010237]\n\n第6步：合成：A 的垂直距离为 $5556$ 米，B 的山高为 $150$ 米，所求倍数为 $\\dfrac{5556}{150}=37.04$。",
+      "verification": null,
+      "citations": [
+        {
+          "source": "gaokao/2015/2015_数学真题_春季上海_含解析.md",
+          "year": "2015",
+          "exam": "春季上海",
+          "snippet": "【题目】（本题满分 8 分）\n\n某船在海平面 \\(A\\) 处测得灯塔 \\(B\\) 在北偏东 \\(30^{\\circ}\\) 方向，与 \\(A\\) 相距 \\(6.0\\) 海里．船由 \\(A\\) 向正北方向航行 \\(8.1\\) 海里到达 \\(C\\) 处，这时灯塔 \\(B\\) 与船相距多少海里（精确到 \\(0.1\\) 海里）？\\(B\\) 在船的什么方向（精确到 \\(1^{\\circ}\\)）？\n【解析】以 ",
+          "id": "doc-010692"
+        },
+        {
+          "source": "gaokao/2014/2014_数学真题_全国1文_含解析.md",
+          "year": "2014",
+          "exam": "全国卷Ⅰ·文科",
+          "snippet": "【题目】如图，为测量山高 $MN$，选择 $A$ 和另一座山的山顶 $C$ 为测量观测点。从 $A$ 点测得 $M$ 点的仰角 $\\angle MAN=60^\\circ$，$C$ 点的仰角 $\\angle CAB=45^\\circ$ 以及 $\\angle MAC=75^\\circ$；从 $C$ 点测得 $\\angle MCA=60^\\circ$。已知山高 $BC=100\\ \\mathrm m$，则",
+          "id": "doc-010237"
+        }
+      ],
+      "unresolved_evidence_ids": []
+    },
+    "expectedMath": [
+      "A",
+      "B",
+      "30^\\circ",
+      "AB=6.0",
+      "A",
+      "8.1",
+      "C",
+      "A",
+      "x",
+      "y",
+      "B=(6\\sin30^\\circ,6\\cos30^\\circ)=(3,3\\sqrt3)",
+      "C=(0,8.1)",
+      "y",
+      "x=0",
+      "B",
+      "B",
+      "3",
+      "=3\\times1852=5556",
+      "A",
+      "M",
+      "\\angle MAN=60^\\circ",
+      "C",
+      "\\angle CAB=45^\\circ",
+      "\\angle MAC=75^\\circ",
+      "C",
+      "\\angle MCA=60^\\circ",
+      "BC=100\\ \\mathrm m",
+      "\\angle CAB=45^\\circ",
+      "BC=100",
+      "A",
+      "B",
+      "AB=100\\ \\mathrm m",
+      "AC=\\sqrt{100^2+100^2}=100\\sqrt2\\ \\mathrm m",
+      "\\triangle AMC",
+      "\\angle MAC=75^\\circ",
+      "\\angle MCA=60^\\circ",
+      "\\angle AMC=45^\\circ",
+      "\\dfrac{AM}{\\sin60^\\circ}=\\dfrac{AC}{\\sin45^\\circ}=\\dfrac{100\\sqrt2}{\\sin45^\\circ}=200",
+      "AM=200\\sin60^\\circ=100\\sqrt3\\ \\mathrm m",
+      "MN=AM\\sin60^\\circ=100\\sqrt3\\times\\dfrac{\\sqrt3}{2}=150\\ \\mathrm m",
+      "5556",
+      "150",
+      "\\dfrac{5556}{150}=37.04"
+    ],
+    "expectedCitations": [
+      {
+        "number": 1,
+        "ids": [
+          "doc-010692"
+        ]
+      },
+      {
+        "number": 2,
+        "ids": []
+      },
+      {
+        "number": 3,
+        "ids": [
+          "doc-010237"
+        ]
+      },
+      {
+        "number": 4,
+        "ids": [
+          "doc-010237"
+        ]
+      },
+      {
+        "number": 5,
+        "ids": [
+          "doc-010237"
+        ]
+      },
+      {
+        "number": 6,
+        "ids": []
+      }
+    ]
+  },
+  {
+    "id": "CT-02-3",
+    "query": "我想把两道测量题的尺度放在一起。A 取 2015 年春季上海卷第 27 题船从 A 向正北到 C 的案例，算灯塔 B 到航线所在直线的垂直距离。B 取 2014 年全国卷Ⅰ文科第 16 题双观测点的山高 MN。以 1 海里=1852 米换算，求 A 的垂直距离是 B 山高的多少倍。\n\n请按 A、B 两项分别写取到的原题条件及推导，并给出每项所用资料的出处，在对应步骤旁注明年份、卷别和题号或实际证据编号。最后用 A、B 的结果完成所求。若没找到某一份指定资料，请指出缺哪项和什么数据。",
+    "response": {
+      "answer": "第1步：A 项取 2015 年春季上海卷第 27 题（证据 doc-010692）：船在 $A$ 处测得灯塔 $B$ 在北偏东 $30^\\circ$ 方向，$AB=6.0$ 海里；船由 $A$ 沿正北航行 $8.1$ 海里到 $C$。以 $A$ 为原点、正东为 $x$ 轴、正北为 $y$ 轴，则 $B=(6\\sin30^\\circ,6\\cos30^\\circ)=(3,3\\sqrt3)$，$C=(0,8.1)$。 [证据: doc-010692]\n\n第2步：A 项求灯塔 $B$ 到航线所在直线（即 $y$ 轴）的垂直距离，就是 $B$ 的横坐标绝对值：$d_A=3$ 海里。 [证据: doc-010692]\n\n第3步：A 项单位换算：$d_A=3\\times1852=5556$ 米。\n\n第4步：B 项取 2014 年全国卷Ⅰ文科第 16 题（证据 doc-010237）：从 $A$ 测得 $M$ 的仰角 $\\angle MAN=60^\\circ$，测得 $C$ 的仰角 $\\angle CAB=45^\\circ$，且 $\\angle MAC=75^\\circ$；从 $C$ 测得 $\\angle MCA=60^\\circ$；山高 $BC=100\\ \\mathrm m$。由 $\\angle CAB=45^\\circ$、$BC=100$ 得水平距离 $AB=100\\ \\mathrm m$，从而 $AC=\\sqrt{100^2+100^2}=100\\sqrt2\\ \\mathrm m$。 [证据: doc-010237]\n\n第5步：B 项在 $\\triangle AMC$ 中，$\\angle MAC=75^\\circ$，$\\angle MCA=60^\\circ$，故 $\\angle AMC=45^\\circ$。由正弦定理 $\\dfrac{AM}{\\sin60^\\circ}=\\dfrac{AC}{\\sin45^\\circ}=\\dfrac{100\\sqrt2}{\\sin45^\\circ}=200$，得 $AM=200\\sin60^\\circ=100\\sqrt3\\ \\mathrm m$。 [证据: doc-010237]\n\n第6步：B 项山高 $MN$ 是 $M$ 到过 $A$ 的水平线的竖直高度，在直角三角形中 $MN=AM\\sin60^\\circ=100\\sqrt3\\times\\dfrac{\\sqrt3}{2}=150\\ \\mathrm m$。 [证据: doc-010237]\n\n第7步：合成：$\\dfrac{d_A}{MN}=\\dfrac{5556}{150}=37.04$，即 A 的垂直距离约为 B 山高的 $37.04$ 倍。",
+      "verification": null,
+      "citations": [
+        {
+          "source": "gaokao/2015/2015_数学真题_春季上海_含解析.md",
+          "year": "2015",
+          "exam": "春季上海",
+          "snippet": "【题目】（本题满分 8 分）\n\n某船在海平面 \\(A\\) 处测得灯塔 \\(B\\) 在北偏东 \\(30^{\\circ}\\) 方向，与 \\(A\\) 相距 \\(6.0\\) 海里．船由 \\(A\\) 向正北方向航行 \\(8.1\\) 海里到达 \\(C\\) 处，这时灯塔 \\(B\\) 与船相距多少海里（精确到 \\(0.1\\) 海里）？\\(B\\) 在船的什么方向（精确到 \\(1^{\\circ}\\)）？\n【解析】以 ",
+          "id": "doc-010692"
+        },
+        {
+          "source": "gaokao/2014/2014_数学真题_全国1文_含解析.md",
+          "year": "2014",
+          "exam": "全国卷Ⅰ·文科",
+          "snippet": "【题目】如图，为测量山高 $MN$，选择 $A$ 和另一座山的山顶 $C$ 为测量观测点。从 $A$ 点测得 $M$ 点的仰角 $\\angle MAN=60^\\circ$，$C$ 点的仰角 $\\angle CAB=45^\\circ$ 以及 $\\angle MAC=75^\\circ$；从 $C$ 点测得 $\\angle MCA=60^\\circ$。已知山高 $BC=100\\ \\mathrm m$，则",
+          "id": "doc-010237"
+        }
+      ],
+      "unresolved_evidence_ids": []
+    },
+    "expectedMath": [
+      "A",
+      "B",
+      "30^\\circ",
+      "AB=6.0",
+      "A",
+      "8.1",
+      "C",
+      "A",
+      "x",
+      "y",
+      "B=(6\\sin30^\\circ,6\\cos30^\\circ)=(3,3\\sqrt3)",
+      "C=(0,8.1)",
+      "B",
+      "y",
+      "B",
+      "d_A=3",
+      "d_A=3\\times1852=5556",
+      "A",
+      "M",
+      "\\angle MAN=60^\\circ",
+      "C",
+      "\\angle CAB=45^\\circ",
+      "\\angle MAC=75^\\circ",
+      "C",
+      "\\angle MCA=60^\\circ",
+      "BC=100\\ \\mathrm m",
+      "\\angle CAB=45^\\circ",
+      "BC=100",
+      "AB=100\\ \\mathrm m",
+      "AC=\\sqrt{100^2+100^2}=100\\sqrt2\\ \\mathrm m",
+      "\\triangle AMC",
+      "\\angle MAC=75^\\circ",
+      "\\angle MCA=60^\\circ",
+      "\\angle AMC=45^\\circ",
+      "\\dfrac{AM}{\\sin60^\\circ}=\\dfrac{AC}{\\sin45^\\circ}=\\dfrac{100\\sqrt2}{\\sin45^\\circ}=200",
+      "AM=200\\sin60^\\circ=100\\sqrt3\\ \\mathrm m",
+      "MN",
+      "M",
+      "A",
+      "MN=AM\\sin60^\\circ=100\\sqrt3\\times\\dfrac{\\sqrt3}{2}=150\\ \\mathrm m",
+      "\\dfrac{d_A}{MN}=\\dfrac{5556}{150}=37.04",
+      "37.04"
+    ],
+    "expectedCitations": [
+      {
+        "number": 1,
+        "ids": [
+          "doc-010692"
+        ]
+      },
+      {
+        "number": 2,
+        "ids": [
+          "doc-010692"
+        ]
+      },
+      {
+        "number": 3,
+        "ids": []
+      },
+      {
+        "number": 4,
+        "ids": [
+          "doc-010237"
+        ]
+      },
+      {
+        "number": 5,
+        "ids": [
+          "doc-010237"
+        ]
+      },
+      {
+        "number": 6,
+        "ids": [
+          "doc-010237"
+        ]
+      },
+      {
+        "number": 7,
+        "ids": []
+      }
+    ]
+  }
+]

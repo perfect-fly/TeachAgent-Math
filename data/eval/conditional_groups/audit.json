@@ -1,0 +1,134 @@
+{
+  "cases_sha256": "a5813c0884830814ce998263843785bb8c633f9724ef1f6483041abb6232702d",
+  "overlap": [
+    {
+      "question_id": "CG-01",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.1087,
+          "kind": "text_similarity",
+          "corpus_row": 12724,
+          "source_id": "CT-04",
+          "source": "step_citations/cases.json",
+          "stem": "请用 2018 年全国卷Ⅲ文科第 5 题现金和非现金支付的资料，做一个新的条件概率练习。A 先求原群体里不用现金的比例。B 取出同一资料里两种方式都用的比例。只在这两类人合起来的群体中随机等概率抽一人，求抽到不用现金者的概率。"
+        },
+        {
+          "score": 0.05085,
+          "kind": "text_similarity",
+          "corpus_row": 11574,
+          "source_id": "gaokao-2018-全国3文-5",
+          "source": "gaokao/2018/2018_数学真题_全国3文_含解析.md",
+          "stem": "若某群体中的成员只用现金支付的概率为 $0.45$，既用现金支付也用非现金支付的概率为 $0.15$，则不用现金支付的概率为（ ）。\n\n(A) $0.3$　(B) $0.4$　(C) $0.6$　(D) $0.7$"
+        },
+        {
+          "score": 0.03636,
+          "kind": "text_similarity",
+          "corpus_row": 7821,
+          "source_id": "gaokao-2009-普通高考福建卷-16",
+          "source": "gaokao/2009/2009_数学真题_福建理_含解析.md",
+          "stem": "从集合 $\\{1,2,3,4,5\\}$ 的所有非空子集中，等可能地取出一个．\n\n（1）记性质 $r$：集合中的所有元素之和为 $10$，求所取出的非空子集满足性质 $r$ 的概率；\n\n（2）记所取出的非空子集的元素个数为 $\\xi$，求 $\\xi$ 的分布列和数学期望 $E\\xi$．"
+        }
+      ]
+    },
+    {
+      "question_id": "CG-02",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.12245,
+          "kind": "text_similarity",
+          "corpus_row": 11031,
+          "source_id": "gaokao-2016-北京文-6",
+          "source": "gaokao/2016/2016_数学真题_北京文_含解析.md",
+          "stem": "从甲、乙等 \\(5\\) 名学生中随机选出 \\(2\\) 人，则甲被选中的概率为（　）\n\n（A）\\(\\dfrac{1}{5}\\)　（B）\\(\\dfrac{2}{5}\\)　（C）\\(\\dfrac{8}{25}\\)　（D）\\(\\dfrac{9}{25}\\)"
+        },
+        {
+          "score": 0.096,
+          "kind": "text_similarity",
+          "corpus_row": 12355,
+          "source_id": "gaokao-2023-全国甲文-4",
+          "source": "gaokao/2023/2023_数学真题_全国甲文_含解析.md",
+          "stem": "某校文艺部有 $4$ 名学生，其中高一、高二年级各 $2$ 名．从这 $4$ 名学生中随机选 $2$ 名组织校文艺汇演，则这 $2$ 名学生来自不同年级的概率为（　　）\n\n A．$\\dfrac16$　　B．$\\dfrac13$　　C．$\\dfrac12$　　D．$\\dfrac23$"
+        },
+        {
+          "score": 0.08434,
+          "kind": "text_similarity",
+          "corpus_row": 6672,
+          "source_id": "gaokao-2008-普通高考广东卷-3",
+          "source": "gaokao/2008/2008_数学真题_广东理_含解析.md",
+          "stem": "某校共有学生 $2000$ 名，各年级男、女生人数如下表。已知在全校学生中随机抽取 $1$ 名，抽到二年级女生的概率是 $0.19$。现用分层抽样的方法在全校抽取 $64$ 名学生，则应在三年级抽取的学生人数为（　）\n\n| | 一年级 | 二年级 | 三年级 |\n| --- | --- | --- | --- |\n| 女生 | $373$ | $x$ | $y$ |\n| 男生 | $377$ | $370$ | $z$ |\n\n（A）$24$\n\n（B）$18$\n\n（C）$16$\n\n（D）$12$"
+        }
+      ]
+    },
+    {
+      "question_id": "CG-03",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.04651,
+          "kind": "text_similarity",
+          "corpus_row": 12724,
+          "source_id": "CT-04",
+          "source": "step_citations/cases.json",
+          "stem": "请用 2018 年全国卷Ⅲ文科第 5 题现金和非现金支付的资料，做一个新的条件概率练习。A 先求原群体里不用现金的比例。B 取出同一资料里两种方式都用的比例。只在这两类人合起来的群体中随机等概率抽一人，求抽到不用现金者的概率。"
+        },
+        {
+          "score": 0.03636,
+          "kind": "text_similarity",
+          "corpus_row": 10651,
+          "source_id": "gaokao-2015-广东文-7",
+          "source": "gaokao/2015/2015_数学真题_广东文_含解析.md",
+          "stem": "已知 \\(5\\) 件产品中有 \\(2\\) 件次品，其余为合格品，现从 \\(5\\) 件产品中任取 \\(2\\) 件，恰有一件次品的概率为（　）\n\n(A) \\(0.4\\)　(B) \\(0.6\\)　(C) \\(0.8\\)　(D) \\(1\\)"
+        },
+        {
+          "score": 0.03478,
+          "kind": "text_similarity",
+          "corpus_row": 12579,
+          "source_id": "TA-PROB-06",
+          "source": "independent_v1_1/questions.json",
+          "stem": "一个装置独立地两次从整数 1 至 5 中等概率抽取一个数，并显示两次中的较大值 M。求 M 的期望。"
+        }
+      ]
+    },
+    {
+      "question_id": "CG-04",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.17391,
+          "kind": "text_similarity",
+          "corpus_row": 10476,
+          "source_id": "gaokao-2015-北京文-17",
+          "source": "gaokao/2015/2015_数学真题_北京文_含解析.md",
+          "stem": "某超市随机选取 1000 位顾客，记录了他们购买甲、乙、丙、丁四种商品的情况，整理成如下统计表，其中“\\(\\surd\\)”表示购买，“\\(\\times\\)”表示未购买．\n\n| 顾客人数＼商品 | 甲 | 乙 | 丙 | 丁 |\n|---|---|---|---|---|\n| 100 | \\(\\surd\\) | \\(\\times\\) | \\(\\surd\\) | \\(\\surd\\) |\n| 217 | \\(\\times\\) | \\(\\surd\\) | \\(\\times\\) | \\(\\surd\\) |\n| 200 | \\(\\surd\\) | \\(\\surd\\) | \\(\\surd\\) | \\(\\times\\) |\n| 300 | \\(\\surd\\) | \\(\\times\\) | \\(\\surd\\) | \\(\\times\\) |\n| 85 | \\(\\surd\\) | \\(\\times\\) | \\(\\times\\) | \\(\\times\\) |\n| 98 | \\(\\times\\) | \\(\\surd\\) | \\(\\times\\) | \\(\\times\\) |\n\n（1） 估计顾客同时购买乙和丙的概"
+        },
+        {
+          "score": 0.1028,
+          "kind": "text_similarity",
+          "corpus_row": 12724,
+          "source_id": "CT-04",
+          "source": "step_citations/cases.json",
+          "stem": "请用 2018 年全国卷Ⅲ文科第 5 题现金和非现金支付的资料，做一个新的条件概率练习。A 先求原群体里不用现金的比例。B 取出同一资料里两种方式都用的比例。只在这两类人合起来的群体中随机等概率抽一人，求抽到不用现金者的概率。"
+        },
+        {
+          "score": 0.09677,
+          "kind": "text_similarity",
+          "corpus_row": 12706,
+          "source_id": "LC-01",
+          "source": "long_context_real/cases.json",
+          "stem": "请核对上一轮资料包中的三份调查记录。我在做一张模拟统计卡，三个比率等权。取 2022 全国甲卷文科第 17 题的 A 公司长途客车准点率，2015 北京卷文科第 17 题的已买甲商品的顾客再买丁的比例，2019 天津卷文科第 15 题个税专项附加扣除调查中分层抽到的老员工占全体样本的比例。求三者的算术平均。"
+        }
+      ]
+    }
+  ],
+  "evidence": {
+    "doc-010476": {
+      "source": "gaokao/2015/2015_数学真题_北京文_含解析.md",
+      "year": "2015",
+      "exam": "北京文",
+      "qno": "17",
+      "text_sha256": "a063d60d9014e8726676f99dc460d5b464abeff648256128f94a4985bd9a9816"
+    }
+  }
+}

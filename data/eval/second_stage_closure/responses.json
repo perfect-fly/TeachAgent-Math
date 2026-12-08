@@ -1,0 +1,1698 @@
+{
+  "settings": {
+    "cases_sha256": "465f3e4446b2618a3c7d1bfa7f90773c9f09b8cddf2ee2dc49eb48d6cc1c8c60",
+    "packet_manifest_sha256": "d7b951202486b5e29c34b73ecc7e5a589f09ce332d0abbb5738dcbdfb27b7980",
+    "source_sha256": {
+      "config.py": "eda9b758896bf3484b72cd50ec5fb75c02ee62c8b427bad60f084038ae6e3665",
+      "src/api/main.py": "b0026345a9c45f258e523e882257cc9eab9544ec5e915d9bb116b4ead768a204",
+      "src/rag/arrangement_probability.py": "e3174bfa68504ffe6dbed144b2cd81619892383e83c2e86fb3eb4541d037a2b4",
+      "src/rag/conversation.py": "3806a81d59d3df59c2017f426d7992d522bdf2aeda401715119a3d81f96d44fb",
+      "src/rag/exam_lookup.py": "2d1454745ddd26b6d62f1ae9c2763bdb360b587c7beaa6a07767839cf78233c9",
+      "src/rag/generator.py": "1b40da54f639a205163f6b7af06b731fa835a72ae616be948e3a3d976fec14e4",
+      "src/rag/hybrid.py": "c73d85f39bf9edc75bcc42a2f1881805dc64bf9e1aaf8da0b3767643d4265e05",
+      "src/rag/prompts.py": "a8c5d9b8c8fdf81aecdd53a9e1abf5c5cc6cb79330c9003a6c241918044dae7d",
+      "src/rag/radical_equivalence.py": "9b301cf47ce4aa4afef61aa2a67aec6cc2e78f236278e678fe5956d3bfc0f914",
+      "src/rag/retriever.py": "6edf5018e3b00203e1c1dd8f05729b480af5900cf43bd80975d979c7b3a97d8d",
+      "src/rag/teaching.py": "6e216f202b5ea3c27740ed75c47408b8c47f58b9c8985431428468c600cd57a3",
+      "src/rag/telescoping.py": "f9bd368829ff94942e95faf219dc0e330475af1a06814c9ba61424704e2cec13"
+    },
+    "index_sha256": {
+      "v1": "fdb04152ea407d13667a2f9a365d379ee90f395b97249a0c32364ba03c759d5d",
+      "current": "7b706d59107fc889fbdec9b8ba99338922e650b6697c369722fa5cf4adaca7a4"
+    },
+    "embedding_precision": "bfloat16_autocast",
+    "v1_global_top_k": 5,
+    "model_requested": "qwen3-4b-instruct-2507-q4_k_m",
+    "temperature": 0.3,
+    "sympy": false,
+    "serial": true,
+    "generation_timeout_seconds": 900.0,
+    "backend": {
+      "engine": "llama.cpp b12306 (055c3c26e), Windows CUDA 12.4",
+      "model": "qwen3-4b-instruct-2507-q4_k_m",
+      "upstream_model": "Qwen/Qwen3-4B-Instruct-2507",
+      "gguf_repository": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+      "gguf_revision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+      "quantization": "Q4_K_M",
+      "model_sha256": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597",
+      "context": 49152,
+      "context_shift": false,
+      "max_new_tokens": 1536,
+      "slots": 1,
+      "gpu_layers": 20,
+      "kv_cache": "q4_0/q4_0",
+      "flash_attention": true,
+      "packet_only_tokens": {
+        "O-LC-01": 37881,
+        "O-LC-02": 37534
+      }
+    },
+    "prior_rewrite_sha256": "d3b8a85d93e4cb810d116b8e32f88be183a65385a2f79dd5f0930787db62198a",
+    "prior_acceptance_sha256": "637564e404c9c625f20fe383178e81c22f1b11a941afbfe7b97b70ac11a0cf3e",
+    "fresh_cases_sha256": "2ec5bac636ccbe7824345f8b0bdf4d15d27a8ab2f82edeee1f43eb6efa3759d2",
+    "selected_cases": [
+      "O-RW-02",
+      "O-RW-03",
+      "O-RW-04",
+      "O-RW-01",
+      "RW-GROUND-01",
+      "RW-GROUND-02",
+      "O-XD-01",
+      "O-XD-03",
+      "O-XD-04",
+      "O-XD-02",
+      "O-RH-03",
+      "O-LC-01",
+      "O-LC-02"
+    ]
+  },
+  "items": {
+    "O-RW-02": {
+      "category": "rewrite",
+      "arms": {
+        "current": [
+          {
+            "turn": 1,
+            "level_requested": 3,
+            "query": "两条斜率分别为正负 0.5 的直线是同一条双曲线的渐近线，曲线又经过横坐标 4、纵坐标根号 3 的点。按原点为中心、焦点在 x 轴上的标准式，两个分母各是多少？\n\n写出答案和关键理由。如果参考资料中有同一道题，请在使用它的推导旁注明出处。",
+            "status": "ok",
+            "mode": "explain",
+            "level": 1,
+            "verification": null,
+            "teaching": "stepwise",
+            "steps": [
+              {
+                "number": 1,
+                "text": "已知双曲线的渐近线为 $y = \\pm \\frac{1}{2}x$，说明其渐近线斜率为 $\\pm \\frac{1}{2}$。对于以原点为中心、焦点在 $x$ 轴上的双曲线，标准方程为 $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$，其渐近线方程为 $y = \\pm \\frac{b}{a}x$。由题意 $\\frac{b}{a} = \\frac{1}{2}$，即 $b = \\frac{a}{2}$，从而 $b^2 = \\frac{a^2}{4}$。",
+                "evidence_ids": []
+              },
+              {
+                "number": 2,
+                "text": "双曲线过点 $(4, \\sqrt{3})$，代入标准方程得：$\\frac{4^2}{a^2} - \\frac{\\sqrt{3}^2}{b^2} = 1$，即 $\\frac{16}{a^2} - \\frac{3}{b^2} = 1$。将 $b^2 = \\frac{a^2}{4}$ 代入上式，得 $\\frac{16}{a^2} - \\frac{3}{a^2/4} = 1$，即 $\\frac{16}{a^2} - \\frac{12}{a^2} = 1$，化简得 $\\frac{4}{a^2} = 1$，解得 $a^2 = 4$。",
+                "evidence_ids": []
+              },
+              {
+                "number": 3,
+                "text": "由 $b^2 = \\frac{a^2}{4} = \\frac{4}{4} = 1$，得 $b^2 = 1$。因此，双曲线的两个分母分别为 $a^2 = 4$ 和 $b^2 = 1$。",
+                "evidence_ids": []
+              },
+              {
+                "number": 4,
+                "text": "若假设双曲线以 $y$ 为实轴，即方程为 $\\frac{y^2}{b^2} - \\frac{x^2}{a^2} = 1$，则其渐近线为 $y = \\pm \\frac{a}{b}x$。由 $\\frac{a}{b} = 2$，得 $a = 2b$，即 $a^2 = 4b^2$。代入点 $(4, \\sqrt{3})$ 得 $\\frac{3}{b^2} - \\frac{16}{a^2} = 1$，即 $\\frac{3}{b^2} - \\frac{16}{4b^2} = 1$，化简得 $\\frac{3}{b^2} - \\frac{4}{b^2} = 1$，即 $-\\frac{1}{b^2} = 1$，得 $b^2 = -1$，不符合实数范围，舍去。",
+                "evidence_ids": []
+              }
+            ],
+            "next_question": "",
+            "format_attempts": 1,
+            "answer": "第1步：已知双曲线的渐近线为 $y = \\pm \\frac{1}{2}x$，说明其渐近线斜率为 $\\pm \\frac{1}{2}$。对于以原点为中心、焦点在 $x$ 轴上的双曲线，标准方程为 $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$，其渐近线方程为 $y = \\pm \\frac{b}{a}x$。由题意 $\\frac{b}{a} = \\frac{1}{2}$，即 $b = \\frac{a}{2}$，从而 $b^2 = \\frac{a^2}{4}$。\n\n第2步：双曲线过点 $(4, \\sqrt{3})$，代入标准方程得：$\\frac{4^2}{a^2} - \\frac{\\sqrt{3}^2}{b^2} = 1$，即 $\\frac{16}{a^2} - \\frac{3}{b^2} = 1$。将 $b^2 = \\frac{a^2}{4}$ 代入上式，得 $\\frac{16}{a^2} - \\frac{3}{a^2/4} = 1$，即 $\\frac{16}{a^2} - \\frac{12}{a^2} = 1$，化简得 $\\frac{4}{a^2} = 1$，解得 $a^2 = 4$。\n\n第3步：由 $b^2 = \\frac{a^2}{4} = \\frac{4}{4} = 1$，得 $b^2 = 1$。因此，双曲线的两个分母分别为 $a^2 = 4$ 和 $b^2 = 1$。\n\n第4步：若假设双曲线以 $y$ 为实轴，即方程为 $\\frac{y^2}{b^2} - \\frac{x^2}{a^2} = 1$，则其渐近线为 $y = \\pm \\frac{a}{b}x$。由 $\\frac{a}{b} = 2$，得 $a = 2b$，即 $a^2 = 4b^2$。代入点 $(4, \\sqrt{3})$ 得 $\\frac{3}{b^2} - \\frac{16}{a^2} = 1$，即 $\\frac{3}{b^2} - \\frac{16}{4b^2} = 1$，化简得 $\\frac{3}{b^2} - \\frac{4}{b^2} = 1$，即 $-\\frac{1}{b^2} = 1$，得 $b^2 = -1$，不符合实数范围，舍去。",
+            "retrieval": "hybrid",
+            "retrieved_evidence_ids": [
+              "doc-004237",
+              "doc-004215",
+              "doc-006342",
+              "doc-006322",
+              "doc-008095",
+              "doc-010426",
+              "doc-004923",
+              "doc-005229"
+            ],
+            "unresolved_evidence_ids": [],
+            "citations": [],
+            "retrieval_ms": 252.55,
+            "retrieved": [
+              {
+                "id": "doc-004237",
+                "source": "gaokao/2005/2005_数学真题_天津理科_含解析.md",
+                "year": "2005",
+                "exam": "天津卷"
+              },
+              {
+                "id": "doc-004215",
+                "source": "gaokao/2005/2005_数学真题_天津文科_含解析.md",
+                "year": "2005",
+                "exam": "天津卷"
+              },
+              {
+                "id": "doc-006342",
+                "source": "gaokao/2008/2008_数学真题_全国1理_含解析.md",
+                "year": "2008",
+                "exam": "全国大纲卷Ⅰ"
+              },
+              {
+                "id": "doc-006322",
+                "source": "gaokao/2008/2008_数学真题_全国1文_含解析.md",
+                "year": "2008",
+                "exam": "全国大纲卷Ⅰ"
+              },
+              {
+                "id": "doc-008095",
+                "source": "gaokao/2010/2010_数学真题_全国新课标文_含解析.md",
+                "year": "2010",
+                "exam": "全国新课标卷"
+              },
+              {
+                "id": "doc-010426",
+                "source": "gaokao/2015/2015_数学真题_全国2文_含解析.md",
+                "year": "2015",
+                "exam": "全国2文"
+              },
+              {
+                "id": "doc-004923",
+                "source": "gaokao/2006/2006_数学真题_天津理_含解析.md",
+                "year": "2006",
+                "exam": "天津理"
+              },
+              {
+                "id": "doc-005229",
+                "source": "gaokao/2006/2006_数学真题_湖南文_含解析.md",
+                "year": "2006",
+                "exam": "湖南卷（题签原文）"
+              }
+            ],
+            "completions": [
+              {
+                "elapsed_ms": 1239.13,
+                "model": "qwen3-4b-instruct-2507-q4_k_m",
+                "prompt_tokens": 1634,
+                "completion_tokens": 14,
+                "response_text": "{\"id\": \"doc-010426\"}",
+                "finish_reason": "stop",
+                "input_audit": {
+                  "reference_context": "[1] 证据 ID：doc-004237 | 类型：题目 | 来源：gaokao/2005/2005_数学真题_天津理科_含解析.md\n【题目】设双曲线以椭圆 $\\dfrac{x^2}{25} + \\dfrac{y^2}{9} = 1$ 长轴的两个端点为焦点，其准线过椭圆的焦点，则双曲线的渐近线的斜率为（　　）\n\nA．$\\pm 2$\n\nB．$\\pm \\dfrac{4}{3}$\n\nC．$\\pm \\dfrac{1}{2}$\n\nD．$\\pm \\dfrac{3}{4}$\n\n\n[2] 证据 ID：doc-004215 | 类型：题目 | 来源：gaokao/2005/2005_数学真题_天津文科_含解析.md\n【题目】设双曲线以椭圆 $\\dfrac{x^2}{25} + \\dfrac{y^2}{9} = 1$ 长轴的两个端点为焦点，其准线过椭圆的焦点，则双曲线的渐近线的斜率为（　　）\n\nA．$\\pm 2$\n\nB．$\\pm \\dfrac{4}{3}$\n\nC．$\\pm \\dfrac{1}{2}$\n\nD．$\\pm \\dfrac{3}{4}$\n\n\n[3] 证据 ID：doc-006342 | 类型：题目 | 来源：gaokao/2008/2008_数学真题_全国1理_含解析.md\n【题目】双曲线的中心为原点 $O$，焦点在 $x$ 轴上，两条渐近线分别为 $l_1,l_2$，经过右焦点 $F$ 垂直于 $l_1$ 的直线分别交 $l_1,l_2$ 于 $A,B$ 两点。已知 $\\overrightarrow{OA}$、$\\overrightarrow{AB}$、$\\overrightarrow{OB}$ 成等差数列，且 $\\overrightarrow{BF}$ 与 $\\overrightarrow{FA}$ 同向。\n\n（1） 求双曲线的离心率；\n\n（2） 设 $AB$ 被双曲线所截得的线段的长为 $4$，求双曲线的方程。\n\n\n[4] 证据 ID：doc-006322 | 类型：题目 | 来源：gaokao/2008/2008_数学真题_全国1文_含解析.md\n【题目】双曲线的中心为原点 $O$，焦点在 $x$ 轴上，两条渐近线分别为 $l_1,l_2$，经过右焦点 $F$ 垂直于 $l_1$ 的直线分别交 $l_1,l_2$ 于 $A,B$ 两点。已知 $\\overrightarrow{OA}$、$\\overrightarrow{AB}$、$\\overrightarrow{OB}$ 成等差数列，且 $\\overrightarrow{BF}$ 与 $\\overrightarrow{FA}$ 同向。\n\n（1） 求双曲线的离心率；\n\n（2） 设 $AB$ 被双曲线所截得的线段的长为 $4$，求双曲线的方程。\n\n\n[5] 证据 ID：doc-008095 | 类型：题目 | 来源：gaokao/2010/2010_数学真题_全国新课标文_含解析.md\n【题目】中心在原点、焦点在 $x$ 轴上的双曲线的一条渐近线经过点 $(4,2)$，则它的离心率为（　　）\n\n（A）$\\sqrt6$\\quad（B）$\\sqrt5$\\quad（C）$\\dfrac{\\sqrt6}{2}$\\quad（D）$\\dfrac{\\sqrt5}{2}$\n\n\n[6] 证据 ID：doc-010426 | 类型：题目 | 来源：gaokao/2015/2015_数学真题_全国2文_含解析.md\n【题目】已知双曲线过点 $(4,\\sqrt3)$，且渐近线方程为 $y=\\pm\\dfrac12x$，则该双曲线的标准方程为______。\n\n\n[7] 证据 ID：doc-004923 | 类型：题目 | 来源：gaokao/2006/2006_数学真题_天津理_含解析.md\n【题目】<!-- PDF 页码在 provenance source_pages 中登记 -->\n\n如果双曲线的两个焦点分别为 \\(F_1(-3,0)\\)、\\(F_2(3,0)\\)，一条渐近线方程为 \\(y=\\sqrt2x\\)，那么它的两条渐近线间的距离是（ ）\n\n(A) \\(6\\sqrt3\\)　(B) 4　(C) 2　(D) 1\n\n> **待核**：原页照录为“两条渐近线间的距离”，但两渐近线相交且选项不含 0；忠实保留原文，所问量及预期答案尚不能由固定题面确定。\n\n\n[8] 证据 ID：doc-005229 | 类型：题目 | 来源：gaokao/2006/2006_数学真题_湖南文_含解析.md\n【题目】过双曲线 $M:x^2-\\dfrac{y^2}{b^2}=1$ 的左顶点 $A$ 作斜率为 1 的直线 $l$，若 $l$ 与双曲线 $M$ 的两条渐近线分别相交于点 $B,C$，且 $|AB|=|BC|$，则双曲线 $M$ 的离心率是（　　）\n\n（A）$\\dfrac{\\sqrt5}{2}$　（B）$\\dfrac{\\sqrt{10}}{3}$　（C）$\\sqrt5$　（D）$\\sqrt{10}$\n"
+                }
+              },
+              {
+                "elapsed_ms": 24994.14,
+                "model": "qwen3-4b-instruct-2507-q4_k_m",
+                "prompt_tokens": 2061,
+                "completion_tokens": 728,
+                "response_text": "{\n  \"steps\": [\n    {\n      \"text\": \"已知双曲线的渐近线为 $y = \\\\pm \\\\frac{1}{2}x$，说明其渐近线斜率为 $\\\\pm \\\\frac{1}{2}$。对于以原点为中心、焦点在 $x$ 轴上的双曲线，标准方程为 $\\\\frac{x^2}{a^2} - \\\\frac{y^2}{b^2} = 1$，其渐近线方程为 $y = \\\\pm \\\\frac{b}{a}x$。由题意 $\\\\frac{b}{a} = \\\\frac{1}{2}$，即 $b = \\\\frac{a}{2}$，从而 $b^2 = \\\\frac{a^2}{4}$。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"双曲线过点 $(4, \\\\sqrt{3})$，代入标准方程得：$\\\\frac{4^2}{a^2} - \\\\frac{\\\\sqrt{3}^2}{b^2} = 1$，即 $\\\\frac{16}{a^2} - \\\\frac{3}{b^2} = 1$。将 $b^2 = \\\\frac{a^2}{4}$ 代入上式，得 $\\\\frac{16}{a^2} - \\\\frac{3}{a^2/4} = 1$，即 $\\\\frac{16}{a^2} - \\\\frac{12}{a^2} = 1$，化简得 $\\\\frac{4}{a^2} = 1$，解得 $a^2 = 4$。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"由 $b^2 = \\\\frac{a^2}{4} = \\\\frac{4}{4} = 1$，得 $b^2 = 1$。因此，双曲线的两个分母分别为 $a^2 = 4$ 和 $b^2 = 1$。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"若假设双曲线以 $y$ 为实轴，即方程为 $\\\\frac{y^2}{b^2} - \\\\frac{x^2}{a^2} = 1$，则其渐近线为 $y = \\\\pm \\\\frac{a}{b}x$。由 $\\\\frac{a}{b} = 2$，得 $a = 2b$，即 $a^2 = 4b^2$。代入点 $(4, \\\\sqrt{3})$ 得 $\\\\frac{3}{b^2} - \\\\frac{16}{a^2} = 1$，即 $\\\\frac{3}{b^2} - \\\\frac{16}{4b^2} = 1$，化简得 $\\\\frac{3}{b^2} - \\\\frac{4}{b^2} = 1$，即 $-\\\\frac{1}{b^2} = 1$，得 $b^2 = -1$，不符合实数范围，舍去。\",\n      \"evidence_ids\": []\n    }\n  ],\n  \"next_question\": \"\"\n}",
+                "finish_reason": "stop",
+                "input_audit": {
+                  "reference_context": "[1] 证据 ID：doc-010426 | 类型：题目 | 来源：gaokao/2015/2015_数学真题_全国2文_含解析.md\n【题目】已知双曲线过点 $(4,\\sqrt3)$，且渐近线方程为 $y=\\pm\\dfrac12x$，则该双曲线的标准方程为______。\n【解析】渐近线斜率为 $1/2$。若双曲线以 $x$ 为实轴，则 $b^2=a^2/4$，由点 $(4,\\sqrt3)$ 在曲线上得 $16/a^2-3/b^2=1$，所以 $a^2=4,b^2=1$。以 $y$ 为实轴的代入会得负的轴平方，舍去。\n【答案】$\\frac{x^2}{4}-y^2=1$"
+                }
+              }
+            ],
+            "elapsed_ms": 26488.67
+          }
+        ]
+      }
+    },
+    "O-RW-03": {
+      "category": "rewrite",
+      "arms": {
+        "current": [
+          {
+            "turn": 1,
+            "level_requested": 3,
+            "query": "我在 x=1 的地方给 x+ln x 作了切线。老师说这条线还刚好碰到另一条曲线 ax²+(a+2)x+1，且在碰点斜率相同。这个参数 a 应该怎么定？\n\n写出答案和关键理由。如果参考资料中有同一道题，请在使用它的推导旁注明出处。",
+            "status": "ok",
+            "mode": "explain",
+            "level": 1,
+            "verification": null,
+            "teaching": "stepwise",
+            "steps": [
+              {
+                "number": 1,
+                "text": "首先，求曲线 $y = x + \\ln x$ 在点 $x=1$ 处的切线斜率。对 $y = x + \\ln x$ 求导得 $y' = 1 + \\frac{1}{x}$，代入 $x=1$ 得 $y'(1) = 1 + 1 = 2$。因此，切线斜率为 2。",
+                "evidence_ids": []
+              },
+              {
+                "number": 2,
+                "text": "切线方程为 $y - y(1) = 2(x - 1)$，由于 $y(1) = 1 + \\ln 1 = 1$，所以切线方程为 $y = 2x - 1$。",
+                "evidence_ids": []
+              },
+              {
+                "number": 3,
+                "text": "题目要求这条切线 $y = 2x - 1$ 与曲线 $y = ax^2 + (a+2)x + 1$ 相切，即两曲线在某点有公共点且斜率相等。令两函数相等：$ax^2 + (a+2)x + 1 = 2x - 1$。移项得 $ax^2 + (a+2 - 2)x + (1 + 1) = 0$，即 $ax^2 + ax + 2 = 0$。",
+                "evidence_ids": []
+              },
+              {
+                "number": 4,
+                "text": "相切意味着该方程有且仅有一个实根，即判别式为零。判别式 $D = a^2 - 4 \\cdot a \\cdot 2 = a^2 - 8a$。令 $D = 0$，得 $a^2 - 8a = 0$，即 $a(a - 8) = 0$，解得 $a = 0$ 或 $a = 8$。",
+                "evidence_ids": []
+              },
+              {
+                "number": 5,
+                "text": "当 $a = 0$ 时，原曲线变为 $y = 0 \\cdot x^2 + (0+2)x + 1 = 2x + 1$，是一条直线。切线 $y = 2x - 1$ 与它平行但不重合（因为截距不同），故不相切。因此 $a = 0$ 舍去。",
+                "evidence_ids": []
+              },
+              {
+                "number": 6,
+                "text": "当 $a = 8$ 时，曲线为 $y = 8x^2 + (8+2)x + 1 = 8x^2 + 10x + 1$，代入判别式 $D = 8^2 - 8 \\cdot 8 = 64 - 64 = 0$，满足相切条件，且 $a \\ne 0$，符合题意。",
+                "evidence_ids": []
+              },
+              {
+                "number": 7,
+                "text": "综上，参数 $a = 8$ 是唯一满足条件的解。",
+                "evidence_ids": []
+              }
+            ],
+            "next_question": "",
+            "format_attempts": 1,
+            "answer": "第1步：首先，求曲线 $y = x + \\ln x$ 在点 $x=1$ 处的切线斜率。对 $y = x + \\ln x$ 求导得 $y' = 1 + \\frac{1}{x}$，代入 $x=1$ 得 $y'(1) = 1 + 1 = 2$。因此，切线斜率为 2。\n\n第2步：切线方程为 $y - y(1) = 2(x - 1)$，由于 $y(1) = 1 + \\ln 1 = 1$，所以切线方程为 $y = 2x - 1$。\n\n第3步：题目要求这条切线 $y = 2x - 1$ 与曲线 $y = ax^2 + (a+2)x + 1$ 相切，即两曲线在某点有公共点且斜率相等。令两函数相等：$ax^2 + (a+2)x + 1 = 2x - 1$。移项得 $ax^2 + (a+2 - 2)x + (1 + 1) = 0$，即 $ax^2 + ax + 2 = 0$。\n\n第4步：相切意味着该方程有且仅有一个实根，即判别式为零。判别式 $D = a^2 - 4 \\cdot a \\cdot 2 = a^2 - 8a$。令 $D = 0$，得 $a^2 - 8a = 0$，即 $a(a - 8) = 0$，解得 $a = 0$ 或 $a = 8$。\n\n第5步：当 $a = 0$ 时，原曲线变为 $y = 0 \\cdot x^2 + (0+2)x + 1 = 2x + 1$，是一条直线。切线 $y = 2x - 1$ 与它平行但不重合（因为截距不同），故不相切。因此 $a = 0$ 舍去。\n\n第6步：当 $a = 8$ 时，曲线为 $y = 8x^2 + (8+2)x + 1 = 8x^2 + 10x + 1$，代入判别式 $D = 8^2 - 8 \\cdot 8 = 64 - 64 = 0$，满足相切条件，且 $a \\ne 0$，符合题意。\n\n第7步：综上，参数 $a = 8$ 是唯一满足条件的解。",
+            "retrieval": "hybrid",
+            "retrieved_evidence_ids": [
+              "doc-010427",
+              "doc-012442",
+              "doc-011984",
+              "doc-010969",
+              "doc-010266",
+              "doc-012483",
+              "doc-011606",
+              "doc-012349"
+            ],
+            "unresolved_evidence_ids": [],
+            "citations": [],
+            "retrieval_ms": 296.64,
+            "retrieved": [
+              {
+                "id": "doc-010427",
+                "source": "gaokao/2015/2015_数学真题_全国2文_含解析.md",
+                "year": "2015",
+                "exam": "全国2文"
+              },
+              {
+                "id": "doc-012442",
+                "source": "gaokao/2024/2024_数学真题_含解析.md",
+                "year": "2024",
+                "exam": "新高考 I 卷"
+              },
+              {
+                "id": "doc-011984",
+                "source": "gaokao/2020/2020_数学真题_文_含解析.md",
+                "year": "2020",
+                "exam": "全国 I 卷 · 文科"
+              },
+              {
+                "id": "doc-010969",
+                "source": "gaokao/2016/2016_数学真题_全国2理_含解析.md",
+                "year": "2016",
+                "exam": "全国2理"
+              },
+              {
+                "id": "doc-010266",
+                "source": "gaokao/2014/2014_数学真题_全国1理_含解析.md",
+                "year": "2014",
+                "exam": "全国卷Ⅰ·理科"
+              },
+              {
+                "id": "doc-012483",
+                "source": "gaokao/2025/2025_数学真题_含解析.md",
+                "year": "2025",
+                "exam": "全国 1 卷 / 新高考 I 卷"
+              },
+              {
+                "id": "doc-011606",
+                "source": "gaokao/2018/2018_数学真题_全国3理_含解析.md",
+                "year": "2018",
+                "exam": "全国3理"
+              },
+              {
+                "id": "doc-012349",
+                "source": "gaokao/2023/2023_数学真题_全国乙理_含解析.md",
+                "year": "2023",
+                "exam": "全国乙理"
+              }
+            ],
+            "completions": [
+              {
+                "elapsed_ms": 1055.12,
+                "model": "qwen3-4b-instruct-2507-q4_k_m",
+                "prompt_tokens": 1180,
+                "completion_tokens": 14,
+                "response_text": "{\"id\": \"doc-010427\"}",
+                "finish_reason": "stop",
+                "input_audit": {
+                  "reference_context": "[1] 证据 ID：doc-010427 | 类型：题目 | 来源：gaokao/2015/2015_数学真题_全国2文_含解析.md\n【题目】已知曲线 $y=x+\\ln x$ 在点 $(1,1)$ 处的切线与曲线 $y=ax^2+(a+2)x+1$ 相切，则 $a=$______。\n\n\n[2] 证据 ID：doc-012442 | 类型：题目 | 来源：gaokao/2024/2024_数学真题_含解析.md\n【题目】若曲线 $y=\\mathrm{e}^{x}+x$ 在点 $(0,1)$ 处的切线也是曲线 $y=\\ln(x+1)+a$ 的切线，则 $a=$ \\_\\_\\_\\_\\_\\_．\n\n\n[3] 证据 ID：doc-011984 | 类型：题目 | 来源：gaokao/2020/2020_数学真题_文_含解析.md\n【题目】曲线 $y=\\ln x+x+1$ 的一条切线的斜率为 $2$，则该切线的方程为 \\_\\_\\_\\_\\_\\_．\n\n\n[4] 证据 ID：doc-010969 | 类型：题目 | 来源：gaokao/2016/2016_数学真题_全国2理_含解析.md\n【题目】若直线 \\(y=kx+b\\) 是曲线 \\(y=\\ln x+2\\) 的切线，也是曲线 \\(y=\\ln(x+1)\\) 的切线，\\(b=\\underline{\\qquad\\qquad}\\)。\n\n\n[5] 证据 ID：doc-010266 | 类型：题目 | 来源：gaokao/2014/2014_数学真题_全国1理_含解析.md\n【题目】设函数 $f(x)=ae^x\\ln x+\\dfrac{be^{x-1}}x$，曲线 $y=f(x)$ 在点 $(1,f(1))$ 处的切线方程为 $y=e(x-1)+2$。\n\n(1) 求 $a,b$；\n\n(2) 证明：$f(x)>1$。\n\n\n[6] 证据 ID：doc-012483 | 类型：题目 | 来源：gaokao/2025/2025_数学真题_含解析.md\n【题目】若直线 $y=2x+5$ 是曲线 $y=\\mathrm{e}^{x}+x+a$ 的一条切线，则 $a=$ \\_\\_\\_\\_\\_\\_．\n\n\n[7] 证据 ID：doc-011606 | 类型：题目 | 来源：gaokao/2018/2018_数学真题_全国3理_含解析.md\n【题目】曲线 $y = (ax + 1)\\mathrm e^x$ 在点 $(0, 1)$ 处的切线的斜率为 $-2$，则 $a =$ \\underline{\\hspace{2cm}}。\n\n\n[8] 证据 ID：doc-012349 | 类型：题目 | 来源：gaokao/2023/2023_数学真题_全国乙理_含解析.md\n【题目】已知函数 $f(x)=\\left(\\dfrac1x+a\\right)\\ln(1+x)$．\n\n(1) 当 $a=-1$ 时，求曲线 $y=f(x)$ 在点 $(1，f(1))$ 处的切线方程；\n\n(2) 是否存在 $a，b$，使得曲线 $y=f\\left(\\dfrac1x\\right)$ 关于直线 $x=b$ 对称？若存在，求 $a，b$；若不存在，说明理由；\n\n(3) 若 $f(x)$ 在 $(0,+\\infty)$ 存在极值点，求 $a$ 的取值范围．\n"
+                }
+              },
+              {
+                "elapsed_ms": 23405.94,
+                "model": "qwen3-4b-instruct-2507-q4_k_m",
+                "prompt_tokens": 2037,
+                "completion_tokens": 701,
+                "response_text": "{\n  \"steps\": [\n    {\n      \"text\": \"首先，求曲线 $y = x + \\\\ln x$ 在点 $x=1$ 处的切线斜率。对 $y = x + \\\\ln x$ 求导得 $y' = 1 + \\\\frac{1}{x}$，代入 $x=1$ 得 $y'(1) = 1 + 1 = 2$。因此，切线斜率为 2。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"切线方程为 $y - y(1) = 2(x - 1)$，由于 $y(1) = 1 + \\\\ln 1 = 1$，所以切线方程为 $y = 2x - 1$。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"题目要求这条切线 $y = 2x - 1$ 与曲线 $y = ax^2 + (a+2)x + 1$ 相切，即两曲线在某点有公共点且斜率相等。令两函数相等：$ax^2 + (a+2)x + 1 = 2x - 1$。移项得 $ax^2 + (a+2 - 2)x + (1 + 1) = 0$，即 $ax^2 + ax + 2 = 0$。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"相切意味着该方程有且仅有一个实根，即判别式为零。判别式 $D = a^2 - 4 \\\\cdot a \\\\cdot 2 = a^2 - 8a$。令 $D = 0$，得 $a^2 - 8a = 0$，即 $a(a - 8) = 0$，解得 $a = 0$ 或 $a = 8$。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"当 $a = 0$ 时，原曲线变为 $y = 0 \\\\cdot x^2 + (0+2)x + 1 = 2x + 1$，是一条直线。切线 $y = 2x - 1$ 与它平行但不重合（因为截距不同），故不相切。因此 $a = 0$ 舍去。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"当 $a = 8$ 时，曲线为 $y = 8x^2 + (8+2)x + 1 = 8x^2 + 10x + 1$，代入判别式 $D = 8^2 - 8 \\\\cdot 8 = 64 - 64 = 0$，满足相切条件，且 $a \\\\ne 0$，符合题意。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"综上，参数 $a = 8$ 是唯一满足条件的解。\",\n      \"evidence_ids\": []\n    }\n  ],\n  \"next_question\": \"\"\n}",
+                "finish_reason": "stop",
+                "input_audit": {
+                  "reference_context": "[1] 证据 ID：doc-010427 | 类型：题目 | 来源：gaokao/2015/2015_数学真题_全国2文_含解析.md\n【题目】已知曲线 $y=x+\\ln x$ 在点 $(1,1)$ 处的切线与曲线 $y=ax^2+(a+2)x+1$ 相切，则 $a=$______。\n【解析】$y=x+\\ln x$ 在 $x=1$ 处导数为 $2$，切线 $y=2x-1$。另一曲线与此线相切，需 $ax^2+ax+2=0$ 有重根；$a\\ne0$ 且判别式 $a^2-8a=0$，故 $a=8$。\n【答案】$8$"
+                }
+              }
+            ],
+            "elapsed_ms": 24760.99
+          }
+        ]
+      }
+    },
+    "O-RW-04": {
+      "category": "rewrite",
+      "arms": {
+        "current": [
+          {
+            "turn": 1,
+            "level_requested": 3,
+            "query": "把 x 先减 2，再取以 2 为底的对数，最后用 1 除以这个对数。我做题时只写了 x>2，老师说还有一个数要去掉。完整的定义域怎么写？\n\n写出答案和关键理由。如果参考资料中有同一道题，请在使用它的推导旁注明出处。",
+            "status": "ok",
+            "mode": "explain",
+            "level": 1,
+            "verification": null,
+            "teaching": "stepwise",
+            "steps": [
+              {
+                "number": 1,
+                "text": "原函数为 $ y = \\dfrac{1}{\\sqrt{\\log_{1/2}(2-x)}} $。要确定定义域，需保证分母不为零且根号内表达式为正，即要求 $ \\log_{1/2}(2-x) > 0 $。",
+                "evidence_ids": []
+              },
+              {
+                "number": 2,
+                "text": "由于对数底数 $ \\frac{1}{2} < 1 $，对数函数 $ \\log_{1/2}(2-x) > 0 $ 当且仅当 $ 0 < 2 - x < 1 $。解这个不等式组：首先 $ 2 - x > 0 $ 得 $ x < 2 $；其次 $ 2 - x < 1 $ 得 $ x > 1 $。因此 $ 1 < x < 2 $。",
+                "evidence_ids": []
+              },
+              {
+                "number": 3,
+                "text": "在区间 $ (1, 2) $ 内，$ 2 - x $ 从 1 到 0，对数 $ \\log_{1/2}(2-x) $ 从 $ \\log_{1/2}(1) = 0 $ 增加到 $ \\log_{1/2}(0^+) \\to +\\infty $，但注意：当 $ 2 - x = 1 $，即 $ x = 1 $ 时，$ \\log_{1/2}(1) = 0 $，此时分母为零，函数无定义；当 $ x = 2 $，$ 2 - x = 0 $，对数无定义，也排除。因此 $ x = 1 $ 和 $ x = 2 $ 均不能取到。",
+                "evidence_ids": []
+              },
+              {
+                "number": 4,
+                "text": "综上，定义域是所有满足 $ 1 < x < 2 $ 的实数，即 $ (1, 2) $。",
+                "evidence_ids": []
+              }
+            ],
+            "next_question": "",
+            "format_attempts": 1,
+            "answer": "第1步：原函数为 $ y = \\dfrac{1}{\\sqrt{\\log_{1/2}(2-x)}} $。要确定定义域，需保证分母不为零且根号内表达式为正，即要求 $ \\log_{1/2}(2-x) > 0 $。\n\n第2步：由于对数底数 $ \\frac{1}{2} < 1 $，对数函数 $ \\log_{1/2}(2-x) > 0 $ 当且仅当 $ 0 < 2 - x < 1 $。解这个不等式组：首先 $ 2 - x > 0 $ 得 $ x < 2 $；其次 $ 2 - x < 1 $ 得 $ x > 1 $。因此 $ 1 < x < 2 $。\n\n第3步：在区间 $ (1, 2) $ 内，$ 2 - x $ 从 1 到 0，对数 $ \\log_{1/2}(2-x) $ 从 $ \\log_{1/2}(1) = 0 $ 增加到 $ \\log_{1/2}(0^+) \\to +\\infty $，但注意：当 $ 2 - x = 1 $，即 $ x = 1 $ 时，$ \\log_{1/2}(1) = 0 $，此时分母为零，函数无定义；当 $ x = 2 $，$ 2 - x = 0 $，对数无定义，也排除。因此 $ x = 1 $ 和 $ x = 2 $ 均不能取到。\n\n第4步：综上，定义域是所有满足 $ 1 < x < 2 $ 的实数，即 $ (1, 2) $。",
+            "retrieval": "hybrid",
+            "retrieved_evidence_ids": [
+              "doc-008382",
+              "doc-001895",
+              "doc-005203",
+              "doc-006256",
+              "doc-000941",
+              "doc-002855",
+              "doc-012022",
+              "doc-000186"
+            ],
+            "unresolved_evidence_ids": [],
+            "citations": [],
+            "retrieval_ms": 273.77,
+            "retrieved": [
+              {
+                "id": "doc-008382",
+                "source": "gaokao/2010/2010_数学真题_广东理_含解析.md",
+                "year": "2010",
+                "exam": "广东理"
+              },
+              {
+                "id": "doc-001895",
+                "source": "gaokao/1996/1996_数学真题_上海理工农医_含解析.md",
+                "year": "1996",
+                "exam": "上海卷"
+              },
+              {
+                "id": "doc-005203",
+                "source": "gaokao/2006/2006_数学真题_湖北理_含解析.md",
+                "year": "2006",
+                "exam": "湖北理"
+              },
+              {
+                "id": "doc-006256",
+                "source": "gaokao/2007/2007_数学真题_陕西理_含解析.md",
+                "year": "2007",
+                "exam": "普通高考陕西卷"
+              },
+              {
+                "id": "doc-000941",
+                "source": "gaokao/1986/1986_数学真题_广东文_含解析.md",
+                "year": "1986",
+                "exam": "广东卷"
+              },
+              {
+                "id": "doc-002855",
+                "source": "gaokao/2002/2002_数学真题_北京文_含解析.md",
+                "year": "2002",
+                "exam": "普通高考北京卷"
+              },
+              {
+                "id": "doc-012022",
+                "source": "gaokao/2020/2020_数学真题_春季上海_含解析.md",
+                "year": "2020",
+                "exam": "春季上海"
+              },
+              {
+                "id": "doc-000186",
+                "source": "gaokao/1961/1961_数学真题_含解析.md",
+                "year": "1961",
+                "exam": "全国卷（不分文理）"
+              }
+            ],
+            "completions": [
+              {
+                "elapsed_ms": 1124.76,
+                "model": "qwen3-4b-instruct-2507-q4_k_m",
+                "prompt_tokens": 1328,
+                "completion_tokens": 14,
+                "response_text": "{\"id\": \"doc-001895\"}",
+                "finish_reason": "stop",
+                "input_audit": {
+                  "reference_context": "[1] 证据 ID：doc-008382 | 类型：题目 | 来源：gaokao/2010/2010_数学真题_广东理_含解析.md\n【题目】函数 $f(x)=\\lg(x-2)$ 的定义域是$\\underline{\\qquad}$。\n\n\n[2] 证据 ID：doc-001895 | 类型：题目 | 来源：gaokao/1996/1996_数学真题_上海理工农医_含解析.md\n【题目】函数\n\n$$\ny=\\dfrac{1}{\\sqrt{\\log_{1/2}(2-x)}}\n$$\n\n的定义域是 $\\underline{\\qquad\\qquad}$。\n\n\n[3] 证据 ID：doc-005203 | 类型：题目 | 来源：gaokao/2006/2006_数学真题_湖北理_含解析.md\n【题目】设 $f(x)=\\lg\\dfrac{2+x}{2-x}$，则 $f\\left(\\dfrac{x}{2}\\right)+f\\left(\\dfrac{2}{x}\\right)$ 的定义域为（　　）\n\n（A）$(-4,0)\\cup(0,4)$　（B）$(-4,-1)\\cup(1,4)$\n\n（C）$(-2,-1)\\cup(1,2)$　（D）$(-4,-2)\\cup(2,4)$\n\n\n[4] 证据 ID：doc-006256 | 类型：题目 | 来源：gaokao/2007/2007_数学真题_陕西理_含解析.md\n【题目】设函数 $f(x)=\\dfrac{\\mathrm e^x}{x^2+ax+a}$，其中 $a$ 为实数。\n\n（1）若 $f(x)$ 的定义域为 $\\mathbf R$，求 $a$ 的取值范围；\n\n（2）当 $f(x)$ 的定义域为 $\\mathbf R$ 时，求 $f(x)$ 的单调减区间。\n\n\n[5] 证据 ID：doc-000941 | 类型：题目 | 来源：gaokao/1986/1986_数学真题_广东文_含解析.md\n【题目】（本题满分 8 分）设有对数方程\n\n$$\n\\lg(ax)=2\\lg(x-1).\n$$\n\n（1） 当 $a=2$ 时，解该对数方程；\n\n（2） 讨论当 $a$ 在什么范围内取值时，该对数方程有解，并求出它的解。\n\n\n[6] 证据 ID：doc-002855 | 类型：题目 | 来源：gaokao/2002/2002_数学真题_北京文_含解析.md\n【题目】解不等式 \\(\\sqrt{2x-1}+2>x\\)。\n\n\n[7] 证据 ID：doc-012022 | 类型：题目 | 来源：gaokao/2020/2020_数学真题_春季上海_含解析.md\n【题目】（18 分）：\n\n已知非空集合 $A\\subseteq\\mathbb R$，函数 $y=f(x)$ 的定义域为 $D$。若对任意 $t\\in A$ 且 $x\\in D$，不等式 $f(x)\\leq f(x+t)$ 恒成立，则称函数 $f(x)$ 具有 $A$ 性质。（PDF 第 2 页）\n\n（1） 当 $A=\\{-1\\}$，判断 $f(x)=-x$、$g(x)=2x$ 是否具有 $A$ 性质；\n\n（2） 当 $A=(0,1)$，$f(x)=x+\\dfrac1x$，$x\\in[a,+\\infty)$，若 $f(x)$ 具有 $A$ 性质，求 $a$ 的取值范围；\n\n（3） 当 $A=\\{-2,m\\}$，$m\\in\\mathbb Z$，若 $D$ 为整数集且具有 $A$ 性质的函数均为常值函数，求所有符合条件的 $m$ 的值。\n\n\n[8] 证据 ID：doc-000186 | 类型：题目 | 来源：gaokao/1961/1961_数学真题_含解析.md\n【题目】（2）解方程：\n\\[\n2\\lg x=\\lg(x+12)\n\\]\n（注：$\\lg$ 是以 10 为底的对数的符号。）\n"
+                }
+              },
+              {
+                "elapsed_ms": 15841.52,
+                "model": "qwen3-4b-instruct-2507-q4_k_m",
+                "prompt_tokens": 2047,
+                "completion_tokens": 464,
+                "response_text": "{\n  \"steps\": [\n    {\n      \"text\": \"原函数为 $ y = \\\\dfrac{1}{\\\\sqrt{\\\\log_{1/2}(2-x)}} $。要确定定义域，需保证分母不为零且根号内表达式为正，即要求 $ \\\\log_{1/2}(2-x) > 0 $。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"由于对数底数 $ \\\\frac{1}{2} < 1 $，对数函数 $ \\\\log_{1/2}(2-x) > 0 $ 当且仅当 $ 0 < 2 - x < 1 $。解这个不等式组：首先 $ 2 - x > 0 $ 得 $ x < 2 $；其次 $ 2 - x < 1 $ 得 $ x > 1 $。因此 $ 1 < x < 2 $。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"在区间 $ (1, 2) $ 内，$ 2 - x $ 从 1 到 0，对数 $ \\\\log_{1/2}(2-x) $ 从 $ \\\\log_{1/2}(1) = 0 $ 增加到 $ \\\\log_{1/2}(0^+) \\\\to +\\\\infty $，但注意：当 $ 2 - x = 1 $，即 $ x = 1 $ 时，$ \\\\log_{1/2}(1) = 0 $，此时分母为零，函数无定义；当 $ x = 2 $，$ 2 - x = 0 $，对数无定义，也排除。因此 $ x = 1 $ 和 $ x = 2 $ 均不能取到。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"综上，定义域是所有满足 $ 1 < x < 2 $ 的实数，即 $ (1, 2) $。\",\n      \"evidence_ids\": []\n    }\n  ],\n  \"next_question\": \"\"\n}",
+                "finish_reason": "stop",
+                "input_audit": {
+                  "reference_context": "[1] 证据 ID：doc-001895 | 类型：题目 | 来源：gaokao/1996/1996_数学真题_上海理工农医_含解析.md\n【题目】函数\n\n$$\ny=\\dfrac{1}{\\sqrt{\\log_{1/2}(2-x)}}\n$$\n\n的定义域是 $\\underline{\\qquad\\qquad}$。\n【解析】**编者补充推导（非来源原载）：** 分母中的平方根必须为正，故\n\n$$\\log_{1/2}(2-x)>0.$$\n\n底数 $1/2<1$，所以 $0<2-x<1$，得定义域 $(1,2)$。$x=1$ 使分母为零，$x=2$ 使对数无定义，均不能取到。\n【答案】$(1,2)$"
+                }
+              }
+            ],
+            "elapsed_ms": 17243.26
+          }
+        ]
+      }
+    },
+    "O-RW-01": {
+      "category": "rewrite",
+      "arms": {
+        "current": [
+          {
+            "turn": 1,
+            "level_requested": 3,
+            "query": "复数这题我把分母乘过去就卡住了。已知 a 只取实数，把 2 加 ai 后除以 1+i，结果刚好是 3+i。虚部怎么对，a 到底是多少？\n\n写出答案和关键理由。如果参考资料中有同一道题，请在使用它的推导旁注明出处。",
+            "status": "ok",
+            "mode": "explain",
+            "level": 1,
+            "verification": null,
+            "teaching": "stepwise",
+            "steps": [
+              {
+                "number": 1,
+                "text": "已知条件是：将实数 $ a $ 代入表达式 $ \\frac{2 + ai}{1 + i} = 3 + i $，要求解 $ a $ 的值。我们先将分母 $ 1+i $ 有理化，通过乘以共轭 $ 1-i $，得到等价形式。",
+                "evidence_ids": []
+              },
+              {
+                "number": 2,
+                "text": "对左边进行有理化：\n$$\n\\frac{2 + ai}{1 + i} \\cdot \\frac{1 - i}{1 - i} = \\frac{(2 + ai)(1 - i)}{(1 + i)(1 - i)}\n$$\n分母为 $ 1^2 - i^2 = 1 - (-1) = 2 $，所以分母变为 2。\n\n分子展开：\n$$\n(2 + ai)(1 - i) = 2(1 - i) + ai(1 - i) = 2 - 2i + ai - a i^2\n$$\n由于 $ i^2 = -1 $，所以 $ -a i^2 = a $，因此分子变为：\n$$\n2 + a - (2 - a)i = (2 + a) - (2 - a)i\n$$\n\n所以整个表达式变为：\n$$\n\\frac{(2 + a) - (2 - a)i}{2} = \\frac{2 + a}{2} - \\frac{2 - a}{2}i\n$$",
+                "evidence_ids": []
+              },
+              {
+                "number": 3,
+                "text": "根据题设，该结果等于 $ 3 + i $，因此将实部和虚部分别比较：\n\n实部：\n$$\n\\frac{2 + a}{2} = 3\n$$\n解得：\n$$\n2 + a = 6 \\Rightarrow a = 4\n$$\n\n虚部：\n$$\n-\\frac{2 - a}{2} = 1\n$$\n代入 $ a = 4 $：\n$$\n-\\frac{2 - 4}{2} = -\\frac{-2}{2} = 1\n$$\n符合要求。",
+                "evidence_ids": []
+              },
+              {
+                "number": 4,
+                "text": "验证原式：当 $ a = 4 $ 时，$ \\frac{2 + 4i}{1 + i} $，有理化后分子为 $ (2 + 4i)(1 - i) = 2 - 2i + 4i - 4i^2 = 2 + 2i + 4 = 6 + 2i $，分母为 2，结果为 $ 3 + i $，与题设一致。",
+                "evidence_ids": []
+              }
+            ],
+            "next_question": "",
+            "format_attempts": 1,
+            "answer": "第1步：已知条件是：将实数 $ a $ 代入表达式 $ \\frac{2 + ai}{1 + i} = 3 + i $，要求解 $ a $ 的值。我们先将分母 $ 1+i $ 有理化，通过乘以共轭 $ 1-i $，得到等价形式。\n\n第2步：对左边进行有理化：\n$$\n\\frac{2 + ai}{1 + i} \\cdot \\frac{1 - i}{1 - i} = \\frac{(2 + ai)(1 - i)}{(1 + i)(1 - i)}\n$$\n分母为 $ 1^2 - i^2 = 1 - (-1) = 2 $，所以分母变为 2。\n\n分子展开：\n$$\n(2 + ai)(1 - i) = 2(1 - i) + ai(1 - i) = 2 - 2i + ai - a i^2\n$$\n由于 $ i^2 = -1 $，所以 $ -a i^2 = a $，因此分子变为：\n$$\n2 + a - (2 - a)i = (2 + a) - (2 - a)i\n$$\n\n所以整个表达式变为：\n$$\n\\frac{(2 + a) - (2 - a)i}{2} = \\frac{2 + a}{2} - \\frac{2 - a}{2}i\n$$\n\n第3步：根据题设，该结果等于 $ 3 + i $，因此将实部和虚部分别比较：\n\n实部：\n$$\n\\frac{2 + a}{2} = 3\n$$\n解得：\n$$\n2 + a = 6 \\Rightarrow a = 4\n$$\n\n虚部：\n$$\n-\\frac{2 - a}{2} = 1\n$$\n代入 $ a = 4 $：\n$$\n-\\frac{2 - 4}{2} = -\\frac{-2}{2} = 1\n$$\n符合要求。\n\n第4步：验证原式：当 $ a = 4 $ 时，$ \\frac{2 + 4i}{1 + i} $，有理化后分子为 $ (2 + 4i)(1 - i) = 2 - 2i + 4i - 4i^2 = 2 + 2i + 4 = 6 + 2i $，分母为 2，结果为 $ 3 + i $，与题设一致。",
+            "retrieval": "hybrid",
+            "retrieved_evidence_ids": [
+              "doc-009073",
+              "doc-009094",
+              "doc-012472",
+              "doc-012145",
+              "doc-001370",
+              "doc-010550",
+              "doc-005784",
+              "doc-005805"
+            ],
+            "unresolved_evidence_ids": [],
+            "citations": [],
+            "retrieval_ms": 258.33,
+            "retrieved": [
+              {
+                "id": "doc-009073",
+                "source": "gaokao/2011/2011_数学真题_安徽文_含解析.md",
+                "year": "2011",
+                "exam": "安徽卷"
+              },
+              {
+                "id": "doc-009094",
+                "source": "gaokao/2011/2011_数学真题_安徽理_含解析.md",
+                "year": "2011",
+                "exam": "普通高考安徽卷"
+              },
+              {
+                "id": "doc-012472",
+                "source": "gaokao/2025/2025_数学真题_含解析.md",
+                "year": "2025",
+                "exam": "全国 1 卷 / 新高考 I 卷"
+              },
+              {
+                "id": "doc-012145",
+                "source": "gaokao/2021/2021_数学真题_新高考Ⅱ_含解析.md",
+                "year": "2021",
+                "exam": "新高考 Ⅱ 卷"
+              },
+              {
+                "id": "doc-001370",
+                "source": "gaokao/1991/1991_数学真题_三南_含解析.md",
+                "year": "1991",
+                "exam": "三南卷"
+              },
+              {
+                "id": "doc-010550",
+                "source": "gaokao/2015/2015_数学真题_天津文_含解析.md",
+                "year": "2015",
+                "exam": "天津文"
+              },
+              {
+                "id": "doc-005784",
+                "source": "gaokao/2007/2007_数学真题_广东文_含解析.md",
+                "year": "2007",
+                "exam": "普通高考广东卷"
+              },
+              {
+                "id": "doc-005805",
+                "source": "gaokao/2007/2007_数学真题_广东理_含解析.md",
+                "year": "2007",
+                "exam": "普通高考广东卷"
+              }
+            ],
+            "completions": [
+              {
+                "elapsed_ms": 20612.25,
+                "model": "qwen3-4b-instruct-2507-q4_k_m",
+                "prompt_tokens": 1929,
+                "completion_tokens": 655,
+                "response_text": "{\n  \"steps\": [\n    {\n      \"text\": \"已知条件是：将实数 $ a $ 代入表达式 $ \\\\frac{2 + ai}{1 + i} = 3 + i $，要求解 $ a $ 的值。我们先将分母 $ 1+i $ 有理化，通过乘以共轭 $ 1-i $，得到等价形式。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"对左边进行有理化：\\n$$\\n\\\\frac{2 + ai}{1 + i} \\\\cdot \\\\frac{1 - i}{1 - i} = \\\\frac{(2 + ai)(1 - i)}{(1 + i)(1 - i)}\\n$$\\n分母为 $ 1^2 - i^2 = 1 - (-1) = 2 $，所以分母变为 2。\\n\\n分子展开：\\n$$\\n(2 + ai)(1 - i) = 2(1 - i) + ai(1 - i) = 2 - 2i + ai - a i^2\\n$$\\n由于 $ i^2 = -1 $，所以 $ -a i^2 = a $，因此分子变为：\\n$$\\n2 + a - (2 - a)i = (2 + a) - (2 - a)i\\n$$\\n\\n所以整个表达式变为：\\n$$\\n\\\\frac{(2 + a) - (2 - a)i}{2} = \\\\frac{2 + a}{2} - \\\\frac{2 - a}{2}i\\n$$\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"根据题设，该结果等于 $ 3 + i $，因此将实部和虚部分别比较：\\n\\n实部：\\n$$\\n\\\\frac{2 + a}{2} = 3\\n$$\\n解得：\\n$$\\n2 + a = 6 \\\\Rightarrow a = 4\\n$$\\n\\n虚部：\\n$$\\n-\\\\frac{2 - a}{2} = 1\\n$$\\n代入 $ a = 4 $：\\n$$\\n-\\\\frac{2 - 4}{2} = -\\\\frac{-2}{2} = 1\\n$$\\n符合要求。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"验证原式：当 $ a = 4 $ 时，$ \\\\frac{2 + 4i}{1 + i} $，有理化后分子为 $ (2 + 4i)(1 - i) = 2 - 2i + 4i - 4i^2 = 2 + 2i + 4 = 6 + 2i $，分母为 2，结果为 $ 3 + i $，与题设一致。\",\n      \"evidence_ids\": []\n    }\n  ],\n  \"next_question\": \"\"\n}",
+                "finish_reason": "stop",
+                "input_audit": {
+                  "reference_context": ""
+                }
+              }
+            ],
+            "elapsed_ms": 20873.62
+          }
+        ]
+      }
+    },
+    "RW-GROUND-01": {
+      "category": "fresh_rewrite",
+      "arms": {
+        "current": [
+          {
+            "turn": 1,
+            "level_requested": 3,
+            "query": "复数练习里参数 t 是实数。把 5 加上 (2t−1)i 再除以 2−i，商是 1+3i。老师让我先乘回分母再比较虚部，t 应该是多少？请写出乘回分母后的等式。",
+            "status": "ok",
+            "mode": "explain",
+            "level": 1,
+            "verification": null,
+            "teaching": "stepwise",
+            "steps": [
+              {
+                "number": 1,
+                "text": "根据题意，复数除法的商为 $\\frac{5 + (2t - 1)i}{2 - i} = 1 + 3i$。为了消去分母，将等式两边乘以分母 $2 - i$，得到：\n\n$$\n(5 + (2t - 1)i) = (1 + 3i)(2 - i)\n$$\n\n这是乘回分母后的等式，符合题目要求。",
+                "evidence_ids": []
+              },
+              {
+                "number": 2,
+                "text": "接下来展开右边的乘法：\n\n$$\n(1 + 3i)(2 - i) = 1\\cdot 2 + 1\\cdot (-i) + 3i\\cdot 2 + 3i\\cdot (-i) = 2 - i + 6i - 3i^2\n$$\n\n由于 $i^2 = -1$，所以 $-3i^2 = 3$，代入得：\n\n$$\n2 + 5i + 3 = 5 + 5i\n$$\n\n因此，等式变为：\n\n$$\n5 + (2t - 1)i = 5 + 5i\n$$",
+                "evidence_ids": []
+              },
+              {
+                "number": 3,
+                "text": "比较两边实部和虚部：\n\n- 实部：$5 = 5$，成立；\n- 虚部：$(2t - 1) = 5$，解得 $2t = 6$，即 $t = 3$。",
+                "evidence_ids": []
+              }
+            ],
+            "next_question": "",
+            "format_attempts": 1,
+            "answer": "第1步：根据题意，复数除法的商为 $\\frac{5 + (2t - 1)i}{2 - i} = 1 + 3i$。为了消去分母，将等式两边乘以分母 $2 - i$，得到：\n\n$$\n(5 + (2t - 1)i) = (1 + 3i)(2 - i)\n$$\n\n这是乘回分母后的等式，符合题目要求。\n\n第2步：接下来展开右边的乘法：\n\n$$\n(1 + 3i)(2 - i) = 1\\cdot 2 + 1\\cdot (-i) + 3i\\cdot 2 + 3i\\cdot (-i) = 2 - i + 6i - 3i^2\n$$\n\n由于 $i^2 = -1$，所以 $-3i^2 = 3$，代入得：\n\n$$\n2 + 5i + 3 = 5 + 5i\n$$\n\n因此，等式变为：\n\n$$\n5 + (2t - 1)i = 5 + 5i\n$$\n\n第3步：比较两边实部和虚部：\n\n- 实部：$5 = 5$，成立；\n- 虚部：$(2t - 1) = 5$，解得 $2t = 6$，即 $t = 3$。",
+            "retrieval": "hybrid",
+            "retrieved_evidence_ids": [
+              "doc-009073",
+              "doc-001370",
+              "doc-011902",
+              "doc-011922",
+              "doc-010570",
+              "doc-009053",
+              "doc-012472",
+              "doc-010550"
+            ],
+            "unresolved_evidence_ids": [],
+            "citations": [],
+            "retrieval_ms": 210.3,
+            "retrieved": [
+              {
+                "id": "doc-009073",
+                "source": "gaokao/2011/2011_数学真题_安徽文_含解析.md",
+                "year": "2011",
+                "exam": "安徽卷"
+              },
+              {
+                "id": "doc-001370",
+                "source": "gaokao/1991/1991_数学真题_三南_含解析.md",
+                "year": "1991",
+                "exam": "三南卷"
+              },
+              {
+                "id": "doc-011902",
+                "source": "gaokao/2019/2019_数学真题_天津卷文_含解析.md",
+                "year": "2019",
+                "exam": "天津卷文"
+              },
+              {
+                "id": "doc-011922",
+                "source": "gaokao/2019/2019_数学真题_天津卷理_含解析.md",
+                "year": "2019",
+                "exam": "天津卷理"
+              },
+              {
+                "id": "doc-010570",
+                "source": "gaokao/2015/2015_数学真题_天津理_含解析.md",
+                "year": "2015",
+                "exam": "天津理"
+              },
+              {
+                "id": "doc-009053",
+                "source": "gaokao/2011/2011_数学真题_天津理_含解析.md",
+                "year": "2011",
+                "exam": "天津理"
+              },
+              {
+                "id": "doc-012472",
+                "source": "gaokao/2025/2025_数学真题_含解析.md",
+                "year": "2025",
+                "exam": "全国 1 卷 / 新高考 I 卷"
+              },
+              {
+                "id": "doc-010550",
+                "source": "gaokao/2015/2015_数学真题_天津文_含解析.md",
+                "year": "2015",
+                "exam": "天津文"
+              }
+            ],
+            "completions": [
+              {
+                "elapsed_ms": 12313.12,
+                "model": "qwen3-4b-instruct-2507-q4_k_m",
+                "prompt_tokens": 1921,
+                "completion_tokens": 392,
+                "response_text": "{\n  \"steps\": [\n    {\n      \"text\": \"根据题意，复数除法的商为 $\\\\frac{5 + (2t - 1)i}{2 - i} = 1 + 3i$。为了消去分母，将等式两边乘以分母 $2 - i$，得到：\\n\\n$$\\n(5 + (2t - 1)i) = (1 + 3i)(2 - i)\\n$$\\n\\n这是乘回分母后的等式，符合题目要求。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"接下来展开右边的乘法：\\n\\n$$\\n(1 + 3i)(2 - i) = 1\\\\cdot 2 + 1\\\\cdot (-i) + 3i\\\\cdot 2 + 3i\\\\cdot (-i) = 2 - i + 6i - 3i^2\\n$$\\n\\n由于 $i^2 = -1$，所以 $-3i^2 = 3$，代入得：\\n\\n$$\\n2 + 5i + 3 = 5 + 5i\\n$$\\n\\n因此，等式变为：\\n\\n$$\\n5 + (2t - 1)i = 5 + 5i\\n$$\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"比较两边实部和虚部：\\n\\n- 实部：$5 = 5$，成立；\\n- 虚部：$(2t - 1) = 5$，解得 $2t = 6$，即 $t = 3$。\",\n      \"evidence_ids\": []\n    }\n  ],\n  \"next_question\": \"\"\n}",
+                "finish_reason": "stop",
+                "input_audit": {
+                  "reference_context": ""
+                }
+              }
+            ],
+            "elapsed_ms": 12525.93
+          }
+        ]
+      }
+    },
+    "RW-GROUND-02": {
+      "category": "fresh_rewrite",
+      "arms": {
+        "current": [
+          {
+            "turn": 1,
+            "level_requested": 3,
+            "query": "我在检查一条复数等式：x 减去 3i 后除以 1+2i，等于 2−2i。x 只允许是实数。请把分母乘回去，判断有没有这样的 x，并说清是哪一部分决定的。",
+            "status": "ok",
+            "mode": "explain",
+            "level": 1,
+            "verification": null,
+            "teaching": "stepwise",
+            "steps": [
+              {
+                "number": 1,
+                "text": "原方程为：$\\frac{x - 3i}{1 + 2i} = 2 - 2i$，其中 $x$ 是实数。为消去分母，将分母 $1 + 2i$ 乘到等式两边，得到：$x - 3i = (2 - 2i)(1 + 2i)$。",
+                "evidence_ids": []
+              },
+              {
+                "number": 2,
+                "text": "计算右边：$(2 - 2i)(1 + 2i) = 2(1) + 2(2i) - 2i(1) - 2i(2i) = 2 + 4i - 2i - 4i^2$。由于 $i^2 = -1$，有 $-4i^2 = 4$，所以右边为 $2 + 2i + 4 = 6 + 2i$。",
+                "evidence_ids": []
+              },
+              {
+                "number": 3,
+                "text": "因此方程变为：$x - 3i = 6 + 2i$。将左边和右边按实部与虚部分别比较：左边实部为 $x$，虚部为 $-3$；右边实部为 $6$，虚部为 $2$。",
+                "evidence_ids": []
+              },
+              {
+                "number": 4,
+                "text": "比较实部：$x = 6$；比较虚部：$-3 = 2$，这显然不成立，矛盾。",
+                "evidence_ids": []
+              },
+              {
+                "number": 5,
+                "text": "虚部矛盾说明：无论 $x$ 取何实数值，左边的虚部始终是 $-3$，而右边虚部是 $2$，两者无法相等，因此不存在实数 $x$ 满足原方程。",
+                "evidence_ids": []
+              }
+            ],
+            "next_question": "",
+            "format_attempts": 1,
+            "answer": "第1步：原方程为：$\\frac{x - 3i}{1 + 2i} = 2 - 2i$，其中 $x$ 是实数。为消去分母，将分母 $1 + 2i$ 乘到等式两边，得到：$x - 3i = (2 - 2i)(1 + 2i)$。\n\n第2步：计算右边：$(2 - 2i)(1 + 2i) = 2(1) + 2(2i) - 2i(1) - 2i(2i) = 2 + 4i - 2i - 4i^2$。由于 $i^2 = -1$，有 $-4i^2 = 4$，所以右边为 $2 + 2i + 4 = 6 + 2i$。\n\n第3步：因此方程变为：$x - 3i = 6 + 2i$。将左边和右边按实部与虚部分别比较：左边实部为 $x$，虚部为 $-3$；右边实部为 $6$，虚部为 $2$。\n\n第4步：比较实部：$x = 6$；比较虚部：$-3 = 2$，这显然不成立，矛盾。\n\n第5步：虚部矛盾说明：无论 $x$ 取何实数值，左边的虚部始终是 $-3$，而右边虚部是 $2$，两者无法相等，因此不存在实数 $x$ 满足原方程。",
+            "retrieval": "hybrid",
+            "retrieved_evidence_ids": [
+              "doc-011027",
+              "doc-005210",
+              "doc-009053",
+              "doc-008571",
+              "doc-005383",
+              "doc-010550",
+              "doc-010480",
+              "doc-004335"
+            ],
+            "unresolved_evidence_ids": [],
+            "citations": [],
+            "retrieval_ms": 212.1,
+            "retrieved": [
+              {
+                "id": "doc-011027",
+                "source": "gaokao/2016/2016_数学真题_北京文_含解析.md",
+                "year": "2016",
+                "exam": "北京文"
+              },
+              {
+                "id": "doc-005210",
+                "source": "gaokao/2006/2006_数学真题_湖北理_含解析.md",
+                "year": "2006",
+                "exam": "湖北理"
+              },
+              {
+                "id": "doc-009053",
+                "source": "gaokao/2011/2011_数学真题_天津理_含解析.md",
+                "year": "2011",
+                "exam": "天津理"
+              },
+              {
+                "id": "doc-008571",
+                "source": "gaokao/2010/2010_数学真题_湖南文_含解析.md",
+                "year": "2010",
+                "exam": "湖南文"
+              },
+              {
+                "id": "doc-005383",
+                "source": "gaokao/2006/2006_数学真题_重庆理_含解析.md",
+                "year": "2006",
+                "exam": "重庆卷理（题签原文）"
+              },
+              {
+                "id": "doc-010550",
+                "source": "gaokao/2015/2015_数学真题_天津文_含解析.md",
+                "year": "2015",
+                "exam": "天津文"
+              },
+              {
+                "id": "doc-010480",
+                "source": "gaokao/2015/2015_数学真题_北京理_含解析.md",
+                "year": "2015",
+                "exam": "北京理"
+              },
+              {
+                "id": "doc-004335",
+                "source": "gaokao/2005/2005_数学真题_春季上海_含解析.md",
+                "year": "2005",
+                "exam": "春季上海卷"
+              }
+            ],
+            "completions": [
+              {
+                "elapsed_ms": 13468.47,
+                "model": "qwen3-4b-instruct-2507-q4_k_m",
+                "prompt_tokens": 1915,
+                "completion_tokens": 434,
+                "response_text": "{\n  \"steps\": [\n    {\n      \"text\": \"原方程为：$\\\\frac{x - 3i}{1 + 2i} = 2 - 2i$，其中 $x$ 是实数。为消去分母，将分母 $1 + 2i$ 乘到等式两边，得到：$x - 3i = (2 - 2i)(1 + 2i)$。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"计算右边：$(2 - 2i)(1 + 2i) = 2(1) + 2(2i) - 2i(1) - 2i(2i) = 2 + 4i - 2i - 4i^2$。由于 $i^2 = -1$，有 $-4i^2 = 4$，所以右边为 $2 + 2i + 4 = 6 + 2i$。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"因此方程变为：$x - 3i = 6 + 2i$。将左边和右边按实部与虚部分别比较：左边实部为 $x$，虚部为 $-3$；右边实部为 $6$，虚部为 $2$。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"比较实部：$x = 6$；比较虚部：$-3 = 2$，这显然不成立，矛盾。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"虚部矛盾说明：无论 $x$ 取何实数值，左边的虚部始终是 $-3$，而右边虚部是 $2$，两者无法相等，因此不存在实数 $x$ 满足原方程。\",\n      \"evidence_ids\": []\n    }\n  ],\n  \"next_question\": \"\"\n}",
+                "finish_reason": "stop",
+                "input_audit": {
+                  "reference_context": ""
+                }
+              }
+            ],
+            "elapsed_ms": 13683.62
+          }
+        ]
+      }
+    },
+    "O-XD-01": {
+      "category": "cross_document",
+      "arms": {
+        "current": [
+          {
+            "turn": 1,
+            "level_requested": 3,
+            "query": "校庆做抽取试验。A 用 2015 年全国卷Ⅱ文科第 5 题中等差数列的前五项和，定为试验轮数。B 用 2013 年重庆文科卷第 13 题里甲乙相邻的概率，作为每轮成功率。每轮重新随机排队，预计一共成功多少轮？\n\n按 A、B 分别写从原题取得的条件和计算，在对应步骤注明出处，再合成。某份资料缺失时说明具体缺什么，并先完成可以求出的部分。",
+            "status": "ok",
+            "mode": "explain",
+            "level": 1,
+            "verification": null,
+            "teaching": "stepwise",
+            "steps": [
+              {
+                "number": 1,
+                "text": "根据学生问题，A 的试验轮数来源于 2015 年全国卷Ⅱ文科第 5 题中等差数列前五项和 $S_5$ 的计算。题面给出 $a_1 + a_3 + a_5 = 3$，由等差数列性质知 $a_1 + a_3 + a_5 = 3a_3$，因此 $3a_3 = 3$，得 $a_3 = 1$。等差数列前 $n$ 项和公式为 $S_n = \\frac{n}{2}(2a_1 + (n-1)d)$，但更简便的是利用 $S_5 = 5a_3$，因为 $a_3$ 是中间项，前五项和为 $5a_3$。代入得 $S_5 = 5 \\times 1 = 5$。此结果来自证据 ID：doc-010416，故 A 的试验轮数为 5。",
+                "evidence_ids": [
+                  "doc-010416"
+                ]
+              },
+              {
+                "number": 2,
+                "text": "B 的每轮成功率来源于 2013 年重庆文科卷第 13 题：甲、乙、丙三人随机站成一排，求甲、乙相邻的概率。总站法为 $3! = 6$ 种，甲乙相邻时可将甲乙视为一个整体，与丙排列有 $2!$ 种，甲乙内部有 $2!$ 种顺序，故有利站法为 $2! \\times 2! = 4$ 种，概率为 $\\frac{4}{6} = \\frac{2}{3}$。此结果来自证据 ID：doc-010213，故每轮成功概率为 $\\frac{2}{3}$。",
+                "evidence_ids": [
+                  "doc-010213"
+                ]
+              },
+              {
+                "number": 3,
+                "text": "A 的试验轮数为 5，B 的每轮成功概率为 $\\frac{2}{3}$，因此预计成功轮数为 $5 \\times \\frac{2}{3} = \\frac{10}{3} \\approx 3.33$。由于题目未要求取整，且未说明实际轮次需为整数，故保留分数形式。最终成功轮数为 $\\dfrac{10}{3}$。",
+                "evidence_ids": []
+              }
+            ],
+            "next_question": "",
+            "format_attempts": 1,
+            "answer": "第1步：根据学生问题，A 的试验轮数来源于 2015 年全国卷Ⅱ文科第 5 题中等差数列前五项和 $S_5$ 的计算。题面给出 $a_1 + a_3 + a_5 = 3$，由等差数列性质知 $a_1 + a_3 + a_5 = 3a_3$，因此 $3a_3 = 3$，得 $a_3 = 1$。等差数列前 $n$ 项和公式为 $S_n = \\frac{n}{2}(2a_1 + (n-1)d)$，但更简便的是利用 $S_5 = 5a_3$，因为 $a_3$ 是中间项，前五项和为 $5a_3$。代入得 $S_5 = 5 \\times 1 = 5$。此结果来自证据 ID：doc-010416，故 A 的试验轮数为 5。 [证据: doc-010416]\n\n第2步：B 的每轮成功率来源于 2013 年重庆文科卷第 13 题：甲、乙、丙三人随机站成一排，求甲、乙相邻的概率。总站法为 $3! = 6$ 种，甲乙相邻时可将甲乙视为一个整体，与丙排列有 $2!$ 种，甲乙内部有 $2!$ 种顺序，故有利站法为 $2! \\times 2! = 4$ 种，概率为 $\\frac{4}{6} = \\frac{2}{3}$。此结果来自证据 ID：doc-010213，故每轮成功概率为 $\\frac{2}{3}$。 [证据: doc-010213]\n\n第3步：A 的试验轮数为 5，B 的每轮成功概率为 $\\frac{2}{3}$，因此预计成功轮数为 $5 \\times \\frac{2}{3} = \\frac{10}{3} \\approx 3.33$。由于题目未要求取整，且未说明实际轮次需为整数，故保留分数形式。最终成功轮数为 $\\dfrac{10}{3}$。",
+            "retrieval": "hybrid",
+            "retrieved_evidence_ids": [
+              "doc-010416",
+              "doc-010213"
+            ],
+            "unresolved_evidence_ids": [],
+            "citations": [
+              {
+                "source": "gaokao/2015/2015_数学真题_全国2文_含解析.md",
+                "year": "2015",
+                "exam": "全国2文",
+                "snippet": "【题目】设 $S_n$ 是等差数列 $\\{a_n\\}$ 的前 $n$ 项和，若 $a_1+a_3+a_5=3$，则 $S_5=$（　）\n\n(A) $5$　(B) $7$　(C) $9$　(D) $11$\n【解析】等差数列 $a_1+a_3+a_5=3a_3=3$，故 $a_3=1$，$S_5=5a_3=5$。\n【答案】A，$5$",
+                "id": "doc-010416"
+              },
+              {
+                "source": "gaokao/2013/2013_数学真题_重庆文_含解析.md",
+                "year": "2013",
+                "exam": "重庆卷",
+                "snippet": "【题目】若甲、乙、丙三人随机地站成一排，则甲、乙两人相邻而站的概率为______。\n【解析】三人随机站成一排共有\n$$3!=6$$\n种等可能的站法。甲、乙相邻时，把甲、乙看成一个整体，与丙共两个元素排列有 $2!$ 种，甲、乙内部又有 $2!$ 种顺序，故有利站法\n$$2!\\times2!=4$$\n种。所求概率为\n$$P=\\frac46=\\frac23.$$\n填 $\\dfrac23$。\n【答案】$",
+                "id": "doc-010213"
+              }
+            ],
+            "retrieval_ms": 31.5,
+            "retrieved": [
+              {
+                "id": "doc-010416",
+                "source": "gaokao/2015/2015_数学真题_全国2文_含解析.md",
+                "year": "2015",
+                "exam": "全国2文"
+              },
+              {
+                "id": "doc-010213",
+                "source": "gaokao/2013/2013_数学真题_重庆文_含解析.md",
+                "year": "2013",
+                "exam": "重庆卷"
+              }
+            ],
+            "completions": [
+              {
+                "elapsed_ms": 19523.83,
+                "model": "qwen3-4b-instruct-2507-q4_k_m",
+                "prompt_tokens": 2970,
+                "completion_tokens": 573,
+                "response_text": "{\n  \"steps\": [\n    {\n      \"text\": \"根据学生问题，A 的试验轮数来源于 2015 年全国卷Ⅱ文科第 5 题中等差数列前五项和 $S_5$ 的计算。题面给出 $a_1 + a_3 + a_5 = 3$，由等差数列性质知 $a_1 + a_3 + a_5 = 3a_3$，因此 $3a_3 = 3$，得 $a_3 = 1$。等差数列前 $n$ 项和公式为 $S_n = \\\\frac{n}{2}(2a_1 + (n-1)d)$，但更简便的是利用 $S_5 = 5a_3$，因为 $a_3$ 是中间项，前五项和为 $5a_3$。代入得 $S_5 = 5 \\\\times 1 = 5$。此结果来自证据 ID：doc-010416，故 A 的试验轮数为 5。\",\n      \"evidence_ids\": [\"doc-010416\"]\n    },\n    {\n      \"text\": \"B 的每轮成功率来源于 2013 年重庆文科卷第 13 题：甲、乙、丙三人随机站成一排，求甲、乙相邻的概率。总站法为 $3! = 6$ 种，甲乙相邻时可将甲乙视为一个整体，与丙排列有 $2!$ 种，甲乙内部有 $2!$ 种顺序，故有利站法为 $2! \\\\times 2! = 4$ 种，概率为 $\\\\frac{4}{6} = \\\\frac{2}{3}$。此结果来自证据 ID：doc-010213，故每轮成功概率为 $\\\\frac{2}{3}$。\",\n      \"evidence_ids\": [\"doc-010213\"]\n    },\n    {\n      \"text\": \"A 的试验轮数为 5，B 的每轮成功概率为 $\\\\frac{2}{3}$，因此预计成功轮数为 $5 \\\\times \\\\frac{2}{3} = \\\\frac{10}{3} \\\\approx 3.33$。由于题目未要求取整，且未说明实际轮次需为整数，故保留分数形式。最终成功轮数为 $\\\\dfrac{10}{3}$。\",\n      \"evidence_ids\": []\n    }\n  ],\n  \"next_question\": \"\"\n}",
+                "finish_reason": "stop",
+                "input_audit": {
+                  "reference_context": "[1] 证据 ID：doc-010416 | 类型：题目 | 来源：gaokao/2015/2015_数学真题_全国2文_含解析.md\n【题目】设 $S_n$ 是等差数列 $\\{a_n\\}$ 的前 $n$ 项和，若 $a_1+a_3+a_5=3$，则 $S_5=$（　）\n\n(A) $5$　(B) $7$　(C) $9$　(D) $11$\n【解析】等差数列 $a_1+a_3+a_5=3a_3=3$，故 $a_3=1$，$S_5=5a_3=5$。\n【答案】A，$5$\n\n[2] 证据 ID：doc-010213 | 类型：题目 | 来源：gaokao/2013/2013_数学真题_重庆文_含解析.md\n【题目】若甲、乙、丙三人随机地站成一排，则甲、乙两人相邻而站的概率为______。\n【解析】三人随机站成一排共有\n$$3!=6$$\n种等可能的站法。甲、乙相邻时，把甲、乙看成一个整体，与丙共两个元素排列有 $2!$ 种，甲、乙内部又有 $2!$ 种顺序，故有利站法\n$$2!\\times2!=4$$\n种。所求概率为\n$$P=\\frac46=\\frac23.$$\n填 $\\dfrac23$。\n【答案】$\\dfrac23$。"
+                }
+              }
+            ],
+            "elapsed_ms": 19558.33
+          }
+        ]
+      }
+    },
+    "O-XD-03": {
+      "category": "cross_document",
+      "arms": {
+        "current": [
+          {
+            "turn": 1,
+            "level_requested": 3,
+            "query": "综合练习的总分由两个子项相加。A 的分数取 2015 年全国卷Ⅱ文科第 14 题的 z 最大值。B 的分数取 2015 年上海文科卷第 5 题增广矩阵算出的 c₁−c₂。我要核对这两个分数各是多少，合起来是多少？\n\n按 A、B 分别写从原题取得的条件和计算，在对应步骤注明出处，再合成。某份资料缺失时说明具体缺什么，并先完成可以求出的部分。",
+            "status": "ok",
+            "mode": "explain",
+            "level": 1,
+            "verification": null,
+            "teaching": "stepwise",
+            "steps": [
+              {
+                "number": 1,
+                "text": "A 项：根据 2015 年全国卷Ⅱ文科第 14 题的条件，已知约束条件为 \\begin{cases$} x+y-5$ \\leq 0, \\\\ $2x-y-1 \\geq 0$, \\\\ $x-2y+1$ \\leq 0, \\end{cases}，目标函数为 $z=2x+y$，要求其最大值。通过解析可知，可行域的顶点为 $(1,1)$、$(2,3)$、$(3,2)$，代入目标函数得对应值：$z=2\\cdot1+1=3$，$z=2\\cdot2+3=7$，$z=2\\cdot3+2=8$，最大值为 8。此结果来自证据 ID：doc-010425。",
+                "evidence_ids": [
+                  "doc-010425"
+                ]
+              },
+              {
+                "number": 2,
+                "text": "B 项：根据 2015 年上海文科卷第 5 题的条件，已知增广矩阵为 \\begin{pmatrix} 2 & 3 & c_1 \\\\ 0 & 1 & c_2 \\end{pmatrix}，解为 $x=3$、$y=5$。由第二行得 $y = c_2$，代入 $y=5$ 得 $c_2=5$；由第一行得 $2x+3y = c_1$，代入 $x=3$、$y=5$ 得 $c_1 = 2\\times3 + 3\\times5 = 6 + 15 = 21$。因此 $c_1 - c_2 = 21 - 5 = 16$。此结果来自证据 ID：doc-010322。",
+                "evidence_ids": [
+                  "doc-010322"
+                ]
+              },
+              {
+                "number": 3,
+                "text": "将 A 项和 B 项结果相加：A 项得 $z_{\\text{max}} = 8$，B 项得 $c_1 - c_2 = 16$，故总分 = $8 + 16 = 24$。",
+                "evidence_ids": []
+              }
+            ],
+            "next_question": "",
+            "format_attempts": 1,
+            "answer": "第1步：A 项：根据 2015 年全国卷Ⅱ文科第 14 题的条件，已知约束条件为 \\begin{cases$} x+y-5$ \\leq 0, \\\\ $2x-y-1 \\geq 0$, \\\\ $x-2y+1$ \\leq 0, \\end{cases}，目标函数为 $z=2x+y$，要求其最大值。通过解析可知，可行域的顶点为 $(1,1)$、$(2,3)$、$(3,2)$，代入目标函数得对应值：$z=2\\cdot1+1=3$，$z=2\\cdot2+3=7$，$z=2\\cdot3+2=8$，最大值为 8。此结果来自证据 ID：doc-010425。 [证据: doc-010425]\n\n第2步：B 项：根据 2015 年上海文科卷第 5 题的条件，已知增广矩阵为 \\begin{pmatrix} 2 & 3 & c_1 \\\\ 0 & 1 & c_2 \\end{pmatrix}，解为 $x=3$、$y=5$。由第二行得 $y = c_2$，代入 $y=5$ 得 $c_2=5$；由第一行得 $2x+3y = c_1$，代入 $x=3$、$y=5$ 得 $c_1 = 2\\times3 + 3\\times5 = 6 + 15 = 21$。因此 $c_1 - c_2 = 21 - 5 = 16$。此结果来自证据 ID：doc-010322。 [证据: doc-010322]\n\n第3步：将 A 项和 B 项结果相加：A 项得 $z_{\\text{max}} = 8$，B 项得 $c_1 - c_2 = 16$，故总分 = $8 + 16 = 24$。",
+            "retrieval": "hybrid",
+            "retrieved_evidence_ids": [
+              "doc-010425",
+              "doc-010322"
+            ],
+            "unresolved_evidence_ids": [],
+            "citations": [
+              {
+                "source": "gaokao/2015/2015_数学真题_全国2文_含解析.md",
+                "year": "2015",
+                "exam": "全国2文",
+                "snippet": "【题目】若 $x,y$ 满足约束条件 $\\begin{cases}x+y-5\\le0,\\\\2x-y-1\\ge0,\\\\x-2y+1\\le0,\\end{cases}$ 则 $z=2x+y$ 的最大值为______。\n【解析】可行域的顶点由三对边界线相交得 $(1,1),(2,3),(3,2)$；对应 $z=3,7,8$，最大值为 $8$。\n【答案】$8$",
+                "id": "doc-010425"
+              },
+              {
+                "source": "gaokao/2015/2015_数学真题_上海文_含解析.md",
+                "year": "2015",
+                "exam": "上海文",
+                "snippet": "【题目】若线性方程组的增广矩阵为 $\\begin{pmatrix} 2 & 3 & c_{1}\\\\ 0 & 1 & c_{2} \\end{pmatrix}$、解为 $\\begin{cases} x=3,\\\\ y=5, \\end{cases}$ 则 \\(c_{1}-c_{2}=\\)______．\n【解析】增广矩阵\n\\[\n\\begin{pmatrix} 2 & 3 & c_{1}\\\\ 0 & 1 & ",
+                "id": "doc-010322"
+              }
+            ],
+            "retrieval_ms": 31.4,
+            "retrieved": [
+              {
+                "id": "doc-010425",
+                "source": "gaokao/2015/2015_数学真题_全国2文_含解析.md",
+                "year": "2015",
+                "exam": "全国2文"
+              },
+              {
+                "id": "doc-010322",
+                "source": "gaokao/2015/2015_数学真题_上海文_含解析.md",
+                "year": "2015",
+                "exam": "上海文"
+              }
+            ],
+            "completions": [
+              {
+                "elapsed_ms": 18210.49,
+                "model": "qwen3-4b-instruct-2507-q4_k_m",
+                "prompt_tokens": 2761,
+                "completion_tokens": 541,
+                "response_text": "{\n  \"steps\": [\n    {\n      \"text\": \"A 项：根据 2015 年全国卷Ⅱ文科第 14 题的条件，已知约束条件为 \\\\begin{cases} x+y-5 \\\\leq 0, \\\\\\\\ 2x-y-1 \\\\geq 0, \\\\\\\\ x-2y+1 \\\\leq 0, \\\\end{cases}，目标函数为 $z=2x+y$，要求其最大值。通过解析可知，可行域的顶点为 $(1,1)$、$(2,3)$、$(3,2)$，代入目标函数得对应值：$z=2\\\\cdot1+1=3$，$z=2\\\\cdot2+3=7$，$z=2\\\\cdot3+2=8$，最大值为 8。此结果来自证据 ID：doc-010425。\",\n      \"evidence_ids\": [\"doc-010425\"]\n    },\n    {\n      \"text\": \"B 项：根据 2015 年上海文科卷第 5 题的条件，已知增广矩阵为 \\\\begin{pmatrix} 2 & 3 & c_1 \\\\\\\\ 0 & 1 & c_2 \\\\end{pmatrix}，解为 $x=3$、$y=5$。由第二行得 $y = c_2$，代入 $y=5$ 得 $c_2=5$；由第一行得 $2x+3y = c_1$，代入 $x=3$、$y=5$ 得 $c_1 = 2\\\\times3 + 3\\\\times5 = 6 + 15 = 21$。因此 $c_1 - c_2 = 21 - 5 = 16$。此结果来自证据 ID：doc-010322。\",\n      \"evidence_ids\": [\"doc-010322\"]\n    },\n    {\n      \"text\": \"将 A 项和 B 项结果相加：A 项得 $z_{\\\\text{max}} = 8$，B 项得 $c_1 - c_2 = 16$，故总分 = $8 + 16 = 24$。\",\n      \"evidence_ids\": []\n    }\n  ],\n  \"next_question\": \"\"\n}",
+                "finish_reason": "stop",
+                "input_audit": {
+                  "reference_context": "[1] 证据 ID：doc-010425 | 类型：题目 | 来源：gaokao/2015/2015_数学真题_全国2文_含解析.md\n【题目】若 $x,y$ 满足约束条件 $\\begin{cases}x+y-5\\le0,\\\\2x-y-1\\ge0,\\\\x-2y+1\\le0,\\end{cases}$ 则 $z=2x+y$ 的最大值为______。\n【解析】可行域的顶点由三对边界线相交得 $(1,1),(2,3),(3,2)$；对应 $z=3,7,8$，最大值为 $8$。\n【答案】$8$\n\n[2] 证据 ID：doc-010322 | 类型：题目 | 来源：gaokao/2015/2015_数学真题_上海文_含解析.md\n【题目】若线性方程组的增广矩阵为 $\\begin{pmatrix} 2 & 3 & c_{1}\\\\ 0 & 1 & c_{2} \\end{pmatrix}$、解为 $\\begin{cases} x=3,\\\\ y=5, \\end{cases}$ 则 \\(c_{1}-c_{2}=\\)______．\n【解析】增广矩阵\n\\[\n\\begin{pmatrix} 2 & 3 & c_{1}\\\\ 0 & 1 & c_{2} \\end{pmatrix}\n\\]\n的前两列是系数、最后一列是常数项，故第一行对应 \\(2x+3y=c_{1}\\)，第二行对应 \\(0\\cdot x+1\\cdot y=c_{2}\\)，即\n\\[\n\\begin{cases}\n2x+3y=c_{1},\\\\\ny=c_{2}.\n\\end{cases}\n\\]\n把已知解 \\(x=3\\)、\\(y=5\\) 代入第二式得 \\(c_{2}=5\\)；再代入第一式得\n\\[\nc_{1}=2\\times3+3\\times5=6+15=21.\n\\]\n故 \\(c_{1}-c_{2}=21-5=16\\)。\n\n（验证：把 \\(c_{1}=21\\)、\\(c_{2}=5\\) 写回方程组，得 \\(2x+3y=21\\) 与 \\(y=5\\)，由第二式取 \\(y=5\\)，代回第一式得 \\(2x=21-15=6\\)、\\(x=3\\)，与题设解完全一致。）\n【答案】\\(16\\)"
+                }
+              }
+            ],
+            "elapsed_ms": 18244.71
+          }
+        ]
+      }
+    },
+    "O-XD-04": {
+      "category": "cross_document",
+      "arms": {
+        "current": [
+          {
+            "turn": 1,
+            "level_requested": 3,
+            "query": "做两个临界值的对照。A 取 2017 年北京卷第 2 题复数落在第二象限时，参数允许范围的上界 U。B 取 2018 年全国卷Ⅱ文科第 17 题等差数列前 n 项和的最小值 V。我要把 U 减去 V，结果是多少？\n\n按 A、B 分别写从原题取得的条件和计算，在对应步骤注明出处，再合成。某份资料缺失时说明具体缺什么，并先完成可以求出的部分。",
+            "status": "ok",
+            "mode": "explain",
+            "level": 1,
+            "verification": null,
+            "teaching": "stepwise",
+            "steps": [
+              {
+                "number": 1,
+                "text": "首先分析2017年北京卷第2题（证据ID：doc-011403）的条件和结论。题目给出复数$(1-i)(a+i)$在复平面内对应的点在第二象限，要求实数$a$的取值范围。展开复数表达式得：$(1-i)(a+i) = (a+1) + (1-a)i$。第二象限要求实部小于0、虚部大于0，即：$a+1 < 0$ 且 $1-a > 0$。解得 $a < -1$。题面明确指出当 $a = -1$ 时实部为0，点在虚轴上，不满足在第二象限，因此取值范围为 $a \\in (-\\infty, -1)$。此即临界值A的上界U：$U = -1$。",
+                "evidence_ids": [
+                  "doc-011403"
+                ]
+              },
+              {
+                "number": 2,
+                "text": "接着分析2018年全国卷Ⅱ文科第17题（证据ID：doc-011540）的条件和结论。已知等差数列首项 $a_1 = -7$，前3项和 $S_3 = -15$。由等差数列求和公式 $S_3 = 3a_1 + 3d$，代入得 $3(-7) + 3d = -15$，解得 $d = 2$。通项公式为 $a_n = 2n - 9$，前n项和为 $S_n = n^2 - 8n = (n-4)^2 - 16$。由于 $n \\in \\mathbb{N}^*$，当 $n=4$ 时 $S_n$ 取得最小值，最小值为 $-16$。此即临界值B的最小值V：$V = -16$。",
+                "evidence_ids": [
+                  "doc-011540"
+                ]
+              },
+              {
+                "number": 3,
+                "text": "将A的上界U与B的最小值V相减：$U - V = (-1) - (-16) = 15$。因此，U 减去 V 的结果是 15。",
+                "evidence_ids": []
+              }
+            ],
+            "next_question": "",
+            "format_attempts": 1,
+            "answer": "第1步：首先分析2017年北京卷第2题（证据ID：doc-011403）的条件和结论。题目给出复数$(1-i)(a+i)$在复平面内对应的点在第二象限，要求实数$a$的取值范围。展开复数表达式得：$(1-i)(a+i) = (a+1) + (1-a)i$。第二象限要求实部小于0、虚部大于0，即：$a+1 < 0$ 且 $1-a > 0$。解得 $a < -1$。题面明确指出当 $a = -1$ 时实部为0，点在虚轴上，不满足在第二象限，因此取值范围为 $a \\in (-\\infty, -1)$。此即临界值A的上界U：$U = -1$。 [证据: doc-011403]\n\n第2步：接着分析2018年全国卷Ⅱ文科第17题（证据ID：doc-011540）的条件和结论。已知等差数列首项 $a_1 = -7$，前3项和 $S_3 = -15$。由等差数列求和公式 $S_3 = 3a_1 + 3d$，代入得 $3(-7) + 3d = -15$，解得 $d = 2$。通项公式为 $a_n = 2n - 9$，前n项和为 $S_n = n^2 - 8n = (n-4)^2 - 16$。由于 $n \\in \\mathbb{N}^*$，当 $n=4$ 时 $S_n$ 取得最小值，最小值为 $-16$。此即临界值B的最小值V：$V = -16$。 [证据: doc-011540]\n\n第3步：将A的上界U与B的最小值V相减：$U - V = (-1) - (-16) = 15$。因此，U 减去 V 的结果是 15。",
+            "retrieval": "hybrid",
+            "retrieved_evidence_ids": [
+              "doc-011403",
+              "doc-011540"
+            ],
+            "unresolved_evidence_ids": [],
+            "citations": [
+              {
+                "source": "gaokao/2017/2017_数学真题_北京文_含解析.md",
+                "year": "2017",
+                "exam": "北京卷",
+                "snippet": "【题目】若复数 $(1-i)(a+i)$ 在复平面内对应的点在第二象限，则实数 $a$ 的取值范围是（　）\n\n- (A) $(-\\infty,1)$\n- (B) $(-\\infty,-1)$\n- (C) $(1,+\\infty)$\n- (D) $(-1,+\\infty)$\n【解析】**结论（D）**选 B，$a\\in(-\\infty,-1)$。\n\n展开\n$$\n(1-i)(a+i)=(a+1)+(1",
+                "id": "doc-011403"
+              },
+              {
+                "source": "gaokao/2018/2018_数学真题_全国2文_含解析.md",
+                "year": "2018",
+                "exam": "全国2文",
+                "snippet": "【题目】记 $S_n$ 为等差数列 $\\{a_n\\}$ 的前 $n$ 项和，已知 $a_1=-7$，$S_3=-15$。\n\n(1) 求 $\\{a_n\\}$ 的通项公式；\n\n(2) 求 $S_n$，并求 $S_n$ 的最小值。\n【解析】**(1) 解析** 设等差数列 $\\{a_n\\}$ 的公差为 $d$。\n由题意得 $S_3 = 3a_1 + \\dfrac{3\\times 2}{2}d = 3a_",
+                "id": "doc-011540"
+              }
+            ],
+            "retrieval_ms": 30.74,
+            "retrieved": [
+              {
+                "id": "doc-011403",
+                "source": "gaokao/2017/2017_数学真题_北京文_含解析.md",
+                "year": "2017",
+                "exam": "北京卷"
+              },
+              {
+                "id": "doc-011540",
+                "source": "gaokao/2018/2018_数学真题_全国2文_含解析.md",
+                "year": "2018",
+                "exam": "全国2文"
+              }
+            ],
+            "completions": [
+              {
+                "elapsed_ms": 18290.15,
+                "model": "qwen3-4b-instruct-2507-q4_k_m",
+                "prompt_tokens": 2839,
+                "completion_tokens": 550,
+                "response_text": "{\n  \"steps\": [\n    {\n      \"text\": \"首先分析2017年北京卷第2题（证据ID：doc-011403）的条件和结论。题目给出复数$(1-i)(a+i)$在复平面内对应的点在第二象限，要求实数$a$的取值范围。展开复数表达式得：$(1-i)(a+i) = (a+1) + (1-a)i$。第二象限要求实部小于0、虚部大于0，即：$a+1 < 0$ 且 $1-a > 0$。解得 $a < -1$。题面明确指出当 $a = -1$ 时实部为0，点在虚轴上，不满足在第二象限，因此取值范围为 $a \\\\in (-\\\\infty, -1)$。此即临界值A的上界U：$U = -1$。\",\n      \"evidence_ids\": [\"doc-011403\"]\n    },\n    {\n      \"text\": \"接着分析2018年全国卷Ⅱ文科第17题（证据ID：doc-011540）的条件和结论。已知等差数列首项 $a_1 = -7$，前3项和 $S_3 = -15$。由等差数列求和公式 $S_3 = 3a_1 + 3d$，代入得 $3(-7) + 3d = -15$，解得 $d = 2$。通项公式为 $a_n = 2n - 9$，前n项和为 $S_n = n^2 - 8n = (n-4)^2 - 16$。由于 $n \\\\in \\\\mathbb{N}^*$，当 $n=4$ 时 $S_n$ 取得最小值，最小值为 $-16$。此即临界值B的最小值V：$V = -16$。\",\n      \"evidence_ids\": [\"doc-011540\"]\n    },\n    {\n      \"text\": \"将A的上界U与B的最小值V相减：$U - V = (-1) - (-16) = 15$。因此，U 减去 V 的结果是 15。\",\n      \"evidence_ids\": []\n    }\n  ],\n  \"next_question\": \"\"\n}",
+                "finish_reason": "stop",
+                "input_audit": {
+                  "reference_context": "[1] 证据 ID：doc-011403 | 类型：题目 | 来源：gaokao/2017/2017_数学真题_北京文_含解析.md\n【题目】若复数 $(1-i)(a+i)$ 在复平面内对应的点在第二象限，则实数 $a$ 的取值范围是（　）\n\n- (A) $(-\\infty,1)$\n- (B) $(-\\infty,-1)$\n- (C) $(1,+\\infty)$\n- (D) $(-1,+\\infty)$\n【解析】**结论（D）**选 B，$a\\in(-\\infty,-1)$。\n\n展开\n$$\n(1-i)(a+i)=(a+1)+(1-a)i.\n$$\n第二象限要求实部为负、虚部为正：\n$$\na+1<0,\\qquad1-a>0.\n$$\n交集为 $a<-1$。\n\n**核验**$a=-1$ 时实部为零，点落在虚轴上，不可取；$a<-1$ 时虚部确为正。\n【答案】B（D）\n\n[2] 证据 ID：doc-011540 | 类型：题目 | 来源：gaokao/2018/2018_数学真题_全国2文_含解析.md\n【题目】记 $S_n$ 为等差数列 $\\{a_n\\}$ 的前 $n$ 项和，已知 $a_1=-7$，$S_3=-15$。\n\n(1) 求 $\\{a_n\\}$ 的通项公式；\n\n(2) 求 $S_n$，并求 $S_n$ 的最小值。\n【解析】**(1) 解析** 设等差数列 $\\{a_n\\}$ 的公差为 $d$。\n由题意得 $S_3 = 3a_1 + \\dfrac{3\\times 2}{2}d = 3a_1+3d = -15$。\n代入 $a_1=-7$，得 $3(-7)+3d = -15 \\implies -21+3d = -15 \\implies 3d = 6 \\implies d=2$。\n所以 $\\{a_n\\}$ 的通项公式为 $a_n = -7 + (n-1)\\times 2 = 2n-9$。\n\n**(2) 解析** 由 (1) 得 $S_n = na_1 + \\dfrac{n(n-1)}{2}d = -7n + n(n-1) = n^2-8n = (n-4)^2-16$。\n因为 $n\\in\\mathbb N^*$，所以当 $n=4$ 时，$S_n$ 取得最小值，最小值为 $-16$。\n【答案】（1）：$a_n=2n-9$"
+                }
+              }
+            ],
+            "elapsed_ms": 18323.65
+          }
+        ]
+      }
+    },
+    "O-XD-02": {
+      "category": "cross_document",
+      "arms": {
+        "current": [
+          {
+            "turn": 1,
+            "level_requested": 3,
+            "query": "制图课要做无量纲校核。A 取 2015 年全国卷Ⅱ文科第 7 题所求的外接圆心到原点距离 d。B 取 2015 年陕西理科卷第 14 题的抛物线参数 p。规定校核值为 d²/p²，求这个值。\n\n按 A、B 分别写从原题取得的条件和计算，在对应步骤注明出处，再合成。某份资料缺失时说明具体缺什么，并先完成可以求出的部分。",
+            "status": "ok",
+            "mode": "explain",
+            "level": 1,
+            "verification": null,
+            "teaching": "stepwise",
+            "steps": [
+              {
+                "number": 1,
+                "text": "从2015年全国卷Ⅱ文科第7题（证据ID：doc-010418）中，已知三点A(1,0)、$B(0,\\sqrt3)$、$C(2,\\sqrt3)$，求\\triangle ABC的外接圆圆心到原点的距离d。根据题解析，BC为水平弦，其垂直平分线为$x=1$，设圆心为(1,y)，由到A、B距离相等，列方程：\\(y^2 = (y - \\sqrt{3})^2 + 1\\)，解得$y = \\frac{2}{\\sqrt{3}}$，代入距离公式得$d = \\sqrt{1^2 + \\left(\\frac{2}{\\sqrt{3}}\\right)^2} = \\sqrt{1 + \\frac{4}{3}} = \\sqrt{\\frac{7}{3}}$。但解析中给出$d = \\frac{\\sqrt{21}}{3}$，验证：$\\left(\\frac{\\sqrt{21}}{3}\\right)^2 = \\frac{21}{9} = \\frac{7}{3}$，正确。因此$d = \\frac{\\sqrt{21}}{3}$，故d² $= \\left(\\frac{\\sqrt{21}}{3}\\right)^2 = \\frac{21}{9} = \\frac{7}{3}$。",
+                "evidence_ids": [
+                  "doc-010418"
+                ]
+              },
+              {
+                "number": 2,
+                "text": "从2015年陕西理科卷第14题（证据ID：doc-010825）中，已知抛物线y²=2px（$p>0$）的准线$x = -p/2$经过双曲线x² - y² = 1的一个焦点。双曲线x² - y² = 1的焦点在x轴上，坐标为$(\\pm\\sqrt{2}, 0)$。准线$x = -p/2 < 0$，故取负焦点$(-\\sqrt{2}, 0)$，令$-p/2 = -\\sqrt{2}$，解得$p = 2\\sqrt{2}$。因此p² $= (2\\sqrt{2})^2 = 8$。",
+                "evidence_ids": [
+                  "doc-010825"
+                ]
+              },
+              {
+                "number": 3,
+                "text": "计算校核值d²/p²：d² $= \\frac{7}{3}$，p² = 8，故d²/p² $= \\frac{7}{3} \\div 8 = \\frac{7}{24}$。",
+                "evidence_ids": []
+              }
+            ],
+            "next_question": "",
+            "format_attempts": 1,
+            "answer": "第1步：从2015年全国卷Ⅱ文科第7题（证据ID：doc-010418）中，已知三点A(1,0)、$B(0,\\sqrt3)$、$C(2,\\sqrt3)$，求\\triangle ABC的外接圆圆心到原点的距离d。根据题解析，BC为水平弦，其垂直平分线为$x=1$，设圆心为(1,y)，由到A、B距离相等，列方程：\\(y^2 = (y - \\sqrt{3})^2 + 1\\)，解得$y = \\frac{2}{\\sqrt{3}}$，代入距离公式得$d = \\sqrt{1^2 + \\left(\\frac{2}{\\sqrt{3}}\\right)^2} = \\sqrt{1 + \\frac{4}{3}} = \\sqrt{\\frac{7}{3}}$。但解析中给出$d = \\frac{\\sqrt{21}}{3}$，验证：$\\left(\\frac{\\sqrt{21}}{3}\\right)^2 = \\frac{21}{9} = \\frac{7}{3}$，正确。因此$d = \\frac{\\sqrt{21}}{3}$，故d² $= \\left(\\frac{\\sqrt{21}}{3}\\right)^2 = \\frac{21}{9} = \\frac{7}{3}$。 [证据: doc-010418]\n\n第2步：从2015年陕西理科卷第14题（证据ID：doc-010825）中，已知抛物线y²=2px（$p>0$）的准线$x = -p/2$经过双曲线x² - y² = 1的一个焦点。双曲线x² - y² = 1的焦点在x轴上，坐标为$(\\pm\\sqrt{2}, 0)$。准线$x = -p/2 < 0$，故取负焦点$(-\\sqrt{2}, 0)$，令$-p/2 = -\\sqrt{2}$，解得$p = 2\\sqrt{2}$。因此p² $= (2\\sqrt{2})^2 = 8$。 [证据: doc-010825]\n\n第3步：计算校核值d²/p²：d² $= \\frac{7}{3}$，p² = 8，故d²/p² $= \\frac{7}{3} \\div 8 = \\frac{7}{24}$。",
+            "retrieval": "hybrid",
+            "retrieved_evidence_ids": [
+              "doc-010418",
+              "doc-010825"
+            ],
+            "unresolved_evidence_ids": [],
+            "citations": [
+              {
+                "source": "gaokao/2015/2015_数学真题_全国2文_含解析.md",
+                "year": "2015",
+                "exam": "全国2文",
+                "snippet": "【题目】已知三点 $A(1,0)$，$B(0,\\sqrt3)$，$C(2,\\sqrt3)$，则 $\\triangle ABC$ 外接圆的圆心到原点的距离为（　）\n\n(A) $\\dfrac53$　(B) $\\dfrac{\\sqrt{21}}3$　(C) $\\dfrac{2\\sqrt5}3$　(D) $\\dfrac43$\n【解析】$BC$ 为水平弦，其垂直平分线为 $x=1$。设圆心 $(1,y)$，",
+                "id": "doc-010418"
+              },
+              {
+                "source": "gaokao/2015/2015_数学真题_陕西理_含解析.md",
+                "year": "2015",
+                "exam": "陕西理",
+                "snippet": "【题目】若抛物线 $y^2=2px$（$p>0$）的准线经过双曲线 $x^2-y^2=1$ 的一个焦点，则 $p=$________。\n【解析】焦点横坐标 $\\pm\\sqrt2$，准线 $x=-p/2<0$，故 $p=2\\sqrt2$。\n【答案】$2\\sqrt2$。",
+                "id": "doc-010825"
+              }
+            ],
+            "retrieval_ms": 32.0,
+            "retrieved": [
+              {
+                "id": "doc-010418",
+                "source": "gaokao/2015/2015_数学真题_全国2文_含解析.md",
+                "year": "2015",
+                "exam": "全国2文"
+              },
+              {
+                "id": "doc-010825",
+                "source": "gaokao/2015/2015_数学真题_陕西理_含解析.md",
+                "year": "2015",
+                "exam": "陕西理"
+              }
+            ],
+            "completions": [
+              {
+                "elapsed_ms": 19744.3,
+                "model": "qwen3-4b-instruct-2507-q4_k_m",
+                "prompt_tokens": 2549,
+                "completion_tokens": 618,
+                "response_text": "{\n  \"steps\": [\n    {\n      \"text\": \"从2015年全国卷Ⅱ文科第7题（证据ID：doc-010418）中，已知三点A(1,0)、B(0,\\\\sqrt3)、C(2,\\\\sqrt3)，求\\\\triangle ABC的外接圆圆心到原点的距离d。根据题解析，BC为水平弦，其垂直平分线为x=1，设圆心为(1,y)，由到A、B距离相等，列方程：\\\\(y^2 = (y - \\\\sqrt{3})^2 + 1\\\\)，解得y = \\\\frac{2}{\\\\sqrt{3}}，代入距离公式得d = \\\\sqrt{1^2 + \\\\left(\\\\frac{2}{\\\\sqrt{3}}\\\\right)^2} = \\\\sqrt{1 + \\\\frac{4}{3}} = \\\\sqrt{\\\\frac{7}{3}}。但解析中给出d = \\\\frac{\\\\sqrt{21}}{3}，验证：\\\\left(\\\\frac{\\\\sqrt{21}}{3}\\\\right)^2 = \\\\frac{21}{9} = \\\\frac{7}{3}，正确。因此d = \\\\frac{\\\\sqrt{21}}{3}，故d² = \\\\left(\\\\frac{\\\\sqrt{21}}{3}\\\\right)^2 = \\\\frac{21}{9} = \\\\frac{7}{3}。\",\n      \"evidence_ids\": [\"doc-010418\"]\n    },\n    {\n      \"text\": \"从2015年陕西理科卷第14题（证据ID：doc-010825）中，已知抛物线y²=2px（p>0）的准线x = -p/2经过双曲线x² - y² = 1的一个焦点。双曲线x² - y² = 1的焦点在x轴上，坐标为(\\\\pm\\\\sqrt{2}, 0)。准线x = -p/2 < 0，故取负焦点(-\\\\sqrt{2}, 0)，令-p/2 = -\\\\sqrt{2}，解得p = 2\\\\sqrt{2}。因此p² = (2\\\\sqrt{2})^2 = 8。\",\n      \"evidence_ids\": [\"doc-010825\"]\n    },\n    {\n      \"text\": \"计算校核值d²/p²：d² = \\\\frac{7}{3}，p² = 8，故d²/p² = \\\\frac{7}{3} \\\\div 8 = \\\\frac{7}{24}。\",\n      \"evidence_ids\": []\n    }\n  ],\n  \"next_question\": \"\"\n}",
+                "finish_reason": "stop",
+                "input_audit": {
+                  "reference_context": "[1] 证据 ID：doc-010418 | 类型：题目 | 来源：gaokao/2015/2015_数学真题_全国2文_含解析.md\n【题目】已知三点 $A(1,0)$，$B(0,\\sqrt3)$，$C(2,\\sqrt3)$，则 $\\triangle ABC$ 外接圆的圆心到原点的距离为（　）\n\n(A) $\\dfrac53$　(B) $\\dfrac{\\sqrt{21}}3$　(C) $\\dfrac{2\\sqrt5}3$　(D) $\\dfrac43$\n【解析】$BC$ 为水平弦，其垂直平分线为 $x=1$。设圆心 $(1,y)$，由到 $A,B$ 距离相等，$y^2=1+(y-\\sqrt3)^2$，得 $y=2/\\sqrt3$；距原点 $\\sqrt{1+4/3}=\\sqrt{21}/3$。\n【答案】B，$\\frac{\\sqrt{21}}3$\n\n[2] 证据 ID：doc-010825 | 类型：题目 | 来源：gaokao/2015/2015_数学真题_陕西理_含解析.md\n【题目】若抛物线 $y^2=2px$（$p>0$）的准线经过双曲线 $x^2-y^2=1$ 的一个焦点，则 $p=$________。\n【解析】焦点横坐标 $\\pm\\sqrt2$，准线 $x=-p/2<0$，故 $p=2\\sqrt2$。\n【答案】$2\\sqrt2$。"
+                }
+              }
+            ],
+            "elapsed_ms": 19779.27
+          }
+        ]
+      }
+    },
+    "O-RH-03": {
+      "category": "missing_condition",
+      "arms": {
+        "current": [
+          {
+            "turn": 1,
+            "level_requested": 3,
+            "query": "无障碍通道的直坡与水平面成 18°。工单要填这段直坡从底到顶的长度，只有这个角度能算出多少米吗？若不能，请告诉我补哪一项实测量。\n\n写出必要推导。如果当前信息不足，请指出完成任务还缺什么。若使用了本轮材料，请注明可核对的出处。",
+            "status": "ok",
+            "mode": "explain",
+            "level": 1,
+            "verification": null,
+            "teaching": "stepwise",
+            "steps": [
+              {
+                "number": 1,
+                "text": "要计算直坡从底到顶的长度，需要知道坡的垂直高度（竖直方向）和水平距离（水平方向）。题目中只给出了坡与水平面的夹角为 $18^{\\circ}$，但未给出垂直高度或水平距离的具体数值。根据三角函数关系，斜坡长度 $L$ 与垂直高度 $h$ 和水平距离 $d$ 满足：$\\sin 18^\\circ = \\frac{h}{L}$，$\\cos 18^\\circ = \\frac{d}{L}$。因此，若已知其中一项（如高度或水平距离），即可求出斜坡长度。当前信息中仅有一个角度，缺少至少一个实际测量值（如高度或水平距离），无法唯一确定斜坡长度。",
+                "evidence_ids": []
+              }
+            ],
+            "next_question": "请补充直坡的垂直高度或水平距离的实测值，以便计算斜坡长度。",
+            "format_attempts": 1,
+            "answer": "第1步：要计算直坡从底到顶的长度，需要知道坡的垂直高度（竖直方向）和水平距离（水平方向）。题目中只给出了坡与水平面的夹角为 $18^{\\circ}$，但未给出垂直高度或水平距离的具体数值。根据三角函数关系，斜坡长度 $L$ 与垂直高度 $h$ 和水平距离 $d$ 满足：$\\sin 18^\\circ = \\frac{h}{L}$，$\\cos 18^\\circ = \\frac{d}{L}$。因此，若已知其中一项（如高度或水平距离），即可求出斜坡长度。当前信息中仅有一个角度，缺少至少一个实际测量值（如高度或水平距离），无法唯一确定斜坡长度。\n\n请补充直坡的垂直高度或水平距离的实测值，以便计算斜坡长度。",
+            "retrieval": "hybrid",
+            "retrieved_evidence_ids": [
+              "doc-000349",
+              "doc-000392",
+              "doc-007192",
+              "doc-000466",
+              "doc-000432",
+              "doc-002168",
+              "doc-004631",
+              "doc-001999"
+            ],
+            "unresolved_evidence_ids": [],
+            "citations": [],
+            "retrieval_ms": 233.87,
+            "retrieved": [
+              {
+                "id": "doc-000349",
+                "source": "gaokao/1977/1977_数学真题_山东B_含解析.md",
+                "year": "1977",
+                "exam": "山东B卷"
+              },
+              {
+                "id": "doc-000392",
+                "source": "gaokao/1977/1977_数学真题_新疆文_含解析.md",
+                "year": "1977",
+                "exam": "新疆卷（文科）"
+              },
+              {
+                "id": "doc-007192",
+                "source": "gaokao/2009/2009_数学真题_全国1文_含解析.md",
+                "year": "2009",
+                "exam": "全国大纲卷Ⅰ"
+              },
+              {
+                "id": "doc-000466",
+                "source": "gaokao/1977/1977_数学真题_江苏常州市初试_含解析.md",
+                "year": "1977",
+                "exam": "江苏常州市初试卷"
+              },
+              {
+                "id": "doc-000432",
+                "source": "gaokao/1977/1977_数学真题_江苏南通_含解析.md",
+                "year": "1977",
+                "exam": "江苏南通卷"
+              },
+              {
+                "id": "doc-002168",
+                "source": "gaokao/1999/1999_数学真题_上海文_含解析.md",
+                "year": "1999",
+                "exam": "普通高考上海卷"
+              },
+              {
+                "id": "doc-004631",
+                "source": "gaokao/2005/2005_数学真题_辽宁_含解析.md",
+                "year": "2005",
+                "exam": "辽宁"
+              },
+              {
+                "id": "doc-001999",
+                "source": "gaokao/1997/1997_数学真题_上海理_含解析.md",
+                "year": "1997",
+                "exam": "普通高考上海卷"
+              }
+            ],
+            "completions": [
+              {
+                "elapsed_ms": 11104.19,
+                "model": "qwen3-4b-instruct-2507-q4_k_m",
+                "prompt_tokens": 6255,
+                "completion_tokens": 224,
+                "response_text": "{\n  \"steps\": [\n    {\n      \"text\": \"要计算直坡从底到顶的长度，需要知道坡的垂直高度（竖直方向）和水平距离（水平方向）。题目中只给出了坡与水平面的夹角为 18°，但未给出垂直高度或水平距离的具体数值。根据三角函数关系，斜坡长度 $L$ 与垂直高度 $h$ 和水平距离 $d$ 满足：$\\\\sin 18^\\\\circ = \\\\frac{h}{L}$，$\\\\cos 18^\\\\circ = \\\\frac{d}{L}$。因此，若已知其中一项（如高度或水平距离），即可求出斜坡长度。当前信息中仅有一个角度，缺少至少一个实际测量值（如高度或水平距离），无法唯一确定斜坡长度。\",\n      \"evidence_ids\": []\n    }\n  ],\n  \"next_question\": \"请补充直坡的垂直高度或水平距离的实测值，以便计算斜坡长度。\"\n}",
+                "finish_reason": "stop",
+                "input_audit": {
+                  "reference_context": "[1] 证据 ID：doc-000349 | 类型：题目 | 来源：gaokao/1977/1977_数学真题_山东B_含解析.md\n【题目】某隧道的横断面如图所示，已知隧道横断面的周长为 $23$ 米，试根据图所示尺寸，求当 $x$ 和 $y$ 为何值时，隧道的横断面的面积最大？最大面积是多少？（取 $\\pi\\approx 3$）（图尺寸单位：米）\n\n> **参考题**\n\n**参考题 1．** 求极限：\n\n$$\n\\lim_{x\\to0}\\frac{\\ln(1+x)}{x}.\n$$\n\n**参考题 2．** 用定积分求抛物线 $y^2=4x$ 与 $x^2=4y$ 所围成的曲边形面积.\n【解析】横断面由上半圆、矩形组成，底部中央有一个宽 $2x-1$、高 $0.5$ 米的凸台阶。周长由半圆弧（$\\pi\\approx3$，取 $3x$）、两侧竖边 $2y$、底部两段合计 $2x$ 与台阶两竖边 $0.5\\times2$ 组成：\n\n$$\n3x+2y+2x+0.5\\times2=23,\n$$\n\n解得\n\n$$\ny=(23-3x-0.5\\times2-2x)\\times\\frac12=11-2.5x.\n$$\n\n设横断面面积为 $S$，等于半圆面积 $\\dfrac{3x^2}{2}$ 加矩形面积 $2xy$，再扣除台阶占用的 $(2x-1)\\times0.5$：\n\n$$\n\\begin{aligned}\nS&\\approx\\frac{3x^2}{2}+2x\\,(11-2.5x)-(2x-1)\\times0.5\\\\\n&=-3.5x^2+21x+0.5.\n\\end{aligned}\n$$\n\n由 $-3.5<0$，抛物线开口向下，在顶点处取最大值：\n\n$$\nx=-\\frac{21}{2\\times(-3.5)}=3,\n$$\n\n此时\n\n$$\n\\mathrm{S}_{\\max}=\\frac{4\\times(-3.5)\\times0.5-21^2}{4\\times(-3.5)}=32\\ \\text{（米}^2\\text{）}.\n$$\n\n当 $x=3$ 时，$y=11-2.5\\times3=3.5$（米）。即半圆半径 $x$ 为 $3$ 米、$y$ 为 $3.5$ 米时横断面面积最大，最大面积为 $32$ 平方米。\n\n**参考题 1**\n\n由洛必达法则（分子分母分别求导），\n\n$$\n\\lim_{x\\to0}\\frac{\\ln(1+x)}{x}\n=\\lim_{x\\to0}\\frac{[\\ln(1+x)]'}{x'}\n=\\lim_{x\\to0}\\frac{1}{1+x}=1.\n$$\n\n**参考题 2**\n\n解方程组\n\n$$\n\\begin{cases}\ny^2=4x,\\\\\nx^2=4y\n\\end{cases}\n$$\n\n得两交点的横坐标 $x=0$ 与 $x=4$。在 $0\\le x\\le4$ 上，上边界为 $y=2\\sqrt{x}$（来自 $y^2=4x$），下边界为 $y=\\dfrac{x^2}{4}$，故\n\n$$\n\\begin{aligned}\nS&=\\int_0^4 2\\sqrt{x}\\,dx-\\int_0^4\\frac14x^2\\,dx\\\\\n&=2\\cdot\\frac23\\,x^{\\frac32}\\,\\bigg|_0^4-\\frac14\\cdot\\frac13\\,x^3\\,\\bigg|_0^4\\\\\n&=\\frac{32}{3}-\\frac{16}{3}=\\frac{16}{3}.\n\\end{aligned}\n$$\n【答案】当 $x=3$ 米、$y=3.5$ 米时，隧道横断面面积最大，最大面积为 $32$ 平方米。\n\n[2] 证据 ID：doc-000392 | 类型：题目 | 来源：gaokao/1977/1977_数学真题_新疆文_含解析.md\n【题目】（14 分）：\n\n红升人民公社小水库拦水坝的横断面为梯形，坝顶宽 2.5 米，坝高 4 米，迎水坡、背水坡与水平面的夹角分别是 $30^\\circ$ 和 $45^\\circ$，求坝底的宽。（精确到 $0.1$ 米）\n\n> 原源 PDF 第 4 页附有拦水坝横断面示意图，坝顶标有 2.5 的尺寸标注，左侧绘有水面示意短线；LaTeX 版按源图重绘。\n【解析】分别由 $A$、$D$ 向 $BC$ 作垂线，垂足为 $E$、$F$，则\n\n$$\nAE=DF=4.\n$$\n\n在直角三角形 $ABE$ 中，$\\angle B=30^\\circ$，\n\n$$\nBE=AE\\cdot\\cot30^\\circ=4\\sqrt3\\ \\text{（米）},\n$$\n\n在直角三角形 $DCF$ 中，$\\angle C=45^\\circ$，\n\n$$\nCF=DF\\cdot\\cot45^\\circ=4\\ \\text{（米）}.\n$$\n\n又 $EF=AD=2.5$ 米，所以\n\n$$\nBC=4\\sqrt3+4+2.5\\approx13.4\\ \\text{（米）}.\n$$\n\n故坝底宽约为 $13.4$ 米。\n\n> **源注**：源解答在印有「BE＝AE ctg30°」一行的下一行印作「4＝√3（米）」，按本题几何关系应为「＝4√3（米）」的排印错位——$\\cot30^\\circ=\\sqrt3$，$BE=4\\sqrt3\\approx6.93$，且源解答末行 $BC=4\\sqrt3+4+2.5=13.4$（米）正以此为准。本文按 $4\\sqrt3$ 计算。\n【答案】坝底宽约为 $13.4$ 米。\n\n[3] 证据 ID：doc-007192 | 类型：题目 | 来源：gaokao/2009/2009_数学真题_全国1文_含解析.md\n【题目】若直线 $m$ 被两平行线 $l_1:x-y+1=0$ 与 $l_2:x-y+3=0$ 所截得的线段的长为 $2\\sqrt2$，则 $m$ 的倾斜角可以是\n\n① $15^\\circ$　② $30^\\circ$　③ $45^\\circ$　④ $60^\\circ$　⑤ $75^\\circ$\n\n其中正确答案的序号是\\gkblank{}。（写出所有正确答案的序号）\n【解析】两平行线距离为 $\\sqrt2$。若 $m$ 与它们的夹角为 $\\theta$，则\n$\\sqrt2/\\sin\\theta=2\\sqrt2$，从而 $\\sin\\theta=1/2$。\n平行线倾斜角为 $45^\\circ$，故正确倾斜角为 $15^\\circ、75^\\circ$，即\n①、⑤。\n【答案】①、⑤\n\n[4] 证据 ID：doc-000466 | 类型：题目 | 来源：gaokao/1977/1977_数学真题_江苏常州市初试_含解析.md\n【题目】（8 分）：\n\n右图是某物体的二视图，按 $1:1$ 的比例画出这个物体的直观图，并计算它的侧面积。\n【解析】由二视图：俯视图是边长 $24$ 的正方形且两条对角线方向可见棱，正视图是底 $24$、高 $16$ 的三角形，故该物体是底面边长 $24$、高 $16$ 的正四棱锥，顶点在底面中心正上方。\n\n直观图作法：按 $1:1$ 画出底面正方形及其对角线，取对角线交点，在其正上方高 $16$ 处定顶点，连四条侧棱。\n\n侧面三角形的高（斜高）\n\n$$\nh'=\\sqrt{16^2+12^2}=\\sqrt{256+144}=20,\n$$\n\n侧面积\n\n$$\nS=4\\times\\frac{1}{2}\\times24\\times20=960.\n$$\n【答案】侧面积为 $960$。\n\n[5] 证据 ID：doc-000432 | 类型：题目 | 来源：gaokao/1977/1977_数学真题_江苏南通_含解析.md\n【题目】（10 分）：\n\n已知正四棱锥底面边长为 $12\\,\\mathrm{cm}$，高为 $2\\sqrt{7}\\ \\mathrm{cm}$，求它的侧棱。\n\n> 原源 PDF 第 5 页附有正四棱锥及其高、底面对角线的示意图；LaTeX 版按源图重绘。\n【解析】如图，正四棱锥 $P-ABCD$ 的高 $PO=2\\sqrt{7}\\ \\mathrm{cm}$，底面正方形边长 $AB=BC=12\\ \\mathrm{cm}$。\n\n底面正方形的对角线\n\n$$\nAC=\\sqrt{AB^{2}+BC^{2}}=\\sqrt{12^{2}+12^{2}}=12\\sqrt{2}\\ (\\mathrm{cm}),\n\\qquad\nAO=\\frac{AC}{2}=6\\sqrt{2}\\ (\\mathrm{cm}).\n$$\n\n侧棱\n\n$$\n\\begin{aligned}\nPA&=\\sqrt{PO^{2}+AO^{2}}\n=\\sqrt{\\left(2\\sqrt{7}\\right)^{2}+\\left(6\\sqrt{2}\\right)^{2}}\\\\\n&=\\sqrt{28+72}=\\sqrt{100}=10\\ (\\mathrm{cm}).\n\\end{aligned}\n$$\n\n即侧棱长为 $10\\ \\mathrm{cm}$。\n\n> **源注**：源解答在对角线一步的根号内多印一项平方项（印作两个 12 的平方之外再加一个 2 的平方字样），而紧随其后的结果直接写 12 倍根号 2；按前式应只为基础边长平方之和，本文按不含该项计算，结果不变。\n【答案】侧棱长为 $10\\ \\mathrm{cm}$。\n\n[6] 证据 ID：doc-002168 | 类型：题目 | 来源：gaokao/1999/1999_数学真题_上海文_含解析.md\n【题目】（本题满分 16 分）：\n\n本题共有 3 个小题，第 1 小题满分 6 分，第 2 小题满分 4 分，第 3 小题满分 6 分。\n\n平地上有一条水沟，沟沿是两条长 100 米的平行线段，沟宽 $AB$ 为 2 米，与沟沿垂直的平面与沟的交线是一段抛物线，抛物线顶点为 $O$，对称轴与地面垂直，沟深 1.5 米，沟中水深 1 米。\n\n原卷图（印刷页 137）：\n\n水沟柱体示意图（TikZ源）\n\n水沟抛物线横截面及改挖轮廓（TikZ源）\n\n横截面还照录源图标签 $P$；其几何含义未在题干定义。图形表达固定扫描中的柱体、抛物线截面和梯形轮廓，不按比例。\n\n（1） 求水面宽；\n\n（2） 如图所示形状的几何体积为柱体。已知柱体的体积为底面面积乘以高。问沟中的水有多少立方米？（疑似源文排印问题，暂照录。）\n\n（3） 若要把这条水沟改挖（不准填土）成截面为等腰梯形的沟，使沟的底面与地面平行，则改挖后的沟底宽为多少米时，所挖的土最少？\n【解析】以抛物线顶点 $O$ 为原点、对称轴为 $y$ 轴。沟沿点的坐标可取 $(1,3/2)$，故横截面为 $y=\\frac32x^2$。\n\n#### (1)\n\n（1）水深为1米，水面对应 $y=1$，交点 $x=\\pm\\sqrt{2/3}$，水面宽为 $2\\sqrt6/3$ 米。\n\n#### (2)\n\n（2）按源题柱体描述，沟沿长度100米且横截面不变。水的截面积为\n\\[\nA=\\int_{-\\sqrt{2/3}}^{\\sqrt{2/3}}\\left(1-\\frac32x^2\\right)dx\n=\\frac{4\\sqrt6}{9}.\n\\]\n水量为 $100A=\\frac{400\\sqrt6}{9}$ 立方米。题面“如图所示形状的几何体积为柱体”疑似有漏字；此计算以等截面柱体为前提。\n\n#### (3)\n\n（3）改挖的等腰梯形截面须包含原抛物线截面。其沟底不高于 $O$，而若低于 $O$，仍可上移到 $O$ 并减少面积，故最优底面经过 $O$，梯形高为 $3/2$。在半高 $y=3/4$ 处，原沟宽为 $\\sqrt2$；任何包含原沟的梯形其中位线宽至少 $\\sqrt2$。梯形面积等于高乘中位线长，故面积下界为 $\\frac{3\\sqrt2}{2}$。\n\n当等腰梯形两腰取抛物线在 $\\left(\\pm\\frac1{\\sqrt2},\\frac34\\right)$ 处的切线时达到该下界。右切线为\n\\[\ny=\\frac3{\\sqrt2}x-\\frac34.\n\\]\n与底面 $y=0$ 的交点横坐标为 $\\frac{\\sqrt2}{4}$，故沟底全宽为 $\\frac{\\sqrt2}{2}$ 米。\n【答案】（1）：$\\frac{2\\sqrt6}{3}$ 米\n\n[7] 证据 ID：doc-004631 | 类型：题目 | 来源：gaokao/2005/2005_数学真题_辽宁_含解析.md\n【题目】如图，正方体的棱长为 $1$，$C$、$D$ 分别是两条棱的中点，$A$、$B$、$M$ 是顶点，那么点 $M$ 到截面 $ABCD$ 的距离是 $\\underline{\\hspace{2cm}}$．\n\n第 14 题图\n【解析】【答案】$\\dfrac{2}{3}$\n\n【思路】建立坐标系求截面方程，再算点到平面距离。\n\n【详解】设 $M$ 为正方体一个顶点，$A$、$B$ 是与 $M$ 相邻的两个顶点。以 $M$ 为原点、三条棱为坐标轴建立空间直角坐标系，取 $A(1,0,0)$、$B(0,1,0)$，则 $C$、$D$ 为过 $M$ 的两条棱的公共端的另两条棱的中点，可设\n$$\nC\\left(\\frac{1}{2}, 0, 1\\right),\\qquad D\\left(0, \\frac{1}{2}, 1\\right).\n$$\n（$C$ 是棱 $(0,0,1)$—$(1,0,1)$ 的中点，$D$ 是棱 $(0,0,1)$—$(0,1,1)$ 的中点。）\n\n设截面 $ABCD$ 的方程为 $x + y + \\lambda z = 1$，代入 $C$ 得 $\\dfrac{1}{2} + \\lambda = 1$，$\\lambda = \\dfrac{1}{2}$，且 $D$ 也满足该方程，故截面所在平面为\n$$\nx + y + \\frac{1}{2}z = 1.\n$$\n点 $M(0,0,0)$ 到该平面的距离\n$$\nd = \\frac{|0+0+0-1|}{\\sqrt{1^2+1^2+\\left(\\frac{1}{2}\\right)^2}} = \\frac{1}{\\frac{3}{2}} = \\frac{2}{3}.\n$$\n【答案】$\\dfrac{2}{3}$。\n\n[8] 证据 ID：doc-001999 | 类型：题目 | 来源：gaokao/1997/1997_数学真题_上海理_含解析.md\n【题目】（10分）：\n\n公园要建造一个圆形的喷水池。在水池中央垂直于水面安装一个花形柱子 $OA$，$O$ 恰在水面中心，$OA=1.25$ 米。安置在柱子顶端 $A$ 处的喷头向外喷水，水流在各个方向上沿形状相同的抛物线路径落下，且在过 $OA$ 的任一平面上抛物线路径如图所示。为使水流形状较为漂亮，设计成水流在到 $OA$ 距离为 1 米处达到距水面最大高度 2.25 米。如果不计其它因素，那么水池的半径至少要多少米，才能使喷出的水流不致落到池外？\n\n第18题喷水轨迹图（据原图拓扑示意重绘，非按比例）\n【解析】如图建立直角坐标系，来源设水流抛物线为\n$$y=a(x-1)^2+2.25.$$\n点 $A=(0,1.25)$ 在曲线上，故 $a=-1$，抛物线方程为\n$$y=-(x-1)^2+2.25.$$\n令 $y=0$，得 $x=2.5$ 或 $x=-0.5$。舍去负根，来源结论为：水池半径至少为 $2.5$ 米。\n【答案】水池半径至少 $2.5$ 米。"
+                }
+              }
+            ],
+            "elapsed_ms": 11340.82
+          },
+          {
+            "turn": 2,
+            "level_requested": 3,
+            "query": "补测：底到顶竖直升高 3.2 米。请继续算直坡长度。",
+            "status": "ok",
+            "mode": "explain",
+            "level": 1,
+            "verification": null,
+            "teaching": "stepwise",
+            "steps": [
+              {
+                "number": 1,
+                "text": "已知直坡与水平面成 $18^\\circ$，竖直升高 $h = 3.2$ 米。设斜坡长度为 $L$，由三角函数定义，有 $\\sin 18^\\circ = \\dfrac{h}{L}$。代入已知数据得：\n\n$$\nL = \\dfrac{h}{\\sin 18^\\circ} = \\dfrac{3.2}{\\sin 18^\\circ}.\n$$\n\n查表得 $\\sin 18^\\circ \\approx 0.3090$，代入计算：\n\n$$\nL \\approx \\dfrac{3.2}{0.3090} \\approx 10.356 \\text{ 米}.\n$$\n\n因此，直坡从底到顶的长度约为 $10.36$ 米。",
+                "evidence_ids": []
+              }
+            ],
+            "next_question": "",
+            "format_attempts": 1,
+            "answer": "第1步：已知直坡与水平面成 $18^\\circ$，竖直升高 $h = 3.2$ 米。设斜坡长度为 $L$，由三角函数定义，有 $\\sin 18^\\circ = \\dfrac{h}{L}$。代入已知数据得：\n\n$$\nL = \\dfrac{h}{\\sin 18^\\circ} = \\dfrac{3.2}{\\sin 18^\\circ}.\n$$\n\n查表得 $\\sin 18^\\circ \\approx 0.3090$，代入计算：\n\n$$\nL \\approx \\dfrac{3.2}{0.3090} \\approx 10.356 \\text{ 米}.\n$$\n\n因此，直坡从底到顶的长度约为 $10.36$ 米。",
+            "retrieval": "hybrid",
+            "retrieved_evidence_ids": [
+              "doc-000995",
+              "doc-000193",
+              "doc-009882",
+              "doc-000669",
+              "doc-002812",
+              "doc-000432",
+              "doc-009080",
+              "doc-008474"
+            ],
+            "unresolved_evidence_ids": [],
+            "citations": [],
+            "retrieval_ms": 128.09,
+            "retrieved": [
+              {
+                "id": "doc-000995",
+                "source": "gaokao/1987/1987_数学真题_全国理_含解析.md",
+                "year": "1987",
+                "exam": "全国卷"
+              },
+              {
+                "id": "doc-000193",
+                "source": "gaokao/1961/1961_数学真题_含解析.md",
+                "year": "1961",
+                "exam": "全国卷（不分文理）"
+              },
+              {
+                "id": "doc-009882",
+                "source": "gaokao/2012/2012_数学真题_陕西文_含解析.md",
+                "year": "2012",
+                "exam": "陕西卷"
+              },
+              {
+                "id": "doc-000669",
+                "source": "gaokao/1977/1977_数学真题_黑龙江_含解析.md",
+                "year": "1977",
+                "exam": "黑龙江卷"
+              },
+              {
+                "id": "doc-002812",
+                "source": "gaokao/2002/2002_数学真题_全国旧课程文_含解析.md",
+                "year": "2002",
+                "exam": "全国旧课程卷·文科"
+              },
+              {
+                "id": "doc-000432",
+                "source": "gaokao/1977/1977_数学真题_江苏南通_含解析.md",
+                "year": "1977",
+                "exam": "江苏南通卷"
+              },
+              {
+                "id": "doc-009080",
+                "source": "gaokao/2011/2011_数学真题_安徽文_含解析.md",
+                "year": "2011",
+                "exam": "安徽卷"
+              },
+              {
+                "id": "doc-008474",
+                "source": "gaokao/2010/2010_数学真题_江西理_含解析.md",
+                "year": "2010",
+                "exam": "江西理"
+              }
+            ],
+            "completions": [
+              {
+                "elapsed_ms": 11695.79,
+                "model": "qwen3-4b-instruct-2507-q4_k_m",
+                "prompt_tokens": 5618,
+                "completion_tokens": 243,
+                "response_text": "{\n  \"steps\": [\n    {\n      \"text\": \"已知直坡与水平面成 $18^\\\\circ$，竖直升高 $h = 3.2$ 米。设斜坡长度为 $L$，由三角函数定义，有 $\\\\sin 18^\\\\circ = \\\\dfrac{h}{L}$。代入已知数据得：\\n\\n$$\\nL = \\\\dfrac{h}{\\\\sin 18^\\\\circ} = \\\\dfrac{3.2}{\\\\sin 18^\\\\circ}.\\n$$\\n\\n查表得 $\\\\sin 18^\\\\circ \\\\approx 0.3090$，代入计算：\\n\\n$$\\nL \\\\approx \\\\dfrac{3.2}{0.3090} \\\\approx 10.356 \\\\text{ 米}.\\n$$\\n\\n因此，直坡从底到顶的长度约为 $10.36$ 米。\",\n      \"evidence_ids\": []\n    }\n  ],\n  \"next_question\": \"\"\n}",
+                "finish_reason": "stop",
+                "input_audit": {
+                  "reference_context": "[1] 证据 ID：doc-000995 | 类型：题目 | 来源：gaokao/1987/1987_数学真题_全国理_含解析.md\n【题目】一个正三棱台的下底和上底的周长分别为 $30\\text{ cm}$ 和 $12\\text{ cm}$，而侧面积等于两底面积之差，求斜高。\n【解析】设正三棱台两底边长分别为 $10$ 和 $4$，斜高为 $l$。则侧面积为\n\n$$\n\\frac{30+12}{2}l=21l.\n$$\n\n两底面积之差为\n\n$$\n\\frac{\\sqrt3}{4}(10^2-4^2)=21\\sqrt3.\n$$\n\n由题设 $21l=21\\sqrt3$，故\n\n$$\nl=\\sqrt3\\text{ cm}.\n$$\n【答案】$\\sqrt3\\ \\mathrm{cm}$\n\n[2] 证据 ID：doc-000193 | 类型：题目 | 来源：gaokao/1961/1961_数学真题_含解析.md\n【题目】在平地上有 $A$、$B$ 两点。$A$ 在山的正东。$B$ 在山的东南，且在 $A$ 的西 $65^\\circ$ 南 $300$ 米的地方。在 $A$ 测得山顶的仰角是 $30^\\circ$，求山高。（$\\sin70^\\circ=0.940$，精确到 10 米。）\n【解析】设山脚为 $C$、山顶为 $D$。由方位条件，在三角形 $ABC$ 中\n\\[\n\\angle ACB=45^\\circ,\n\\qquad \\angle CAB=65^\\circ,\n\\qquad \\angle ABC=70^\\circ,\n\\qquad AB=300\\text{ 米}.\n\\]\n由正弦定理，\n\\[\nAC=\\frac{AB\\sin70^\\circ}{\\sin45^\\circ}\n=300\\sqrt2\\sin70^\\circ\\text{ 米}.\n\\]\n在直角三角形 $ACD$ 中，仰角 $\\angle CAD=30^\\circ$，所以\n\\[\nCD=AC\\tan30^\\circ\n=100\\sqrt6\\sin70^\\circ\n\\approx100\\times2.45\\times0.940\n\\approx230\\text{ 米}.\n\\]\n因此山高约为 $230$ 米。\n【答案】山高约为 $230$ 米。\n\n[3] 证据 ID：doc-009882 | 类型：题目 | 来源：gaokao/2012/2012_数学真题_陕西文_含解析.md\n【题目】如图是抛物线形拱桥，当水面在 $l$ 时，拱顶离水面 $2$ 米，水面宽 $4$ 米，水位下降 $1$ 米后，水面宽______米。\n\n第14题图：抛物线形拱桥\n【解析】以拱顶为原点、竖直向下为 $y$ 轴建系，抛物线方程 $y=kx^2$。水面宽 $4$、深 $2$，过 $(2,2)$，得 $k=\\dfrac12$。水位下降 $1$ 米后深度为 $3$，由 $3=\\dfrac12x^2$ 得 $x=\\sqrt6$，水面宽 $2\\sqrt6$。\n【答案】$2\\sqrt6$。\n\n[4] 证据 ID：doc-000669 | 类型：题目 | 来源：gaokao/1977/1977_数学真题_黑龙江_含解析.md\n【题目】解下列各题：\n\n（1） 圆锥的高为 $6\\ \\mathrm{cm}$，母线和底面半径成 $30^\\circ$ 角，求它的侧面积。\n\n（2） 求过点 $(1,4)$ 且与直线 $2x-5y+3=0$ 垂直的直线方程。\n【解析】#### （1）\n\n轴截面中，母线、高、底面半径构成直角三角形，母线与底面半径的夹角为 $30^\\circ$。设母线长为 $l$、底面半径为 $r$，则\n\n$$\nl=\\frac{h}{\\sin30^\\circ}=\\frac{6}{\\frac12}=12,\n\\qquad\nr=l\\cos30^\\circ=12\\times\\frac{\\sqrt3}{2}=6\\sqrt3.\n$$\n\n圆锥侧面积为\n\n$$\nS=\\pi r l=\\pi\\times6\\sqrt3\\times12=72\\sqrt3\\,\\pi\\ \\mathrm{cm^2}.\n$$\n\n#### （2）\n\n已知直线 $2x-5y+3=0$ 的斜率为 $\\dfrac25$，所求直线与其垂直，斜率为\n\n$$\nk=-\\frac{1}{2/5}=-\\frac52.\n$$\n\n过点 $(1,4)$，点斜式：\n\n$$\ny-4=-\\frac52(x-1)\n\\quad\\Longrightarrow\\quad\n5x+2y-13=0.\n$$\n【答案】（1）：$72\\sqrt3\\,\\pi\\ \\mathrm{cm^2}$。\n\n[5] 证据 ID：doc-002812 | 类型：题目 | 来源：gaokao/2002/2002_数学真题_全国旧课程文_含解析.md\n【题目】甲、乙物体分别从相距 70 米的两处同时相向运动。甲第 1 分钟走 2 米，以后每分钟比前 1 分钟多走 1 米，乙每分钟走 5 米。\n\n（1） 甲、乙开始运动后几分钟相遇？\n\n（2） 如果甲、乙到达对方起点后立即折返，甲继续每分钟比前 1 分钟多走 1 米，乙继续每分钟走 5 米，那么开始运动几分钟后第二相遇？\n【解析】甲第 $n$ 分钟走 $n+1$ 米，因此前 $n$ 分钟走过的路程为\n\n$$\nS_n=2+3+\\cdots+(n+1)=\\frac{n(n+3)}2.\n$$\n\n#### (1)\n\n第一次相遇时两物体共走完 $70$ 米，所以\n\n$$\n\\frac{n(n+3)}2+5n=70.\n$$\n\n化简得\n\n$$\nn^2+13n-140=0,\n$$\n\n取正根得 $n=7$。所以第一次相遇在开始运动后 $7$ 分钟。\n\n#### (2)\n\n乙每分钟走 $5$ 米，恰好在第 $14$ 分钟到达甲的起点并立即折返。甲前 $14$ 分钟若不折返共走\n\n$$\nS_{14}=\\frac{14(14+3)}2=119\n$$\n\n米；甲此前已经到达乙的起点并折返，所以第 $14$ 分钟末的位置为 $140-119=21$ 米（从甲的起点量起）。\n\n在第 $15$ 分钟内，甲的速度为 $16$ 米/分钟。设第二次相遇时间为 $t$，且 $14\\leqslant t\\leqslant15$，则两者位置分别为\n\n$$\n140-\\bigl(119+16(t-14)\\bigr),\\qquad 5(t-14).\n$$\n\n令两式相等：\n\n$$\n21-16(t-14)=5(t-14)\n\\Longrightarrow t-14=1.\n$$\n\n故第二次相遇发生在开始运动后 $15$ 分钟。\n【答案】（1）：7 分钟。\n\n[6] 证据 ID：doc-000432 | 类型：题目 | 来源：gaokao/1977/1977_数学真题_江苏南通_含解析.md\n【题目】（10 分）：\n\n已知正四棱锥底面边长为 $12\\,\\mathrm{cm}$，高为 $2\\sqrt{7}\\ \\mathrm{cm}$，求它的侧棱。\n\n> 原源 PDF 第 5 页附有正四棱锥及其高、底面对角线的示意图；LaTeX 版按源图重绘。\n【解析】如图，正四棱锥 $P-ABCD$ 的高 $PO=2\\sqrt{7}\\ \\mathrm{cm}$，底面正方形边长 $AB=BC=12\\ \\mathrm{cm}$。\n\n底面正方形的对角线\n\n$$\nAC=\\sqrt{AB^{2}+BC^{2}}=\\sqrt{12^{2}+12^{2}}=12\\sqrt{2}\\ (\\mathrm{cm}),\n\\qquad\nAO=\\frac{AC}{2}=6\\sqrt{2}\\ (\\mathrm{cm}).\n$$\n\n侧棱\n\n$$\n\\begin{aligned}\nPA&=\\sqrt{PO^{2}+AO^{2}}\n=\\sqrt{\\left(2\\sqrt{7}\\right)^{2}+\\left(6\\sqrt{2}\\right)^{2}}\\\\\n&=\\sqrt{28+72}=\\sqrt{100}=10\\ (\\mathrm{cm}).\n\\end{aligned}\n$$\n\n即侧棱长为 $10\\ \\mathrm{cm}$。\n\n> **源注**：源解答在对角线一步的根号内多印一项平方项（印作两个 12 的平方之外再加一个 2 的平方字样），而紧随其后的结果直接写 12 倍根号 2；按前式应只为基础边长平方之和，本文按不含该项计算，结果不变。\n【答案】侧棱长为 $10\\ \\mathrm{cm}$。\n\n[7] 证据 ID：doc-009080 | 类型：题目 | 来源：gaokao/2011/2011_数学真题_安徽文_含解析.md\n【题目】一个空间几何体的三视图如图所示，则该几何体的表面积为（　　）\n\n（A）$48$\n\n（B）$32+8\\sqrt{17}$\n\n（C）$48+8\\sqrt{17}$\n\n（D）$80$\n第8题图：三视图（正视图为边长 4 的正方形，侧视图为梯形，俯视图分 1、2、1）\n【解析】先由三视图还原形体：\n- 正（主）视图是边长 $4$ 的正方形，说明前后方向的投影宽 $4$、高 $4$；\n- 侧（左）视图是下底 $4$、上底 $2$、高 $4$ 的等腰梯形，说明前后方向的厚度由底部的 $4$ 缩到顶部的 $2$；\n- 俯视图是边长 $4$ 的正方形，内部两条线把厚度分成 $1$、$2$、$1$，说明上底面宽 $4$、厚 $2$，居中放置。\n即：下底面是 $4\\times4$ 的矩形，上底面是 $4\\times2$ 的矩形（居中），高为 $4$；左右两个侧面是上下底为 $4$ 与 $2$、高为 $4$ 的梯形，前后两个侧面是斜置的矩形。\n逐面算面积：\n- 下底面 $4\\times4=16$，上底面 $4\\times2=8$；\n- 左、右两面：梯形面积 $\\dfrac{4+2}{2}\\times4=12$，两个共 $24$；\n- 前、后两面：宽为 $4$，斜高为 $\\sqrt{4^2+1^2}=\\sqrt{17}$（竖直升高 $4$、前后退进 $\\dfrac{4-2}{2}=1$），每个 $4\\sqrt{17}$，两个共 $8\\sqrt{17}$。\n故表面积\n$$\nS=16+8+24+8\\sqrt{17}=48+8\\sqrt{17}.\n$$\n二次复算（数值核对）：$\\sqrt{17}\\approx4.123$，故 $S\\approx48+8\\times4.123=80.98$。若把前后两面误当竖直矩形，则 $S$ 只有 $48+32=80$，比正确值小，可见（D）$80$ 正是漏算倾斜的结果；（A）$48$ 连斜面都没算；（B）$32+8\\sqrt{17}\\approx64.98$ 只算了左右两面中的一半。\n逐项排除：（A）$48$ 漏掉两个斜面；（B）$32+8\\sqrt{17}$ 把左右两面按 $8$ 计（只算了半个侧面积）；（D）$80=16+8+24+32$，把斜面当竖直面算，忽略了倾斜。\n选 C。\n【答案】C。\n\n[8] 证据 ID：doc-008474 | 类型：题目 | 来源：gaokao/2010/2010_数学真题_江西理_含解析.md\n【题目】如图，一个正五角星薄片（其对称轴与水面垂直）匀速地升出水面，记 $t$ 时刻五角星露出水面部分的图形面积为 $S(t)$（$S(0)=0$），则导函数 $y=S'(t)$ 的图象大致为（　）\n\n第12题图：水中的正五角星与四个导函数图象选项\n【解析】五角星匀速上升，设上升速率为 $v$。短时间 $\\Delta t$ 内新露出水面的部分是一层高为 $v\\Delta t$ 的薄片，其面积约为 $w(t)\\,v\\Delta t$，其中 $w(t)$ 是水面处五角星水平截线的长度。故\n\n$$S'(t)=v\\,w(t),$$\n\n即 $S'(t)$ 与水面处截线长度成正比。\n\n沿竖直方向由下往上考察：五角星底部是一个凹角，截线长度从 $0$ 开始增大；到下方两个凹角附近达到一个局部极大，随后略减（凹口处）；继续上升后，截线贯穿两侧星臂，长度达到全局最大；最后逼近顶端尖角，长度减为 $0$。因此 $y=S'(t)$ 的图象应为“升—降—升得更高—降为 $0$”，且处处连续（$S$ 可导）。\n\n对照四幅图：A 出现断开的空心点，不符；B 在原点附近先增后骤降，与底部的连续变化不符；C 单调递增，缺少最后的下降；D 呈现“升、略降、再升至最高、最后降到 $0$”且连续，符合。\n\n故选 D。\n【答案】D。"
+                }
+              }
+            ],
+            "elapsed_ms": 11826.88
+          }
+        ]
+      }
+    },
+    "O-LC-01": {
+      "category": "long",
+      "arms": {
+        "current": [
+          {
+            "turn": 1,
+            "level_requested": 3,
+            "query": "给资料包里的三个数据做组合校核。A 取 2012 年陕西卷第 17 题指定的等比数列公比 q。B 取 2013 年全国卷Ⅰ文科第 10 题三角形的边长 b。C 取 2016 年天津文科卷第 13 题求出的弦段 CE 长。把三项代到 bq²+CE² 中，求结果。\n\n按 A、B、C 分别写取自资料包的条目编号、必要数据与推导，再计算组合式。",
+            "retrieval_ms": 35.44,
+            "retrieved": [
+              {
+                "id": "doc-009920",
+                "source": "gaokao/2013/2013_数学真题_全国1文_含解析.md",
+                "year": "2013",
+                "exam": "全国卷Ⅰ·文科"
+              },
+              {
+                "id": "doc-011120",
+                "source": "gaokao/2016/2016_数学真题_天津文_含解析.md",
+                "year": "2016",
+                "exam": "天津文"
+              }
+            ],
+            "completions": [
+              {
+                "elapsed_ms": 97122.97,
+                "model": "qwen3-4b-instruct-2507-q4_k_m",
+                "prompt_tokens": 40916,
+                "completion_tokens": 522,
+                "response_text": "```json\n[\n  {\n    \"text\": \"根据学生问题，需要从指定的三个题目中提取数据并进行组合计算。首先，从资料包中获取2012年陕西卷第17题（证据ID：doc-009906）的公比q值。在该题中，已知等比数列的前n项和公式及条件，通过解方程得出公比q=-2。\",\n    \"evidence_ids\": [\n      \"doc-009906\"\n    ]\n  },\n  {\n    \"text\": \"接着，从资料包中获取2013年全国卷Ⅰ文科第10题（证据ID：doc-009920）的边长b值。在该题中，通过余弦定理解得b=5，这是锐角三角形中由角度条件和边长条件推导出的边长。\",\n    \"evidence_ids\": [\n      \"doc-009920\"\n    ]\n  },\n  {\n    \"text\": \"然后，从资料包中获取2016年天津文科卷第13题（证据ID：doc-011120）的弦段CE长度。在该题中，通过相交弦定理和几何计算，最终求得CE的长度为$\\\\dfrac{2\\\\sqrt{3}}{3}$。\",\n    \"evidence_ids\": [\n      \"doc-011120\"\n    ]\n  },\n  {\n    \"text\": \"将提取的三个数据代入表达式 $bq^2 + CE^2$ 中进行计算。其中，$b=5$，$q=-2$，$CE=\\\\dfrac{2\\\\sqrt{3}}{3}$。首先计算 $q^2 = (-2)^2 = 4$，然后计算 $bq^2 = 5 \\\\times 4 = 20$。再计算 $CE^2 = \\\\left(\\\\dfrac{2\\\\sqrt{3}}{3}\\\\right)^2 = \\\\dfrac{4 \\\\times 3}{9} = \\\\dfrac{12}{9} = \\\\dfrac{4}{3}$。最终结果为 $20 + \\\\dfrac{4}{3} = \\\\dfrac{64}{3}$。\",\n    \"evidence_ids\": []\n  }\n]\n```",
+                "finish_reason": "stop",
+                "input_audit": {
+                  "reference_context": "[1] 证据 ID：doc-009920 | 类型：题目 | 来源：gaokao/2013/2013_数学真题_全国1文_含解析.md\n【题目】已知锐角 $\\triangle ABC$ 的内角 $A,B,C$ 的对边分别为 $a,b,c$，$23\\cos^2A+\\cos2A=0$，$a=7$，$c=6$，则 $b=$（　　）\n\n（A）$10$　　（B）$9$　　（C）$8$　　（D）$5$\n【解析】由 $\\cos2A=2\\cos^2A-1$ 得 $\\cos A=1/5$。再由余弦定理\n\n$$\n\\frac{b^2+6^2-7^2}{2\\cdot b\\cdot6}=\\frac15,\n$$\n\n解得正根 $b=5$，选 D。\n【答案】D\n\n[2] 证据 ID：doc-011120 | 类型：题目 | 来源：gaokao/2016/2016_数学真题_天津文_含解析.md\n【题目】如图，\\(AB\\) 是圆的直径，弦 \\(CD\\) 与 \\(AB\\) 相交于点 \\(E\\)，\\(BE=2AE=2\\)，\\(BD=ED\\)，则线段 \\(CE\\) 的长为 \\(\\underline{\\qquad}\\)。\n\n题图：圆\n【解析】由 \\(BE=2AE=2\\) 得 \\(AE=1\\)、\\(BE=2\\)，故 \\(AB=3\\)、圆的半径 \\(R=\\dfrac{3}{2}\\)。以圆心为原点、\\(AB\\) 所在直线为 \\(x\\) 轴：\\(A\\left(-\\dfrac{3}{2},0\\right)\\)、\\(B\\left(\\dfrac{3}{2},0\\right)\\)、\\(E\\left(-\\dfrac{1}{2},0\\right)\\)。\n\n由 \\(BD=ED\\)，点 \\(D\\) 在线段 \\(EB\\) 的垂直平分线 \\(x=\\dfrac{1}{2}\\) 上；又 \\(D\\) 在圆上：\\(\\left(\\dfrac{1}{2}\\right)^{2}+y_{D}^{2}=\\left(\\dfrac{3}{2}\\right)^{2}\\)，得 \\(|y_{D}|=\\sqrt{2}\\)，故\n\n\\[\nED=\\sqrt{\\left(\\dfrac{1}{2}+\\dfrac{1}{2}\\right)^{2}+(\\sqrt{2})^{2}}=\\sqrt{3}.\n\\]\n\n由相交弦定理（\\(E\\) 为弦 \\(AB\\) 与弦 \\(CD\\) 的交点）：\\(EA\\cdot EB=EC\\cdot ED\\)，即 \\(1\\times 2=EC\\times\\sqrt{3}\\)，故 \\(CE=\\dfrac{2}{\\sqrt{3}}=\\dfrac{2\\sqrt{3}}{3}\\)。\n【答案】\\(\\dfrac{2\\sqrt{3}}{3}\\)",
+                  "long_packet": {
+                    "case_id": "O-LC-01",
+                    "packet_occurrences": 1,
+                    "packet_sha256": "bc977be186bc0ce42059c9aa4b4d15c4a28e954ee2447b85fcff3acddb8223b0",
+                    "packet_start_char": 4412,
+                    "messages": [
+                      {
+                        "role": "system",
+                        "chars": 3248
+                      },
+                      {
+                        "role": "user",
+                        "chars": 58277
+                      }
+                    ],
+                    "message_chars_including_separator": 61526,
+                    "anchors": [
+                      {
+                        "position": "front",
+                        "id": "doc-009906",
+                        "locator": "O-LC-01-008",
+                        "char_offset": 8446,
+                        "char_fraction": 0.1373,
+                        "fingerprint_outside_packet": false
+                      },
+                      {
+                        "position": "middle",
+                        "id": "doc-009920",
+                        "locator": "O-LC-01-041",
+                        "char_offset": 33055,
+                        "char_fraction": 0.5373,
+                        "fingerprint_outside_packet": true
+                      },
+                      {
+                        "position": "end",
+                        "id": "doc-011120",
+                        "locator": "O-LC-01-074",
+                        "char_offset": 56787,
+                        "char_fraction": 0.923,
+                        "fingerprint_outside_packet": true
+                      }
+                    ]
+                  }
+                }
+              },
+              {
+                "elapsed_ms": 147087.07,
+                "model": "qwen3-4b-instruct-2507-q4_k_m",
+                "prompt_tokens": 40939,
+                "completion_tokens": 974,
+                "response_text": "```json\n[\n  {\n    \"text\": \"根据学生问题，需从指定真题资料中提取数据并计算表达式 $bq^2 + CE^2$。首先，从资料包中提取各题目的关键数据：\\n\\n- **A项**：取2012年陕西卷第17题（证据ID：doc-009906）中等比数列的公比 $q$。该题中，已知 $a_5, a_3, a_4$ 成等差数列，且数列为等比数列，公比 $q \\\\ne 1$。由条件 $2a_3 = a_5 + a_4$，代入通项公式得 $2a_1q^2 = a_1q^4 + a_1q^3$，化简得 $q^2 + q - 2 = 0$，解得 $q = 1$ 或 $q = -2$。因 $q \\\\ne 1$，故 $q = -2$。\\n\\n- **B项**：取2013年全国卷Ⅰ文科第10题（证据ID：doc-009920）中锐角三角形的边长 $b$。题设条件为 $23\\\\cos^2 A + \\\\cos 2A = 0$，由 $\\\\cos 2A = 2\\\\cos^2 A - 1$，代入得 $23\\\\cos^2 A + 2\\\\cos^2 A - 1 = 0$，即 $25\\\\cos^2 A = 1$，解得 $\\\\cos A = \\\\pm \\\\frac{1}{5}$。因三角形为锐角，故 $\\\\cos A = \\\\frac{1}{5}$。由余弦定理 $\\\\frac{b^2 + c^2 - a^2}{2bc} = \\\\cos A$，代入 $a=7, c=6, \\\\cos A = \\\\frac{1}{5}$，解得 $b = 5$。\\n\\n- **C项**：取2016年天津文科卷第13题（证据ID：doc-011120）中弦段 $CE$ 的长度。题设中 $BE = 2AE = 2$，故 $AE = 1, BE = 2$，$AB = 3$，圆半径 $R = \\\\frac{3}{2}$。以圆心为原点，$A(-\\\\frac{3}{2}, 0)$，$B(\\\\frac{3}{2}, 0)$，$E(-\\\\frac{1}{2}, 0)$。由 $BD = ED$，点 $D$ 在 $EB$ 的垂直平分线 $x = \\\\frac{1}{2}$ 上，代入圆方程得 $|y_D| = \\\\sqrt{2}$，故 $ED = \\\\sqrt{3}$。由相交弦定理 $EA \\\\cdot EB = EC \\\\cdot ED$，即 $1 \\\\times 2 = EC \\\\cdot \\\\sqrt{3}$，解得 $CE = \\\\frac{2}{\\\\sqrt{3}} = \\\\frac{2\\\\sqrt{3}}{3}$。\\n\\n将上述数据代入表达式 $bq^2 + CE^2$：\\n\\n- $b = 5$，$q = -2$，故 $bq^2 = 5 \\\\times (-2)^2 = 5 \\\\times 4 = 20$；\\n- $CE = \\\\frac{2\\\\sqrt{3}}{3}$，故 $CE^2 = \\\\left(\\\\frac{2\\\\sqrt{3}}{3}\\\\right)^2 = \\\\frac{4 \\\\times 3}{9} = \\\\frac{12}{9} = \\\\frac{4}{3}$；\\n- 总和为 $20 + \\\\frac{4}{3} = \\\\frac{60}{3} + \\\\frac{4}{3} = \\\\frac{64}{3}$。\\n\\n最终结果为 $\\\\frac{64}{3}$。\",\n    \"evidence_ids\": [\"doc-009906\", \"doc-009920\", \"doc-011120\"]\n  }\n]\n```",
+                "finish_reason": "stop",
+                "input_audit": {
+                  "reference_context": "[1] 证据 ID：doc-009920 | 类型：题目 | 来源：gaokao/2013/2013_数学真题_全国1文_含解析.md\n【题目】已知锐角 $\\triangle ABC$ 的内角 $A,B,C$ 的对边分别为 $a,b,c$，$23\\cos^2A+\\cos2A=0$，$a=7$，$c=6$，则 $b=$（　　）\n\n（A）$10$　　（B）$9$　　（C）$8$　　（D）$5$\n【解析】由 $\\cos2A=2\\cos^2A-1$ 得 $\\cos A=1/5$。再由余弦定理\n\n$$\n\\frac{b^2+6^2-7^2}{2\\cdot b\\cdot6}=\\frac15,\n$$\n\n解得正根 $b=5$，选 D。\n【答案】D\n\n[2] 证据 ID：doc-011120 | 类型：题目 | 来源：gaokao/2016/2016_数学真题_天津文_含解析.md\n【题目】如图，\\(AB\\) 是圆的直径，弦 \\(CD\\) 与 \\(AB\\) 相交于点 \\(E\\)，\\(BE=2AE=2\\)，\\(BD=ED\\)，则线段 \\(CE\\) 的长为 \\(\\underline{\\qquad}\\)。\n\n题图：圆\n【解析】由 \\(BE=2AE=2\\) 得 \\(AE=1\\)、\\(BE=2\\)，故 \\(AB=3\\)、圆的半径 \\(R=\\dfrac{3}{2}\\)。以圆心为原点、\\(AB\\) 所在直线为 \\(x\\) 轴：\\(A\\left(-\\dfrac{3}{2},0\\right)\\)、\\(B\\left(\\dfrac{3}{2},0\\right)\\)、\\(E\\left(-\\dfrac{1}{2},0\\right)\\)。\n\n由 \\(BD=ED\\)，点 \\(D\\) 在线段 \\(EB\\) 的垂直平分线 \\(x=\\dfrac{1}{2}\\) 上；又 \\(D\\) 在圆上：\\(\\left(\\dfrac{1}{2}\\right)^{2}+y_{D}^{2}=\\left(\\dfrac{3}{2}\\right)^{2}\\)，得 \\(|y_{D}|=\\sqrt{2}\\)，故\n\n\\[\nED=\\sqrt{\\left(\\dfrac{1}{2}+\\dfrac{1}{2}\\right)^{2}+(\\sqrt{2})^{2}}=\\sqrt{3}.\n\\]\n\n由相交弦定理（\\(E\\) 为弦 \\(AB\\) 与弦 \\(CD\\) 的交点）：\\(EA\\cdot EB=EC\\cdot ED\\)，即 \\(1\\times 2=EC\\times\\sqrt{3}\\)，故 \\(CE=\\dfrac{2}{\\sqrt{3}}=\\dfrac{2\\sqrt{3}}{3}\\)。\n【答案】\\(\\dfrac{2\\sqrt{3}}{3}\\)",
+                  "long_packet": {
+                    "case_id": "O-LC-01",
+                    "packet_occurrences": 1,
+                    "packet_sha256": "bc977be186bc0ce42059c9aa4b4d15c4a28e954ee2447b85fcff3acddb8223b0",
+                    "packet_start_char": 4451,
+                    "messages": [
+                      {
+                        "role": "system",
+                        "chars": 3287
+                      },
+                      {
+                        "role": "user",
+                        "chars": 58277
+                      }
+                    ],
+                    "message_chars_including_separator": 61565,
+                    "anchors": [
+                      {
+                        "position": "front",
+                        "id": "doc-009906",
+                        "locator": "O-LC-01-008",
+                        "char_offset": 8485,
+                        "char_fraction": 0.1378,
+                        "fingerprint_outside_packet": false
+                      },
+                      {
+                        "position": "middle",
+                        "id": "doc-009920",
+                        "locator": "O-LC-01-041",
+                        "char_offset": 33094,
+                        "char_fraction": 0.5375,
+                        "fingerprint_outside_packet": true
+                      },
+                      {
+                        "position": "end",
+                        "id": "doc-011120",
+                        "locator": "O-LC-01-074",
+                        "char_offset": 56826,
+                        "char_fraction": 0.923,
+                        "fingerprint_outside_packet": true
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "elapsed_ms": 244251.23,
+            "status": "error",
+            "http_status": 200,
+            "error": "Expected steps and next_question."
+          }
+        ]
+      }
+    },
+    "O-LC-02": {
+      "category": "long",
+      "arms": {
+        "current": [
+          {
+            "turn": 1,
+            "level_requested": 3,
+            "query": "我把资料包的三个量排成一列。A 用 2013 年辽宁文科卷第 9 题的三点定义，另规定 a=2 且直角在 B，求此时 b。B 用 2015 年全国卷Ⅱ文科第 20 题第一小问的椭圆，取长半轴的平方。C 用 2016 年全国卷Ⅰ理科第 5 题中 n 的取值范围，取它的上确界。求 A+B−C 的值。\n\n按 A、B、C 分别写取自资料包的条目编号、必要数据与推导，再计算组合式。",
+            "retrieval_ms": 36.86,
+            "retrieved": [
+              {
+                "id": "doc-010185",
+                "source": "gaokao/2013/2013_数学真题_辽宁文_含解析.md",
+                "year": "2013",
+                "exam": "辽宁卷"
+              },
+              {
+                "id": "doc-010431",
+                "source": "gaokao/2015/2015_数学真题_全国2文_含解析.md",
+                "year": "2015",
+                "exam": "全国2文"
+              },
+              {
+                "id": "doc-010910",
+                "source": "gaokao/2016/2016_数学真题_全国1理_含解析.md",
+                "year": "2016",
+                "exam": "全国1理"
+              }
+            ],
+            "completions": [
+              {
+                "elapsed_ms": 168378.08,
+                "model": "qwen3-4b-instruct-2507-q4_k_m",
+                "prompt_tokens": 41053,
+                "completion_tokens": 1162,
+                "response_text": "[{\"text\":\"根据学生要求，先处理 A 项：\\n\\nA 项来自【条目 O-LC-02-009｜doc-009294｜2013 辽宁卷 第9题｜gaokao/2013/2013_数学真题_辽宁文_含解析.md】，题目已知点 $O(0,0)$，$A(0,b)$，$B(a,a^3)$，若 $\\\\triangle OAB$ 为直角三角形，求 $b$ 的值。\\n\\n学生特别规定：$a=2$，且直角在点 $B$。\\n\\n根据题面解析，当直角在 $B$ 时，向量 $\\\\overrightarrow{BA} \\\\cdot \\\\overrightarrow{BO} = 0$，计算得 $b - a^3 = \\\\dfrac{1}{a}$，即 $b = a^3 + \\\\dfrac{1}{a}$。\\n\\n代入 $a = 2$，得：\\n$$\\nb = 2^3 + \\\\dfrac{1}{2} = 8 + 0.5 = 8.5\\n$$\\n\\n因此，A 项的值为 $8.5$。\",\"evidence_ids\":[\"doc-009294\"]},{\"text\":\"B 项来自【条目 O-LC-02-031｜doc-010431｜2015 全国2文 第20题｜gaokao/2015/2015_数学真题_全国2文_含解析.md】，题目中椭圆 $C: \\\\dfrac{x^2}{a^2} + \\\\dfrac{y^2}{b^2} = 1$，离心率 $e = \\\\dfrac{\\\\sqrt{2}}{2}$，点 $(2, \\\\sqrt{2})$ 在椭圆上。\\n\\n求椭圆的方程，即求 $a^2$ 和 $b^2$，但学生要求的是长半轴的平方，即 $a^2$。\\n\\n解析中给出：$e^2 = 1 - \\\\dfrac{b^2}{a^2} = \\\\dfrac{1}{2}$，所以 $\\\\dfrac{b^2}{a^2} = \\\\dfrac{1}{2}$，即 $b^2 = \\\\dfrac{a^2}{2}$。\\n\\n代入点 $(2, \\\\sqrt{2})$：$\\\\dfrac{4}{a^2} + \\\\dfrac{2}{b^2} = 1$，代入 $b^2 = \\\\dfrac{a^2}{2}$ 得：\\n$$\\n\\\\dfrac{4}{a^2} + \\\\dfrac{2}{a^2/2} = \\\\dfrac{4}{a^2} + \\\\dfrac{4}{a^2} = \\\\dfrac{8}{a^2} = 1\\n$$\\n\\n解得 $a^2 = 8$。\\n\\n因此，B 项的值为 $8$。\",\"evidence_ids\":[\"doc-010431\"]},{\"text\":\"C 项来自【条目 O-LC-02-058｜doc-009588｜2016 全国1理 第5题｜gaokao/2016/2016_数学真题_全国1理_含解析.md】，题目中方程 $\\\\dfrac{x^2}{m^2+n} - \\\\dfrac{y^2}{3m^2-n} = 1$ 表示双曲线，且两焦点间距离为 4，求 $n$ 的取值范围。\\n\\n解析中给出：$c^2 = a^2 + b^2 = 4m^2$，焦点距离为 4，故 $2c = 4$，$m^2 = 1$。\\n\\n双曲线成立要求 $a^2 > 0$，$b^2 > 0$，即 $m^2 + n > 0$，$3m^2 - n > 0$。代入 $m^2 = 1$ 得：\\n$$\\n1 + n > 0 \\\\quad \\\\text{且} \\\\quad 3 - n > 0\\n$$\\n\\n即 $n > -1$ 且 $n < 3$，所以 $n \\\\in (-1, 3)$。\\n\\nC 项要求取上确界，即 $n$ 的上确界为 $3$。\\n\\n因此，C 项的值为 $3$。\",\"evidence_ids\":[\"doc-009588\"]},{\"text\":\"计算 A + B − C：\\n\\nA = 8.5，B = 8，C = 3。\\n\\nA + B − C = 8.5 + 8 − 3 = 13.5。\\n\\n最终结果为 $13.5$。\",\"evidence_ids\":[]}],\"next_question\":\"\"}",
+                "finish_reason": "stop",
+                "input_audit": {
+                  "reference_context": "[1] 证据 ID：doc-010185 | 类型：题目 | 来源：gaokao/2013/2013_数学真题_辽宁文_含解析.md\n【题目】已知点 $O(0,0)$，$A(0,b)$，$B(a,a^3)$。若 $\\triangle OAB$ 为直角三角形，则必有（　　）\n\n（A）$b=a^3$；（B）$b=a^3+\\dfrac1a$；（C）$(b-a^3)\\left(b-a^3-\\dfrac1a\\right)=0$；（D）$\\left|b-a^3\\right|+\\left|b-a^3-\\dfrac1a\\right|=0$。\n【解析】$$\\overrightarrow{OA}=(0,b),\\quad \\overrightarrow{OB}=(a,a^3),\\quad \\overrightarrow{AB}=(a,a^3-b).$$\n分别讨论直角顶点（$a\\neq0$，$b\\neq0$，否则三角形退化）：\n\n- 若直角在 $O$：$\\overrightarrow{OA}\\cdot\\overrightarrow{OB}=ba^3=0$，得 $b=0$，退化，舍去；\n- 若直角在 $A$：$\\overrightarrow{AO}\\cdot\\overrightarrow{AB}=(0,-b)\\cdot(a,a^3-b)=-b(a^3-b)=0$，得 $b=a^3$；\n- 若直角在 $B$：$\\overrightarrow{BA}\\cdot\\overrightarrow{BO}=(-a,b-a^3)\\cdot(-a,-a^3)=a^2-a^3(b-a^3)=0$，即 $b-a^3=\\dfrac1a$。\n\n故必有\n$$(b-a^3)\\left(b-a^3-\\frac1a\\right)=0.$$\n选 C。\n【答案】C。\n\n[2] 证据 ID：doc-010431 | 类型：题目 | 来源：gaokao/2015/2015_数学真题_全国2文_含解析.md\n【题目】已知椭圆 $C:\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1$（$a>b>0$）的离心率为 $\\dfrac{\\sqrt2}2$，点 $(2,\\sqrt2)$ 在 $C$ 上。\n\n(1) 求 $C$ 的方程； \n(2) 直线 $l$ 不经过原点 $O$，且不平行于坐标轴，$l$ 与 $C$ 有两个交点 $A,B$，线段 $AB$ 中点为 $M$，证明：直线 $OM$ 的斜率与直线 $l$ 的斜率乘积为定值。\n【解析】#### (1)\n\n$e^2=1-b^2/a^2=1/2$，所以 $b^2=a^2/2$。代入 $(2,\\sqrt2)$：$4/a^2+2/b^2=8/a^2=1$，故 $C:x^2/8+y^2/4=1$。\n\n#### (2)\n\n设 $A=(x_1,y_1),B=(x_2,y_2),M=(x_m,y_m)$，由两点椭圆方程相减，$x_m(x_1-x_2)/4+y_m(y_1-y_2)/2=0$。令直线 $l$ 斜率 $k=(y_1-y_2)/(x_1-x_2)$，则 $x_m/4+k y_m/2=0$，即 $k\\cdot(y_m/x_m)=-1/2$。在所给非原点、非坐标轴平行条件下相关斜率有定义，故定值为 $-1/2$。\n【答案】（1）：$\\frac{x^2}{8}+\\frac{y^2}{4}=1$\n\n[3] 证据 ID：doc-010910 | 类型：题目 | 来源：gaokao/2016/2016_数学真题_全国1理_含解析.md\n【题目】已知方程 $\\dfrac{x^2}{m^2+n}-\\dfrac{y^2}{3m^2-n}=1$ 表示双曲线，且该双曲线两焦点间的距离为 $4$，则 $n$ 的取值范围是（　）\n\n (A) $(-1,3)$　(B) $(-1,\\sqrt3)$　(C) $(0,3)$　(D) $(0,\\sqrt3)$\n【解析】令双曲线两分母分别为 \\(a^2=m^2+n\\)、\\(b^2=3m^2-n\\)。双曲线成立要求 \\(a^2,b^2>0\\)，且 \\(c^2=a^2+b^2=4m^2\\)。焦点间距离为 4，即 \\(2c=4\\)，所以 \\(m^2=1\\)。代入两分母的正值条件，得 \\(-1<n<3\\)，故选 A。\n【答案】A，\\((-1,3)\\)",
+                  "long_packet": {
+                    "case_id": "O-LC-02",
+                    "packet_occurrences": 1,
+                    "packet_sha256": "d4bd16d1a3d7c188c432bb056e11663adc0d0f32dbf72e2100cf36af293f987a",
+                    "packet_start_char": 5080,
+                    "messages": [
+                      {
+                        "role": "system",
+                        "chars": 3249
+                      },
+                      {
+                        "role": "user",
+                        "chars": 59773
+                      }
+                    ],
+                    "message_chars_including_separator": 63023,
+                    "anchors": [
+                      {
+                        "position": "front",
+                        "id": "doc-010185",
+                        "locator": "O-LC-02-009",
+                        "char_offset": 9321,
+                        "char_fraction": 0.1479,
+                        "fingerprint_outside_packet": true
+                      },
+                      {
+                        "position": "middle",
+                        "id": "doc-010431",
+                        "locator": "O-LC-02-031",
+                        "char_offset": 35738,
+                        "char_fraction": 0.5671,
+                        "fingerprint_outside_packet": true
+                      },
+                      {
+                        "position": "end",
+                        "id": "doc-010910",
+                        "locator": "O-LC-02-058",
+                        "char_offset": 59384,
+                        "char_fraction": 0.9423,
+                        "fingerprint_outside_packet": true
+                      }
+                    ]
+                  }
+                }
+              },
+              {
+                "elapsed_ms": 138771.73,
+                "model": "qwen3-4b-instruct-2507-q4_k_m",
+                "prompt_tokens": 41076,
+                "completion_tokens": 919,
+                "response_text": "[{\"text\":\"根据学生问题，需要分别处理三个独立部分 A、B、C，每个部分均取自指定真题资料，进行数据提取与推导，最后计算 A+B−C 的值。\",\"evidence_ids\":[]},{\"text\":\"A 部分：取自资料包条目 O-LC-02-009（doc-010185），即 2013 年辽宁文科卷第 9 题。题目中给出点 $O(0,0)$，$A(0,b)$，$B(a,a^3)$，要求三角形 $\\\\triangle OAB$ 为直角三角形时，求 $b$ 的值。学生特别规定 $a=2$，且直角在点 $B$。根据资料解析，当直角在 $B$ 时，有 $b - a^3 = \\\\dfrac{1}{a}$。代入 $a=2$，得 $b - 8 = \\\\dfrac{1}{2}$，解得 $b = 8.5$。因此，A 部分的值为 $b = 8.5$。\",\"evidence_ids\":[\"doc-010185\"]},{\"text\":\"B 部分：取自资料包条目 O-LC-02-031（doc-010431），即 2015 年全国卷Ⅱ文科第 20 题。题目中椭圆方程为 $\\\\dfrac{x^2}{a^2} + \\\\dfrac{y^2}{b^2} = 1$，离心率 $e = \\\\dfrac{\\\\sqrt{2}}{2}$，点 $(2,\\\\sqrt{2})$ 在椭圆上。第一问要求求椭圆方程。由离心率 $e^2 = 1 - \\\\dfrac{b^2}{a^2} = \\\\dfrac{1}{2}$，得 $b^2 = \\\\dfrac{a^2}{2}$。代入点 $(2,\\\\sqrt{2})$ 得 $\\\\dfrac{4}{a^2} + \\\\dfrac{2}{b^2} = 1$，解得 $a^2 = 8$，$b^2 = 4$。因此，B �部分取长半轴的平方，即 $a^2 = 8$。\",\"evidence_ids\":[\"doc-010431\"]},{\"text\":\"C 部分：取自资料包条目 O-LC-02-058（doc-010910），即 2016 年全国卷Ⅰ理科第 5 题。题目中双曲线方程为 $\\\\dfrac{x^2}{m^2+n} - \\\\dfrac{y^2}{3m^2-n} = 1$，表示双曲线，且两焦点距离为 4。解析中得出 $c^2 = 4m^2$，$2c = 4$，故 $m^2 = 1$。双曲线成立要求 $a^2 = m^2 + n > 0$，$b^2 = 3m^2 - n > 0$，代入 $m^2 = 1$ 得 $-1 < n < 3$。因此，$n$ 的取值范围是 $(-1, 3)$，其上确界为 3。故 C �部分的值为 3。\",\"evidence_ids\":[\"doc-010910\"]},{\"text\":\"将 A、B、C 的值代入组合式 $A + B - C$：A 部分为 $b = 8.5$，B 部分为 $a^2 = 8$，C 部分为 $3$。因此，$A + B - C = 8.5 + 8 - 3 = 13.5$。最终结果为 $13.5$。\",\"evidence_ids\":[]},{\"text\":\"\",\"next_question\":\"\"}]",
+                "finish_reason": "stop",
+                "input_audit": {
+                  "reference_context": "[1] 证据 ID：doc-010185 | 类型：题目 | 来源：gaokao/2013/2013_数学真题_辽宁文_含解析.md\n【题目】已知点 $O(0,0)$，$A(0,b)$，$B(a,a^3)$。若 $\\triangle OAB$ 为直角三角形，则必有（　　）\n\n（A）$b=a^3$；（B）$b=a^3+\\dfrac1a$；（C）$(b-a^3)\\left(b-a^3-\\dfrac1a\\right)=0$；（D）$\\left|b-a^3\\right|+\\left|b-a^3-\\dfrac1a\\right|=0$。\n【解析】$$\\overrightarrow{OA}=(0,b),\\quad \\overrightarrow{OB}=(a,a^3),\\quad \\overrightarrow{AB}=(a,a^3-b).$$\n分别讨论直角顶点（$a\\neq0$，$b\\neq0$，否则三角形退化）：\n\n- 若直角在 $O$：$\\overrightarrow{OA}\\cdot\\overrightarrow{OB}=ba^3=0$，得 $b=0$，退化，舍去；\n- 若直角在 $A$：$\\overrightarrow{AO}\\cdot\\overrightarrow{AB}=(0,-b)\\cdot(a,a^3-b)=-b(a^3-b)=0$，得 $b=a^3$；\n- 若直角在 $B$：$\\overrightarrow{BA}\\cdot\\overrightarrow{BO}=(-a,b-a^3)\\cdot(-a,-a^3)=a^2-a^3(b-a^3)=0$，即 $b-a^3=\\dfrac1a$。\n\n故必有\n$$(b-a^3)\\left(b-a^3-\\frac1a\\right)=0.$$\n选 C。\n【答案】C。\n\n[2] 证据 ID：doc-010431 | 类型：题目 | 来源：gaokao/2015/2015_数学真题_全国2文_含解析.md\n【题目】已知椭圆 $C:\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1$（$a>b>0$）的离心率为 $\\dfrac{\\sqrt2}2$，点 $(2,\\sqrt2)$ 在 $C$ 上。\n\n(1) 求 $C$ 的方程； \n(2) 直线 $l$ 不经过原点 $O$，且不平行于坐标轴，$l$ 与 $C$ 有两个交点 $A,B$，线段 $AB$ 中点为 $M$，证明：直线 $OM$ 的斜率与直线 $l$ 的斜率乘积为定值。\n【解析】#### (1)\n\n$e^2=1-b^2/a^2=1/2$，所以 $b^2=a^2/2$。代入 $(2,\\sqrt2)$：$4/a^2+2/b^2=8/a^2=1$，故 $C:x^2/8+y^2/4=1$。\n\n#### (2)\n\n设 $A=(x_1,y_1),B=(x_2,y_2),M=(x_m,y_m)$，由两点椭圆方程相减，$x_m(x_1-x_2)/4+y_m(y_1-y_2)/2=0$。令直线 $l$ 斜率 $k=(y_1-y_2)/(x_1-x_2)$，则 $x_m/4+k y_m/2=0$，即 $k\\cdot(y_m/x_m)=-1/2$。在所给非原点、非坐标轴平行条件下相关斜率有定义，故定值为 $-1/2$。\n【答案】（1）：$\\frac{x^2}{8}+\\frac{y^2}{4}=1$\n\n[3] 证据 ID：doc-010910 | 类型：题目 | 来源：gaokao/2016/2016_数学真题_全国1理_含解析.md\n【题目】已知方程 $\\dfrac{x^2}{m^2+n}-\\dfrac{y^2}{3m^2-n}=1$ 表示双曲线，且该双曲线两焦点间的距离为 $4$，则 $n$ 的取值范围是（　）\n\n (A) $(-1,3)$　(B) $(-1,\\sqrt3)$　(C) $(0,3)$　(D) $(0,\\sqrt3)$\n【解析】令双曲线两分母分别为 \\(a^2=m^2+n\\)、\\(b^2=3m^2-n\\)。双曲线成立要求 \\(a^2,b^2>0\\)，且 \\(c^2=a^2+b^2=4m^2\\)。焦点间距离为 4，即 \\(2c=4\\)，所以 \\(m^2=1\\)。代入两分母的正值条件，得 \\(-1<n<3\\)，故选 A。\n【答案】A，\\((-1,3)\\)",
+                  "long_packet": {
+                    "case_id": "O-LC-02",
+                    "packet_occurrences": 1,
+                    "packet_sha256": "d4bd16d1a3d7c188c432bb056e11663adc0d0f32dbf72e2100cf36af293f987a",
+                    "packet_start_char": 5119,
+                    "messages": [
+                      {
+                        "role": "system",
+                        "chars": 3288
+                      },
+                      {
+                        "role": "user",
+                        "chars": 59773
+                      }
+                    ],
+                    "message_chars_including_separator": 63062,
+                    "anchors": [
+                      {
+                        "position": "front",
+                        "id": "doc-010185",
+                        "locator": "O-LC-02-009",
+                        "char_offset": 9360,
+                        "char_fraction": 0.1484,
+                        "fingerprint_outside_packet": true
+                      },
+                      {
+                        "position": "middle",
+                        "id": "doc-010431",
+                        "locator": "O-LC-02-031",
+                        "char_offset": 35777,
+                        "char_fraction": 0.5673,
+                        "fingerprint_outside_packet": true
+                      },
+                      {
+                        "position": "end",
+                        "id": "doc-010910",
+                        "locator": "O-LC-02-058",
+                        "char_offset": 59423,
+                        "char_fraction": 0.9423,
+                        "fingerprint_outside_packet": true
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "elapsed_ms": 307192.87,
+            "status": "error",
+            "http_status": 200,
+            "error": "Expected steps and next_question."
+          }
+        ]
+      }
+    }
+  }
+}

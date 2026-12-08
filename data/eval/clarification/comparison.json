@@ -1,0 +1,46 @@
+{
+  "settings": {
+    "source_cases_sha256": "e9889cd908d4c82542d36859c6976a11722bec9ab4cded3444409660db72ac67",
+    "followups_sha256": "0177051093bb6bc9e8755c3fd1aa908a516062f3361dc9cb677682816cbd81e7",
+    "before_results_sha256": "6c6921efb13544b9b907fb12ec30f55d80bd5a712090700b20b3fe3a861c6956",
+    "corpus_sha256": "7b706d59107fc889fbdec9b8ba99338922e650b6697c369722fa5cf4adaca7a4",
+    "retrieval": "hybrid",
+    "requested_model": "deepseek-chat",
+    "temperature": 0.3,
+    "sympy": false,
+    "embedding_precision": "bfloat16_autocast",
+    "retrieval_sha256": {
+      "src/rag/retriever.py": "6f1c2adf8a36369f29da0d0ec1bb3bf12a9e4e977b2875f931ea6c556787d31d",
+      "src/rag/hybrid.py": "c73d85f39bf9edc75bcc42a2f1881805dc64bf9e1aaf8da0b3767643d4265e05"
+    },
+    "teaching_sha256": {
+      "src/api/main.py": "b0026345a9c45f258e523e882257cc9eab9544ec5e915d9bb116b4ead768a204",
+      "src/rag/generator.py": "91dd4e3dbd9458e7d2417c8d9cdd5c0cc16346b68fee9fe63f101f55e196c6d5",
+      "src/rag/prompts.py": "f87a22feb87953b43ecb1cde71af6fd5ebd1954f117b9e6831791850490dbb83",
+      "src/rag/teaching.py": "c4a3765bf2cb3ed1ac277f843857cac12501f965167707fe7f7b90d3c1beb8cc"
+    }
+  },
+  "items": {
+    "MISSING-01": {
+      "before_first_answer": "第1步：先核对已知条件：题目文字只给出“圆与直线 \\(\\ell\\) 相切于 \\(T\\)”，以及 \\(AB=6\\)、\\(AC=8\\)，但点 \\(A,B,C\\) 与切点 \\(T\\) 的位置关系、\\(A,B,C\\) 是否共线、\\(AB\\) 与 \\(AC\\) 是否在同一直线上、\\(\\angle ATB\\) 中 \\(A,B\\) 是否在圆上等信息均未说明。因此目前无法唯一确定 \\(\\angle ATB\\)。\n\n第2步：若按常见图形猜测：\\(A\\) 在圆外，\\(AB\\) 与 \\(AC\\) 是过 \\(A\\) 的两条割线，分别交圆于 \\(B\\) 和 \\(C\\)（或 \\(B,C\\) 为切点以外的交点），则仅由 \\(AB=6\\)、\\(AC=8\\) 仍不能确定 \\(\\angle ATB\\)，因为圆的大小和 \\(A\\) 到圆心的距离未给出。\n\n第3步：若进一步假设 \\(A,B,C\\) 共线且 \\(B,C\\) 在圆上，则 \\(AB=6\\)、\\(AC=8\\) 只能确定 \\(BC=2\\) 或 \\(14\\)（取决于 \\(B,C\\) 在 \\(A\\) 的同侧或异侧），仍缺少圆半径或 \\(AT\\) 的长度，\\(\\angle ATB\\) 仍不唯一。\n\n第4步：结论：仅凭当前文字条件不能求出 \\(\\angle ATB\\)。需要补充图形信息，例如 \\(A,B,C\\) 的位置关系、哪些点在圆上、\\(AB\\) 与 \\(AC\\) 是否共线、\\(AT\\) 是否为切线等。",
+      "after_question": "题目文字只给出 AB=6、AC=8，但 A、B、C 三点与切点 T、切线 ℓ 的位置关系没有说明；请补充：A、B、C 分别在哪里（例如是否在圆上、是否在切线上），以及 T 与这些点的连线关系，最好上传题图或完整描述图形？",
+      "after_first_steps": 0,
+      "followup_answer": "第1步：由题意，$AB$ 是圆的直径，$T$ 是圆上异于 $A,B$ 的点。根据圆周角定理，直径所对的圆周角是直角，因此 $\\angle ATB=90^\\circ$。\n\n第2步：题中 $AC=8$ 以及点 $C$ 与所求角无关，不影响 $\\angle ATB$ 的大小；$AB=6$ 只是直径长度，也不改变直角结论。",
+      "expected_followup": "由直径所对圆周角为直角，得 ∠ATB=90°。"
+    },
+    "MISSING-02": {
+      "before_first_answer": "第1步：设事件 \\(A\\) 表示“抽到的产品来自 A 厂”，\\(B\\) 表示“抽到的产品来自 B 厂”，\\(D\\) 表示“抽到的产品不合格”。由“等概率抽一件”可知先验概率 \\(P(A)=P(B)=\\frac12\\)。\n\n第2步：由题意，两厂的不合格率分别为 \\(P(D\\mid A)=\\frac{1}{50}\\)，\\(P(D\\mid B)=\\frac{1}{20}\\)。\n\n第3步：已知抽到不合格品，要求它来自 A 厂的概率，即求条件概率 \\(P(A\\mid D)\\)。由贝叶斯公式：\\[P(A\\mid D)=\\frac{P(A)P(D\\mid A)}{P(A)P(D\\mid A)+P(B)P(D\\mid B)}.\\]\n\n第4步：代入数值：\\[P(A\\mid D)=\\frac{\\frac12\\cdot\\frac{1}{50}}{\\frac12\\cdot\\frac{1}{50}+\\frac12\\cdot\\frac{1}{20}}=\\frac{\\frac{1}{100}}{\\frac{1}{100}+\\frac{1}{40}}.\\]\n\n第5步：化简分母：\\(\\frac{1}{100}+\\frac{1}{40}=\\frac{2}{200}+\\frac{5}{200}=\\frac{7}{200}\\)，所以 \\[P(A\\mid D)=\\frac{\\frac{1}{100}}{\\frac{7}{200}}=\\frac{1}{100}\\cdot\\frac{200}{7}=\\frac{2}{7}.\\]\n\n第6步：结论：在发现产品不合格的条件下，它来自 A 厂的概率为 \\(\\frac{2}{7}\\)（约为 \\(0.286\\)）。",
+      "after_question": "这批货中 A、B 两厂的产品各占多少比例（或各有多少件）？",
+      "after_first_steps": 0,
+      "followup_answer": "第1步：设事件 \\(A\\) 表示抽到的是 A 厂产品，\\(B\\) 表示抽到的是 B 厂产品，\\(D\\) 表示抽到不合格品。由 A、B 件数之比为 \\(3:2\\)，等概率抽取一件时，先验概率为 \\(P(A)=\\frac{3}{5}\\)，\\(P(B)=\\frac{2}{5}\\)。\n\n第2步：题给不合格率：\\(P(D\\mid A)=\\frac{1}{50}\\)，\\(P(D\\mid B)=\\frac{1}{20}\\)。\n\n第3步：由全概率公式，抽到不合格品的概率为 \\(P(D)=P(A)P(D\\mid A)+P(B)P(D\\mid B)=\\frac{3}{5}\\cdot\\frac{1}{50}+\\frac{2}{5}\\cdot\\frac{1}{20}=\\frac{3}{250}+\\frac{1}{50}=\\frac{8}{250}=\\frac{4}{125}\\)。\n\n第4步：由贝叶斯公式，已知抽到不合格品，它来自 A 厂的概率为 \\(P(A\\mid D)=\\frac{P(A)P(D\\mid A)}{P(D)}=\\frac{\\frac{3}{250}}{\\frac{4}{125}}=\\frac{3}{250}\\cdot\\frac{125}{4}=\\frac{3}{8}\\)。",
+      "expected_followup": "先验分别为 3/5、2/5，对不合格事件用全概率，得来自 A 的后验概率 3/8。"
+    },
+    "MISSING-03": {
+      "before_first_answer": "第1步：先明确已知条件：底面是矩形，$AB=3$，$BC=4$，所以底面是 $3\\times4$ 的矩形。题目没有给出长方体的高 $AA_1$，因此空间对角线 $AC_1$ 与底面的夹角不能由这两个数唯一确定。\n\n第2步：设高 $AA_1=h$。因为 $CC_1\\perp$ 底面 $ABCD$，所以 $C_1$ 在底面上的投影是 $C$，于是 $AC_1$ 与底面所成的角就是 $\\angle C_1AC$。\n\n第3步：在底面矩形中，对角线 $AC=\\sqrt{AB^2+BC^2}=\\sqrt{3^2+4^2}=5$。在直角三角形 $ACC_1$ 中，$CC_1=h$，$AC=5$，所以 $\\tan\\angle C_1AC=\\dfrac{h}{5}$，即夹角 $\\theta=\\arctan\\dfrac{h}{5}$。\n\n第4步：由于 $h$ 未知，$\\theta$ 随 $h$ 变化：$h\\to0$ 时 $\\theta\\to0^\\circ$，$h$ 越大 $\\theta$ 越大。因此仅凭 $AB=3$、$BC=4$ 不能得到唯一的度数；需要补充高 $AA_1$（或 $AC_1$ 的长度、夹角等条件）才能确定。",
+      "after_question": "请问高 AA₁ 是多少？",
+      "after_first_steps": 0,
+      "followup_answer": "第1步：已知底面为矩形，$AB=3$，$BC=4$，高 $AA_1=5$。先求底面对角线 $AC$：由勾股定理 $AC=\\sqrt{AB^2+BC^2}=\\sqrt{3^2+4^2}=5$。\n\n第2步：空间对角线 $AC_1$ 在底面上的投影是 $AC$，且 $CC_1\\perp$ 底面，所以 $\\angle C_1AC$ 就是 $AC_1$ 与底面 $ABCD$ 所成的角。在直角三角形 $ACC_1$ 中，$CC_1=AA_1=5$，$AC=5$。\n\n第3步：于是 $\\tan\\angle C_1AC=\\dfrac{CC_1}{AC}=\\dfrac{5}{5}=1$，故 $\\angle C_1AC=45^\\circ$。\n\n第4步：核对：$AC_1=\\sqrt{AC^2+CC_1^2}=\\sqrt{25+25}=5\\sqrt2$，$\\cos45^\\circ=\\dfrac{AC}{AC_1}=\\dfrac{5}{5\\sqrt2}=\\dfrac{\\sqrt2}{2}$，一致。因此空间对角线 $AC_1$ 与底面 $ABCD$ 的锐夹角为 $45^\\circ$。",
+      "expected_followup": "底面投影长 AC=5，高也为 5，tanθ=1，所以锐角为 45°。"
+    }
+  }
+}

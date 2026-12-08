@@ -1,0 +1,90 @@
+{
+  "teaching_sha256": "1e4943d66680c6d7bc91ff40c539e8d2b98f2848e3fb4eb453835c13399645fe",
+  "matched": 4,
+  "total": 9,
+  "items": [
+    {
+      "id": "O-LC-02",
+      "parts": [
+        {
+          "expected_locator": "O-LC-02-009",
+          "expected_document": "doc-010185",
+          "candidates": [
+            "O-LC-02-009"
+          ],
+          "correct": true
+        },
+        {
+          "expected_locator": "O-LC-02-031",
+          "expected_document": "doc-010431",
+          "candidates": [],
+          "correct": false
+        },
+        {
+          "expected_locator": "O-LC-02-058",
+          "expected_document": "doc-010910",
+          "candidates": [],
+          "correct": false
+        }
+      ],
+      "resolved_in_order": [],
+      "complete": false
+    },
+    {
+      "id": "NLC-01",
+      "parts": [
+        {
+          "expected_locator": "NLC-01-006",
+          "expected_document": "doc-010231",
+          "candidates": [],
+          "correct": false
+        },
+        {
+          "expected_locator": "NLC-01-031",
+          "expected_document": "doc-012100",
+          "candidates": [
+            "NLC-01-031"
+          ],
+          "correct": true
+        },
+        {
+          "expected_locator": "NLC-01-063",
+          "expected_document": "doc-011864",
+          "candidates": [
+            "NLC-01-063"
+          ],
+          "correct": true
+        }
+      ],
+      "resolved_in_order": [],
+      "complete": false
+    },
+    {
+      "id": "NLC-02",
+      "parts": [
+        {
+          "expected_locator": "NLC-02-005",
+          "expected_document": "doc-010238",
+          "candidates": [],
+          "correct": false
+        },
+        {
+          "expected_locator": "NLC-02-041",
+          "expected_document": "doc-012093",
+          "candidates": [
+            "NLC-02-041"
+          ],
+          "correct": true
+        },
+        {
+          "expected_locator": "NLC-02-064",
+          "expected_document": "doc-007666",
+          "candidates": [],
+          "correct": false
+        }
+      ],
+      "resolved_in_order": [],
+      "complete": false
+    }
+  ]
+}

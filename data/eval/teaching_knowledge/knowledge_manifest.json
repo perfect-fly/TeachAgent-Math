@@ -1,0 +1,20 @@
+{
+  "query_sha256": "fc969c80b2958c62faa4c4dc096fa24183b7bf92dfd2863f2eb872c50fc1050e",
+  "base_corpus_sha256": "fdb04152ea407d13667a2f9a365d379ee90f395b97249a0c32364ba03c759d5d",
+  "corpus_sha256": "7b706d59107fc889fbdec9b8ba99338922e650b6697c369722fa5cf4adaca7a4",
+  "base_size": 12550,
+  "added": [
+    {
+      "id": "doc-012550",
+      "file": "variance-update.md",
+      "source_sha256": "63685ef777d0e56b628990610673eb6ed9e9a1da1070a3bce4aa6081b03bddb1",
+      "title": "方差更新与合并"
+    },
+    {
+      "id": "doc-012551",
+      "file": "bayes-source.md",
+      "source_sha256": "a76db262f4491842ef786c48ac0be05b6c18d7f87354662b85ab6b27a711120b",
+      "title": "条件概率与贝叶斯反推来源"
+    }
+  ]
+}

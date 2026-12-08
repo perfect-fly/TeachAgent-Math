@@ -1,0 +1,44 @@
+{
+  "responses_sha256": "3ff0122fb1459804c0a5646eb4568505f55f7730f325a967f1d87c88e590acb4",
+  "baseline_sha256": "31e854a5140d2268978604d5349ab6a631953bc7bb39b015e7b2945a49cbd2c4",
+  "retrieved_baseline": {
+    "v1": {
+      "target_documents": 8,
+      "target_documents_visible": 0,
+      "correct_step_citations": 0,
+      "final_answers_correct": 0
+    },
+    "current": {
+      "target_documents": 8,
+      "target_documents_visible": 0,
+      "correct_step_citations": 0,
+      "final_answers_correct": 0
+    }
+  },
+  "given_both_documents": {
+    "v1": {
+      "target_documents": 8,
+      "target_documents_visible": 8,
+      "conditions_correct": 8,
+      "subresults_correct": 8,
+      "correct_step_citations": 8,
+      "both_step_citations_correct": 4,
+      "final_answers_correct": 3,
+      "both_subresults_correct": 4,
+      "displayed": 4,
+      "at_output_limit": 3
+    },
+    "current": {
+      "target_documents": 8,
+      "target_documents_visible": 8,
+      "conditions_correct": 8,
+      "subresults_correct": 8,
+      "correct_step_citations": 8,
+      "both_step_citations_correct": 4,
+      "final_answers_correct": 4,
+      "both_subresults_correct": 4,
+      "displayed": 4,
+      "at_output_limit": 0
+    }
+  }
+}

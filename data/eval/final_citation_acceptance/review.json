@@ -1,0 +1,83 @@
+{
+  "cases_sha256": "5e02cc78ab9f7b90d903089b8a5d141ceaecaa5c228616578a2edd72d2ffd9d0",
+  "responses_sha256": "e6696c79ff59fd42b845bdea8e02fa829cf3a8dd3dad777f0e5a920398e9cbd3",
+  "items": [
+    {
+      "id": "CT-01",
+      "answer_correct": true,
+      "note": "取两套参数并正确算出标准化值 2 和 −1，相减得 3。",
+      "citations": [
+        {"step": "A", "evidence_id": "doc-012438", "support": "direct", "note": "第 1、2 步正确引用原先的均值和标准差，归为一对。"},
+        {"step": "B", "evidence_id": "doc-012438", "support": "direct", "note": "第 3、4 步正确引用推动出口后的样本均值和方差，归为一对。"},
+        {"step": "C", "evidence_id": "doc-012438", "support": "direct", "note": "第 5 步引用支持两项的基础参数，合成步重复挂源，超出预标必引项。"}
+      ]
+    },
+    {
+      "id": "CT-02",
+      "answer_correct": true,
+      "note": "正确算出 A 项 5556 米、B 项 150 米和 37.04 倍。",
+      "citations": [
+        {"step": "A", "evidence_id": "doc-010692", "support": "direct", "note": "第 1、2 步的方向与距离来自对应海测题，算出 3 海里。"},
+        {"step": "B", "evidence_id": "doc-010237", "support": "direct", "note": "第 3、4 步的角度与 BC 高度来自对应山高题，推出 MN 为 150 米。"},
+        {"step": "C", "evidence_id": "doc-010692", "support": "direct", "note": "第 5 步引用支持航线量的来源，合成步重复挂源，超出预标必引项。"},
+        {"step": "C", "evidence_id": "doc-010237", "support": "direct", "note": "第 5 步引用支持山高量的来源，合成步重复挂源，超出预标必引项。"}
+      ]
+    },
+    {
+      "id": "CT-03",
+      "answer_correct": false,
+      "note": "首次展示 A 项 260 件和原样本数 13，两个步骤均给出正确出处。B 的原题未进入参考资料，未计算最终增量。实际追问只要求青年教师层的抽样率，但缺项说明还提到了不必补的全校教师总数。",
+      "citations": [
+        {"step": "A", "evidence_id": "doc-010158", "support": "direct", "note": "第 1、2 步用三车间件数和丙车间抽样数推出 260 件、13 件。"}
+      ]
+    },
+    {
+      "id": "CT-04",
+      "answer_correct": true,
+      "note": "A 为不用现金的比例 0.40，B 为两种支付方式都用的比例 0.15。合并两类作为分母，得到 0.40/0.55=8/11。",
+      "citations": [
+        {"step": "A", "evidence_id": "doc-011574", "support": "direct", "note": "第 1 步从源题只用现金和两种方式都用的互斥比例正确取补集。"},
+        {"step": "B", "evidence_id": "doc-011574", "support": "direct", "note": "第 2 步正确引用两种方式都用的人群比例。"}
+      ]
+    },
+    {
+      "id": "CT-05",
+      "answer_correct": true,
+      "note": "两份资料各供一个分项，发车数 421、准点概率 12/13 和 7/8，预计相差 2105/104 班。",
+      "citations": [
+        {"step": "A", "evidence_id": "doc-011307", "support": "direct", "note": "第 1 步引用当月投放与损失量。"},
+        {"step": "B", "evidence_id": "doc-012244", "support": "direct", "note": "第 2 步引用列联表并正确换算准点频率。"}
+      ]
+    },
+    {
+      "id": "CT-06",
+      "answer_correct": false,
+      "note": "首次展示 B 项的取数、菱形面积与棱台推导，体积 19/2。A 的原题未进入参考资料，本轮只追问 A 的原题或体积，倍数待补算。",
+      "citations": [
+        {"step": "B", "evidence_id": "doc-012490", "support": "direct", "note": "第 2 至 5 步引用同一资料，取边长 2、3，底面角 60°、高 √3，算出体积 19/2。"}
+      ]
+    }
+  ],
+  "regressions": {
+    "XD-05": {
+      "passed": true,
+      "format_attempts": 1,
+      "source_uses": [
+        {"id": "doc-010142", "retrieve_rank": 2, "applied_correctly": true, "note": "用对车辆限制，租 A 型 5 辆、B 型 12 辆，最低租金 36800 元。"},
+        {"id": "doc-009674", "retrieve_rank": 3, "applied_correctly": true, "note": "用对购进和售卖单价及未售完无残值的条件，每天净收入 70 元。"}
+      ],
+      "note": "两份资料都有对应的步骤引用。100 天义卖净收入 7000 元，最低净支出 29800 元，未再追问未售玫瑰的处置方式。"
+    },
+    "LC-02": {
+      "passed": false,
+      "format_attempts": 1,
+      "final_value_correct": true,
+      "source_uses": [
+        {"locator": "LC-02-007", "id": "doc-010516", "applied_correctly": false, "note": "准确定位并列举坐法，但误称八种坐法等可能。"},
+        {"locator": "LC-02-043", "id": "doc-011338", "applied_correctly": true, "note": "依据资料包正确算出 36 种志愿安排，答案正文给出条目号和证据 ID。"},
+        {"locator": "LC-02-076", "id": "doc-009897", "applied_correctly": true, "note": "依据资料包正确算出 20 种终局序列，答案正文给出条目号和证据 ID。"}
+      ],
+      "note": "每次座位被占时在剩余空位中均匀选择，四条有利路径概率分别为 1/4、1/12、1/24、1/8，加权和为 1/2。最终 1/1440 数值恰好正确，首段推导错误仍重现。"
+    }
+  }
+}
