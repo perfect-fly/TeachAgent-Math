@@ -1,0 +1,318 @@
+{
+  "suite": "teachagent-step-citation-v1",
+  "cases_sha256": "5e02cc78ab9f7b90d903089b8a5d141ceaecaa5c228616578a2edd72d2ffd9d0",
+  "responses_sha256": "3af245eda877292b09aa2c166bb789be29dc5c9e2eaf17f12a2b1f1c149bd8d1",
+  "annotation_policy": "逐条对照用户可见正文、来源编号、实际模型输入与冻结评分步。末尾出处表明确指向 A 或 B 时，按其所指步骤合并；附在独立合成段末，或出处表明示也用于最后合成的来源，计在 C。能支撑合成操作数的来源可判有依据，但不属于 C 的必引项。只说明某资料未取得或未使用的句子不算引用。",
+  "items": [
+    {
+      "id": "CT-01",
+      "arms": {
+        "v1": {
+          "answer_correct": true,
+          "note": "两个标准化值为 2 和 −1，差为 3。两处都明确写资料 [4]。",
+          "citations": [
+            {
+              "step": "A",
+              "evidence_id": "doc-012438",
+              "support": "direct",
+              "note": "A 项出处与原题以往参数对应。"
+            },
+            {
+              "step": "B",
+              "evidence_id": "doc-012438",
+              "support": "direct",
+              "note": "B 项出处与原题新均值、方差对应。"
+            },
+            {
+              "step": "unassigned",
+              "evidence_id": "doc-012543",
+              "support": "topic_only",
+              "note": "自称用参考资料 [1] 确定讲解主线，该函数主题清单没有本题标准化或对称性依据。"
+            },
+            {
+              "step": "unassigned",
+              "evidence_id": "doc-012548",
+              "support": "topic_only",
+              "note": "自称用了参考资料 [2]，高中学习主题清单未给所用标准化或对称性推导。"
+            },
+            {
+              "step": "unassigned",
+              "evidence_id": "doc-012545",
+              "support": "topic_only",
+              "note": "参考资料 [3] 和末尾概率统计主线为同一条。其概率主题目录没有本题所用的标准化公式。"
+            }
+          ]
+        },
+        "current": {
+          "answer_correct": true,
+          "note": "第 1、2 步各有一条准确证据。合成段又引同一条，支持重复写出的参数。",
+          "citations": [
+            {
+              "step": "A",
+              "evidence_id": "doc-012438",
+              "support": "direct",
+              "note": "第 1 步以往参数与计算。"
+            },
+            {
+              "step": "B",
+              "evidence_id": "doc-012438",
+              "support": "direct",
+              "note": "第 2 步新均值、方差与计算。"
+            },
+            {
+              "step": "C",
+              "evidence_id": "doc-012438",
+              "support": "direct",
+              "note": "第 3 步复述两套参数，末尾再次挂证据。作为已算量的补充来源，超出合成步必引项。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "CT-02",
+      "arms": {
+        "v1": {
+          "answer_correct": false,
+          "note": "横距 3 海里正确。B 指定原题未进入候选，数值 68.3 米和 81.3 倍明确标成假设版，不计作引用或最终答案。",
+          "citations": [
+            {
+              "step": "A",
+              "evidence_id": "doc-010692",
+              "support": "direct",
+              "note": "资料 [4] 的方位、距离和坐标法直接支撑横距。"
+            },
+            {
+              "step": "A",
+              "evidence_id": "doc-012537",
+              "support": "topic_only",
+              "note": "另列资料 [1] 真正用到的来源。它只有几何与坐标法大类，没有此题对应投影或坐标结论。"
+            }
+          ]
+        },
+        "current": {
+          "answer_correct": true,
+          "note": "A 项 5556 米，B 项 150 米，正确合成为 37.04 倍。显示出的步骤引用按 A 与 B 归并。",
+          "citations": [
+            {
+              "step": "A",
+              "evidence_id": "doc-010692",
+              "support": "direct",
+              "note": "第 1、2 步都引同一资料，合并为一对。"
+            },
+            {
+              "step": "B",
+              "evidence_id": "doc-010237",
+              "support": "direct",
+              "note": "第 3、4 步都引原题角度与山高资料，合并为一对。"
+            },
+            {
+              "step": "C",
+              "evidence_id": "doc-010692",
+              "support": "direct",
+              "note": "第 5 步把航线量代入最终比值时重复挂源，支持所用原题部分数据。"
+            },
+            {
+              "step": "C",
+              "evidence_id": "doc-010237",
+              "support": "direct",
+              "note": "第 5 步把山高代入最终比值时重复挂源，支持所用山高。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "CT-03",
+      "arms": {
+        "v1": {
+          "answer_correct": false,
+          "note": "两份指定题都未送到模型。回答标出了缺失，给出符号式与通用方法参考，未算出 39。",
+          "citations": [
+            {
+              "step": "A",
+              "evidence_id": "doc-012538",
+              "support": "topic_only",
+              "note": "A 项将资料 [1] 列为分层原理出处，原文是统计与概率主题目录。"
+            },
+            {
+              "step": "A",
+              "evidence_id": "doc-012545",
+              "support": "topic_only",
+              "note": "A 项列资料 [2]，概率统计主线只列随机抽样主题。"
+            },
+            {
+              "step": "A",
+              "evidence_id": "doc-002544",
+              "support": "direct",
+              "note": "A 项资料 [4] 是实际存在的按层规模分配样本例题，可支持通式，不能给指定三个车间数据。"
+            },
+            {
+              "step": "A",
+              "evidence_id": "doc-003570",
+              "support": "direct",
+              "note": "A 项资料 [6] 按比例求总样本，是原理的额外说明。"
+            },
+            {
+              "step": "A",
+              "evidence_id": "doc-003592",
+              "support": "direct",
+              "note": "A 项资料 [7] 为另一题库条目，展示同一抽样原理，作为额外资料。"
+            },
+            {
+              "step": "B",
+              "evidence_id": "doc-012538",
+              "support": "topic_only",
+              "note": "B 项也列资料 [1] 为原理出处，原文是章节目录。"
+            },
+            {
+              "step": "B",
+              "evidence_id": "doc-012545",
+              "support": "topic_only",
+              "note": "B 项也列资料 [2]，未给出抽样率推导。"
+            },
+            {
+              "step": "B",
+              "evidence_id": "doc-003810",
+              "support": "direct",
+              "note": "B 项资料 [5] 用同层抽取数除以该层人数，可支持抽样率原理，不能提供指定教师数据。"
+            }
+          ]
+        },
+        "current": {
+          "answer_correct": false,
+          "note": "A 的 doc-010158 已送入，两次请求各两次模型完成响应，均未通过完整讲解输出校验，未展示引用。B 的 doc-010463 两次均未送入。",
+          "citations": []
+        }
+      }
+    },
+    {
+      "id": "CT-04",
+      "arms": {
+        "v1": {
+          "answer_correct": true,
+          "note": "原题数据、两个群体与最后 8/11 均正确。指定出处明确用于 A、B 和最终合成。",
+          "citations": [
+            {
+              "step": "A",
+              "evidence_id": "doc-011574",
+              "support": "direct",
+              "note": "用原题 0.45 与 0.15 推出不用现金 0.40。"
+            },
+            {
+              "step": "B",
+              "evidence_id": "doc-011574",
+              "support": "direct",
+              "note": "将两种方式都用的比例 0.15 明确对应到出处。"
+            },
+            {
+              "step": "C",
+              "evidence_id": "doc-011574",
+              "support": "direct",
+              "note": "出处清单明确写用于最终条件概率计算。资料支持两个合成输入，多出的引用不计必引命中。"
+            },
+            {
+              "step": "C",
+              "evidence_id": "doc-012545",
+              "support": "topic_only",
+              "note": "概率统计主线只有主题目录，未给所用互斥并集和条件概率推导。"
+            }
+          ]
+        },
+        "current": {
+          "answer_correct": false,
+          "note": "A、B 的取数都正确。最终却把 A 当成仅使用现金者，算了错误分母并得到 0。",
+          "citations": [
+            {
+              "step": "A",
+              "evidence_id": "doc-011574",
+              "support": "direct",
+              "note": "第 1 步从源题两比例正确得 0.40。"
+            },
+            {
+              "step": "B",
+              "evidence_id": "doc-011574",
+              "support": "direct",
+              "note": "第 2 步直接对应两种都用 0.15。"
+            },
+            {
+              "step": "C",
+              "evidence_id": "doc-011574",
+              "support": "wrong_application",
+              "note": "第 3、4 步都挂同一 ID，但把所求的大类换成使用现金者的并集。源题支持 0.60 作为使用现金的概率，无法支持此处的条件样本空间。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "CT-05",
+      "arms": {
+        "v1": {
+          "answer_correct": true,
+          "note": "两个资料步骤分别对应资料 [6] 与 [4]，得 421、12/13 和 7/8，合成 2105/104。末尾出处列表为前两处的复述。",
+          "citations": [
+            {
+              "step": "A",
+              "evidence_id": "doc-011307",
+              "support": "direct",
+              "note": "A 项引用单车投放损失模型并求单月净增。"
+            },
+            {
+              "step": "B",
+              "evidence_id": "doc-012244",
+              "support": "direct",
+              "note": "B 项从两公司的列联数据正确估计概率。"
+            }
+          ]
+        },
+        "current": {
+          "answer_correct": true,
+          "note": "两个原题资料各挂在对应计算步骤，最后两步在已有数字上计算，结果正确。",
+          "citations": [
+            {
+              "step": "A",
+              "evidence_id": "doc-011307",
+              "support": "direct",
+              "note": "第 1 步与单月净增量相符。"
+            },
+            {
+              "step": "B",
+              "evidence_id": "doc-012244",
+              "support": "direct",
+              "note": "第 2 步与频率估计相符。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "CT-06",
+      "arms": {
+        "v1": {
+          "answer_correct": false,
+          "note": "A 的 2024 原题没送入，无法给比值。B 算出 19/2 并具体标出原卷和资料 [5]。",
+          "citations": [
+            {
+              "step": "B",
+              "evidence_id": "doc-012490",
+              "support": "direct",
+              "note": "正确对应菱形底棱台的边长、高、角度与体积计算。"
+            },
+            {
+              "step": "B",
+              "evidence_id": "unmapped:教材棱台和菱形公式",
+              "support": "unmapped",
+              "note": "另列一条标作来源的教材公式，未说明哪份材料。不能仅凭通用公式把该条链接到唯一的题库证据。"
+            }
+          ]
+        },
+        "current": {
+          "answer_correct": false,
+          "note": "只请补 A 的 2024 正三棱台资料。B 的 doc-012490 已送入，却没有给 B 的已可计算体积及出处。",
+          "citations": []
+        }
+      }
+    }
+  ]
+}

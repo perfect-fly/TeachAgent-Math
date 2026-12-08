@@ -1,0 +1,26 @@
+{
+  "id": "teachagent-retrieval-development-v1",
+  "corpus_sha256": "fdb04152ea407d13667a2f9a365d379ee90f395b97249a0c32364ba03c759d5d",
+  "items": [
+    {"id": "DEV-RW-01", "group": "student_rewrite", "query": "f(x)=x/(x−1)，只看 x 不小于 2 的那段。函数能到的最大值是多少？", "anchor_id": "doc-011035"},
+    {"id": "DEV-RW-02", "group": "student_rewrite", "query": "数列从 2 开始，后面每项都是前一项的两倍。加到第 n 项恰好等于 126，n 是多少？", "anchor_id": "doc-010376"},
+    {"id": "DEV-RW-03", "group": "student_rewrite", "query": "α 在第三象限，已知 cos(2α)=−3/5。要算 tan(π/4+2α)，正负怎么确定？", "anchor_id": "doc-008038"},
+    {"id": "DEV-RW-04", "group": "student_rewrite", "query": "过 (0,0) 画直线，圆是 x²+y²−2x−4y+4=0。截下来的弦长刚好为 2，求所有这样的直线。", "anchor_id": "doc-009495"},
+    {"id": "DEV-RW-05", "group": "student_rewrite", "query": "30 瓶饮料里面有 3 瓶已经过期。随机拿两瓶，拿到一瓶或两瓶过期饮料的几率是多少？化成最简分数。", "anchor_id": "doc-009342"},
+    {"id": "DEV-RW-06", "group": "student_rewrite", "query": "把 (1−x)⁴(1−√x)³ 乘开之后，所有贡献给 x² 的项合在一起，系数是哪一个？备选 −6、−3、0、3。", "anchor_id": "doc-008007"},
+    {"id": "DEV-RW-07", "group": "student_rewrite", "query": "z 的共轭乘 2 再减 1，结果是 3+6i。那 z 本身是多少？", "anchor_id": "doc-011484"},
+    {"id": "DEV-RW-08", "group": "student_rewrite", "query": "原点是 O，曲线 y²=2px（p>0）的焦点是 F。过 F 作竖线，在曲线上取 P。x 轴上有 Q 使 PQ 和 OP 垂直。F 到 Q 的距离是 6，准线在哪儿？", "anchor_id": "doc-012142"},
+    {"id": "DEV-RW-09", "group": "student_rewrite", "query": "f(x)=[ax²−(4a+1)x+4a+3]eˣ。如果 x=1 时切线是平的，a 等于多少？另外如果改成 x=2 处取得极小值，a 应该落在哪个范围？", "anchor_id": "doc-011653"},
+    {"id": "DEV-RW-10", "group": "student_rewrite", "query": "把四项不同的工作交给三个不同的人。每份工作只由一人干，而且谁都得分到至少一项。有几种安排？选项是 12、18、24、36。", "anchor_id": "doc-011338"},
+    {"id": "DEV-NEW-01", "group": "unseen", "source_id": "TA-FUNC-06", "query": "观察窗口限定为 −3≤x≤4。三次曲线 y=x³−12x+16 在窗口内与 x 轴有几个不同的交点？", "evidence_ids": ["doc-010233", "doc-010256", "doc-007628"], "note": "三次多项式按导数分单调区间，并检查驻点上为零的重根只记一次。"},
+    {"id": "DEV-NEW-02", "group": "unseen", "source_id": "TA-TRIG-04", "query": "α、β 都是锐角。已知 sin α=3/5，cos β=5/13。某夹角为 α+β，求它的余弦。", "evidence_ids": ["doc-004674", "doc-004652", "doc-011732"], "note": "前二者展开两角和余弦，末者由同角关系和锐角范围选正根。"},
+    {"id": "DEV-NEW-03", "group": "unseen", "source_id": "TA-TRIG-06", "query": "角 t 为锐角，sin t·cos t=6/25。若把两个投影的三次方相加，sin³t+cos³t 等于什么？", "evidence_ids": ["doc-000930"], "note": "同类正交三角代换，先用和差平方关系，再将三次型分解为一次因子乘二次因子。"},
+    {"id": "DEV-NEW-04", "group": "unseen", "source_id": "TA-SEQ-03", "query": "某计数器第一次记录 a₁=4。对于 n≥1，从第 n 次到第 n+1 次的改变量为 (−1)^n(n+1)。求前五次记录的总和。", "evidence_ids": ["doc-003600", "doc-003971"], "note": "递推式换成相邻项差，再由首项与差的逐项累加恢复原数列各项。"},
+    {"id": "DEV-NEW-05", "group": "unseen", "source_id": "TA-SEQ-06", "query": "把奇数 3、5、7、… 交替记为正、负、正、负。以 3 为第一项时，前十一项代数和为多少？", "evidence_ids": ["doc-009079"], "note": "显式演示带交替符号的线性项两两分组，可用于本题的前十项。"},
+    {"id": "DEV-NEW-06", "group": "unseen", "adapted_from": "TA-GEO-02", "query": "圆经过 A(−2,1)、B(4,5)，且圆心在 y 轴上。问这个圆与 y 轴两个交点的纵坐标分别是多少。", "evidence_ids": ["doc-009451", "doc-002576"], "note": "用圆心所在直线或坐标轴减少参数，再以到两端点等距定圆心和半径。"},
+    {"id": "DEV-NEW-07", "group": "unseen", "source_id": "TA-PROB-05", "query": "两枚公平六面骰分别记下点数。已知点数之和为 7，问点数之积至少为 10 的条件概率。", "evidence_ids": ["doc-005778", "doc-012136"], "note": "前者示范在给定骰子事件的样本子集里计数，后者列出两次独立等可能结果及和为 7 的配对。"},
+    {"id": "DEV-NEW-08", "group": "unseen", "source_id": "TA-CALC-05", "query": "三次函数 p(x)=x³−3ax² 在横坐标 2 处的切线斜率为 −12。取同一个 a，求 p(4)。", "evidence_ids": ["doc-005369", "doc-011634"], "note": "以指定点的导数等于切线斜率列参数方程，求出参数后代回原函数。"},
+    {"id": "DEV-NEW-09", "group": "unseen", "source_id": "TA-VEC-04", "query": "令 z=(1+i)^6/(1−2i)^2。只记录 z 的模，所得数值是多少？", "evidence_ids": ["doc-010704", "doc-010178", "doc-002987", "doc-003009"], "note": "分别示范幂、商和乘积的模的性质，可避免展开高次复数。"},
+    {"id": "DEV-NEW-10", "group": "unseen", "source_id": "TA-VEC-06", "query": "向量 u=(t,2) 与 v=(3,−1) 垂直。求 u 的长度。", "evidence_ids": ["doc-007527", "doc-003571"], "note": "用向量垂直得到两坐标的点积为零，解出未知分量。"}
+  ]
+}

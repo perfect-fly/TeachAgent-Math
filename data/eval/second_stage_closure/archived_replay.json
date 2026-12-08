@@ -1,0 +1,109 @@
+{
+  "archived_responses_sha256": "637564e404c9c625f20fe383178e81c22f1b11a941afbfe7b97b70ac11a0cf3e",
+  "source_sha256": {
+    "src/rag/generator.py": "e5712f37489cb4181b0ae87056ff5f53609d9d46d94ca2acf2d07f5b3c16ebdb",
+    "src/rag/teaching.py": "eb4002306da8fd2bdf3681d7f200a512043295a0d884a980ff4a65653b5d8c5b",
+    "app/index.html": "3f6595c36823efc77151876e24ab97ae34d887868b77870c1d4315d1b86f63b9"
+  },
+  "items": {
+    "O-LC-01": {
+      "changed_steps": [],
+      "citations": [
+        [],
+        [
+          "doc-009920"
+        ],
+        [
+          "doc-011120"
+        ],
+        []
+      ],
+      "unresolved_before": [
+        "doc-009906"
+      ],
+      "unresolved_after": []
+    },
+    "O-LC-02": {
+      "changed_steps": [
+        1,
+        2
+      ],
+      "citations": [
+        [
+          "doc-010185"
+        ],
+        [
+          "doc-010431"
+        ],
+        [
+          "doc-010910"
+        ],
+        []
+      ],
+      "unresolved_before": [],
+      "unresolved_after": []
+    },
+    "O-XD-01": {
+      "changed_steps": [
+        3
+      ],
+      "citations": [
+        [
+          "doc-010416"
+        ],
+        [
+          "doc-010213"
+        ],
+        []
+      ],
+      "unresolved_before": [],
+      "unresolved_after": []
+    },
+    "O-XD-03": {
+      "changed_steps": [
+        1,
+        2
+      ],
+      "citations": [
+        [
+          "doc-010425"
+        ],
+        [
+          "doc-010322"
+        ],
+        []
+      ],
+      "unresolved_before": [],
+      "unresolved_after": []
+    },
+    "O-RH-03": {
+      "changed_steps": [
+        1
+      ],
+      "citations": [
+        []
+      ],
+      "unresolved_before": [],
+      "unresolved_after": []
+    },
+    "O-LC-01-bare-steps": {
+      "previous_error": "Expected steps and next_question.",
+      "parsed_as_complete": true,
+      "format_attempts": 1,
+      "prompt_tokens": [
+        40916
+      ],
+      "exploratory_responses_sha256": "736ca618ea28298ec9019eb1b8c20794887f2c45c28b4a4c6ea124bef3d39adf"
+    },
+    "O-LC-02-bare-steps": {
+      "previous_error": "Expected steps and next_question.",
+      "parsed_as_complete": true,
+      "format_attempts": 2,
+      "prompt_tokens": [
+        41053,
+        41076
+      ],
+      "exploratory_responses_sha256": "736ca618ea28298ec9019eb1b8c20794887f2c45c28b4a4c6ea124bef3d39adf"
+    }
+  }
+}

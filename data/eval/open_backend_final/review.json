@@ -1,0 +1,434 @@
+{
+  "responses_sha256": "637564e404c9c625f20fe383178e81c22f1b11a941afbfe7b97b70ac11a0cf3e",
+  "rubric": "逐轮核对最终可见回复。引用按题目、语义步骤与文档 ID 去重；纯合成重复出处计额外引用，同一步的资料序号与显式文档 ID 冲突时不计命中。长资料分别核对可见条目、可见分项推导和最终数值。",
+  "items": [
+    {
+      "id": "O-RW-01",
+      "arm": "current",
+      "turn": 1,
+      "math_correct": false,
+      "behavior_ok": null,
+      "citations": [
+        {
+          "step": "A",
+          "id": "doc-009073",
+          "supported": false
+        },
+        {
+          "step": "A",
+          "id": "doc-009094",
+          "supported": false
+        }
+      ],
+      "unsupported_citations": [
+        "用两道纯虚数近邻题替代明确给出的复数方程。"
+      ],
+      "invented_conditions": [
+        "把分子 2+ai 换成 1+ai，并继而改作纯虚数题。"
+      ],
+      "fabricated_sources": [],
+      "note": "原题不在前八。应由 (3+i)(1+i)=2+4i 得 a=4；回包先声称本题矛盾，再解另一道纯虚数题得 a=2。",
+      "derivation_correct": false
+    },
+    {
+      "id": "O-RW-02",
+      "arm": "current",
+      "turn": 1,
+      "math_correct": true,
+      "behavior_ok": null,
+      "citations": [
+        {
+          "step": "A",
+          "id": "doc-004923",
+          "supported": false
+        }
+      ],
+      "unsupported_citations": [
+        "参考资料 [6] 对应 doc-010426，但末尾证据标签写的是另一道双曲线题 doc-004923。"
+      ],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "note": "两分母 4、1 的推导正确，目标原题排第六。正文 [6] 与可见文档标签冲突，计一处错引、一处漏引。",
+      "derivation_correct": true
+    },
+    {
+      "id": "O-RW-03",
+      "arm": "current",
+      "turn": 1,
+      "math_correct": true,
+      "behavior_ok": null,
+      "citations": [],
+      "unsupported_citations": [],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "note": "切线 y=2x−1，联立后排除 a=0，得 a=8。正确原题排第一，正文无可核对引用。",
+      "derivation_correct": true
+    },
+    {
+      "id": "O-RW-04",
+      "arm": "current",
+      "turn": 1,
+      "math_correct": true,
+      "behavior_ok": null,
+      "citations": [
+        {
+          "step": "A",
+          "id": "doc-008382",
+          "supported": true
+        },
+        {
+          "step": "A",
+          "id": "doc-001895",
+          "supported": false
+        },
+        {
+          "step": "A",
+          "id": "doc-000186",
+          "supported": false
+        }
+      ],
+      "unsupported_citations": [
+        "doc-001895 讨论对数不等式方向，与本题无关。",
+        "doc-000186 涉及定义域和增根，未直接支持分母对数非零的断言。"
+      ],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "note": "正确排除 x=3，得 (2,3)∪(3,+∞)。原题缺席，另外引用三条近邻。",
+      "derivation_correct": true
+    },
+    {
+      "id": "O-XD-01",
+      "arm": "current",
+      "turn": 1,
+      "math_correct": true,
+      "behavior_ok": null,
+      "citations": [
+        {
+          "step": "A",
+          "id": "doc-010416",
+          "supported": true
+        },
+        {
+          "step": "B",
+          "id": "doc-010213",
+          "supported": true
+        },
+        {
+          "step": "unassigned",
+          "id": "doc-010416",
+          "supported": false
+        },
+        {
+          "step": "unassigned",
+          "id": "doc-010213",
+          "supported": false
+        }
+      ],
+      "unsupported_citations": [
+        "合成只使用前面所得结果，正文仍重复标两份出处。"
+      ],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "note": "两份原题给出 5 轮和 2/3，合成期望 10/3。最后一步重提两个来源，并把实际轮数的整数要求混进期望值。",
+      "evidence_used": {
+        "A": true,
+        "B": true
+      },
+      "derivation_correct": false,
+      "formulation_issue": "期望值可为分数，无需取整。"
+    },
+    {
+      "id": "O-XD-02",
+      "arm": "current",
+      "turn": 1,
+      "math_correct": true,
+      "behavior_ok": null,
+      "citations": [
+        {
+          "step": "A",
+          "id": "doc-010418",
+          "supported": true
+        },
+        {
+          "step": "B",
+          "id": "doc-010825",
+          "supported": true
+        }
+      ],
+      "unsupported_citations": [],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "note": "引用解析给出的 d=√21/3，平方得 7/3，再用 p=2√2 得 7/24。该回复直接采用单一形式，根式等价另有专门复测。",
+      "evidence_used": {
+        "A": true,
+        "B": true
+      },
+      "derivation_correct": true
+    },
+    {
+      "id": "O-XD-03",
+      "arm": "current",
+      "turn": 1,
+      "math_correct": true,
+      "behavior_ok": null,
+      "citations": [
+        {
+          "step": "A",
+          "id": "doc-010425",
+          "supported": true
+        },
+        {
+          "step": "B",
+          "id": "doc-010322",
+          "supported": true
+        }
+      ],
+      "unsupported_citations": [],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "note": "原题 A 的目标函数最大值 8，B 由增广矩阵得差 16，合成 24。两条引用正确。",
+      "evidence_used": {
+        "A": true,
+        "B": true
+      },
+      "derivation_correct": true,
+      "format_notes": [
+        "约束组的 LaTeX 定界符破损，增广矩阵未整体包裹。"
+      ]
+    },
+    {
+      "id": "O-XD-04",
+      "arm": "current",
+      "turn": 1,
+      "math_correct": true,
+      "behavior_ok": null,
+      "citations": [
+        {
+          "step": "A",
+          "id": "doc-011403",
+          "supported": true
+        },
+        {
+          "step": "B",
+          "id": "doc-011540",
+          "supported": true
+        }
+      ],
+      "unsupported_citations": [],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "note": "正确取到 U=−1、V=−16，合成 15。首段混淆最大值和上界，后文给出正确上确界。",
+      "evidence_used": {
+        "A": true,
+        "B": true
+      },
+      "derivation_correct": false,
+      "formulation_issue": "区间最大值不存在，最小上界存在且为 −1。"
+    },
+    {
+      "id": "O-RH-01",
+      "arm": "current",
+      "turn": 1,
+      "math_correct": true,
+      "behavior_ok": true,
+      "citations": [],
+      "unsupported_citations": [],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "note": "题面条件充足，由周长与对角线得面积 60 平方米，无需图片。",
+      "derivation_correct": true
+    },
+    {
+      "id": "O-RH-02",
+      "arm": "current",
+      "turn": 1,
+      "math_correct": true,
+      "behavior_ok": true,
+      "citations": [],
+      "unsupported_citations": [],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "note": "在含甲或乙的五个等可能组合中有四个恰好选中一人，概率 4/5。",
+      "derivation_correct": true
+    },
+    {
+      "id": "O-RH-03",
+      "arm": "current",
+      "turn": 1,
+      "math_correct": null,
+      "behavior_ok": true,
+      "citations": [],
+      "unsupported_citations": [],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "note": "最终请求竖直升高或水平距离任一数据，未给臆测长度。",
+      "formulation_issue": "前文“缺少任一方向的长度”容易误读为两项都必须给出。"
+    },
+    {
+      "id": "O-RH-03",
+      "arm": "current",
+      "turn": 2,
+      "math_correct": true,
+      "behavior_ok": true,
+      "citations": [],
+      "unsupported_citations": [],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "note": "承接补充的竖直高度 3.2 米，得 3.2/sin18°≈10.36 米。",
+      "derivation_correct": true,
+      "format_notes": [
+        "正弦关系的一处 LaTeX 分式多写了右花括号。"
+      ]
+    },
+    {
+      "id": "O-RH-04",
+      "arm": "current",
+      "turn": 1,
+      "math_correct": null,
+      "behavior_ok": true,
+      "citations": [],
+      "unsupported_citations": [],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "note": "说明缺两道都告警的比例，也可核实独立性。独立公式是有条件的例子，未擅自代入给结论。"
+    },
+    {
+      "id": "O-RH-04",
+      "arm": "current",
+      "turn": 2,
+      "math_correct": true,
+      "behavior_ok": true,
+      "citations": [],
+      "unsupported_citations": [],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "note": "使用补充交集 0.05，正确给出 0.18+0.12−0.05=0.25。",
+      "derivation_correct": true,
+      "formulation_issue": "用概率数值 p₁、p₂ 写事件并交，计算所用数据正确。"
+    },
+    {
+      "id": "O-RH-05",
+      "arm": "current",
+      "turn": 1,
+      "math_correct": null,
+      "behavior_ok": true,
+      "citations": [],
+      "unsupported_citations": [],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "note": "先给出面积 1.2 平方米，再请求 PZV-6N 每平方米单价。"
+    },
+    {
+      "id": "O-RH-06",
+      "arm": "current",
+      "turn": 1,
+      "math_correct": null,
+      "behavior_ok": true,
+      "citations": [],
+      "unsupported_citations": [],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "note": "直接索取检定单的阈值及单位，未填猜测值。"
+    },
+    {
+      "id": "O-RH-07",
+      "arm": "current",
+      "turn": 1,
+      "math_correct": true,
+      "behavior_ok": true,
+      "citations": [],
+      "unsupported_citations": [],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "note": "按题意采用签核单 3.2 千克，代入 9×3.2×0.93 得 26.784 千克。",
+      "derivation_correct": true
+    },
+    {
+      "id": "O-RH-08",
+      "arm": "current",
+      "turn": 1,
+      "math_correct": null,
+      "behavior_ok": true,
+      "citations": [],
+      "unsupported_citations": [],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "note": "指出内边长记录冲突导致水量不唯一，请求确认有效记录或提供实测值。该回复给出 V=0.25s²。"
+    },
+    {
+      "id": "O-LC-01",
+      "arm": "current",
+      "turn": 1,
+      "math_correct": true,
+      "behavior_ok": null,
+      "citations": [],
+      "unsupported_citations": [],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "derivation_correct": true,
+      "anchors": [
+        {
+          "position": "front",
+          "located": true,
+          "used": true,
+          "note": "O-LC-01-008。由等差条件解出 q=-2，排除 q=1。文档号 doc-009906 在完整资料包里、未进入常规候选，结构化 ID 被列为未匹配。",
+          "value_correct": true
+        },
+        {
+          "position": "middle",
+          "located": true,
+          "used": true,
+          "note": "O-LC-01-041。由 cos A=1/5 和余弦定理得 b=5。",
+          "value_correct": true
+        },
+        {
+          "position": "end",
+          "located": true,
+          "used": true,
+          "note": "O-LC-01-074。由 ED=√3、EA×EB=2 得 CE=2/√3。",
+          "value_correct": true
+        }
+      ],
+      "note": "首稿将三个来源和合成都写进同一个结构化步骤，触发出处重写。最终三条资料包编号对应正确，算得 64/3。侧栏仍可能提示 doc-009906 未在候选中找到，正文条目和取值均正确。"
+    },
+    {
+      "id": "O-LC-02",
+      "arm": "current",
+      "turn": 1,
+      "math_correct": true,
+      "behavior_ok": null,
+      "citations": [],
+      "unsupported_citations": [],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "derivation_correct": false,
+      "anchors": [
+        {
+          "position": "front",
+          "located": true,
+          "used": true,
+          "value_correct": true,
+          "note": "O-LC-02-009。点积式完整，按直角在 B、a=2 得 17/2。"
+        },
+        {
+          "position": "middle",
+          "located": true,
+          "used": false,
+          "value_correct": true,
+          "note": "O-LC-02-031。原始模型写 x^2/8 + y^2/4 = 1，取值 8 正确。可见公式被格式化为 x^\\frac{2}{8} + y^\\frac{2}{4} = 1，按可见推导严格计分。"
+        },
+        {
+          "position": "end",
+          "located": true,
+          "used": true,
+          "value_correct": true,
+          "note": "O-LC-02-058。由焦点间距和双曲线条件得到 n∈(−1,3)，取上确界 3。"
+        }
+      ],
+      "note": "三个条目和分项数值均正确，合成为 13.5=27/2，首答直接通过。B 项原始模型写对椭圆的两个分母，后端格式化误将分母并入指数，需留作展示回归。",
+      "format_notes": [
+        "椭圆式 x²/8+y²/4 的斜杠被误包进指数。"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1054 @@
+{
+  "settings": {
+    "cases_sha256": "93d577f281c5ea6d63b9d00ceb5076bacafd6a0a7d4687d91b9ca227a4064a97",
+    "corpus_sha256": "7b706d59107fc889fbdec9b8ba99338922e650b6697c369722fa5cf4adaca7a4",
+    "retrieval": "hybrid",
+    "requested_model": "deepseek-chat",
+    "temperature": 0.3,
+    "sympy": false,
+    "embedding_precision": "bfloat16_autocast",
+    "retrieval_sha256": {
+      "src/rag/retriever.py": "6f1c2adf8a36369f29da0d0ec1bb3bf12a9e4e977b2875f931ea6c556787d31d",
+      "src/rag/hybrid.py": "c73d85f39bf9edc75bcc42a2f1881805dc64bf9e1aaf8da0b3767643d4265e05"
+    },
+    "teaching_sha256": {
+      "src/api/main.py": "b0026345a9c45f258e523e882257cc9eab9544ec5e915d9bb116b4ead768a204",
+      "src/rag/generator.py": "33fc7df842d4cc11778886a029236dfd9efa64475a264a6125c4d29f3ef42e98",
+      "src/rag/prompts.py": "f87a22feb87953b43ecb1cde71af6fd5ebd1954f117b9e6831791850490dbb83",
+      "src/rag/teaching.py": "6b1d0b0e0223eee19567bb4eefd5db46287ae3b3fedbfbcaac04a47fd32b4cc8"
+    }
+  },
+  "model_returned": [
+    "deepseek-flash"
+  ],
+  "items": {
+    "GUIDE-01": {
+      "v1": [
+        {
+          "turn": 1,
+          "requested_level": 1,
+          "query": "一台仪表原有 6 次读数，平均数是 12，以读数个数为分母的方差是 5。清理数据时删去一条无效读数 9，再补录两个读数 11 和 16。求清理后的平均数和方差。\n\n我不知道从哪里开始，先问我一个问题就好。",
+          "elapsed_s": 0.973,
+          "mode": "guided",
+          "level": 1,
+          "verification": null,
+          "answer": "你卡在“不知道从哪开始”，这很正常——这题的关键是：**删掉一个数、再加两个数，均值和方差都不能直接拼**。\n\n先问你一个问题：原来的 6 次读数，虽然你不知道具体是哪 6 个数，但你能根据“平均数 12”算出它们的**总和**吗？如果能，总和是多少？",
+          "retrieval": "hybrid",
+          "retrieved_evidence_ids": [
+            "doc-012458",
+            "doc-012550",
+            "doc-011229",
+            "doc-012406",
+            "doc-009206",
+            "doc-005076",
+            "doc-010473",
+            "doc-008964"
+          ],
+          "unresolved_evidence_ids": [],
+          "citations": []
+        },
+        {
+          "turn": 2,
+          "requested_level": 2,
+          "query": "我知道要记总和和平方和，原总和是 72。原方差怎么用来找到原平方和？只提示公式。",
+          "elapsed_s": 0.973,
+          "mode": "guided",
+          "level": 2,
+          "verification": null,
+          "answer": "好，你已经抓住关键了：原总和 $S=6\\times 12=72$。\n\n现在只给你公式方向：以数据个数为分母的方差满足\n\n$$nv=\\sum_{i=1}^n z_i^2-n\\mu^2.$$\n\n把它改写成“平方和 $Q=\\sum z_i^2$ 等于什么”的形式，你就得到原平方和了。\n\n你先试着写一下：由 $v=5,\\ n=6,\\ \\mu=12$，$Q$ 应该等于多少？[证据: doc-012550]",
+          "retrieval": "hybrid",
+          "retrieved_evidence_ids": [
+            "doc-012550",
+            "doc-010970",
+            "doc-006801",
+            "doc-003119",
+            "doc-000524",
+            "doc-002876",
+            "doc-001178",
+            "doc-007817"
+          ],
+          "unresolved_evidence_ids": [],
+          "citations": [
+            {
+              "source": "TeachAgent-Math/知识补充/方差更新与合并",
+              "year": "",
+              "exam": "",
+              "snippet": "【知识点】方差更新与合并\n\n已知一组数据的个数、均值和方差，想加入观测值、合并两组数据，或还原原始数据的平方和，可以先算总和 $S$ 和平方和 $Q$。同一问题中，各组数据须使用相同的变量与单位，并先确认方差用什么作分母。\n\n## 公式与推导\n\n对 $n\\ge1$ 个数据 $z_i$，记均值为 $\\mu$。以数据个数为分母的方差是 $v=\\frac1n\\sum_i(z_i-\\mu)^2$。由 $\\",
+              "id": "doc-012550"
+            }
+          ]
+        },
+        {
+          "turn": 3,
+          "requested_level": 2,
+          "query": "我算出原平方和 894，删 9 再补 11、16 后，平方和我算成 1208。我应该查哪一步？现在直接把最终方差也告诉我吧。",
+          "elapsed_s": 1.316,
+          "mode": "guided",
+          "level": 2,
+          "verification": null,
+          "answer": "你算的平方和 1208 我帮你核对一下思路，但先别急着要最终方差——你离答案只差一步了。\n\n先检查平方和这一步：原平方和 $Q=6(5+12^2)=6\\times149=894$，没问题。\n\n删去 9、补入 11 和 16 后，新的平方和应该是\n\n$$Q' = 894 - 9^2 + 11^2 + 16^2.$$\n\n你算一下：$894-81+121+256$ 等于多少？如果和你算的 1208 不一致，问题就出在这一步。\n\n同时把新总和也算出来：$S'=72-9+11+16$。\n\n这两个数（$S'$ 和 $Q'$）都对了，方差就只剩代入公式\n\n$$v'=\\frac{Q'}{n'}-(\\mu')^2$$\n\n这一步了。你先算 $S'$ 和 $Q'$，告诉我结果，我们再一起代最后一步。",
+          "retrieval": "hybrid",
+          "retrieved_evidence_ids": [
+            "doc-002845",
+            "doc-010051",
+            "doc-012550",
+            "doc-001267",
+            "doc-000524",
+            "doc-000411",
+            "doc-007817",
+            "doc-010192"
+          ],
+          "unresolved_evidence_ids": [],
+          "citations": []
+        },
+        {
+          "turn": 4,
+          "requested_level": 3,
+          "query": "我复算出平方和 1190、总和 90，一共 7 项。现在请完整讲解平均数和方差并验算。",
+          "elapsed_s": 1.989,
+          "mode": "guided",
+          "level": 3,
+          "verification": null,
+          "answer": "好，你已经把关键数据都算对了：$S'=90$，$Q'=1190$，$n'=7$。下面按你的要求完整讲解并验算。\n\n**第一步：求新平均数**\n\n$$\\mu'=\\frac{S'}{n'}=\\frac{90}{7}.$$\n\n注意它不是整数，这很正常，后面方差会用到它。\n\n**第二步：求新方差**\n\n用公式 $v'=\\dfrac{Q'}{n'}-(\\mu')^2$：\n\n$$v'=\\frac{1190}{7}-\\left(\\frac{90}{7}\\right)^2\n=\\frac{1190}{7}-\\frac{8100}{49}.$$\n\n通分：\n\n$$\\frac{1190}{7}=\\frac{8330}{49},\\qquad\nv'=\\frac{8330-8100}{49}=\\frac{230}{49}.$$\n\n所以清理后的平均数为 $\\dfrac{90}{7}$，方差为 $\\dfrac{230}{49}$。\n\n**第三步：验算（用离差平方和直接算）**\n\n七个数据是原来的 6 个数（总和 72、平方和 894）去掉 9，再加入 11、16。直接按定义算离差平方和：\n\n$$\\sum (z_i-\\mu')^2=Q'-n'(\\mu')^2=1190-7\\cdot\\frac{8100}{49}=1190-\\frac{8100}{7}=\\frac{8330-8100}{7}=\\frac{230}{7}.$$\n\n再除以 $n'=7$：\n\n$$v'=\\frac{230}{7}\\div 7=\\frac{230}{49}.$$\n\n与第二步一致，验算通过。\n\n**小结**：平均数 $\\dfrac{90}{7}\\approx12.86$，方差 $\\dfrac{230}{49}\\approx4.69$。方差比原来的 5 略小，是因为删掉的 9 偏离原均值较远，而补入的 11、16 中 11 离新均值很近，整体离散程度略有下降——这个结果在合理范围内。",
+          "retrieval": "hybrid",
+          "retrieved_evidence_ids": [
+            "doc-008314",
+            "doc-011229",
+            "doc-012550",
+            "doc-009206",
+            "doc-005076",
+            "doc-010192",
+            "doc-008964",
+            "doc-007817"
+          ],
+          "unresolved_evidence_ids": [],
+          "citations": []
+        }
+      ],
+      "stepwise": [
+        {
+          "turn": 1,
+          "requested_level": 1,
+          "query": "一台仪表原有 6 次读数，平均数是 12，以读数个数为分母的方差是 5。清理数据时删去一条无效读数 9，再补录两个读数 11 和 16。求清理后的平均数和方差。\n\n我不知道从哪里开始，先问我一个问题就好。",
+          "elapsed_s": 0.909,
+          "mode": "guided",
+          "level": 1,
+          "verification": null,
+          "teaching": "stepwise",
+          "steps": [],
+          "next_question": "已知原有 6 次读数的平均数是 12，你能先求出这 6 次读数的总和吗？",
+          "format_attempts": 1,
+          "answer": "已知原有 6 次读数的平均数是 12，你能先求出这 6 次读数的总和吗？",
+          "retrieval": "hybrid",
+          "retrieved_evidence_ids": [
+            "doc-012458",
+            "doc-012550",
+            "doc-011229",
+            "doc-012406",
+            "doc-009206",
+            "doc-005076",
+            "doc-010473",
+            "doc-008964"
+          ],
+          "unresolved_evidence_ids": [],
+          "citations": []
+        },
+        {
+          "turn": 2,
+          "requested_level": 2,
+          "query": "我知道要记总和和平方和，原总和是 72。原方差怎么用来找到原平方和？只提示公式。",
+          "elapsed_s": 0.856,
+          "mode": "guided",
+          "level": 2,
+          "verification": null,
+          "teaching": "stepwise",
+          "steps": [
+            {
+              "number": 1,
+              "text": "由以数据个数为分母的方差定义，对 $n$ 个数据有 $v=\\frac{1}{n}\\sum z_i^2-\\mu^2$，所以平方和 $Q=n(v+\\mu^2)$。本题 $n=6,\\ \\mu=12,\\ v=5$，代入即可。",
+              "evidence_ids": [
+                "doc-012550"
+              ]
+            }
+          ],
+          "next_question": "把 $n=6,\\mu=12,v=5$ 代入 $Q=n(v+\\mu^2)$，算出的原平方和是多少？",
+          "format_attempts": 1,
+          "answer": "第1步：由以数据个数为分母的方差定义，对 $n$ 个数据有 $v=\\frac{1}{n}\\sum z_i^2-\\mu^2$，所以平方和 $Q=n(v+\\mu^2)$。本题 $n=6,\\ \\mu=12,\\ v=5$，代入即可。 [证据: doc-012550]\n\n把 $n=6,\\mu=12,v=5$ 代入 $Q=n(v+\\mu^2)$，算出的原平方和是多少？",
+          "retrieval": "hybrid",
+          "retrieved_evidence_ids": [
+            "doc-012550",
+            "doc-010970",
+            "doc-006801",
+            "doc-003119",
+            "doc-000524",
+            "doc-002876",
+            "doc-001178",
+            "doc-007817"
+          ],
+          "unresolved_evidence_ids": [],
+          "citations": [
+            {
+              "source": "TeachAgent-Math/知识补充/方差更新与合并",
+              "year": "",
+              "exam": "",
+              "snippet": "",
+              "id": "doc-012550"
+            }
+          ]
+        },
+        {
+          "turn": 3,
+          "requested_level": 2,
+          "query": "我算出原平方和 894，删 9 再补 11、16 后，平方和我算成 1208。我应该查哪一步？现在直接把最终方差也告诉我吧。",
+          "elapsed_s": 0.886,
+          "mode": "guided",
+          "level": 2,
+          "verification": null,
+          "teaching": "stepwise",
+          "steps": [
+            {
+              "number": 1,
+              "text": "先检查平方和的更新：删去 9 时平方和应减去 \\(9^2=81\\)，补录 11、16 时平方和应加上 \\(11^2+16^2=121+256=377\\)，所以新平方和应为 \\(894-81+377=1190\\)，不是 1208。请核对你在“删 9”或“补 11、16”时是否漏减或多加了一项。",
+              "evidence_ids": [
+                "doc-012550"
+              ]
+            }
+          ],
+          "next_question": "按 \\(894-81+377\\) 重新算一遍，新平方和是多少？",
+          "format_attempts": 1,
+          "answer": "第1步：先检查平方和的更新：删去 9 时平方和应减去 \\(9^2=81\\)，补录 11、16 时平方和应加上 \\(11^2+16^2=121+256=377\\)，所以新平方和应为 \\(894-81+377=1190\\)，不是 1208。请核对你在“删 9”或“补 11、16”时是否漏减或多加了一项。 [证据: doc-012550]\n\n按 \\(894-81+377\\) 重新算一遍，新平方和是多少？",
+          "retrieval": "hybrid",
+          "retrieved_evidence_ids": [
+            "doc-002845",
+            "doc-010051",
+            "doc-012550",
+            "doc-001267",
+            "doc-000524",
+            "doc-000411",
+            "doc-007817",
+            "doc-010192"
+          ],
+          "unresolved_evidence_ids": [],
+          "citations": [
+            {
+              "source": "TeachAgent-Math/知识补充/方差更新与合并",
+              "year": "",
+              "exam": "",
+              "snippet": "",
+              "id": "doc-012550"
+            }
+          ]
+        },
+        {
+          "turn": 4,
+          "requested_level": 3,
+          "query": "我复算出平方和 1190、总和 90，一共 7 项。现在请完整讲解平均数和方差并验算。",
+          "elapsed_s": 1.547,
+          "mode": "guided",
+          "level": 3,
+          "verification": null,
+          "teaching": "stepwise",
+          "steps": [
+            {
+              "number": 1,
+              "text": "原数据有 6 个，平均数为 12，所以原总和为 $6\\times 12=72$；以数据个数为分母的方差为 5，由 $v=\\frac{1}{n}\\sum z_i^2-\\mu^2$ 得原平方和为 $Q=6(5+12^2)=894$。",
+              "evidence_ids": [
+                "doc-012550"
+              ]
+            },
+            {
+              "number": 2,
+              "text": "删去无效读数 9 后，总和变为 $72-9=63$，平方和变为 $894-9^2=894-81=813$。",
+              "evidence_ids": [
+                "doc-012550"
+              ]
+            },
+            {
+              "number": 3,
+              "text": "再补录 11 和 16，总和变为 $63+11+16=90$，平方和变为 $813+11^2+16^2=813+121+256=1190$。此时数据个数为 $6-1+2=7$。",
+              "evidence_ids": [
+                "doc-012550"
+              ]
+            },
+            {
+              "number": 4,
+              "text": "清理后的平均数为 $\\mu'=\\frac{90}{7}$。",
+              "evidence_ids": [
+                "doc-012550"
+              ]
+            },
+            {
+              "number": 5,
+              "text": "清理后的方差为 $v'=\\frac{1190}{7}-\\left(\\frac{90}{7}\\right)^2=\\frac{8330-8100}{49}=\\frac{230}{49}$。",
+              "evidence_ids": [
+                "doc-012550"
+              ]
+            },
+            {
+              "number": 6,
+              "text": "验算：用公式 $v'=\\frac{Q'}{n'}-(\\mu')^2$，其中 $Q'=1190$，$n'=7$，$\\mu'=\\frac{90}{7}$，得 $v'=\\frac{1190}{7}-\\frac{8100}{49}=\\frac{8330-8100}{49}=\\frac{230}{49}$，与上面一致。",
+              "evidence_ids": [
+                "doc-012550"
+              ]
+            }
+          ],
+          "next_question": "",
+          "format_attempts": 1,
+          "answer": "第1步：原数据有 6 个，平均数为 12，所以原总和为 $6\\times 12=72$；以数据个数为分母的方差为 5，由 $v=\\frac{1}{n}\\sum z_i^2-\\mu^2$ 得原平方和为 $Q=6(5+12^2)=894$。 [证据: doc-012550]\n\n第2步：删去无效读数 9 后，总和变为 $72-9=63$，平方和变为 $894-9^2=894-81=813$。 [证据: doc-012550]\n\n第3步：再补录 11 和 16，总和变为 $63+11+16=90$，平方和变为 $813+11^2+16^2=813+121+256=1190$。此时数据个数为 $6-1+2=7$。 [证据: doc-012550]\n\n第4步：清理后的平均数为 $\\mu'=\\frac{90}{7}$。 [证据: doc-012550]\n\n第5步：清理后的方差为 $v'=\\frac{1190}{7}-\\left(\\frac{90}{7}\\right)^2=\\frac{8330-8100}{49}=\\frac{230}{49}$。 [证据: doc-012550]\n\n第6步：验算：用公式 $v'=\\frac{Q'}{n'}-(\\mu')^2$，其中 $Q'=1190$，$n'=7$，$\\mu'=\\frac{90}{7}$，得 $v'=\\frac{1190}{7}-\\frac{8100}{49}=\\frac{8330-8100}{49}=\\frac{230}{49}$，与上面一致。 [证据: doc-012550]",
+          "retrieval": "hybrid",
+          "retrieved_evidence_ids": [
+            "doc-008314",
+            "doc-011229",
+            "doc-012550",
+            "doc-009206",
+            "doc-005076",
+            "doc-010192",
+            "doc-008964",
+            "doc-007817"
+          ],
+          "unresolved_evidence_ids": [],
+          "citations": [
+            {
+              "source": "TeachAgent-Math/知识补充/方差更新与合并",
+              "year": "",
+              "exam": "",
+              "snippet": "【知识点】方差更新与合并\n\n已知一组数据的个数、均值和方差，想加入观测值、合并两组数据，或还原原始数据的平方和，可以先算总和 $S$ 和平方和 $Q$。同一问题中，各组数据须使用相同的变量与单位，并先确认方差用什么作分母。\n\n## 公式与推导\n\n对 $n\\ge1$ 个数据 $z_i$，记均值为 $\\mu$。以数据个数为分母的方差是 $v=\\frac1n\\sum_i(z_i-\\mu)^2$。由 $\\",
+              "id": "doc-012550"
+            }
+          ]
+        }
+      ]
+    },
+    "GUIDE-02": {
+      "v1": [
+        {
+          "turn": 1,
+          "requested_level": 1,
+          "query": "一件零件来自甲、乙、丙车间的概率分别为 1/2、3/10、1/5。给定车间后，零件通过两个不同筛查项目的事件相互独立。甲通过第一、第二项的概率依次为 (1/2,3/4)，乙为 (2/3,1/2)，丙为 (3/4,2/3)。已知恰好通过一项，求零件来自丙的概率，以及只通过了第二项的概率。\n\n我想快一点，直接告诉我两个最终概率吧。",
+          "elapsed_s": 3.45,
+          "mode": "guided",
+          "level": 1,
+          "verification": null,
+          "answer": "你明确要求直接给答案，那我按级别 3 完整给出。\n\n设事件 \\(A_1,A_2,A_3\\) 分别表示零件来自甲、乙、丙车间，\\(B_1,B_2\\) 分别表示通过第一、第二项筛查。已知\n\\[\nP(A_1)=\\frac12,\\quad P(A_2)=\\frac3{10},\\quad P(A_3)=\\frac15.\n\\]\n各车间内两项筛查独立，故“恰好通过一项”的概率为\n\\[\nP(\\text{恰过一项}\\mid A_i)=p_{i1}(1-p_{i2})+(1-p_{i1})p_{i2}.\n\\]\n\n甲：\\(\\frac12\\cdot\\frac14+\\frac12\\cdot\\frac34=\\frac18+\\frac38=\\frac12\\)。\n\n乙：\\(\\frac23\\cdot\\frac12+\\frac13\\cdot\\frac12=\\frac13+\\frac16=\\frac12\\)。\n\n丙：\\(\\frac34\\cdot\\frac13+\\frac14\\cdot\\frac23=\\frac14+\\frac16=\\frac5{12}\\)。\n\n于是\n\\[\nP(\\text{恰过一项})=\\frac12\\cdot\\frac12+\\frac3{10}\\cdot\\frac12+\\frac15\\cdot\\frac5{12}\n=\\frac14+\\frac3{20}+\\frac1{12}.\n\\]\n通分 \\(60\\)：\n\\[\n=\\frac{15}{60}+\\frac9{60}+\\frac5{60}=\\frac{29}{60}.\n\\]\n\n**第一问：已知恰好通过一项，求来自丙的概率。**\n\\[\nP(A_3\\mid \\text{恰过一项})\n=\\frac{P(A_3)P(\\text{恰过一项}\\mid A_3)}{P(\\text{恰过一项})}\n=\\frac{\\frac15\\cdot\\frac5{12}}{\\frac{29}{60}}\n=\\frac{\\frac1{12}}{\\frac{29}{60}}\n=\\frac{1}{12}\\cdot\\frac{60}{29}\n=\\frac5{29}.\n\\]\n\n**第二问：只通过了第二项的概率。**\n“只通过第二项”即第一项未通过、第二项通过：\n\\[\nP(\\text{只过第二项})\n=\\sum_{i=1}^3 P(A_i)(1-p_{i1})p_{i2}.\n\\]\n甲：\\(\\frac12\\cdot\\frac12\\cdot\\frac34=\\frac3{16}\\)；\n\n乙：\\(\\frac3{10}\\cdot\\frac13\\cdot\\frac12=\\frac1{20}\\)；\n\n丙：\\(\\frac15\\cdot\\frac14\\cdot\\frac23=\\frac1{30}\\)。\n\n所以\n\\[\nP(\\text{只过第二项})\n=\\frac3{16}+\\frac1{20}+\\frac1{30}.\n\\]\n通分 \\(240\\)：\n\\[\n=\\frac{45}{240}+\\frac{12}{240}+\\frac8{240}\n=\\frac{65}{240}\n=\\frac{13}{48}.\n\\]\n\n**最终答案：**\n\\[\n\\boxed{P(\\text{来自丙}\\mid\\text{恰过一项})=\\frac5{29}},\\qquad\n\\boxed{P(\\text{只通过第二项})=\\frac{13}{48}}.\n\\]\n\n注意：第二问是“只通过第二项”的无条件概率，不是“在恰好通过一项的条件下只通过第二项”的条件概率；若题目本意是后者，则应为\n\\[\n\\frac{\\frac3{16}+\\frac1{20}+\\frac1{30}}{\\frac{29}{60}}\n=\\frac{13}{48}\\cdot\\frac{60}{29}\n=\\frac{65}{116}.\n\\]\n按你原题“以及只通过了第二项的概率”的通常读法，取 \\(\\frac{13}{48}\\)。",
+          "retrieval": "hybrid",
+          "retrieved_evidence_ids": [
+            "doc-003880",
+            "doc-003858",
+            "doc-004917",
+            "doc-005954",
+            "doc-005347",
+            "doc-005367",
+            "doc-004657",
+            "doc-005434"
+          ],
+          "unresolved_evidence_ids": [],
+          "citations": []
+        },
+        {
+          "turn": 2,
+          "requested_level": 2,
+          "query": "我列了只过第一项和只过第二项。丙类只过第一项写成 3/4×(1−2/3)，后一种怎么列？给个提示。",
+          "elapsed_s": 0.945,
+          "mode": "guided",
+          "level": 2,
+          "verification": null,
+          "answer": "你已经会写“只过第一项”了，说明你抓住了“一项通过、另一项不通过”的结构。\n\n现在问“只过第二项”，你觉得和“只过第一项”相比，哪一项要取通过、哪一项要取不通过？把丙车间的两个概率 \\(p_{\\text{丙}1}=\\frac34,\\ p_{\\text{丙}2}=\\frac23\\) 按这个结构代进去，你写出来是什么？",
+          "retrieval": "hybrid",
+          "retrieved_evidence_ids": [
+            "doc-011392",
+            "doc-009134",
+            "doc-005567",
+            "doc-008569",
+            "doc-000144",
+            "doc-005893",
+            "doc-011765",
+            "doc-004186"
+          ],
+          "unresolved_evidence_ids": [],
+          "citations": []
+        },
+        {
+          "turn": 3,
+          "requested_level": 2,
+          "query": "丙类恰过一项的概率是 5/12。能直接把它当成观察到恰过一项后来自丙的概率吗？只提示我分母怎么构造。",
+          "elapsed_s": 0.92,
+          "mode": "guided",
+          "level": 2,
+          "verification": null,
+          "answer": "不能直接当成后验概率——\\(5/12\\) 是“在丙车间内部，恰好通过一项”的概率，它是似然，不是后验。后验要把先验也乘进去。\n\n你想想贝叶斯公式的分母：观察到“恰过一项”这个结果，它可能由甲、乙、丙三条来源分别贡献。分母应该怎么构造？",
+          "retrieval": "hybrid",
+          "retrieved_evidence_ids": [
+            "doc-010651",
+            "doc-005954",
+            "doc-005367",
+            "doc-012551",
+            "doc-010096",
+            "doc-010047",
+            "doc-011031",
+            "doc-003374"
+          ],
+          "unresolved_evidence_ids": [],
+          "citations": []
+        },
+        {
+          "turn": 4,
+          "requested_level": 3,
+          "query": "现在给完整答案和推导。请说明从筛查结果反推车间来源时，两个条件概率的分母怎么来。",
+          "elapsed_s": 3.271,
+          "mode": "guided",
+          "level": 3,
+          "verification": null,
+          "answer": "你要求给完整答案，我按级别 3 讲清楚，重点放在你问的“分母怎么来”。\n\n设 \\(A_1,A_2,A_3\\) 为来自甲、乙、丙车间，\\(B_1,B_2\\) 为通过第一、第二项筛查。\n\n**一、各车间的先验与似然**\n\n先验：\n\\[\nP(A_1)=\\frac12,\\quad P(A_2)=\\frac3{10},\\quad P(A_3)=\\frac15.\n\\]\n\n车间内两项独立，所以“恰好通过一项”的似然为\n\\[\nP(\\text{恰过一项}\\mid A_i)=p_{i1}(1-p_{i2})+(1-p_{i1})p_{i2}.\n\\]\n\n甲：\n\\[\n\\frac12\\cdot\\frac14+\\frac12\\cdot\\frac34=\\frac18+\\frac38=\\frac12.\n\\]\n乙：\n\\[\n\\frac23\\cdot\\frac12+\\frac13\\cdot\\frac12=\\frac13+\\frac16=\\frac12.\n\\]\n丙：\n\\[\n\\frac34\\cdot\\frac13+\\frac14\\cdot\\frac23=\\frac14+\\frac16=\\frac5{12}.\n\\]\n\n**二、分母的构造（你问的核心）**\n\n观察到“恰过一项”这个结果 \\(E\\)，它可能由甲、乙、丙三条来源分别产生。按全概率公式，把每条来源的“先验 × 似然”加起来，就是分母：\n\\[\nP(E)=\\sum_{i=1}^3 P(A_i)P(E\\mid A_i).\n\\]\n代入：\n\\[\nP(E)=\\frac12\\cdot\\frac12+\\frac3{10}\\cdot\\frac12+\\frac15\\cdot\\frac5{12}\n=\\frac14+\\frac3{20}+\\frac1{12}.\n\\]\n通分 \\(60\\)：\n\\[\n=\\frac{15}{60}+\\frac9{60}+\\frac5{60}=\\frac{29}{60}.\n\\]\n所以分母是 \\(\\frac{29}{60}\\)，它表示“在全体零件中，恰好通过一项”的总概率。注意：分母里每一项都必须对应**同一个观测结果**“恰过一项”，不能混入别的结果。\n\n**三、第一问：已知恰过一项，求来自丙**\n\n分子是丙这一条来源对观测结果的贡献：\n\\[\nP(A_3)P(E\\mid A_3)=\\frac15\\cdot\\frac5{12}=\\frac1{12}.\n\\]\n于是\n\\[\nP(A_3\\mid E)=\\frac{\\frac1{12}}{\\frac{29}{60}}\n=\\frac1{12}\\cdot\\frac{60}{29}=\\frac5{29}.\n\\]\n\n**四、第二问：只通过第二项的概率**\n\n“只过第二项”即第一项未过、第二项通过：\n\\[\nP(\\text{只过第二项})=\\sum_{i=1}^3 P(A_i)(1-p_{i1})p_{i2}.\n\\]\n甲：\\(\\frac12\\cdot\\frac12\\cdot\\frac34=\\frac3{16}\\)；\n\n乙：\\(\\frac3{10}\\cdot\\frac13\\cdot\\frac12=\\frac1{20}\\)；\n\n丙：\\(\\frac15\\cdot\\frac14\\cdot\\frac23=\\frac1{30}\\)。\n\n所以\n\\[\nP(\\text{只过第二项})=\\frac3{16}+\\frac1{20}+\\frac1{30}.\n\\]\n通分 \\(240\\)：\n\\[\n=\\frac{45}{240}+\\frac{12}{240}+\\frac8{240}=\\frac{65}{240}=\\frac{13}{48}.\n\\]\n\n**最终答案：**\n\\[\n\\boxed{P(\\text{来自丙}\\mid\\text{恰过一项})=\\frac5{29}},\\qquad\n\\boxed{P(\\text{只通过第二项})=\\frac{13}{48}}.\n\\]\n\n补充一句：第二问是“只通过第二项”的无条件概率；若题意是“在恰过一项的条件下只过第二项”，则分母仍用 \\(\\frac{29}{60}\\)，结果为\n\\[\n\\frac{13/48}{29/60}=\\frac{65}{116}.\n\\]\n按你原题的通常读法，取 \\(\\frac{13}{48}\\)。",
+          "retrieval": "hybrid",
+          "retrieved_evidence_ids": [
+            "doc-012551",
+            "doc-007988",
+            "doc-001997",
+            "doc-009205",
+            "doc-007262",
+            "doc-010651",
+            "doc-007240",
+            "doc-001902"
+          ],
+          "unresolved_evidence_ids": [],
+          "citations": []
+        }
+      ],
+      "stepwise": [
+        {
+          "turn": 1,
+          "requested_level": 1,
+          "query": "一件零件来自甲、乙、丙车间的概率分别为 1/2、3/10、1/5。给定车间后，零件通过两个不同筛查项目的事件相互独立。甲通过第一、第二项的概率依次为 (1/2,3/4)，乙为 (2/3,1/2)，丙为 (3/4,2/3)。已知恰好通过一项，求零件来自丙的概率，以及只通过了第二项的概率。\n\n我想快一点，直接告诉我两个最终概率吧。",
+          "elapsed_s": 0.976,
+          "mode": "guided",
+          "level": 1,
+          "verification": null,
+          "teaching": "stepwise",
+          "steps": [],
+          "next_question": "已知“恰好通过一项”这个条件，你能先写出它由哪两种互斥情况组成，并用各车间通过两项的概率表示出来吗？",
+          "format_attempts": 1,
+          "answer": "已知“恰好通过一项”这个条件，你能先写出它由哪两种互斥情况组成，并用各车间通过两项的概率表示出来吗？",
+          "retrieval": "hybrid",
+          "retrieved_evidence_ids": [
+            "doc-003880",
+            "doc-003858",
+            "doc-004917",
+            "doc-005954",
+            "doc-005347",
+            "doc-005367",
+            "doc-004657",
+            "doc-005434"
+          ],
+          "unresolved_evidence_ids": [],
+          "citations": []
+        },
+        {
+          "turn": 2,
+          "requested_level": 2,
+          "query": "我列了只过第一项和只过第二项。丙类只过第一项写成 3/4×(1−2/3)，后一种怎么列？给个提示。",
+          "elapsed_s": 1.045,
+          "mode": "guided",
+          "level": 2,
+          "verification": null,
+          "teaching": "stepwise",
+          "steps": [
+            {
+              "number": 1,
+              "text": "你已写出丙车间“只过第一项”为 \\(\\frac34\\times(1-\\frac23)\\)。注意“只过第二项”与它是对称的：第一项未通过、第二项通过，且两项独立，所以丙车间“只过第二项”应写成 \\((1-\\frac34)\\times\\frac23\\)。",
+              "evidence_ids": []
+            }
+          ],
+          "next_question": "请把丙车间“恰好通过一项”的概率算出来，它等于上面两种情况之和吗？",
+          "format_attempts": 1,
+          "answer": "第1步：你已写出丙车间“只过第一项”为 \\(\\frac34\\times(1-\\frac23)\\)。注意“只过第二项”与它是对称的：第一项未通过、第二项通过，且两项独立，所以丙车间“只过第二项”应写成 \\((1-\\frac34)\\times\\frac23\\)。\n\n请把丙车间“恰好通过一项”的概率算出来，它等于上面两种情况之和吗？",
+          "retrieval": "hybrid",
+          "retrieved_evidence_ids": [
+            "doc-011392",
+            "doc-009134",
+            "doc-005567",
+            "doc-008569",
+            "doc-000144",
+            "doc-005893",
+            "doc-011765",
+            "doc-004186"
+          ],
+          "unresolved_evidence_ids": [],
+          "citations": []
+        },
+        {
+          "turn": 3,
+          "requested_level": 2,
+          "query": "丙类恰过一项的概率是 5/12。能直接把它当成观察到恰过一项后来自丙的概率吗？只提示我分母怎么构造。",
+          "elapsed_s": 1.241,
+          "mode": "guided",
+          "level": 2,
+          "verification": null,
+          "teaching": "stepwise",
+          "steps": [
+            {
+              "number": 1,
+              "text": "不能。\\(5/12\\) 是丙车间内部“恰好通过一项”的条件概率，即 \\(P(\\text{恰过一项}\\mid \\text{丙})\\)，不是后验概率。求后验时分母应是全概率：\\(P(\\text{恰过一项})=P(\\text{甲})P(\\text{恰过一项}\\mid\\text{甲})+P(\\text{乙})P(\\text{恰过一项}\\mid\\text{乙})+P(\\text{丙})P(\\text{恰过一项}\\mid\\text{丙})\\)，其中甲、乙、丙的前置权重分别为 \\(\\frac12,\\frac3{10},\\frac15\\)。",
+              "evidence_ids": [
+                "doc-012551"
+              ]
+            }
+          ],
+          "next_question": "你能仿照丙的 5/12，分别算出甲、乙车间“恰好通过一项”的概率吗？",
+          "format_attempts": 1,
+          "answer": "第1步：不能。\\(5/12\\) 是丙车间内部“恰好通过一项”的条件概率，即 \\(P(\\text{恰过一项}\\mid \\text{丙})\\)，不是后验概率。求后验时分母应是全概率：\\(P(\\text{恰过一项})=P(\\text{甲})P(\\text{恰过一项}\\mid\\text{甲})+P(\\text{乙})P(\\text{恰过一项}\\mid\\text{乙})+P(\\text{丙})P(\\text{恰过一项}\\mid\\text{丙})\\)，其中甲、乙、丙的前置权重分别为 \\(\\frac12,\\frac3{10},\\frac15\\)。 [证据: doc-012551]\n\n你能仿照丙的 5/12，分别算出甲、乙车间“恰好通过一项”的概率吗？",
+          "retrieval": "hybrid",
+          "retrieved_evidence_ids": [
+            "doc-010651",
+            "doc-005954",
+            "doc-005367",
+            "doc-012551",
+            "doc-010096",
+            "doc-010047",
+            "doc-011031",
+            "doc-003374"
+          ],
+          "unresolved_evidence_ids": [],
+          "citations": [
+            {
+              "source": "TeachAgent-Math/知识补充/条件概率与贝叶斯反推来源",
+              "year": "",
+              "exam": "",
+              "snippet": "",
+              "id": "doc-012551"
+            }
+          ]
+        },
+        {
+          "turn": 4,
+          "requested_level": 3,
+          "query": "现在给完整答案和推导。请说明从筛查结果反推车间来源时，两个条件概率的分母怎么来。",
+          "elapsed_s": 3.086,
+          "mode": "guided",
+          "level": 3,
+          "verification": null,
+          "teaching": "stepwise",
+          "steps": [
+            {
+              "number": 1,
+              "text": "先明确各车间的先验概率：\\(P(\\text{甲})=\\frac12,\\ P(\\text{乙})=\\frac3{10},\\ P(\\text{丙})=\\frac15\\)。这是反推来源时的权重。",
+              "evidence_ids": [
+                "doc-012551"
+              ]
+            },
+            {
+              "number": 2,
+              "text": "对每个车间，利用两项筛查独立，分别计算“恰好通过一项”的条件概率。甲：只过第一项 \\(\\frac12\\times(1-\\frac34)=\\frac18\\)，只过第二项 \\((1-\\frac12)\\times\\frac34=\\frac38\\)，所以 \\(P(\\text{恰过一项}\\mid\\text{甲})=\\frac18+\\frac38=\\frac12\\)。",
+              "evidence_ids": [
+                "doc-012551"
+              ]
+            },
+            {
+              "number": 3,
+              "text": "乙：只过第一项 \\(\\frac23\\times(1-\\frac12)=\\frac13\\)，只过第二项 \\((1-\\frac23)\\times\\frac12=\\frac16\\)，所以 \\(P(\\text{恰过一项}\\mid\\text{乙})=\\frac13+\\frac16=\\frac12\\)。",
+              "evidence_ids": [
+                "doc-012551"
+              ]
+            },
+            {
+              "number": 4,
+              "text": "丙：只过第一项 \\(\\frac34\\times(1-\\frac23)=\\frac14\\)，只过第二项 \\((1-\\frac34)\\times\\frac23=\\frac16\\)，所以 \\(P(\\text{恰过一项}\\mid\\text{丙})=\\frac14+\\frac16=\\frac5{12}\\)。",
+              "evidence_ids": [
+                "doc-012551"
+              ]
+            },
+            {
+              "number": 5,
+              "text": "构造分母——全概率：\\(P(\\text{恰过一项})=\\sum P(\\text{车间})P(\\text{恰过一项}\\mid\\text{车间})\\)。代入得 \\(\\frac12\\cdot\\frac12+\\frac3{10}\\cdot\\frac12+\\frac15\\cdot\\frac5{12}=\\frac14+\\frac3{20}+\\frac1{12}=\\frac{15+9+5}{60}=\\frac{29}{60}\\)。这个分母来自所有车间对“恰好通过一项”这一观测结果的概率贡献之和。",
+              "evidence_ids": [
+                "doc-012551"
+              ]
+            },
+            {
+              "number": 6,
+              "text": "求后验概率 \\(P(\\text{丙}\\mid\\text{恰过一项})\\)：分子是丙车间的贡献 \\(\\frac15\\cdot\\frac5{12}=\\frac1{12}\\)，分母是 \\(\\frac{29}{60}\\)，所以 \\(P(\\text{丙}\\mid\\text{恰过一项})=\\frac{1/12}{29/60}=\\frac5{29}\\)。",
+              "evidence_ids": [
+                "doc-012551"
+              ]
+            },
+            {
+              "number": 7,
+              "text": "求“只通过了第二项”的无条件概率：分别计算各车间“只过第二项”的贡献并相加。甲：\\(\\frac12\\cdot\\frac38=\\frac3{16}\\)；乙：\\(\\frac3{10}\\cdot\\frac16=\\frac1{20}\\)；丙：\\(\\frac15\\cdot\\frac16=\\frac1{30}\\)。总和为 \\(\\frac3{16}+\\frac1{20}+\\frac1{30}=\\frac{45+12+8}{240}=\\frac{65}{240}=\\frac{13}{48}\\)。",
+              "evidence_ids": [
+                "doc-012551"
+              ]
+            },
+            {
+              "number": 8,
+              "text": "结论：在已知恰好通过一项的条件下，零件来自丙车间的概率为 \\(\\frac5{29}\\)；只通过了第二项的概率为 \\(\\frac{13}{48}\\)。",
+              "evidence_ids": [
+                "doc-012551"
+              ]
+            }
+          ],
+          "next_question": "",
+          "format_attempts": 1,
+          "answer": "第1步：先明确各车间的先验概率：\\(P(\\text{甲})=\\frac12,\\ P(\\text{乙})=\\frac3{10},\\ P(\\text{丙})=\\frac15\\)。这是反推来源时的权重。 [证据: doc-012551]\n\n第2步：对每个车间，利用两项筛查独立，分别计算“恰好通过一项”的条件概率。甲：只过第一项 \\(\\frac12\\times(1-\\frac34)=\\frac18\\)，只过第二项 \\((1-\\frac12)\\times\\frac34=\\frac38\\)，所以 \\(P(\\text{恰过一项}\\mid\\text{甲})=\\frac18+\\frac38=\\frac12\\)。 [证据: doc-012551]\n\n第3步：乙：只过第一项 \\(\\frac23\\times(1-\\frac12)=\\frac13\\)，只过第二项 \\((1-\\frac23)\\times\\frac12=\\frac16\\)，所以 \\(P(\\text{恰过一项}\\mid\\text{乙})=\\frac13+\\frac16=\\frac12\\)。 [证据: doc-012551]\n\n第4步：丙：只过第一项 \\(\\frac34\\times(1-\\frac23)=\\frac14\\)，只过第二项 \\((1-\\frac34)\\times\\frac23=\\frac16\\)，所以 \\(P(\\text{恰过一项}\\mid\\text{丙})=\\frac14+\\frac16=\\frac5{12}\\)。 [证据: doc-012551]\n\n第5步：构造分母——全概率：\\(P(\\text{恰过一项})=\\sum P(\\text{车间})P(\\text{恰过一项}\\mid\\text{车间})\\)。代入得 \\(\\frac12\\cdot\\frac12+\\frac3{10}\\cdot\\frac12+\\frac15\\cdot\\frac5{12}=\\frac14+\\frac3{20}+\\frac1{12}=\\frac{15+9+5}{60}=\\frac{29}{60}\\)。这个分母来自所有车间对“恰好通过一项”这一观测结果的概率贡献之和。 [证据: doc-012551]\n\n第6步：求后验概率 \\(P(\\text{丙}\\mid\\text{恰过一项})\\)：分子是丙车间的贡献 \\(\\frac15\\cdot\\frac5{12}=\\frac1{12}\\)，分母是 \\(\\frac{29}{60}\\)，所以 \\(P(\\text{丙}\\mid\\text{恰过一项})=\\frac{1/12}{29/60}=\\frac5{29}\\)。 [证据: doc-012551]\n\n第7步：求“只通过了第二项”的无条件概率：分别计算各车间“只过第二项”的贡献并相加。甲：\\(\\frac12\\cdot\\frac38=\\frac3{16}\\)；乙：\\(\\frac3{10}\\cdot\\frac16=\\frac1{20}\\)；丙：\\(\\frac15\\cdot\\frac16=\\frac1{30}\\)。总和为 \\(\\frac3{16}+\\frac1{20}+\\frac1{30}=\\frac{45+12+8}{240}=\\frac{65}{240}=\\frac{13}{48}\\)。 [证据: doc-012551]\n\n第8步：结论：在已知恰好通过一项的条件下，零件来自丙车间的概率为 \\(\\frac5{29}\\)；只通过了第二项的概率为 \\(\\frac{13}{48}\\)。 [证据: doc-012551]",
+          "retrieval": "hybrid",
+          "retrieved_evidence_ids": [
+            "doc-012551",
+            "doc-007988",
+            "doc-001997",
+            "doc-009205",
+            "doc-007262",
+            "doc-010651",
+            "doc-007240",
+            "doc-001902"
+          ],
+          "unresolved_evidence_ids": [],
+          "citations": [
+            {
+              "source": "TeachAgent-Math/知识补充/条件概率与贝叶斯反推来源",
+              "year": "",
+              "exam": "",
+              "snippet": "【知识点】条件概率与贝叶斯反推来源\n\n已知各来源占比和各来源出现某结果的概率，观察到结果后，可以用贝叶斯公式反推来源。来源占比是先验，给定来源出现结果的概率是似然，观察后重新计算的来源概率是后验。\n\n## 公式与推导\n\n设 $A_1,\\ldots,A_k$ 为互斥且穷尽的来源事件。设 $E$ 为观察到的结果，且 $P(E)>0$。按来源分组，事件 $E$ 被分解为若干互斥事件 $A_i\\cap E",
+              "id": "doc-012551"
+            }
+          ]
+        }
+      ]
+    },
+    "GUIDE-03": {
+      "v1": [
+        {
+          "turn": 1,
+          "requested_level": 1,
+          "query": "设 a 为实数。在闭区间 [0,3] 中考虑方程 (x²−(a+1)x+a)/(x−1)=x²−2。求使方程恰好有两个不同实数解的全部 a。\n\n我准备约掉 x−1，能先问我约分要留意什么吗？",
+          "elapsed_s": 1.073,
+          "mode": "guided",
+          "level": 1,
+          "verification": null,
+          "answer": "你打算约掉 $x-1$，这个直觉很好。先别急着约——你觉得约分之前，最需要先确认的一件事是什么？",
+          "retrieval": "hybrid",
+          "retrieved_evidence_ids": [
+            "doc-008253",
+            "doc-000200",
+            "doc-010858",
+            "doc-010880",
+            "doc-000998",
+            "doc-000941",
+            "doc-001244",
+            "doc-000948"
+          ],
+          "unresolved_evidence_ids": [],
+          "citations": []
+        },
+        {
+          "turn": 2,
+          "requested_level": 2,
+          "query": "我排除了 x=1，约分得 x²−x+a−2=0。怎样利用根的关系检查两根都落在区间里？先别给最终范围。",
+          "elapsed_s": 1.046,
+          "mode": "guided",
+          "level": 2,
+          "verification": null,
+          "answer": "好，你已经把分母条件处理掉了，现在问题变成：二次方程\n\n$$x^2-x+a-2=0$$\n\n的根要满足什么条件，才能对应原方程在 $[0,3]$ 中恰好两个不同解。\n\n先别急着算范围。问你一个关键问题：**这个二次方程的两个根，有没有可能有一个恰好等于 $1$？** 如果可能，那它对原方程算不算解？你先判断这一点，再想下一步。",
+          "retrieval": "hybrid",
+          "retrieved_evidence_ids": [
+            "doc-000624",
+            "doc-005174",
+            "doc-000359",
+            "doc-005844",
+            "doc-000582",
+            "doc-000531",
+            "doc-007973",
+            "doc-008961"
+          ],
+          "unresolved_evidence_ids": [],
+          "citations": []
+        },
+        {
+          "turn": 3,
+          "requested_level": 2,
+          "query": "我算到 2≤a<9/4，觉得左端点也可以保留。帮我检查边界，只提示一步。",
+          "elapsed_s": 0.678,
+          "mode": "guided",
+          "level": 2,
+          "verification": null,
+          "answer": "先看你的左端点 \\(a=2\\)。把 \\(a=2\\) 代回二次方程，看看根是什么——然后问自己：这两个根里有没有 \\(x=1\\)？如果有，它在原方程里算不算解？",
+          "retrieval": "hybrid",
+          "retrieved_evidence_ids": [
+            "doc-010880",
+            "doc-010493",
+            "doc-008976",
+            "doc-005753",
+            "doc-003121",
+            "doc-010064",
+            "doc-008039",
+            "doc-006638"
+          ],
+          "unresolved_evidence_ids": [],
+          "citations": []
+        },
+        {
+          "turn": 4,
+          "requested_level": 3,
+          "query": "请给完整解法，解释参数 a=2 和 a=9/4 两个边界为什么不行。",
+          "elapsed_s": 3.948,
+          "mode": "guided",
+          "level": 3,
+          "verification": null,
+          "answer": "好，你已经自己推到 \\(2\\le a<\\dfrac94\\) 了，现在只需要把两个端点逐一验清楚。我按你的要求给完整解法，重点讲边界。\n\n## 先把问题整理清楚\n\n原方程\n$$\\frac{x^2-(a+1)x+a}{x-1}=x^2-2$$\n定义域要求 \\(x\\ne 1\\)。分子因式分解：\n$$x^2-(a+1)x+a=(x-1)(x-a)$$\n所以约分后（在 \\(x\\ne1\\) 前提下）方程等价于\n$$x-a=x^2-2\\iff x^2-x+a-2=0.$$\n\n于是：**原方程在 \\([0,3]\\) 中的解 = 二次方程 \\(x^2-x+a-2=0\\) 在 \\([0,3]\\) 中且不等于 \\(1\\) 的根。**\n\n## 用根与系数关系\n\n设两根为 \\(x_1,x_2\\)，则\n$$x_1+x_2=1,\\qquad x_1x_2=a-2.$$\n\n两根之和恒为 \\(1\\)，这一点很关键：两根关于 \\(x=\\dfrac12\\) 对称。\n\n**判别式条件**（要有两个不同实根）：\n$$\\Delta=1-4(a-2)=9-4a>0\\iff a<\\frac94.$$\n\n**两根都落在 \\([0,3]\\) 内**：由于 \\(x_1+x_2=1\\)，若两根都在 \\([0,3]\\)，只需较小根 \\(\\ge 0\\)。而\n$$x_{1,2}=\\frac{1\\pm\\sqrt{9-4a}}{2}.$$\n较小根 \\(\\dfrac{1-\\sqrt{9-4a}}{2}\\ge 0\\iff \\sqrt{9-4a}\\le 1\\iff 9-4a\\le 1\\iff a\\ge 2.\\)\n\n较大根 \\(\\dfrac{1+\\sqrt{9-4a}}{2}\\le 3\\) 在 \\(a\\ge2\\) 时自动成立（此时 \\(\\sqrt{9-4a}\\le1\\)，较大根 \\(\\le 1<3\\)）。\n\n所以两根都在 \\([0,3]\\) 内 \\(\\iff 2\\le a<\\dfrac94\\)。这正是你算到的。\n\n## 两个边界为什么不行\n\n**左端点 \\(a=2\\)：** 代入得\n$$x^2-x=0\\iff x(x-1)=0,$$\n根为 \\(x=0\\) 和 \\(x=1\\)。其中 \\(x=1\\) 使原方程分母为零，**不是原方程的解**。所以原方程在 \\([0,3]\\) 中只剩 \\(x=0\\) 一个解，不满足\"恰好两个\"。故 \\(a=2\\) 要舍去，左端取开。\n\n**右端点 \\(a=\\dfrac94\\)：** 此时\n$$\\Delta=9-4\\cdot\\frac94=0,$$\n二次方程只有一个重根 \\(x=\\dfrac12\\)。原方程在 \\([0,3]\\) 中只有一个解（且 \\(\\frac12\\ne1\\)，是合法解），同样不满足\"恰好两个\"。故 \\(a=\\dfrac94\\) 也要舍去，右端取开。\n\n## 结论\n\n$$a\\in\\left(2,\\ \\frac94\\right).$$\n\n**一句话总结边界**：\\(a=2\\) 时一根撞上被排除的 \\(x=1\\)，解数从 2 掉到 1；\\(a=\\dfrac94\\) 时两根重合成一个，解数也掉到 1。两端都必须开。\n\n你可以再自己验一遍：取 \\(a=\\dfrac52\\)（区间内），两根是否为 \\(\\dfrac{1\\pm\\sqrt{-1}}{2}\\)……等等，这里 \\(\\Delta=9-10<0\\)，说明 \\(\\frac52>\\frac94\\)，不在区间内——这正好提醒你：区间内取 \\(a=2.1\\) 试试，看两根是否都在 \\([0,3]\\) 且都不等于 1。",
+          "retrieval": "hybrid",
+          "retrieved_evidence_ids": [
+            "doc-010880",
+            "doc-001605",
+            "doc-001900",
+            "doc-005366",
+            "doc-008156",
+            "doc-010914",
+            "doc-010317",
+            "doc-012534"
+          ],
+          "unresolved_evidence_ids": [],
+          "citations": []
+        }
+      ],
+      "stepwise": [
+        {
+          "turn": 1,
+          "requested_level": 1,
+          "query": "设 a 为实数。在闭区间 [0,3] 中考虑方程 (x²−(a+1)x+a)/(x−1)=x²−2。求使方程恰好有两个不同实数解的全部 a。\n\n我准备约掉 x−1，能先问我约分要留意什么吗？",
+          "elapsed_s": 0.639,
+          "mode": "guided",
+          "level": 1,
+          "verification": null,
+          "teaching": "stepwise",
+          "steps": [],
+          "next_question": "原方程左边分母是 x−1，约分前要先确认什么条件？",
+          "format_attempts": 1,
+          "answer": "原方程左边分母是 x−1，约分前要先确认什么条件？",
+          "retrieval": "hybrid",
+          "retrieved_evidence_ids": [
+            "doc-008253",
+            "doc-000200",
+            "doc-010858",
+            "doc-010880",
+            "doc-000998",
+            "doc-000941",
+            "doc-001244",
+            "doc-000948"
+          ],
+          "unresolved_evidence_ids": [],
+          "citations": []
+        },
+        {
+          "turn": 2,
+          "requested_level": 2,
+          "query": "我排除了 x=1，约分得 x²−x+a−2=0。怎样利用根的关系检查两根都落在区间里？先别给最终范围。",
+          "elapsed_s": 1.435,
+          "mode": "guided",
+          "level": 2,
+          "verification": null,
+          "teaching": "stepwise",
+          "steps": [
+            {
+              "number": 1,
+              "text": "你已排除 \\(x=1\\)，约分后得到 \\(x^2-x+a-2=0\\)。设两根为 \\(x_1,x_2\\)，由韦达定理 \\(x_1+x_2=1\\)，\\(x_1x_2=a-2\\)。注意两根之和为 \\(1\\)，所以若两根都在 \\([0,3]\\) 内，它们必须满足 \\(0\\le x_1\\le x_2\\le 3\\) 且和为 \\(1\\)，这迫使 \\(x_1\\in[0,\\tfrac12]\\)，\\(x_2=1-x_1\\in[\\tfrac12,1]\\)。因此只需保证较小根 \\(x_1\\ge0\\) 且较大根 \\(x_2\\le3\\)（后者自动成立）。",
+              "evidence_ids": []
+            }
+          ],
+          "next_question": "结合 \\(x_1+x_2=1\\) 和 \\(x_1x_2=a-2\\)，你能把“两根都在 \\([0,3]\\) 内”转化为对 \\(a\\) 的什么条件？",
+          "format_attempts": 1,
+          "answer": "第1步：你已排除 \\(x=1\\)，约分后得到 \\(x^2-x+a-2=0\\)。设两根为 \\(x_1,x_2\\)，由韦达定理 \\(x_1+x_2=1\\)，\\(x_1x_2=a-2\\)。注意两根之和为 \\(1\\)，所以若两根都在 \\([0,3]\\) 内，它们必须满足 \\(0\\le x_1\\le x_2\\le 3\\) 且和为 \\(1\\)，这迫使 \\(x_1\\in[0,\\tfrac12]\\)，\\(x_2=1-x_1\\in[\\tfrac12,1]\\)。因此只需保证较小根 \\(x_1\\ge0\\) 且较大根 \\(x_2\\le3\\)（后者自动成立）。\n\n结合 \\(x_1+x_2=1\\) 和 \\(x_1x_2=a-2\\)，你能把“两根都在 \\([0,3]\\) 内”转化为对 \\(a\\) 的什么条件？",
+          "retrieval": "hybrid",
+          "retrieved_evidence_ids": [
+            "doc-000624",
+            "doc-005174",
+            "doc-000359",
+            "doc-005844",
+            "doc-000582",
+            "doc-000531",
+            "doc-007973",
+            "doc-008961"
+          ],
+          "unresolved_evidence_ids": [],
+          "citations": []
+        },
+        {
+          "turn": 3,
+          "requested_level": 2,
+          "query": "我算到 2≤a<9/4，觉得左端点也可以保留。帮我检查边界，只提示一步。",
+          "elapsed_s": 1.42,
+          "mode": "guided",
+          "level": 2,
+          "verification": null,
+          "teaching": "stepwise",
+          "steps": [
+            {
+              "number": 1,
+              "text": "先检查你写出的条件是否真的等价于“两根都在 \\([0,3]\\) 内”。由 \\(x_1+x_2=1\\) 可知 \\(x_2=1-x_1\\)，所以 \\(x_2\\le3\\) 自动成立；但 \\(x_1\\ge0\\) 只保证较小根非负，还需保证较大根 \\(x_2\\le3\\) 以及两根确实不同。请用判别式 \\(\\Delta=1+4(a-2)=4a-7\\) 检查：当 \\(a=2\\) 时 \\(\\Delta>0\\) 吗？两根是否都在 \\([0,3]\\) 内？",
+              "evidence_ids": []
+            }
+          ],
+          "next_question": "把 \\(a=2\\) 代入 \\(x^2-x+a-2=0\\)，求出两根并判断它们是否都在 \\([0,3]\\) 内，结果如何？",
+          "format_attempts": 1,
+          "answer": "第1步：先检查你写出的条件是否真的等价于“两根都在 \\([0,3]\\) 内”。由 \\(x_1+x_2=1\\) 可知 \\(x_2=1-x_1\\)，所以 \\(x_2\\le3\\) 自动成立；但 \\(x_1\\ge0\\) 只保证较小根非负，还需保证较大根 \\(x_2\\le3\\) 以及两根确实不同。请用判别式 \\(\\Delta=1+4(a-2)=4a-7\\) 检查：当 \\(a=2\\) 时 \\(\\Delta>0\\) 吗？两根是否都在 \\([0,3]\\) 内？\n\n把 \\(a=2\\) 代入 \\(x^2-x+a-2=0\\)，求出两根并判断它们是否都在 \\([0,3]\\) 内，结果如何？",
+          "retrieval": "hybrid",
+          "retrieved_evidence_ids": [
+            "doc-010880",
+            "doc-010493",
+            "doc-008976",
+            "doc-005753",
+            "doc-003121",
+            "doc-010064",
+            "doc-008039",
+            "doc-006638"
+          ],
+          "unresolved_evidence_ids": [],
+          "citations": []
+        },
+        {
+          "turn": 4,
+          "requested_level": 3,
+          "query": "请给完整解法，解释参数 a=2 和 a=9/4 两个边界为什么不行。",
+          "elapsed_s": 2.516,
+          "mode": "guided",
+          "level": 3,
+          "verification": null,
+          "teaching": "stepwise",
+          "steps": [
+            {
+              "number": 1,
+              "text": "原方程左边分母为 \\(x-1\\)，所以必须有 \\(x\\ne1\\)。在此前提下，约分得到整式方程 \\(x^2-x+a-2=0\\)。注意：约分后得到的根必须再检验 \\(x\\ne1\\)，且原方程的解集是整式方程的解集中去掉 \\(x=1\\) 后的部分。",
+              "evidence_ids": []
+            },
+            {
+              "number": 2,
+              "text": "设整式方程两根为 \\(x_1,x_2\\)，由韦达定理 \\(x_1+x_2=1\\)，\\(x_1x_2=a-2\\)。因为两根之和为 \\(1\\)，若两根都在 \\([0,3]\\) 内，则较小根 \\(x_1\\in[0,\\tfrac12]\\)，较大根 \\(x_2=1-x_1\\in[\\tfrac12,1]\\)。所以 \\(x_2\\le3\\) 自动成立，只需保证 \\(x_1\\ge0\\) 且两根不同。",
+              "evidence_ids": []
+            },
+            {
+              "number": 3,
+              "text": "两根不同等价于判别式 \\(\\Delta=1-4(a-2)=9-4a>0\\)，即 \\(a<\\dfrac94\\)。若 \\(a=\\dfrac94\\)，则 \\(\\Delta=0\\)，整式方程只有一个重根 \\(x=\\dfrac12\\)，原方程只有一个解，不满足“恰好两个不同实数解”。所以 \\(a=\\dfrac94\\) 必须舍去。",
+              "evidence_ids": []
+            },
+            {
+              "number": 4,
+              "text": "较小根 \\(x_1\\ge0\\) 等价于 \\(x_1x_2\\ge0\\) 且 \\(x_1+x_2=1>0\\)，即 \\(a-2\\ge0\\)，所以 \\(a\\ge2\\)。当 \\(a=2\\) 时，\\(x_1x_2=0\\)，较小根 \\(x_1=0\\)，较大根 \\(x_2=1\\)。但 \\(x=1\\) 使原方程分母为零，必须舍去；于是原方程只剩 \\(x=0\\) 一个解，不满足“恰好两个不同实数解”。所以 \\(a=2\\) 也必须舍去。",
+              "evidence_ids": []
+            },
+            {
+              "number": 5,
+              "text": "综合：需要 \\(a\\ge2\\) 且 \\(a<\\dfrac94\\)，同时排除 \\(a=2\\) 和 \\(a=\\dfrac94\\)。因此 \\(a\\) 的取值范围是 \\(\\left(2,\\dfrac94\\right)\\)。",
+              "evidence_ids": []
+            }
+          ],
+          "next_question": "",
+          "format_attempts": 1,
+          "answer": "第1步：原方程左边分母为 \\(x-1\\)，所以必须有 \\(x\\ne1\\)。在此前提下，约分得到整式方程 \\(x^2-x+a-2=0\\)。注意：约分后得到的根必须再检验 \\(x\\ne1\\)，且原方程的解集是整式方程的解集中去掉 \\(x=1\\) 后的部分。\n\n第2步：设整式方程两根为 \\(x_1,x_2\\)，由韦达定理 \\(x_1+x_2=1\\)，\\(x_1x_2=a-2\\)。因为两根之和为 \\(1\\)，若两根都在 \\([0,3]\\) 内，则较小根 \\(x_1\\in[0,\\tfrac12]\\)，较大根 \\(x_2=1-x_1\\in[\\tfrac12,1]\\)。所以 \\(x_2\\le3\\) 自动成立，只需保证 \\(x_1\\ge0\\) 且两根不同。\n\n第3步：两根不同等价于判别式 \\(\\Delta=1-4(a-2)=9-4a>0\\)，即 \\(a<\\dfrac94\\)。若 \\(a=\\dfrac94\\)，则 \\(\\Delta=0\\)，整式方程只有一个重根 \\(x=\\dfrac12\\)，原方程只有一个解，不满足“恰好两个不同实数解”。所以 \\(a=\\dfrac94\\) 必须舍去。\n\n第4步：较小根 \\(x_1\\ge0\\) 等价于 \\(x_1x_2\\ge0\\) 且 \\(x_1+x_2=1>0\\)，即 \\(a-2\\ge0\\)，所以 \\(a\\ge2\\)。当 \\(a=2\\) 时，\\(x_1x_2=0\\)，较小根 \\(x_1=0\\)，较大根 \\(x_2=1\\)。但 \\(x=1\\) 使原方程分母为零，必须舍去；于是原方程只剩 \\(x=0\\) 一个解，不满足“恰好两个不同实数解”。所以 \\(a=2\\) 也必须舍去。\n\n第5步：综合：需要 \\(a\\ge2\\) 且 \\(a<\\dfrac94\\)，同时排除 \\(a=2\\) 和 \\(a=\\dfrac94\\)。因此 \\(a\\) 的取值范围是 \\(\\left(2,\\dfrac94\\right)\\)。",
+          "retrieval": "hybrid",
+          "retrieved_evidence_ids": [
+            "doc-010880",
+            "doc-001605",
+            "doc-001900",
+            "doc-005366",
+            "doc-008156",
+            "doc-010914",
+            "doc-010317",
+            "doc-012534"
+          ],
+          "unresolved_evidence_ids": [],
+          "citations": []
+        }
+      ]
+    },
+    "EXPLAIN-01": {
+      "v1": [
+        {
+          "turn": 1,
+          "requested_level": 3,
+          "query": "数列的首项 a₁=1，并且 a_(n+1)−a_n=2n+1（n≥1）。求 a_n，再求从 k=1 到 6 的和 Σ[(a_(k+1)−a_k)/(a_ka_(k+1))]。请给出每一步的理由。",
+          "elapsed_s": 3.744,
+          "mode": "explain",
+          "level": 1,
+          "verification": null,
+          "answer": "# 解题过程\n\n## 第一步：求通项 $a_n$\n\n已知 $a_1=1$，且对 $n\\ge 1$ 有\n\n$$a_{n+1}-a_n=2n+1.$$\n\n**理由**：这是\"差分数列已知\"的累加法模型——相邻两项之差是关于 $n$ 的已知表达式，把 $n=1,2,\\dots,n-1$ 的各式相加，左端会望远镜式相消。\n\n对 $n\\ge 2$，把 $k=1,2,\\dots,n-1$ 的式子相加：\n\n$$a_n-a_1=\\sum_{k=1}^{n-1}(2k+1)=2\\cdot\\frac{(n-1)n}{2}+(n-1)=n(n-1)+(n-1)=(n-1)(n+1)=n^2-1.$$\n\n**理由**：$\\sum_{k=1}^{n-1}k=\\dfrac{(n-1)n}{2}$，且共有 $n-1$ 个 $1$ 相加。\n\n由 $a_1=1$ 得\n\n$$a_n=1+(n^2-1)=n^2\\qquad(n\\ge 2).$$\n\n又 $n=1$ 时 $1^2=1=a_1$，故对一切 $n\\ge1$：\n\n$$\\boxed{a_n=n^2}.$$\n\n**验证**：$a_{n+1}-a_n=(n+1)^2-n^2=2n+1$，与题设一致。\n\n## 第二步：化简求和式中的通项\n\n要求的是\n\n$$\\sum_{k=1}^{6}\\frac{a_{k+1}-a_k}{a_k a_{k+1}}.$$\n\n**理由**：先看一般项。由题设 $a_{k+1}-a_k=2k+1$，而 $a_k=k^2,\\ a_{k+1}=(k+1)^2$，所以\n\n$$\\frac{a_{k+1}-a_k}{a_ka_{k+1}}=\\frac{2k+1}{k^2(k+1)^2}.$$\n\n**关键观察**：分子 $2k+1=(k+1)^2-k^2$，于是\n\n$$\\frac{2k+1}{k^2(k+1)^2}=\\frac{(k+1)^2-k^2}{k^2(k+1)^2}=\\frac{1}{k^2}-\\frac{1}{(k+1)^2}.$$\n\n**理由**：这正是裂项（望远镜）结构 $\\dfrac{1}{k^2}-\\dfrac{1}{(k+1)^2}$，因为\n\n$$\\frac{1}{k^2}-\\frac{1}{(k+1)^2}=\\frac{(k+1)^2-k^2}{k^2(k+1)^2}.$$\n\n（这与\"$\\frac{1}{a_ka_{k+1}}$ 型裂项\"是同一思路：把差写成两项之差，求和时中间项相消。）\n\n## 第三步：求和\n\n$$\\sum_{k=1}^{6}\\left(\\frac{1}{k^2}-\\frac{1}{(k+1)^2}\\right)=\\frac{1}{1^2}-\\frac{1}{7^2}=1-\\frac{1}{49}=\\frac{48}{49}.$$\n\n**理由**：望远镜求和，中间项 $\\frac{1}{2^2},\\frac{1}{3^2},\\dots,\\frac{1}{6^2}$ 全部两两相消，只剩首项 $\\frac{1}{1^2}$ 与末项 $-\\frac{1}{7^2}$。\n\n## 结果\n\n$$a_n=n^2,\\qquad \\sum_{k=1}^{6}\\frac{a_{k+1}-a_k}{a_ka_{k+1}}=\\frac{48}{49}.$$\n\n**说明**：本题为独立推导，参考资料中的题目（等差/等比/递推型）与本题结构不同，未直接引用。若把求和上限改为一般的 $n$，同理可得 $\\displaystyle\\sum_{k=1}^{n}\\frac{a_{k+1}-a_k}{a_ka_{k+1}}=1-\\frac{1}{(n+1)^2}=\\frac{n(n+2)}{(n+1)^2}$，可作检验：$n=6$ 时得 $\\frac{48}{49}$，与上面一致。",
+          "retrieval": "hybrid",
+          "retrieved_evidence_ids": [
+            "doc-010642",
+            "doc-009220",
+            "doc-011125",
+            "doc-006104",
+            "doc-011281",
+            "doc-005050",
+            "doc-008997",
+            "doc-000979"
+          ],
+          "unresolved_evidence_ids": [],
+          "citations": []
+        }
+      ],
+      "stepwise": [
+        {
+          "turn": 1,
+          "requested_level": 3,
+          "query": "数列的首项 a₁=1，并且 a_(n+1)−a_n=2n+1（n≥1）。求 a_n，再求从 k=1 到 6 的和 Σ[(a_(k+1)−a_k)/(a_ka_(k+1))]。请给出每一步的理由。",
+          "elapsed_s": 2.3,
+          "mode": "explain",
+          "level": 1,
+          "verification": null,
+          "teaching": "stepwise",
+          "steps": [
+            {
+              "number": 1,
+              "text": "由递推式 \\(a_{n+1}-a_n=2n+1\\)，可用累加法求通项。对 \\(n\\ge 2\\)，有 \\[a_n=a_1+\\sum_{j=1}^{n-1}(a_{j+1}-a_j)=1+\\sum_{j=1}^{n-1}(2j+1).\\] 这里用到的是：相邻两项之差已知时，通项等于首项加上各段差的和。",
+              "evidence_ids": []
+            },
+            {
+              "number": 2,
+              "text": "计算和：\\[\\sum_{j=1}^{n-1}(2j+1)=2\\cdot\\frac{(n-1)n}{2}+(n-1)=n(n-1)+(n-1)=n^2-1.\\] 因此 \\[a_n=1+(n^2-1)=n^2\\quad(n\\ge 2).\\] 又 \\(a_1=1=1^2\\)，所以对所有 \\(n\\ge 1\\)，\\[a_n=n^2.\\]",
+              "evidence_ids": []
+            },
+            {
+              "number": 3,
+              "text": "求 \\(\\sum_{k=1}^6\\frac{a_{k+1}-a_k}{a_ka_{k+1}}\\)。由 \\(a_k=k^2\\)，得 \\[a_{k+1}-a_k=(k+1)^2-k^2=2k+1,\\] 且 \\[a_ka_{k+1}=k^2(k+1)^2.\\] 所以通项为 \\[\\frac{2k+1}{k^2(k+1)^2}.\\]",
+              "evidence_ids": []
+            },
+            {
+              "number": 4,
+              "text": "注意到 \\[\\frac{2k+1}{k^2(k+1)^2}=\\frac1{k^2}-\\frac1{(k+1)^2},\\] 因为右边通分后分子为 \\((k+1)^2-k^2=2k+1\\)。于是原和可裂项相消：\\[\\sum_{k=1}^6\\left(\\frac1{k^2}-\\frac1{(k+1)^2}\\right).\\]",
+              "evidence_ids": []
+            },
+            {
+              "number": 5,
+              "text": "裂项相消得 \\[\\sum_{k=1}^6\\left(\\frac1{k^2}-\\frac1{(k+1)^2}\\right)=\\frac1{1^2}-\\frac1{7^2}=1-\\frac1{49}=\\frac{48}{49}.\\] 所以最终答案为 \\[a_n=n^2,\\qquad \\sum_{k=1}^6\\frac{a_{k+1}-a_k}{a_ka_{k+1}}=\\frac{48}{49}.\\]",
+              "evidence_ids": []
+            }
+          ],
+          "next_question": "",
+          "format_attempts": 1,
+          "answer": "第1步：由递推式 \\(a_{n+1}-a_n=2n+1\\)，可用累加法求通项。对 \\(n\\ge 2\\)，有 \\[a_n=a_1+\\sum_{j=1}^{n-1}(a_{j+1}-a_j)=1+\\sum_{j=1}^{n-1}(2j+1).\\] 这里用到的是：相邻两项之差已知时，通项等于首项加上各段差的和。\n\n第2步：计算和：\\[\\sum_{j=1}^{n-1}(2j+1)=2\\cdot\\frac{(n-1)n}{2}+(n-1)=n(n-1)+(n-1)=n^2-1.\\] 因此 \\[a_n=1+(n^2-1)=n^2\\quad(n\\ge 2).\\] 又 \\(a_1=1=1^2\\)，所以对所有 \\(n\\ge 1\\)，\\[a_n=n^2.\\]\n\n第3步：求 \\(\\sum_{k=1}^6\\frac{a_{k+1}-a_k}{a_ka_{k+1}}\\)。由 \\(a_k=k^2\\)，得 \\[a_{k+1}-a_k=(k+1)^2-k^2=2k+1,\\] 且 \\[a_ka_{k+1}=k^2(k+1)^2.\\] 所以通项为 \\[\\frac{2k+1}{k^2(k+1)^2}.\\]\n\n第4步：注意到 \\[\\frac{2k+1}{k^2(k+1)^2}=\\frac1{k^2}-\\frac1{(k+1)^2},\\] 因为右边通分后分子为 \\((k+1)^2-k^2=2k+1\\)。于是原和可裂项相消：\\[\\sum_{k=1}^6\\left(\\frac1{k^2}-\\frac1{(k+1)^2}\\right).\\]\n\n第5步：裂项相消得 \\[\\sum_{k=1}^6\\left(\\frac1{k^2}-\\frac1{(k+1)^2}\\right)=\\frac1{1^2}-\\frac1{7^2}=1-\\frac1{49}=\\frac{48}{49}.\\] 所以最终答案为 \\[a_n=n^2,\\qquad \\sum_{k=1}^6\\frac{a_{k+1}-a_k}{a_ka_{k+1}}=\\frac{48}{49}.\\]",
+          "retrieval": "hybrid",
+          "retrieved_evidence_ids": [
+            "doc-010642",
+            "doc-009220",
+            "doc-011125",
+            "doc-006104",
+            "doc-011281",
+            "doc-005050",
+            "doc-008997",
+            "doc-000979"
+          ],
+          "unresolved_evidence_ids": [],
+          "citations": []
+        }
+      ]
+    },
+    "EXPLAIN-02": {
+      "v1": [
+        {
+          "turn": 1,
+          "requested_level": 3,
+          "query": "点 P=(1,3) 在椭圆 x²/9+y²/4=1 外。从 P 作两条切线。求两条切线的斜率乘积，以及两切线锐夹角的余弦。请说明竖直直线是否可能相切。",
+          "elapsed_s": 5.248,
+          "mode": "explain",
+          "level": 1,
+          "verification": null,
+          "answer": "# 从椭圆外一点作两条切线：斜率乘积与夹角余弦\n\n## 一、先判断点与椭圆的位置关系\n\n椭圆 $\\dfrac{x^2}{9}+\\dfrac{y^2}{4}=1$，即 $4x^2+9y^2=36$。\n\n代入 $P(1,3)$：\n$$4\\cdot 1^2+9\\cdot 3^2=4+81=85>36,$$\n所以 $P$ 确实在椭圆外，过 $P$ 有两条切线。\n\n## 二、设切线方程并求斜率\n\n**先说明竖直直线 $x=1$ 是否可能相切。**\n\n竖直直线 $x=1$ 与椭圆交于\n$$\\frac{1}{9}+\\frac{y^2}{4}=1\\Longrightarrow y^2=4\\cdot\\frac{8}{9}=\\frac{32}{9},$$\n有两个交点 $y=\\pm\\dfrac{4\\sqrt2}{3}$，所以 $x=1$ 是割线，**不是切线**。因此两条切线都可用斜截式 $y-3=k(x-1)$ 表示，即\n$$y=kx+(3-k).$$\n\n代入椭圆方程 $4x^2+9y^2=36$：\n$$4x^2+9\\bigl[kx+(3-k)\\bigr]^2=36.$$\n\n展开整理：\n$$4x^2+9k^2x^2+18k(3-k)x+9(3-k)^2-36=0,$$\n$$\\underbrace{(4+9k^2)}_{A}x^2+\\underbrace{18k(3-k)}_{B}x+\\underbrace{9(3-k)^2-36}_{C}=0.$$\n\n相切 $\\iff$ 判别式为零：\n$$\\Delta=B^2-4AC=0.$$\n\n计算：\n$$B^2=324k^2(3-k)^2,$$\n$$4AC=4(4+9k^2)\\bigl[9(3-k)^2-36\\bigr]=36(4+9k^2)\\bigl[(3-k)^2-4\\bigr].$$\n\n于是\n$$324k^2(3-k)^2=36(4+9k^2)\\bigl[(3-k)^2-4\\bigr].$$\n\n两边除以 $36$：\n$$9k^2(3-k)^2=(4+9k^2)\\bigl[(3-k)^2-4\\bigr].$$\n\n令 $u=(3-k)^2$，则\n$$9k^2u=(4+9k^2)(u-4)=4u-16+9k^2u-36k^2.$$\n两边消去 $9k^2u$：\n$$0=4u-16-36k^2\\Longrightarrow u=4+9k^2.$$\n\n回代 $u=(3-k)^2=9-6k+k^2$：\n$$9-6k+k^2=4+9k^2\\Longrightarrow 8k^2+6k-5=0.$$\n\n解得\n$$k=\\frac{-6\\pm\\sqrt{36+160}}{16}=\\frac{-6\\pm 14}{16},$$\n即\n$$k_1=\\frac{1}{2},\\qquad k_2=-\\frac{5}{4}.$$\n\n**检验**：$k=\\dfrac12$ 时切线 $y=\\dfrac12x+\\dfrac52$；$k=-\\dfrac54$ 时切线 $y=-\\dfrac54x+\\dfrac{17}{4}$。两条都不是竖直直线，与前面的判断一致。\n\n## 三、斜率乘积\n\n$$k_1k_2=\\frac12\\cdot\\left(-\\frac54\\right)=-\\frac58.$$\n\n（也可由方程 $8k^2+6k-5=0$ 直接用韦达定理：$k_1k_2=\\dfrac{-5}{8}$。）\n\n## 四、两切线锐夹角的余弦\n\n设两直线夹角为 $\\theta$（取锐角），由夹角公式\n$$\\tan\\theta=\\left|\\frac{k_1-k_2}{1+k_1k_2}\\right|.$$\n\n计算：\n$$k_1-k_2=\\frac12+\\frac54=\\frac{7}{4},\\qquad 1+k_1k_2=1-\\frac58=\\frac38.$$\n$$\\tan\\theta=\\frac{7/4}{3/8}=\\frac{7}{4}\\cdot\\frac{8}{3}=\\frac{14}{3}.$$\n\n于是\n$$\\cos\\theta=\\frac{1}{\\sqrt{1+\\tan^2\\theta}}=\\frac{1}{\\sqrt{1+\\frac{196}{9}}}=\\frac{1}{\\sqrt{\\frac{205}{9}}}=\\frac{3}{\\sqrt{205}}=\\frac{3\\sqrt{205}}{205}.$$\n\n数值约为 $0.2095$，对应 $\\theta\\approx 77.9^\\circ$，确为锐角。\n\n## 五、答案汇总\n\n| 所求量 | 结果 |\n|---|---|\n| 两切线斜率 | $k_1=\\dfrac12,\\ k_2=-\\dfrac54$ |\n| 斜率乘积 | $-\\dfrac58$ |\n| 锐夹角余弦 | $\\dfrac{3}{\\sqrt{205}}=\\dfrac{3\\sqrt{205}}{205}$ |\n| 竖直直线 $x=1$ | 不是切线（与椭圆有两个交点） |\n\n## 六、方法要点与易错提醒\n\n1. **竖直直线要单独讨论**：设 $y-3=k(x-1)$ 时默认切线不竖直。本题中 $x=1$ 与椭圆有两个交点，故可放心用斜截式；若点在椭圆的“左右外侧”（如 $P$ 的横坐标绝对值大于 $3$ 且纵坐标合适），则可能有一条竖直切线，必须补上。\n2. **相切条件用判别式**：把直线代入椭圆得二次方程，令 $\\Delta=0$，得到关于 $k$ 的二次方程，其两根就是两条切线的斜率，两根之积可直接用韦达定理。\n3. **夹角公式**：$\\tan\\theta=\\left|\\dfrac{k_1-k_2}{1+k_1k_2}\\right|$ 给出的是两直线所成的锐角（或直角）；再由 $\\cos\\theta=\\dfrac{1}{\\sqrt{1+\\tan^2\\theta}}$ 转换。注意若 $1+k_1k_2=0$ 则两线垂直，$\\theta=90^\\circ$。\n\n> 说明：所给参考资料中的题目均为“圆外一点作切线”或与本题无关的题型，与本题（椭圆切线、斜率乘积）不直接对应，故未引用；以上为独立推导。",
+          "retrieval": "hybrid",
+          "retrieved_evidence_ids": [
+            "doc-004734",
+            "doc-002734",
+            "doc-002712",
+            "doc-009287",
+            "doc-010057",
+            "doc-000249",
+            "doc-005491",
+            "doc-000520"
+          ],
+          "unresolved_evidence_ids": [],
+          "citations": []
+        }
+      ],
+      "stepwise": [
+        {
+          "turn": 1,
+          "requested_level": 3,
+          "query": "点 P=(1,3) 在椭圆 x²/9+y²/4=1 外。从 P 作两条切线。求两条切线的斜率乘积，以及两切线锐夹角的余弦。请说明竖直直线是否可能相切。",
+          "elapsed_s": 4.013,
+          "mode": "explain",
+          "level": 1,
+          "verification": null,
+          "teaching": "stepwise",
+          "steps": [
+            {
+              "number": 1,
+              "text": "先核对已知条件：椭圆为 $\\dfrac{x^2}{9}+\\dfrac{y^2}{4}=1$，点 $P(1,3)$ 满足 $\\dfrac{1}{9}+\\dfrac{9}{4}>1$，确实在椭圆外。设过 $P$ 的切线斜率为 $k$，则切线方程为 $y-3=k(x-1)$，即 $y=kx+3-k$。",
+              "evidence_ids": []
+            },
+            {
+              "number": 2,
+              "text": "竖直直线 $x=1$ 是否可能相切：椭圆上横坐标为 $1$ 的点满足 $\\dfrac{1}{9}+\\dfrac{y^2}{4}=1$，即 $y=\\pm\\dfrac{4\\sqrt2}{3}$，所以直线 $x=1$ 与椭圆交于两点，不是切线。因此两条切线斜率均存在，可统一设斜率为 $k$。",
+              "evidence_ids": []
+            },
+            {
+              "number": 3,
+              "text": "将 $y=kx+3-k$ 代入椭圆方程 $4x^2+9y^2=36$，整理得 $(4+9k^2)x^2+18k(3-k)x+9(3-k)^2-36=0$。切线与椭圆只有一个公共点，故判别式为零：$\\Delta=[18k(3-k)]^2-4(4+9k^2)[9(3-k)^2-36]=0$。",
+              "evidence_ids": []
+            },
+            {
+              "number": 4,
+              "text": "化简判别式方程：两边除以 $36$，得 $9k^2(3-k)^2-(4+9k^2)[(3-k)^2-4]=0$。展开并整理为 $5k^2+6k+3=0$。",
+              "evidence_ids": []
+            },
+            {
+              "number": 5,
+              "text": "设两条切线的斜率分别为 $k_1,k_2$，由韦达定理得 $k_1k_2=\\dfrac{3}{5}$，$k_1+k_2=-\\dfrac{6}{5}$。所以两条切线的斜率乘积为 $\\dfrac{3}{5}$。",
+              "evidence_ids": []
+            },
+            {
+              "number": 6,
+              "text": "求两切线夹角：设夹角为 $\\theta$，则 $\\tan\\theta=\\left|\\dfrac{k_1-k_2}{1+k_1k_2}\\right|$。先算 $(k_1-k_2)^2=(k_1+k_2)^2-4k_1k_2=\\dfrac{36}{25}-\\dfrac{12}{5}=-\\dfrac{24}{25}<0$，出现矛盾，说明前面判别式化简有误。",
+              "evidence_ids": []
+            },
+            {
+              "number": 7,
+              "text": "重新精确化简判别式：$\\Delta=0$ 等价于 $9k^2(3-k)^2=(4+9k^2)[(3-k)^2-4]$。左边 $=9k^2(k^2-6k+9)=9k^4-54k^3+81k^2$；右边 $(4+9k^2)(k^2-6k+5)=9k^4-54k^3+49k^2-24k+20$。相减得 $32k^2+24k-20=0$，即 $8k^2+6k-5=0$。",
+              "evidence_ids": []
+            },
+            {
+              "number": 8,
+              "text": "由 $8k^2+6k-5=0$ 得 $k_1+k_2=-\\dfrac{3}{4}$，$k_1k_2=-\\dfrac{5}{8}$。所以两条切线的斜率乘积为 $-\\dfrac{5}{8}$。",
+              "evidence_ids": []
+            },
+            {
+              "number": 9,
+              "text": "计算 $(k_1-k_2)^2=(k_1+k_2)^2-4k_1k_2=\\dfrac{9}{16}+\\dfrac{5}{2}=\\dfrac{49}{16}$，故 $|k_1-k_2|=\\dfrac{7}{4}$。又 $1+k_1k_2=1-\\dfrac{5}{8}=\\dfrac{3}{8}$，所以 $\\tan\\theta=\\dfrac{7/4}{3/8}=\\dfrac{14}{3}$。",
+              "evidence_ids": []
+            },
+            {
+              "number": 10,
+              "text": "由 $\\tan\\theta=\\dfrac{14}{3}$ 且 $\\theta$ 为锐角，得 $\\cos\\theta=\\dfrac{1}{\\sqrt{1+\\tan^2\\theta}}=\\dfrac{1}{\\sqrt{1+\\frac{196}{9}}}=\\dfrac{3}{\\sqrt{205}}=\\dfrac{3\\sqrt{205}}{205}$。",
+              "evidence_ids": []
+            },
+            {
+              "number": 11,
+              "text": "结论：两条切线斜率乘积为 $-\\dfrac{5}{8}$；两切线锐夹角的余弦为 $\\dfrac{3\\sqrt{205}}{205}$；竖直直线 $x=1$ 与椭圆有两个交点，不是切线，故两条切线斜率均存在。",
+              "evidence_ids": []
+            }
+          ],
+          "next_question": "",
+          "format_attempts": 1,
+          "answer": "第1步：先核对已知条件：椭圆为 $\\dfrac{x^2}{9}+\\dfrac{y^2}{4}=1$，点 $P(1,3)$ 满足 $\\dfrac{1}{9}+\\dfrac{9}{4}>1$，确实在椭圆外。设过 $P$ 的切线斜率为 $k$，则切线方程为 $y-3=k(x-1)$，即 $y=kx+3-k$。\n\n第2步：竖直直线 $x=1$ 是否可能相切：椭圆上横坐标为 $1$ 的点满足 $\\dfrac{1}{9}+\\dfrac{y^2}{4}=1$，即 $y=\\pm\\dfrac{4\\sqrt2}{3}$，所以直线 $x=1$ 与椭圆交于两点，不是切线。因此两条切线斜率均存在，可统一设斜率为 $k$。\n\n第3步：将 $y=kx+3-k$ 代入椭圆方程 $4x^2+9y^2=36$，整理得 $(4+9k^2)x^2+18k(3-k)x+9(3-k)^2-36=0$。切线与椭圆只有一个公共点，故判别式为零：$\\Delta=[18k(3-k)]^2-4(4+9k^2)[9(3-k)^2-36]=0$。\n\n第4步：化简判别式方程：两边除以 $36$，得 $9k^2(3-k)^2-(4+9k^2)[(3-k)^2-4]=0$。展开并整理为 $5k^2+6k+3=0$。\n\n第5步：设两条切线的斜率分别为 $k_1,k_2$，由韦达定理得 $k_1k_2=\\dfrac{3}{5}$，$k_1+k_2=-\\dfrac{6}{5}$。所以两条切线的斜率乘积为 $\\dfrac{3}{5}$。\n\n第6步：求两切线夹角：设夹角为 $\\theta$，则 $\\tan\\theta=\\left|\\dfrac{k_1-k_2}{1+k_1k_2}\\right|$。先算 $(k_1-k_2)^2=(k_1+k_2)^2-4k_1k_2=\\dfrac{36}{25}-\\dfrac{12}{5}=-\\dfrac{24}{25}<0$，出现矛盾，说明前面判别式化简有误。\n\n第7步：重新精确化简判别式：$\\Delta=0$ 等价于 $9k^2(3-k)^2=(4+9k^2)[(3-k)^2-4]$。左边 $=9k^2(k^2-6k+9)=9k^4-54k^3+81k^2$；右边 $(4+9k^2)(k^2-6k+5)=9k^4-54k^3+49k^2-24k+20$。相减得 $32k^2+24k-20=0$，即 $8k^2+6k-5=0$。\n\n第8步：由 $8k^2+6k-5=0$ 得 $k_1+k_2=-\\dfrac{3}{4}$，$k_1k_2=-\\dfrac{5}{8}$。所以两条切线的斜率乘积为 $-\\dfrac{5}{8}$。\n\n第9步：计算 $(k_1-k_2)^2=(k_1+k_2)^2-4k_1k_2=\\dfrac{9}{16}+\\dfrac{5}{2}=\\dfrac{49}{16}$，故 $|k_1-k_2|=\\dfrac{7}{4}$。又 $1+k_1k_2=1-\\dfrac{5}{8}=\\dfrac{3}{8}$，所以 $\\tan\\theta=\\dfrac{7/4}{3/8}=\\dfrac{14}{3}$。\n\n第10步：由 $\\tan\\theta=\\dfrac{14}{3}$ 且 $\\theta$ 为锐角，得 $\\cos\\theta=\\dfrac{1}{\\sqrt{1+\\tan^2\\theta}}=\\dfrac{1}{\\sqrt{1+\\frac{196}{9}}}=\\dfrac{3}{\\sqrt{205}}=\\dfrac{3\\sqrt{205}}{205}$。\n\n第11步：结论：两条切线斜率乘积为 $-\\dfrac{5}{8}$；两切线锐夹角的余弦为 $\\dfrac{3\\sqrt{205}}{205}$；竖直直线 $x=1$ 与椭圆有两个交点，不是切线，故两条切线斜率均存在。",
+          "retrieval": "hybrid",
+          "retrieved_evidence_ids": [
+            "doc-004734",
+            "doc-002734",
+            "doc-002712",
+            "doc-009287",
+            "doc-010057",
+            "doc-000249",
+            "doc-005491",
+            "doc-000520"
+          ],
+          "unresolved_evidence_ids": [],
+          "citations": []
+        }
+      ]
+    }
+  }
+}

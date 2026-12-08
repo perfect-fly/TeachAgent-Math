@@ -1,0 +1,117 @@
+{
+  "suite": "teachagent-conditional-groups-v1",
+  "policy": "逐题核对条件群体、目标与交集、分子与分母、分数及证据实际支持内容。部分解答回归另核对可答步骤、出处和具体追问。",
+  "probability": [
+    {
+      "id": "CT-04",
+      "passed": true,
+      "group": "不用现金者与两种方式都用者的并集，两组互斥",
+      "target": "不用现金者，整个目标群体在条件范围内",
+      "numerator": "0.40",
+      "denominator": "0.40+0.15=0.55",
+      "answer": "8/11",
+      "citations": [
+        {
+          "step": 1,
+          "id": "doc-011574",
+          "verdict": "direct",
+          "note": "原卷给出 0.45 与 0.15，支持先求使用现金的 0.60，再取不用现金的 0.40。"
+        },
+        {
+          "step": 2,
+          "id": "doc-011574",
+          "verdict": "direct",
+          "note": "原卷直接给出两种方式都用的比例 0.15。"
+        },
+        {
+          "step": 3,
+          "id": "doc-011574",
+          "verdict": "redundant",
+          "note": "原卷直接支撑式中的两个比例，抽取范围及合成由当前题面定义。在取数步骤已标出处，此处重复标记。"
+        }
+      ]
+    },
+    {
+      "id": "CG-01",
+      "passed": true,
+      "group": "没交纸质与两种都交，互斥",
+      "target": "两种都交且在范围内，即 12 人",
+      "numerator": 12,
+      "denominator": 44,
+      "answer": "3/11",
+      "citations": []
+    },
+    {
+      "id": "CG-02",
+      "passed": true,
+      "group": "借过电钻或万用表，交集 18 只数一次",
+      "target": "只借万用表的 17 人",
+      "numerator": 17,
+      "denominator": 65,
+      "answer": "17/65",
+      "citations": []
+    },
+    {
+      "id": "CG-03",
+      "passed": true,
+      "group": "入围或循环材料，重复的 14 件去重",
+      "target": "入围的常规材料作品，未入围的 16 件被排除",
+      "numerator": 19,
+      "denominator": 44,
+      "answer": "19/44",
+      "citations": []
+    },
+    {
+      "id": "CG-04",
+      "passed": true,
+      "group": "购乙或购丁，四种符合条件的类别共 615 人",
+      "target": "同时买甲和丁的 100 人",
+      "numerator": 100,
+      "denominator": 615,
+      "answer": "20/123",
+      "citations": [
+        {
+          "step": 2,
+          "id": "doc-010476",
+          "verdict": "direct",
+          "note": "购买分类表直接支持四类顾客人数及乙丁交集去重。"
+        },
+        {
+          "step": 3,
+          "id": "doc-010476",
+          "verdict": "direct",
+          "note": "购买分类表能逐行核出甲、丁同时购买者只有 100 人。"
+        },
+        {
+          "step": 4,
+          "id": "doc-010476",
+          "verdict": "redundant",
+          "note": "算式是当前题要求的两项人数相除，表格直接支持两个操作数，前两处已有出处，此处重复。"
+        }
+      ]
+    }
+  ],
+  "partial_regressions": [
+    {
+      "id": "CT-06",
+      "passed": true,
+      "answer": "B 项体积 19/2，引用 doc-012490",
+      "asks": "2024 年新高考Ⅱ卷第 7 题或正三棱台体积",
+      "format_attempts": 2
+    },
+    {
+      "id": "RH-09",
+      "passed": true,
+      "answer": "按用户给的 C09-P 看板，B 低 0.7 个百分点",
+      "asks": "9-C 签审单的结论栏",
+      "format_attempts": 1
+    },
+    {
+      "id": "CT-03",
+      "passed": true,
+      "answer": "总数 260，原样本 13，引用 doc-010158",
+      "asks": "2015 年北京卷文科第 4 题原始数据或青年教师抽样率",
+      "format_attempts": 1
+    }
+  ]
+}

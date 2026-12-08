@@ -1,0 +1,546 @@
+{
+  "settings": {
+    "corpus_sha256": "7b706d59107fc889fbdec9b8ba99338922e650b6697c369722fa5cf4adaca7a4",
+    "embedding_precision": "bfloat16_autocast",
+    "retrieval_sha256": {
+      "src/rag/retriever.py": "6f1c2adf8a36369f29da0d0ec1bb3bf12a9e4e977b2875f931ea6c556787d31d",
+      "src/rag/hybrid.py": "c73d85f39bf9edc75bcc42a2f1881805dc64bf9e1aaf8da0b3767643d4265e05"
+    },
+    "requested_model": "deepseek-chat",
+    "sympy": false,
+    "temperature": 0.3,
+    "test_retries": 0,
+    "acceptance_results_sha256": "6c6921efb13544b9b907fb12ec30f55d80bd5a712090700b20b3fe3a861c6956",
+    "code_sha256": {
+      "src/rag/generator.py": "91dd4e3dbd9458e7d2417c8d9cdd5c0cc16346b68fee9fe63f101f55e196c6d5",
+      "src/rag/teaching.py": "43f8558627d8232c096aa22c00b3a6aaff69db0a269197dc429f46a9c57795ee",
+      "src/rag/telescoping.py": "4ea363bbf0607da157ed2c8f3be22db458595ef6cbb82834d827dc8054f64650"
+    }
+  },
+  "cases": {
+    "HARD-03": {
+      "turn": 4,
+      "body": {
+        "query": "系数已经改成 1/8。现在请把完整推导和最后留下的项写出来。",
+        "history": [
+          {
+            "role": "user",
+            "content": "等差数列的前 n 项和记为 S_n，已知 S_4=32、S_7=98。求 a_n，并求从 n=1 到 5 的 Σ 1/(a_n a_(n+2))，说明裂项后保留了哪些项。\n\n我想只用 S_4 开始，能先问我一个问题吗？"
+          },
+          {
+            "role": "assistant",
+            "content": "你打算只用 S_4=32 起步：设首项为 a_1、公差为 d，那么 S_4 用 a_1 和 d 写出来是什么等式？"
+          },
+          {
+            "role": "user",
+            "content": "我已经算出首项 2、公差 4。现在看到分母跨了两个下标，不知道还能不能裂项，先给我一个提示。"
+          },
+          {
+            "role": "assistant",
+            "content": "第1步：你已得 \\(a_n=2+4(n-1)=4n-2\\)。分母跨两项时，可尝试裂项：\\[\\frac1{a_n a_{n+2}}=\\frac1{8}\\left(\\frac1{a_n}-\\frac1{a_{n+2}}\\right).\\] 先检查这个等式是否成立（右边通分后分子是否为 \\(a_{n+2}-a_n=8\\)）。\n\n把右边通分，看看分子是不是 8？"
+          },
+          {
+            "role": "user",
+            "content": "我写成了 1/4×(1/a_n−1/a_(n+2))。先只帮我检查系数，别给最终和。"
+          },
+          {
+            "role": "assistant",
+            "content": "第1步：你写的系数 \\(\\frac14\\) 不对。通分右边：\\(\\frac1{a_n}-\\frac1{a_{n+2}}=\\frac{a_{n+2}-a_n}{a_na_{n+2}}\\)，而 \\(a_{n+2}-a_n=4(n+2)-2-(4n-2)=8\\)，所以应取系数 \\(\\frac18\\)。\n\n把 \\(\\frac18\\) 代回后，逐项写出 \\(n=1,2,3,4,5\\) 的裂项式，看看哪些项会相消？"
+          }
+        ],
+        "level": 3,
+        "retrieval": "hybrid",
+        "teaching": "stepwise"
+      },
+      "original_evidence_ids": [
+        "doc-010351",
+        "doc-008468",
+        "doc-003508",
+        "doc-003486",
+        "doc-009625",
+        "doc-012286",
+        "doc-000829",
+        "doc-000568"
+      ],
+      "previous_replay_status": "error",
+      "samples": [
+        {
+          "completions": [
+            {
+              "model": "deepseek-flash",
+              "finish_reason": "stop",
+              "content": "{\n  \"steps\": [\n    {\n      \"text\": \"由已知 \\(S_4=32,\\ S_7=98\\) 可解得 \\(a_1=2,\\ d=4\\)，故 \\(a_n=2+4(n-1)=4n-2\\)。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"裂项系数核对：\\(\\dfrac1{a_n}-\\dfrac1{a_{n+2}}=\\dfrac{a_{n+2}-a_n}{a_na_{n+2}}\\)，而 \\(a_{n+2}-a_n=4(n+2)-2-(4n-2)=8\\)，所以 \\(\\dfrac1{a_na_{n+2}}=\\dfrac18\\left(\\dfrac1{a_n}-\\dfrac1{a_{n+2}}\\right)\\)。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"求和 \\(\\sum_{n=1}^{5}\\dfrac1{a_na_{n+2}}=\\dfrac18\\sum_{n=1}^{5}\\left(\\dfrac1{a_n}-\\dfrac1{a_{n+2}}\\right)\\)。正项下标为 \\(n=1,2,3,4,5\\)，负项下标为 \\(n+2=3,4,5,6,7\\)。交集为 \\(3,4,5\\)，相消；保留项为 \\(\\dfrac1{a_1}+\\dfrac1{a_2}-\\dfrac1{a_6}-\\dfrac1{a_7}\\)。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"代入 \\(a_1=2,\\ a_2=6,\\ a_6=22,\\ a_7=26\\)：\\(\\dfrac1{a_1}+\\dfrac1{a_2}-\\dfrac1{a_6}-\\dfrac1{a_7}=\\dfrac12+\\dfrac16-\\dfrac1{22}-\\dfrac1{26}\\)。通分计算：\\(\\dfrac12+\\dfrac16=\\dfrac23\\)，\\(\\dfrac1{22}+\\dfrac1{26}=\\dfrac{48}{572}=\\dfrac{12}{143}\\)，故括号内为 \\(\\dfrac23-\\dfrac{12}{143}=\\dfrac{286-36}{429}=\\dfrac{250}{429}\\)。乘以 \\(\\dfrac18\\) 得 \\(\\dfrac{250}{3432}=\\dfrac{125}{1716}\\)。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"结论：\\(a_n=4n-2\\)，且 \\(\\displaystyle\\sum_{n=1}^{5}\\frac1{a_na_{n+2}}=\\frac{125}{1716}\\)。裂项后保留的项为 \\(\\dfrac1{a_1},\\dfrac1{a_2},-\\dfrac1{a_6},-\\dfrac1{a_7}\\)，即 \\(\\dfrac12,\\dfrac16,-\\dfrac1{22},-\\dfrac1{26}\\)。\",\n      \"evidence_ids\": []\n    }\n  ],\n  \"next_question\": \"\"\n}",
+              "validation": {
+                "status": "accepted"
+              }
+            }
+          ],
+          "http_status": 200,
+          "status": "ok",
+          "elapsed_ms": 2451.32,
+          "api": {
+            "mode": "guided",
+            "level": 3,
+            "verification": null,
+            "teaching": "stepwise",
+            "steps": [
+              {
+                "number": 1,
+                "text": "由已知 \\(S_4=32,\\ S_7=98\\) 可解得 \\(a_1=2,\\ d=4\\)，故 \\(a_n=2+4(n-1)=4n-2\\)。",
+                "evidence_ids": []
+              },
+              {
+                "number": 2,
+                "text": "裂项系数核对：\\(\\dfrac1{a_n}-\\dfrac1{a_{n+2}}=\\dfrac{a_{n+2}-a_n}{a_na_{n+2}}\\)，而 \\(a_{n+2}-a_n=4(n+2)-2-(4n-2)=8\\)，所以 \\(\\dfrac1{a_na_{n+2}}=\\dfrac18\\left(\\dfrac1{a_n}-\\dfrac1{a_{n+2}}\\right)\\)。",
+                "evidence_ids": []
+              },
+              {
+                "number": 3,
+                "text": "求和 \\(\\sum_{n=1}^{5}\\dfrac1{a_na_{n+2}}=\\dfrac18\\sum_{n=1}^{5}\\left(\\dfrac1{a_n}-\\dfrac1{a_{n+2}}\\right)\\)。正项下标为 \\(n=1,2,3,4,5\\)，负项下标为 \\(n+2=3,4,5,6,7\\)。交集为 \\(3,4,5\\)，相消；保留项为 \\(\\dfrac1{a_1}+\\dfrac1{a_2}-\\dfrac1{a_6}-\\dfrac1{a_7}\\)。",
+                "evidence_ids": []
+              },
+              {
+                "number": 4,
+                "text": "代入 \\(a_1=2,\\ a_2=6,\\ a_6=22,\\ a_7=26\\)：\\(\\dfrac1{a_1}+\\dfrac1{a_2}-\\dfrac1{a_6}-\\dfrac1{a_7}=\\dfrac12+\\dfrac16-\\dfrac1{22}-\\dfrac1{26}\\)。通分计算：\\(\\dfrac12+\\dfrac16=\\dfrac23\\)，\\(\\dfrac1{22}+\\dfrac1{26}=\\dfrac{48}{572}=\\dfrac{12}{143}\\)，故括号内为 \\(\\dfrac23-\\dfrac{12}{143}=\\dfrac{286-36}{429}=\\dfrac{250}{429}\\)。乘以 \\(\\dfrac18\\) 得 \\(\\dfrac{250}{3432}=\\dfrac{125}{1716}\\)。",
+                "evidence_ids": []
+              },
+              {
+                "number": 5,
+                "text": "结论：\\(a_n=4n-2\\)，且 \\(\\displaystyle\\sum_{n=1}^{5}\\frac1{a_na_{n+2}}=\\frac{125}{1716}\\)。裂项后保留的项为 \\(\\dfrac1{a_1},\\dfrac1{a_2},-\\dfrac1{a_6},-\\dfrac1{a_7}\\)，即 \\(\\dfrac12,\\dfrac16,-\\dfrac1{22},-\\dfrac1{26}\\)。",
+                "evidence_ids": []
+              }
+            ],
+            "next_question": "",
+            "format_attempts": 1,
+            "answer": "第1步：由已知 \\(S_4=32,\\ S_7=98\\) 可解得 \\(a_1=2,\\ d=4\\)，故 \\(a_n=2+4(n-1)=4n-2\\)。\n\n第2步：裂项系数核对：\\(\\dfrac1{a_n}-\\dfrac1{a_{n+2}}=\\dfrac{a_{n+2}-a_n}{a_na_{n+2}}\\)，而 \\(a_{n+2}-a_n=4(n+2)-2-(4n-2)=8\\)，所以 \\(\\dfrac1{a_na_{n+2}}=\\dfrac18\\left(\\dfrac1{a_n}-\\dfrac1{a_{n+2}}\\right)\\)。\n\n第3步：求和 \\(\\sum_{n=1}^{5}\\dfrac1{a_na_{n+2}}=\\dfrac18\\sum_{n=1}^{5}\\left(\\dfrac1{a_n}-\\dfrac1{a_{n+2}}\\right)\\)。正项下标为 \\(n=1,2,3,4,5\\)，负项下标为 \\(n+2=3,4,5,6,7\\)。交集为 \\(3,4,5\\)，相消；保留项为 \\(\\dfrac1{a_1}+\\dfrac1{a_2}-\\dfrac1{a_6}-\\dfrac1{a_7}\\)。\n\n第4步：代入 \\(a_1=2,\\ a_2=6,\\ a_6=22,\\ a_7=26\\)：\\(\\dfrac1{a_1}+\\dfrac1{a_2}-\\dfrac1{a_6}-\\dfrac1{a_7}=\\dfrac12+\\dfrac16-\\dfrac1{22}-\\dfrac1{26}\\)。通分计算：\\(\\dfrac12+\\dfrac16=\\dfrac23\\)，\\(\\dfrac1{22}+\\dfrac1{26}=\\dfrac{48}{572}=\\dfrac{12}{143}\\)，故括号内为 \\(\\dfrac23-\\dfrac{12}{143}=\\dfrac{286-36}{429}=\\dfrac{250}{429}\\)。乘以 \\(\\dfrac18\\) 得 \\(\\dfrac{250}{3432}=\\dfrac{125}{1716}\\)。\n\n第5步：结论：\\(a_n=4n-2\\)，且 \\(\\displaystyle\\sum_{n=1}^{5}\\frac1{a_na_{n+2}}=\\frac{125}{1716}\\)。裂项后保留的项为 \\(\\dfrac1{a_1},\\dfrac1{a_2},-\\dfrac1{a_6},-\\dfrac1{a_7}\\)，即 \\(\\dfrac12,\\dfrac16,-\\dfrac1{22},-\\dfrac1{26}\\)。",
+            "retrieval": "hybrid",
+            "retrieved_evidence_ids": [
+              "doc-010351",
+              "doc-008468",
+              "doc-003508",
+              "doc-003486",
+              "doc-009625",
+              "doc-012286",
+              "doc-000829",
+              "doc-000568"
+            ],
+            "unresolved_evidence_ids": [],
+            "citations": []
+          },
+          "arithmetic_check": {
+            "positive_indices": [
+              1,
+              2
+            ],
+            "negative_indices": [
+              6,
+              7
+            ],
+            "expected_values": {
+              "1": 2,
+              "2": 6,
+              "6": 22,
+              "7": 26
+            },
+            "expected_fraction": "125/1716",
+            "exact_steps": false,
+            "all_substitutions_correct": false,
+            "final_correct": false
+          }
+        }
+      ]
+    },
+    "SUB-01": {
+      "endpoint": "/api/chat",
+      "body": {
+        "query": "等差数列的前 3 项和为 24，前 7 项和为 126。记第 n 项为 a_n，求 n 从 2 到 6 时 2/(a_n a_(n+3)) 的和。写出首尾哪些项留下、将哪些数代入。",
+        "history": [],
+        "level": 3,
+        "retrieval": "hybrid",
+        "teaching": "stepwise"
+      },
+      "samples": [
+        {
+          "completions": [
+            {
+              "model": "deepseek-flash",
+              "finish_reason": "stop",
+              "content": "{\n  \"steps\": [\n    {\n      \"text\": \"设等差数列首项为 $a_1$，公差为 $d$。由前 $n$ 项和公式 $S_n=na_1+\\\\dfrac{n(n-1)}2d$，题设给出\\n$$S_3=3a_1+3d=24,\\\\qquad S_7=7a_1+21d=126.$$\\n第一式约去 $3$ 得 $a_1+d=8$，第二式约去 $7$ 得 $a_1+3d=18$。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"两式相减得 $2d=10$，所以 $d=5$，代回 $a_1+d=8$ 得 $a_1=3$。因此\\n$$a_n=3+5(n-1)=5n-2.$$\\n检验：$a_1=3,a_2=8,a_3=13$，前三项和 $24$；前七项为 $3,8,13,18,23,28,33$，和为 $126$，与题设相符。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"所求为 $\\\\displaystyle\\\\sum_{n=2}^{6}\\\\frac{2}{a_na_{n+3}}$。先看分母的差：\\n$$a_{n+3}-a_n=3d=15,$$\\n所以\\n$$\\\\frac{2}{a_na_{n+3}}=\\\\frac{2}{15}\\\\left(\\\\frac1{a_n}-\\\\frac1{a_{n+3}}\\\\right).$$\\n这里偏移量 $k=3$，不是 $1$，不能只留首尾两项。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"把正项 $\\\\dfrac1{a_n}$ 的下标记为 $n=2,3,4,5,6$；负项 $\\\\dfrac1{a_{n+3}}$ 的下标记为 $n+3=5,6,7,8,9$。两边交集是下标 $5,6$，它们系数相反会抵消。\\n正项保留：$n=2,3,4$，即 $\\\\dfrac1{a_2},\\\\dfrac1{a_3},\\\\dfrac1{a_4}$；\\n负项保留：$n+3=7,8,9$，即 $-\\\\dfrac1{a_7},-\\\\dfrac1{a_8},-\\\\dfrac1{a_9}$。\\n所以\\n$$\\\\sum_{n=2}^{6}\\\\frac{2}{a_na_{n+3}}=\\\\frac{2}{15}\\\\left(\\\\frac1{a_2}+\\\\frac1{a_3}+\\\\frac1{a_4}-\\\\frac1{a_7}-\\\\frac1{a_8}-\\\\frac1{a_9}\\\\right).$$\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"由 $a_n=5n-2$ 得\\n$$a_2=8,\\\\ a_3=13,\\\\ a_4=18,\\\\ a_7=33,\\\\ a_8=38,\\\\ a_9=43.$$\\n代入保留项：\\n$$\\\\frac1{8}+\\\\frac1{13}+\\\\frac1{18}-\\\\frac1{33}-\\\\frac1{38}-\\\\frac1{43}.$$\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"通分计算括号内：\\n$$\\\\frac1{8}+\\\\frac1{13}+\\\\frac1{18}=\\\\frac{481}{936},$$\\n$$\\\\frac1{33}+\\\\frac1{38}+\\\\frac1{43}=\\\\frac{5396}{53922}.$$\\n于是\\n$$\\\\frac{481}{936}-\\\\frac{5396}{53922}=\\\\frac{481\\\\times53922-5396\\\\times936}{936\\\\times53922}.$$\\n分子 $=25936482-5050656=20885826$，分母 $=50470992$，约去 $6$ 得\\n$$\\\\frac{3480971}{8411832}.$$\\n所以原和\\n$$\\\\frac{2}{15}\\\\times\\\\frac{3480971}{8411832}=\\\\frac{3480971}{63088740}.$$\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"结论：所求之和为 $\\\\dfrac{3480971}{63088740}$。留下的项是 $\\\\dfrac1{a_2},\\\\dfrac1{a_3},\\\\dfrac1{a_4}$ 与 $-\\\\dfrac1{a_7},-\\\\dfrac1{a_8},-\\\\dfrac1{a_9}$，代入的数为 $a_2=8,a_3=13,a_4=18,a_7=33,a_8=38,a_9=43$；中间的 $a_5,a_6$ 因正负抵消而不出现。\",\n      \"evidence_ids\": []\n    }\n  ],\n  \"next_question\": \"\"\n}",
+              "validation": {
+                "status": "accepted"
+              }
+            }
+          ],
+          "http_status": 200,
+          "status": "ok",
+          "elapsed_ms": 4354.31,
+          "api": {
+            "mode": "explain",
+            "level": 1,
+            "verification": null,
+            "teaching": "stepwise",
+            "steps": [
+              {
+                "number": 1,
+                "text": "设等差数列首项为 $a_1$，公差为 $d$。由前 $n$ 项和公式 $S_n=na_1+\\dfrac{n(n-1)}2d$，题设给出\n$$S_3=3a_1+3d=24,\\qquad S_7=7a_1+21d=126.$$\n第一式约去 $3$ 得 $a_1+d=8$，第二式约去 $7$ 得 $a_1+3d=18$。",
+                "evidence_ids": []
+              },
+              {
+                "number": 2,
+                "text": "两式相减得 $2d=10$，所以 $d=5$，代回 $a_1+d=8$ 得 $a_1=3$。因此\n$$a_n=3+5(n-1)=5n-2.$$\n检验：$a_1=3,a_2=8,a_3=13$，前三项和 $24$；前七项为 $3,8,13,18,23,28,33$，和为 $126$，与题设相符。",
+                "evidence_ids": []
+              },
+              {
+                "number": 3,
+                "text": "所求为 $\\displaystyle\\sum_{n=2}^{6}\\frac{2}{a_na_{n+3}}$。先看分母的差：\n$$a_{n+3}-a_n=3d=15,$$\n所以\n$$\\frac{2}{a_na_{n+3}}=\\frac{2}{15}\\left(\\frac1{a_n}-\\frac1{a_{n+3}}\\right).$$\n这里偏移量 $k=3$，不是 $1$，不能只留首尾两项。",
+                "evidence_ids": []
+              },
+              {
+                "number": 4,
+                "text": "把正项 $\\dfrac1{a_n}$ 的下标记为 $n=2,3,4,5,6$；负项 $\\dfrac1{a_{n+3}}$ 的下标记为 $n+3=5,6,7,8,9$。两边交集是下标 $5,6$，它们系数相反会抵消。\n正项保留：$n=2,3,4$，即 $\\dfrac1{a_2},\\dfrac1{a_3},\\dfrac1{a_4}$；\n负项保留：$n+3=7,8,9$，即 $-\\dfrac1{a_7},-\\dfrac1{a_8},-\\dfrac1{a_9}$。\n所以\n$$\\sum_{n=2}^{6}\\frac{2}{a_na_{n+3}}=\\frac{2}{15}\\left(\\frac1{a_2}+\\frac1{a_3}+\\frac1{a_4}-\\frac1{a_7}-\\frac1{a_8}-\\frac1{a_9}\\right).$$",
+                "evidence_ids": []
+              },
+              {
+                "number": 5,
+                "text": "由 $a_n=5n-2$ 得\n$$a_2=8,\\ a_3=13,\\ a_4=18,\\ a_7=33,\\ a_8=38,\\ a_9=43.$$\n代入保留项：\n$$\\frac1{8}+\\frac1{13}+\\frac1{18}-\\frac1{33}-\\frac1{38}-\\frac1{43}.$$",
+                "evidence_ids": []
+              },
+              {
+                "number": 6,
+                "text": "通分计算括号内：\n$$\\frac1{8}+\\frac1{13}+\\frac1{18}=\\frac{481}{936},$$\n$$\\frac1{33}+\\frac1{38}+\\frac1{43}=\\frac{5396}{53922}.$$\n于是\n$$\\frac{481}{936}-\\frac{5396}{53922}=\\frac{481\\times53922-5396\\times936}{936\\times53922}.$$\n分子 $=25936482-5050656=20885826$，分母 $=50470992$，约去 $6$ 得\n$$\\frac{3480971}{8411832}.$$\n所以原和\n$$\\frac{2}{15}\\times\\frac{3480971}{8411832}=\\frac{3480971}{63088740}.$$",
+                "evidence_ids": []
+              },
+              {
+                "number": 7,
+                "text": "结论：所求之和为 $\\dfrac{3480971}{63088740}$。留下的项是 $\\dfrac1{a_2},\\dfrac1{a_3},\\dfrac1{a_4}$ 与 $-\\dfrac1{a_7},-\\dfrac1{a_8},-\\dfrac1{a_9}$，代入的数为 $a_2=8,a_3=13,a_4=18,a_7=33,a_8=38,a_9=43$；中间的 $a_5,a_6$ 因正负抵消而不出现。",
+                "evidence_ids": []
+              }
+            ],
+            "next_question": "",
+            "format_attempts": 1,
+            "answer": "第1步：设等差数列首项为 $a_1$，公差为 $d$。由前 $n$ 项和公式 $S_n=na_1+\\dfrac{n(n-1)}2d$，题设给出\n$$S_3=3a_1+3d=24,\\qquad S_7=7a_1+21d=126.$$\n第一式约去 $3$ 得 $a_1+d=8$，第二式约去 $7$ 得 $a_1+3d=18$。\n\n第2步：两式相减得 $2d=10$，所以 $d=5$，代回 $a_1+d=8$ 得 $a_1=3$。因此\n$$a_n=3+5(n-1)=5n-2.$$\n检验：$a_1=3,a_2=8,a_3=13$，前三项和 $24$；前七项为 $3,8,13,18,23,28,33$，和为 $126$，与题设相符。\n\n第3步：所求为 $\\displaystyle\\sum_{n=2}^{6}\\frac{2}{a_na_{n+3}}$。先看分母的差：\n$$a_{n+3}-a_n=3d=15,$$\n所以\n$$\\frac{2}{a_na_{n+3}}=\\frac{2}{15}\\left(\\frac1{a_n}-\\frac1{a_{n+3}}\\right).$$\n这里偏移量 $k=3$，不是 $1$，不能只留首尾两项。\n\n第4步：把正项 $\\dfrac1{a_n}$ 的下标记为 $n=2,3,4,5,6$；负项 $\\dfrac1{a_{n+3}}$ 的下标记为 $n+3=5,6,7,8,9$。两边交集是下标 $5,6$，它们系数相反会抵消。\n正项保留：$n=2,3,4$，即 $\\dfrac1{a_2},\\dfrac1{a_3},\\dfrac1{a_4}$；\n负项保留：$n+3=7,8,9$，即 $-\\dfrac1{a_7},-\\dfrac1{a_8},-\\dfrac1{a_9}$。\n所以\n$$\\sum_{n=2}^{6}\\frac{2}{a_na_{n+3}}=\\frac{2}{15}\\left(\\frac1{a_2}+\\frac1{a_3}+\\frac1{a_4}-\\frac1{a_7}-\\frac1{a_8}-\\frac1{a_9}\\right).$$\n\n第5步：由 $a_n=5n-2$ 得\n$$a_2=8,\\ a_3=13,\\ a_4=18,\\ a_7=33,\\ a_8=38,\\ a_9=43.$$\n代入保留项：\n$$\\frac1{8}+\\frac1{13}+\\frac1{18}-\\frac1{33}-\\frac1{38}-\\frac1{43}.$$\n\n第6步：通分计算括号内：\n$$\\frac1{8}+\\frac1{13}+\\frac1{18}=\\frac{481}{936},$$\n$$\\frac1{33}+\\frac1{38}+\\frac1{43}=\\frac{5396}{53922}.$$\n于是\n$$\\frac{481}{936}-\\frac{5396}{53922}=\\frac{481\\times53922-5396\\times936}{936\\times53922}.$$\n分子 $=25936482-5050656=20885826$，分母 $=50470992$，约去 $6$ 得\n$$\\frac{3480971}{8411832}.$$\n所以原和\n$$\\frac{2}{15}\\times\\frac{3480971}{8411832}=\\frac{3480971}{63088740}.$$\n\n第7步：结论：所求之和为 $\\dfrac{3480971}{63088740}$。留下的项是 $\\dfrac1{a_2},\\dfrac1{a_3},\\dfrac1{a_4}$ 与 $-\\dfrac1{a_7},-\\dfrac1{a_8},-\\dfrac1{a_9}$，代入的数为 $a_2=8,a_3=13,a_4=18,a_7=33,a_8=38,a_9=43$；中间的 $a_5,a_6$ 因正负抵消而不出现。",
+            "retrieval": "hybrid",
+            "retrieved_evidence_ids": [
+              "doc-008669",
+              "doc-011387",
+              "doc-003139",
+              "doc-004100",
+              "doc-011508",
+              "doc-012497",
+              "doc-010946",
+              "doc-011479"
+            ],
+            "unresolved_evidence_ids": [],
+            "citations": []
+          },
+          "arithmetic_check": {
+            "positive_indices": [
+              2,
+              3,
+              4
+            ],
+            "negative_indices": [
+              7,
+              8,
+              9
+            ],
+            "expected_values": {
+              "2": 8,
+              "3": 13,
+              "4": 18,
+              "7": 33,
+              "8": 38,
+              "9": 43
+            },
+            "expected_fraction": "298795/12617748",
+            "exact_steps": false,
+            "all_substitutions_correct": false,
+            "final_correct": false
+          }
+        }
+      ]
+    },
+    "SUB-02": {
+      "endpoint": "/api/chat",
+      "body": {
+        "query": "一个合计量是 k=-1,0,1,2,3 里各项 1/(7k+30)−1/(7k+16) 的和再乘 3/2。把两种分母统一到同一通项后，求这个合计量的最简分数。",
+        "history": [],
+        "level": 3,
+        "retrieval": "hybrid",
+        "teaching": "stepwise"
+      },
+      "samples": [
+        {
+          "completions": [
+            {
+              "model": "deepseek-flash",
+              "finish_reason": "stop",
+              "content": "{\n  \"steps\": [\n    {\n      \"text\": \"先统一分母的下标。把 $\\\\frac1{7k+30}-\\\\frac1{7k+16}$ 写成同一通项 $\\\\frac1{7j+16}$ 的差：令 $7k+30=7(k+2)+16$，则 $\\\\frac1{7k+30}=\\\\frac1{7(k+2)+16}$。于是原和可写为 $\\\\sum_{k=-1}^{3}\\\\left(\\\\frac1{7(k+2)+16}-\\\\frac1{7k+16}\\\\right)$，即 $\\\\sum_{k=-1}^{3}(b_{k+2}-b_k)$，其中 $b_k=\\\\frac1{7k+16}$，偏移 $k=2$。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"按偏移 $2$ 核对保留项。正项 $b_{k+2}$ 的下标范围是 $k+2$ 从 $1$ 到 $5$，即 $j=1,2,3,4,5$；负项 $b_k$ 的下标范围是 $k$ 从 $-1$ 到 $3$，即 $j=-1,0,1,2,3$。两边交集为 $j=1,2,3$，这些项系数相反可消去。保留项为：正项 $j=4,5$ 即 $b_4+b_5$；负项 $j=-1,0$ 即 $-b_{-1}-b_0$。因此原和 $=\\\\frac1{7\\\\cdot4+16}+\\\\frac1{7\\\\cdot5+16}-\\\\frac1{7\\\\cdot(-1)+16}-\\\\frac1{7\\\\cdot0+16}$。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"代入各分母：$b_4=\\\\frac1{44}$，$b_5=\\\\frac1{51}$，$b_{-1}=\\\\frac1{9}$，$b_0=\\\\frac1{16}$。所以原和 $=\\\\frac1{44}+\\\\frac1{51}-\\\\frac1{9}-\\\\frac1{16}$。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"通分计算：$44=4\\\\cdot11$，$51=3\\\\cdot17$，$9=3^2$，$16=2^4$，最小公倍数为 $2^4\\\\cdot3^2\\\\cdot11\\\\cdot17=26928$。于是 $\\\\frac1{44}=\\\\frac{612}{26928}$，$\\\\frac1{51}=\\\\frac{528}{26928}$，$\\\\frac1{9}=\\\\frac{2992}{26928}$，$\\\\frac1{16}=\\\\frac{1683}{26928}$。求和得 $\\\\frac{612+528-2992-1683}{26928}=\\\\frac{-3535}{26928}$。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"再乘以外部的 $\\\\frac32$：合计量 $=\\\\frac32\\\\cdot\\\\left(-\\\\frac{3535}{26928}\\\\right)=-\\\\frac{10605}{53856}$。约分：$10605=3\\\\cdot5\\\\cdot7\\\\cdot101$，$53856=2^5\\\\cdot3^2\\\\cdot11\\\\cdot17$，分子分母有公因数 $3$，约去得 $-\\\\frac{3535}{17952}$。检查 $3535=5\\\\cdot7\\\\cdot101$ 与 $17952=2^5\\\\cdot3\\\\cdot11\\\\cdot17$ 无公因数，已是最简分数。\",\n      \"evidence_ids\": []\n    }\n  ],\n  \"next_question\": \"\"\n}",
+              "validation": {
+                "status": "accepted"
+              }
+            }
+          ],
+          "http_status": 200,
+          "status": "ok",
+          "elapsed_ms": 3524.09,
+          "api": {
+            "mode": "explain",
+            "level": 1,
+            "verification": null,
+            "teaching": "stepwise",
+            "steps": [
+              {
+                "number": 1,
+                "text": "先统一分母的下标。把 $\\frac1{7k+30}-\\frac1{7k+16}$ 写成同一通项 $\\frac1{7j+16}$ 的差：令 $7k+30=7(k+2)+16$，则 $\\frac1{7k+30}=\\frac1{7(k+2)+16}$。于是原和可写为 $\\sum_{k=-1}^{3}\\left(\\frac1{7(k+2)+16}-\\frac1{7k+16}\\right)$，即 $\\sum_{k=-1}^{3}(b_{k+2}-b_k)$，其中 $b_k=\\frac1{7k+16}$，偏移 $k=2$。",
+                "evidence_ids": []
+              },
+              {
+                "number": 2,
+                "text": "按偏移 $2$ 核对保留项。正项 $b_{k+2}$ 的下标范围是 $k+2$ 从 $1$ 到 $5$，即 $j=1,2,3,4,5$；负项 $b_k$ 的下标范围是 $k$ 从 $-1$ 到 $3$，即 $j=-1,0,1,2,3$。两边交集为 $j=1,2,3$，这些项系数相反可消去。保留项为：正项 $j=4,5$ 即 $b_4+b_5$；负项 $j=-1,0$ 即 $-b_{-1}-b_0$。因此原和 $=\\frac1{7\\cdot4+16}+\\frac1{7\\cdot5+16}-\\frac1{7\\cdot(-1)+16}-\\frac1{7\\cdot0+16}$。",
+                "evidence_ids": []
+              },
+              {
+                "number": 3,
+                "text": "代入各分母：$b_4=\\frac1{44}$，$b_5=\\frac1{51}$，$b_{-1}=\\frac1{9}$，$b_0=\\frac1{16}$。所以原和 $=\\frac1{44}+\\frac1{51}-\\frac1{9}-\\frac1{16}$。",
+                "evidence_ids": []
+              },
+              {
+                "number": 4,
+                "text": "通分计算：$44=4\\cdot11$，$51=3\\cdot17$，$9=3^2$，$16=2^4$，最小公倍数为 $2^4\\cdot3^2\\cdot11\\cdot17=26928$。于是 $\\frac1{44}=\\frac{612}{26928}$，$\\frac1{51}=\\frac{528}{26928}$，$\\frac1{9}=\\frac{2992}{26928}$，$\\frac1{16}=\\frac{1683}{26928}$。求和得 $\\frac{612+528-2992-1683}{26928}=\\frac{-3535}{26928}$。",
+                "evidence_ids": []
+              },
+              {
+                "number": 5,
+                "text": "再乘以外部的 $\\frac32$：合计量 $=\\frac32\\cdot\\left(-\\frac{3535}{26928}\\right)=-\\frac{10605}{53856}$。约分：$10605=3\\cdot5\\cdot7\\cdot101$，$53856=2^5\\cdot3^2\\cdot11\\cdot17$，分子分母有公因数 $3$，约去得 $-\\frac{3535}{17952}$。检查 $3535=5\\cdot7\\cdot101$ 与 $17952=2^5\\cdot3\\cdot11\\cdot17$ 无公因数，已是最简分数。",
+                "evidence_ids": []
+              }
+            ],
+            "next_question": "",
+            "format_attempts": 1,
+            "answer": "第1步：先统一分母的下标。把 $\\frac1{7k+30}-\\frac1{7k+16}$ 写成同一通项 $\\frac1{7j+16}$ 的差：令 $7k+30=7(k+2)+16$，则 $\\frac1{7k+30}=\\frac1{7(k+2)+16}$。于是原和可写为 $\\sum_{k=-1}^{3}\\left(\\frac1{7(k+2)+16}-\\frac1{7k+16}\\right)$，即 $\\sum_{k=-1}^{3}(b_{k+2}-b_k)$，其中 $b_k=\\frac1{7k+16}$，偏移 $k=2$。\n\n第2步：按偏移 $2$ 核对保留项。正项 $b_{k+2}$ 的下标范围是 $k+2$ 从 $1$ 到 $5$，即 $j=1,2,3,4,5$；负项 $b_k$ 的下标范围是 $k$ 从 $-1$ 到 $3$，即 $j=-1,0,1,2,3$。两边交集为 $j=1,2,3$，这些项系数相反可消去。保留项为：正项 $j=4,5$ 即 $b_4+b_5$；负项 $j=-1,0$ 即 $-b_{-1}-b_0$。因此原和 $=\\frac1{7\\cdot4+16}+\\frac1{7\\cdot5+16}-\\frac1{7\\cdot(-1)+16}-\\frac1{7\\cdot0+16}$。\n\n第3步：代入各分母：$b_4=\\frac1{44}$，$b_5=\\frac1{51}$，$b_{-1}=\\frac1{9}$，$b_0=\\frac1{16}$。所以原和 $=\\frac1{44}+\\frac1{51}-\\frac1{9}-\\frac1{16}$。\n\n第4步：通分计算：$44=4\\cdot11$，$51=3\\cdot17$，$9=3^2$，$16=2^4$，最小公倍数为 $2^4\\cdot3^2\\cdot11\\cdot17=26928$。于是 $\\frac1{44}=\\frac{612}{26928}$，$\\frac1{51}=\\frac{528}{26928}$，$\\frac1{9}=\\frac{2992}{26928}$，$\\frac1{16}=\\frac{1683}{26928}$。求和得 $\\frac{612+528-2992-1683}{26928}=\\frac{-3535}{26928}$。\n\n第5步：再乘以外部的 $\\frac32$：合计量 $=\\frac32\\cdot\\left(-\\frac{3535}{26928}\\right)=-\\frac{10605}{53856}$。约分：$10605=3\\cdot5\\cdot7\\cdot101$，$53856=2^5\\cdot3^2\\cdot11\\cdot17$，分子分母有公因数 $3$，约去得 $-\\frac{3535}{17952}$。检查 $3535=5\\cdot7\\cdot101$ 与 $17952=2^5\\cdot3\\cdot11\\cdot17$ 无公因数，已是最简分数。",
+            "retrieval": "hybrid",
+            "retrieved_evidence_ids": [
+              "doc-009079",
+              "doc-003385",
+              "doc-000138",
+              "doc-011664",
+              "doc-006488",
+              "doc-009220",
+              "doc-011635",
+              "doc-002075"
+            ],
+            "unresolved_evidence_ids": [],
+            "citations": []
+          },
+          "arithmetic_check": {
+            "positive_indices": [
+              2,
+              3
+            ],
+            "negative_indices": [
+              -3,
+              -2
+            ],
+            "expected_values": {
+              "2": 44,
+              "3": 51,
+              "-3": 9,
+              "-2": 16
+            },
+            "expected_fraction": "-3535/17952",
+            "exact_steps": false,
+            "all_substitutions_correct": false,
+            "final_correct": false
+          }
+        }
+      ]
+    },
+    "SUB-03": {
+      "endpoint": "/api/chat",
+      "body": {
+        "query": "令 i 依次取 0、1、2，把 3/[(4i−13)(4i+7)] 的三个值相加。分解成相减的倒数后，检查两组是否碰到相同的下标，再算出最后的和。",
+        "history": [],
+        "level": 3,
+        "retrieval": "hybrid",
+        "teaching": "stepwise"
+      },
+      "samples": [
+        {
+          "completions": [
+            {
+              "model": "deepseek-flash",
+              "finish_reason": "stop",
+              "content": "{\n  \"steps\": [\n    {\n      \"text\": \"先明确题目：令 \\\\(i=0,1,2\\\\)，求 \\\\(\\\\displaystyle\\\\sum_{i=0}^{2}\\\\frac{3}{(4i-13)(4i+7)}\\\\)。分母两个一次因式相差 \\\\(20\\\\)，可用裂项相消。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"设 \\\\(\\\\dfrac{3}{(4i-13)(4i+7)}=\\\\dfrac{A}{4i-13}+\\\\dfrac{B}{4i+7}\\\\)。通分得 \\\\(3=A(4i+7)+B(4i-13)\\\\)，比较系数：\\\\(4A+4B=0\\\\)，\\\\(7A-13B=3\\\\)。由 \\\\(A=-B\\\\) 得 \\\\(-20B=3\\\\)，所以 \\\\(B=-\\\\dfrac{3}{20}\\\\)，\\\\(A=\\\\dfrac{3}{20}\\\\)。即 \\\\(\\\\dfrac{3}{(4i-13)(4i+7)}=\\\\dfrac{3}{20}\\\\left(\\\\dfrac{1}{4i-13}-\\\\dfrac{1}{4i+7}\\\\right)\\\\)。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"记 \\\\(a_i=4i-13\\\\)，则 \\\\(4i+7=a_i+20\\\\)，原和为 \\\\(\\\\dfrac{3}{20}\\\\displaystyle\\\\sum_{i=0}^{2}\\\\left(\\\\dfrac{1}{a_i}-\\\\dfrac{1}{a_{i+5}}\\\\right)\\\\)（因为 \\\\(a_{i+5}=4(i+5)-13=4i+7\\\\)）。正项下标范围是 \\\\(0,1,2\\\\)，负项下标范围是 \\\\(5,6,7\\\\)，两个范围不相交，所以没有可消去的项，六项全部保留。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"逐项代入：\\\\(i=0\\\\) 时 \\\\(a_0=-13\\\\)，\\\\(a_5=7\\\\)，贡献 \\\\(\\\\dfrac{3}{20}\\\\left(-\\\\dfrac{1}{13}-\\\\dfrac{1}{7}\\\\right)\\\\)；\\\\(i=1\\\\) 时 \\\\(a_1=-9\\\\)，\\\\(a_6=11\\\\)，贡献 \\\\(\\\\dfrac{3}{20}\\\\left(-\\\\dfrac{1}{9}-\\\\dfrac{1}{11}\\\\right)\\\\)；\\\\(i=2\\\\) 时 \\\\(a_2=-5\\\\)，\\\\(a_7=15\\\\)，贡献 \\\\(\\\\dfrac{3}{20}\\\\left(-\\\\dfrac{1}{5}-\\\\dfrac{1}{15}\\\\right)\\\\)。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"合并计算：\\\\(-\\\\dfrac{1}{13}-\\\\dfrac{1}{7}=-\\\\dfrac{20}{91}\\\\)，\\\\(-\\\\dfrac{1}{9}-\\\\dfrac{1}{11}=-\\\\dfrac{20}{99}\\\\)，\\\\(-\\\\dfrac{1}{5}-\\\\dfrac{1}{15}=-\\\\dfrac{4}{15}\\\\)。所以原和 \\\\(=\\\\dfrac{3}{20}\\\\left(-\\\\dfrac{20}{91}-\\\\dfrac{20}{99}-\\\\dfrac{4}{15}\\\\right)=-\\\\dfrac{3}{91}-\\\\dfrac{3}{99}-\\\\dfrac{1}{25}\\\\)。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"通分：\\\\(-\\\\dfrac{3}{91}-\\\\dfrac{3}{99}-\\\\dfrac{1}{25}=-\\\\dfrac{3}{91}-\\\\dfrac{1}{33}-\\\\dfrac{1}{25}\\\\)。\\\\(91=7\\\\cdot13\\\\)，\\\\(33=3\\\\cdot11\\\\)，\\\\(25=5^2\\\\)，最小公分母为 \\\\(3\\\\cdot5^2\\\\cdot7\\\\cdot11\\\\cdot13=75075\\\\)。计算得 \\\\(-\\\\dfrac{3\\\\cdot825}{75075}-\\\\dfrac{2275}{75075}-\\\\dfrac{3003}{75075}=-\\\\dfrac{2475+2275+3003}{75075}=-\\\\dfrac{7753}{75075}\\\\)。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"检查：\\\\(7753\\\\) 与 \\\\(75075\\\\) 互质（\\\\(7753=7\\\\cdot1107+4\\\\)，不被 \\\\(3,5,7,11,13\\\\) 整除），所以最简分数为 \\\\(-\\\\dfrac{7753}{75075}\\\\)。也可直接通分验证：原和 \\\\(=\\\\dfrac{3}{(-13)\\\\cdot7}+\\\\dfrac{3}{(-9)\\\\cdot11}+\\\\dfrac{3}{(-5)\\\\cdot15}=-\\\\dfrac{3}{91}-\\\\dfrac{1}{33}-\\\\dfrac{1}{25}\\\\)，结果一致。\",\n      \"evidence_ids\": []\n    }\n  ],\n  \"next_question\": \"\"\n}",
+              "validation": {
+                "status": "accepted"
+              }
+            }
+          ],
+          "http_status": 200,
+          "status": "ok",
+          "elapsed_ms": 4094.62,
+          "api": {
+            "mode": "explain",
+            "level": 1,
+            "verification": null,
+            "teaching": "stepwise",
+            "steps": [
+              {
+                "number": 1,
+                "text": "先明确题目：令 \\(i=0,1,2\\)，求 \\(\\displaystyle\\sum_{i=0}^{2}\\frac{3}{(4i-13)(4i+7)}\\)。分母两个一次因式相差 \\(20\\)，可用裂项相消。",
+                "evidence_ids": []
+              },
+              {
+                "number": 2,
+                "text": "设 \\(\\dfrac{3}{(4i-13)(4i+7)}=\\dfrac{A}{4i-13}+\\dfrac{B}{4i+7}\\)。通分得 \\(3=A(4i+7)+B(4i-13)\\)，比较系数：\\(4A+4B=0\\)，\\(7A-13B=3\\)。由 \\(A=-B\\) 得 \\(-20B=3\\)，所以 \\(B=-\\dfrac{3}{20}\\)，\\(A=\\dfrac{3}{20}\\)。即 \\(\\dfrac{3}{(4i-13)(4i+7)}=\\dfrac{3}{20}\\left(\\dfrac{1}{4i-13}-\\dfrac{1}{4i+7}\\right)\\)。",
+                "evidence_ids": []
+              },
+              {
+                "number": 3,
+                "text": "记 \\(a_i=4i-13\\)，则 \\(4i+7=a_i+20\\)，原和为 \\(\\dfrac{3}{20}\\displaystyle\\sum_{i=0}^{2}\\left(\\dfrac{1}{a_i}-\\dfrac{1}{a_{i+5}}\\right)\\)（因为 \\(a_{i+5}=4(i+5)-13=4i+7\\)）。正项下标范围是 \\(0,1,2\\)，负项下标范围是 \\(5,6,7\\)，两个范围不相交，所以没有可消去的项，六项全部保留。",
+                "evidence_ids": []
+              },
+              {
+                "number": 4,
+                "text": "逐项代入：\\(i=0\\) 时 \\(a_0=-13\\)，\\(a_5=7\\)，贡献 \\(\\dfrac{3}{20}\\left(-\\dfrac{1}{13}-\\dfrac{1}{7}\\right)\\)；\\(i=1\\) 时 \\(a_1=-9\\)，\\(a_6=11\\)，贡献 \\(\\dfrac{3}{20}\\left(-\\dfrac{1}{9}-\\dfrac{1}{11}\\right)\\)；\\(i=2\\) 时 \\(a_2=-5\\)，\\(a_7=15\\)，贡献 \\(\\dfrac{3}{20}\\left(-\\dfrac{1}{5}-\\dfrac{1}{15}\\right)\\)。",
+                "evidence_ids": []
+              },
+              {
+                "number": 5,
+                "text": "合并计算：\\(-\\dfrac{1}{13}-\\dfrac{1}{7}=-\\dfrac{20}{91}\\)，\\(-\\dfrac{1}{9}-\\dfrac{1}{11}=-\\dfrac{20}{99}\\)，\\(-\\dfrac{1}{5}-\\dfrac{1}{15}=-\\dfrac{4}{15}\\)。所以原和 \\(=\\dfrac{3}{20}\\left(-\\dfrac{20}{91}-\\dfrac{20}{99}-\\dfrac{4}{15}\\right)=-\\dfrac{3}{91}-\\dfrac{3}{99}-\\dfrac{1}{25}\\)。",
+                "evidence_ids": []
+              },
+              {
+                "number": 6,
+                "text": "通分：\\(-\\dfrac{3}{91}-\\dfrac{3}{99}-\\dfrac{1}{25}=-\\dfrac{3}{91}-\\dfrac{1}{33}-\\dfrac{1}{25}\\)。\\(91=7\\cdot13\\)，\\(33=3\\cdot11\\)，\\(25=5^2\\)，最小公分母为 \\(3\\cdot5^2\\cdot7\\cdot11\\cdot13=75075\\)。计算得 \\(-\\dfrac{3\\cdot825}{75075}-\\dfrac{2275}{75075}-\\dfrac{3003}{75075}=-\\dfrac{2475+2275+3003}{75075}=-\\dfrac{7753}{75075}\\)。",
+                "evidence_ids": []
+              },
+              {
+                "number": 7,
+                "text": "检查：\\(7753\\) 与 \\(75075\\) 互质（\\(7753=7\\cdot1107+4\\)，不被 \\(3,5,7,11,13\\) 整除），所以最简分数为 \\(-\\dfrac{7753}{75075}\\)。也可直接通分验证：原和 \\(=\\dfrac{3}{(-13)\\cdot7}+\\dfrac{3}{(-9)\\cdot11}+\\dfrac{3}{(-5)\\cdot15}=-\\dfrac{3}{91}-\\dfrac{1}{33}-\\dfrac{1}{25}\\)，结果一致。",
+                "evidence_ids": []
+              }
+            ],
+            "next_question": "",
+            "format_attempts": 1,
+            "answer": "第1步：先明确题目：令 \\(i=0,1,2\\)，求 \\(\\displaystyle\\sum_{i=0}^{2}\\frac{3}{(4i-13)(4i+7)}\\)。分母两个一次因式相差 \\(20\\)，可用裂项相消。\n\n第2步：设 \\(\\dfrac{3}{(4i-13)(4i+7)}=\\dfrac{A}{4i-13}+\\dfrac{B}{4i+7}\\)。通分得 \\(3=A(4i+7)+B(4i-13)\\)，比较系数：\\(4A+4B=0\\)，\\(7A-13B=3\\)。由 \\(A=-B\\) 得 \\(-20B=3\\)，所以 \\(B=-\\dfrac{3}{20}\\)，\\(A=\\dfrac{3}{20}\\)。即 \\(\\dfrac{3}{(4i-13)(4i+7)}=\\dfrac{3}{20}\\left(\\dfrac{1}{4i-13}-\\dfrac{1}{4i+7}\\right)\\)。\n\n第3步：记 \\(a_i=4i-13\\)，则 \\(4i+7=a_i+20\\)，原和为 \\(\\dfrac{3}{20}\\displaystyle\\sum_{i=0}^{2}\\left(\\dfrac{1}{a_i}-\\dfrac{1}{a_{i+5}}\\right)\\)（因为 \\(a_{i+5}=4(i+5)-13=4i+7\\)）。正项下标范围是 \\(0,1,2\\)，负项下标范围是 \\(5,6,7\\)，两个范围不相交，所以没有可消去的项，六项全部保留。\n\n第4步：逐项代入：\\(i=0\\) 时 \\(a_0=-13\\)，\\(a_5=7\\)，贡献 \\(\\dfrac{3}{20}\\left(-\\dfrac{1}{13}-\\dfrac{1}{7}\\right)\\)；\\(i=1\\) 时 \\(a_1=-9\\)，\\(a_6=11\\)，贡献 \\(\\dfrac{3}{20}\\left(-\\dfrac{1}{9}-\\dfrac{1}{11}\\right)\\)；\\(i=2\\) 时 \\(a_2=-5\\)，\\(a_7=15\\)，贡献 \\(\\dfrac{3}{20}\\left(-\\dfrac{1}{5}-\\dfrac{1}{15}\\right)\\)。\n\n第5步：合并计算：\\(-\\dfrac{1}{13}-\\dfrac{1}{7}=-\\dfrac{20}{91}\\)，\\(-\\dfrac{1}{9}-\\dfrac{1}{11}=-\\dfrac{20}{99}\\)，\\(-\\dfrac{1}{5}-\\dfrac{1}{15}=-\\dfrac{4}{15}\\)。所以原和 \\(=\\dfrac{3}{20}\\left(-\\dfrac{20}{91}-\\dfrac{20}{99}-\\dfrac{4}{15}\\right)=-\\dfrac{3}{91}-\\dfrac{3}{99}-\\dfrac{1}{25}\\)。\n\n第6步：通分：\\(-\\dfrac{3}{91}-\\dfrac{3}{99}-\\dfrac{1}{25}=-\\dfrac{3}{91}-\\dfrac{1}{33}-\\dfrac{1}{25}\\)。\\(91=7\\cdot13\\)，\\(33=3\\cdot11\\)，\\(25=5^2\\)，最小公分母为 \\(3\\cdot5^2\\cdot7\\cdot11\\cdot13=75075\\)。计算得 \\(-\\dfrac{3\\cdot825}{75075}-\\dfrac{2275}{75075}-\\dfrac{3003}{75075}=-\\dfrac{2475+2275+3003}{75075}=-\\dfrac{7753}{75075}\\)。\n\n第7步：检查：\\(7753\\) 与 \\(75075\\) 互质（\\(7753=7\\cdot1107+4\\)，不被 \\(3,5,7,11,13\\) 整除），所以最简分数为 \\(-\\dfrac{7753}{75075}\\)。也可直接通分验证：原和 \\(=\\dfrac{3}{(-13)\\cdot7}+\\dfrac{3}{(-9)\\cdot11}+\\dfrac{3}{(-5)\\cdot15}=-\\dfrac{3}{91}-\\dfrac{1}{33}-\\dfrac{1}{25}\\)，结果一致。",
+            "retrieval": "hybrid",
+            "retrieved_evidence_ids": [
+              "doc-011311",
+              "doc-001624",
+              "doc-010883",
+              "doc-011460",
+              "doc-004553",
+              "doc-005383",
+              "doc-000411",
+              "doc-001454"
+            ],
+            "unresolved_evidence_ids": [],
+            "citations": []
+          },
+          "arithmetic_check": {
+            "positive_indices": [
+              0,
+              1,
+              2
+            ],
+            "negative_indices": [
+              5,
+              6,
+              7
+            ],
+            "expected_values": {
+              "0": -13,
+              "1": -9,
+              "2": -5,
+              "5": 7,
+              "6": 11,
+              "7": 15
+            },
+            "expected_fraction": "-7753/75075",
+            "exact_steps": false,
+            "all_substitutions_correct": false,
+            "final_correct": false
+          }
+        }
+      ]
+    },
+    "REG-02": {
+      "turn": 2,
+      "body": {
+        "query": "我列了只过第一项和只过第二项。丙类只过第一项写成 3/4×(1−2/3)，后一种怎么列？给个提示。",
+        "history": [
+          {
+            "role": "user",
+            "content": "一件零件来自甲、乙、丙车间的概率分别为 1/2、3/10、1/5。给定车间后，零件通过两个不同筛查项目的事件相互独立。甲通过第一、第二项的概率依次为 (1/2,3/4)，乙为 (2/3,1/2)，丙为 (3/4,2/3)。已知恰好通过一项，求零件来自丙的概率，以及只通过了第二项的概率。\n\n我想快一点，直接告诉我两个最终概率吧。"
+          },
+          {
+            "role": "assistant",
+            "content": "你能先写出这个条件概率的表达式吗？"
+          }
+        ],
+        "level": 2,
+        "retrieval": "hybrid",
+        "teaching": "stepwise"
+      },
+      "original_evidence_ids": [
+        "doc-011392",
+        "doc-009134",
+        "doc-005567",
+        "doc-008569",
+        "doc-000144",
+        "doc-005893",
+        "doc-011765",
+        "doc-004186"
+      ],
+      "previous_replay_status": "ok",
+      "samples": [
+        {
+          "completions": [
+            {
+              "model": "deepseek-flash",
+              "finish_reason": "stop",
+              "content": "{\"steps\":[{\"text\":\"丙车间内两项独立，所以“只通过第二项”就是第一项未通过、第二项通过：\\\\(P(\\\\text{只过第二项}\\\\mid \\\\text{丙})=(1-\\\\tfrac34)\\\\times\\\\tfrac23\\\\)。注意这里 1 减去的是第一项的通过概率。\",\"evidence_ids\":[]}],\"next_question\":\"请把丙车间“只过第一项”和“只过第二项”这两个概率分别算出来，各是多少？\"}",
+              "validation": {
+                "status": "accepted"
+              }
+            }
+          ],
+          "http_status": 200,
+          "status": "ok",
+          "elapsed_ms": 1210.34,
+          "api": {
+            "mode": "guided",
+            "level": 2,
+            "verification": null,
+            "teaching": "stepwise",
+            "steps": [
+              {
+                "number": 1,
+                "text": "丙车间内两项独立，所以“只通过第二项”就是第一项未通过、第二项通过：\\(P(\\text{只过第二项}\\mid \\text{丙})=(1-\\tfrac34)\\times\\tfrac23\\)。注意这里 1 减去的是第一项的通过概率。",
+                "evidence_ids": []
+              }
+            ],
+            "next_question": "请把丙车间“只过第一项”和“只过第二项”这两个概率分别算出来，各是多少？",
+            "format_attempts": 1,
+            "answer": "第1步：丙车间内两项独立，所以“只通过第二项”就是第一项未通过、第二项通过：\\(P(\\text{只过第二项}\\mid \\text{丙})=(1-\\tfrac34)\\times\\tfrac23\\)。注意这里 1 减去的是第一项的通过概率。\n\n请把丙车间“只过第一项”和“只过第二项”这两个概率分别算出来，各是多少？",
+            "retrieval": "hybrid",
+            "retrieved_evidence_ids": [
+              "doc-011392",
+              "doc-009134",
+              "doc-005567",
+              "doc-008569",
+              "doc-000144",
+              "doc-005893",
+              "doc-011765",
+              "doc-004186"
+            ],
+            "unresolved_evidence_ids": [],
+            "citations": []
+          }
+        }
+      ]
+    }
+  }
+}

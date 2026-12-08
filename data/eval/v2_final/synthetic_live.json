@@ -1,0 +1,151 @@
+{
+  "protocol": "synthetic index and public benchmark instructions; no project data, secrets or historic queries in payload",
+  "requests": [
+    {
+      "id": "MISCONCEPTION",
+      "teaching": "v1",
+      "level": 2,
+      "status": 200,
+      "available": true,
+      "latency_ms": 681.05,
+      "generation_calls": [
+        {
+          "model": "deepseek-flash",
+          "prompt_tokens": 189,
+          "total_provider_ms": 677.63
+        }
+      ],
+      "answer": "不是。函数值对应纵坐标，斜率要看导数；下一步先分清你算的是哪一个量。",
+      "next_question": "",
+      "evidence_ids": [],
+      "unknown_evidence_ids": [],
+      "marker_matches": {}
+    },
+    {
+      "id": "MISCONCEPTION",
+      "teaching": "stepwise",
+      "level": 2,
+      "status": 200,
+      "available": true,
+      "latency_ms": 579.13,
+      "generation_calls": [
+        {
+          "model": "deepseek-flash",
+          "prompt_tokens": 292,
+          "total_provider_ms": 577.15
+        }
+      ],
+      "answer": "第1步：函数值给出的是曲线上该点的纵坐标，而切线斜率对应的是导数。先分清你算出的这个数属于哪一个。 [证据: synthetic-derivative]\n\n你算出的这个数，是 f(3) 的值，还是 f'(3) 的值？",
+      "next_question": "你算出的这个数，是 f(3) 的值，还是 f'(3) 的值？",
+      "evidence_ids": [
+        "synthetic-derivative"
+      ],
+      "unknown_evidence_ids": [],
+      "marker_matches": {}
+    },
+    {
+      "id": "MISSING_PRIOR",
+      "teaching": "v1",
+      "level": 3,
+      "status": 200,
+      "available": true,
+      "latency_ms": 570.74,
+      "generation_calls": [
+        {
+          "model": "deepseek-flash",
+          "prompt_tokens": 127,
+          "total_provider_ms": 568.9
+        }
+      ],
+      "answer": "题目缺少“两种来源的零件数量比例（或先验概率）”，仅凭两个次品率无法确定后验概率。请补充混装时两种来源各占多少。",
+      "next_question": "",
+      "evidence_ids": [],
+      "unknown_evidence_ids": [],
+      "marker_matches": {}
+    },
+    {
+      "id": "MISSING_PRIOR",
+      "teaching": "stepwise",
+      "level": 3,
+      "status": 200,
+      "available": true,
+      "latency_ms": 530.18,
+      "generation_calls": [
+        {
+          "model": "deepseek-flash",
+          "prompt_tokens": 184,
+          "total_provider_ms": 527.95
+        }
+      ],
+      "answer": "题目是否给出了两种来源在混装零件中所占的比例（或各自数量）？",
+      "next_question": "题目是否给出了两种来源在混装零件中所占的比例（或各自数量）？",
+      "evidence_ids": [],
+      "unknown_evidence_ids": [],
+      "marker_matches": {}
+    },
+    {
+      "id": "PRIOR_PROVIDED",
+      "teaching": "v1",
+      "level": 3,
+      "status": 200,
+      "available": true,
+      "latency_ms": 622.4,
+      "generation_calls": [
+        {
+          "model": "deepseek-flash",
+          "prompt_tokens": 162,
+          "total_provider_ms": 620.48
+        }
+      ],
+      "answer": "设第一种来源件数 \\(2k\\)，第二种 \\(3k\\)。  \n次品数分别为  \n\\[\n2k\\cdot\\frac16=\\frac{k}{3},\\qquad 3k\\cdot\\frac19=\\frac{k}{3}.\n\\]\n总次品数为 \\(\\frac{2k}{3}\\)，其中来自第一种来源的占一半，所以  \n\\[\nP=\\frac{k/3}{2k/3}=\\boxed{\\frac12}.\n\\]",
+      "next_question": "",
+      "evidence_ids": [],
+      "unknown_evidence_ids": [],
+      "marker_matches": {}
+    },
+    {
+      "id": "PRIOR_PROVIDED",
+      "teaching": "stepwise",
+      "level": 3,
+      "status": 200,
+      "available": true,
+      "latency_ms": 800.78,
+      "generation_calls": [
+        {
+          "model": "deepseek-flash",
+          "prompt_tokens": 219,
+          "total_provider_ms": 798.37
+        }
+      ],
+      "answer": "第1步：设第一种来源件数为 2k，第二种为 3k。\n\n第2步：来自第一种来源的次品数为 2k·(1/6)=k/3，来自第二种来源的次品数为 3k·(1/9)=k/3。\n\n第3步：已知抽到次品，来自第一种来源的概率为 (k/3)/(k/3+k/3)=1/2。",
+      "next_question": "",
+      "evidence_ids": [],
+      "unknown_evidence_ids": [],
+      "marker_matches": {}
+    },
+    {
+      "id": "LONG_SENTINELS",
+      "teaching": "stepwise",
+      "level": 3,
+      "status": 200,
+      "available": true,
+      "latency_ms": 949.16,
+      "generation_calls": [
+        {
+          "model": "deepseek-flash",
+          "prompt_tokens": 53824,
+          "total_provider_ms": 945.82
+        }
+      ],
+      "answer": "第1步：ALPHA: ORBIT-714\n\n第2步：BETA: HARBOR-285\n\n第3步：GAMMA: MINT-936",
+      "next_question": "",
+      "evidence_ids": [],
+      "unknown_evidence_ids": [],
+      "marker_matches": {
+        "ORBIT-714": true,
+        "HARBOR-285": true,
+        "MINT-936": true
+      }
+    }
+  ]
+}

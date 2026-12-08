@@ -1,0 +1,66 @@
+{
+  "mathjax": "3.2.2",
+  "results": [
+    {
+      "id": "CT-02-historical-fragment",
+      "formulas": 2,
+      "fractions": [],
+      "math_errors": 0,
+      "bare_command_visible": false,
+      "rendering_ok": true,
+      "missing_expected_fractions": [],
+      "missing_expected_text": [],
+      "expected_fractions_in_plain_text": [],
+      "existing_formulas_preserved": true,
+      "passed": true
+    },
+    {
+      "id": "CT-02-1",
+      "formulas": 29,
+      "fractions": [
+        "5556/150"
+      ],
+      "math_errors": 0,
+      "bare_command_visible": false,
+      "rendering_ok": true,
+      "missing_expected_fractions": [],
+      "missing_expected_text": [],
+      "expected_fractions_in_plain_text": [],
+      "mismatched_citations": [],
+      "existing_formulas_preserved": true,
+      "passed": true
+    },
+    {
+      "id": "CT-02-2",
+      "formulas": 43,
+      "fractions": [
+        "5556/150"
+      ],
+      "math_errors": 0,
+      "bare_command_visible": false,
+      "rendering_ok": true,
+      "missing_expected_fractions": [],
+      "missing_expected_text": [],
+      "expected_fractions_in_plain_text": [],
+      "mismatched_citations": [],
+      "existing_formulas_preserved": true,
+      "passed": true
+    },
+    {
+      "id": "CT-02-3",
+      "formulas": 42,
+      "fractions": [
+        "5556/150"
+      ],
+      "math_errors": 0,
+      "bare_command_visible": false,
+      "rendering_ok": true,
+      "missing_expected_fractions": [],
+      "missing_expected_text": [],
+      "expected_fractions_in_plain_text": [],
+      "mismatched_citations": [],
+      "existing_formulas_preserved": true,
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "settings": {
+    "backend": {
+      "engine": "llama.cpp b12306 (055c3c26e), Windows CUDA 12.4",
+      "model": "qwen3-4b-instruct-2507-q4_k_m",
+      "upstream_model": "Qwen/Qwen3-4B-Instruct-2507",
+      "gguf_repository": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+      "gguf_revision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+      "quantization": "Q4_K_M",
+      "model_sha256": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597",
+      "context": 49152,
+      "context_shift": false,
+      "max_new_tokens": 1536,
+      "slots": 1,
+      "gpu_layers": 20,
+      "kv_cache": "q4_0/q4_0",
+      "flash_attention": true,
+      "packet_only_tokens": {
+        "O-LC-01": 37881,
+        "O-LC-02": 37534
+      }
+    },
+    "model_requested": "qwen3-4b-instruct-2507-q4_k_m",
+    "temperature": 0.3,
+    "source_sha256": {
+      "config.py": "eda9b758896bf3484b72cd50ec5fb75c02ee62c8b427bad60f084038ae6e3665",
+      "src/api/main.py": "b0026345a9c45f258e523e882257cc9eab9544ec5e915d9bb116b4ead768a204",
+      "src/rag/arrangement_probability.py": "e3174bfa68504ffe6dbed144b2cd81619892383e83c2e86fb3eb4541d037a2b4",
+      "src/rag/conversation.py": "3806a81d59d3df59c2017f426d7992d522bdf2aeda401715119a3d81f96d44fb",
+      "src/rag/exam_lookup.py": "2d1454745ddd26b6d62f1ae9c2763bdb360b587c7beaa6a07767839cf78233c9",
+      "src/rag/generator.py": "bdbacf323c99c0141d68f887b7158004db9b1af562886e9b074b75e160bfea5d",
+      "src/rag/hybrid.py": "c73d85f39bf9edc75bcc42a2f1881805dc64bf9e1aaf8da0b3767643d4265e05",
+      "src/rag/prompts.py": "a8c5d9b8c8fdf81aecdd53a9e1abf5c5cc6cb79330c9003a6c241918044dae7d",
+      "src/rag/radical_equivalence.py": "9b301cf47ce4aa4afef61aa2a67aec6cc2e78f236278e678fe5956d3bfc0f914",
+      "src/rag/retriever.py": "6edf5018e3b00203e1c1dd8f05729b480af5900cf43bd80975d979c7b3a97d8d",
+      "src/rag/teaching.py": "1e4943d66680c6d7bc91ff40c539e8d2b98f2848e3fb4eb453835c13399645fe",
+      "src/rag/telescoping.py": "f9bd368829ff94942e95faf219dc0e330475af1a06814c9ba61424704e2cec13"
+    },
+    "index_sha256": {
+      "v1": "fdb04152ea407d13667a2f9a365d379ee90f395b97249a0c32364ba03c759d5d",
+      "current": "7b706d59107fc889fbdec9b8ba99338922e650b6697c369722fa5cf4adaca7a4"
+    },
+    "embedding_precision": "bfloat16_autocast",
+    "sympy": false,
+    "query_suffix": "按 A、B、C 分别写取自资料包的条目编号、必要数据与推导，再计算组合式。",
+    "packet_sha256": {
+      "NLC-01": "2fb3f24a7a93b510cb836b8cf62ba44fe08cb182354d82a93fafd4546853cf7a",
+      "NLC-02": "26689a395ed0107b43cd15a561bc01c4193ce282631237fd526c179300dbaa9e"
+    }
+  },
+  "items": {
+    "NLC-01": {
+      "category": "long",
+      "arms": {
+        "current": [
+          {
+            "turn": 1,
+            "level_requested": 3,
+            "query": "给三份资料做数值交叉校核。A 取 2014 年全国卷一文科第 10 题里点 A 的横坐标。B 取 2021 年全国甲卷文科第 16 题里四边形的面积。C 取 2019 年北京文科卷第 11 题里所求圆的半径平方。请算出校核值 A+2B−C。\n\n按 A、B、C 分别写取自资料包的条目编号、必要数据与推导，再计算组合式。",
+            "status": "ok",
+            "mode": "explain",
+            "level": 1,
+            "verification": null,
+            "teaching": "stepwise",
+            "steps": [
+              {
+                "number": 1,
+                "text": "根据参考资料 [1]（证据 ID：doc-010231），2014 年全国卷一文科第 10 题中，抛物线 $y^2 = x$ 的焦点为 $F(1/4, 0)$，点 $A(x_0, y_0)$ 在抛物线上，且 $|AF| = \\frac{5}{4}x_0$。由抛物线性质，$|AF| = x_0 + \\frac{1}{4}$，代入条件得方程 $x_0 + \\frac{1}{4} = \\frac{5}{4}x_0$，解得 $x_0 = 1$。因此，A 的值为 1。 [资料包条目 NLC-01-006]",
+                "evidence_ids": [
+                  "doc-010231"
+                ]
+              },
+              {
+                "number": 2,
+                "text": "根据参考资料 [2]（证据 ID：doc-012100），2021 年全国甲卷文科第 16 题中，椭圆 $\\frac{x^2}{16} + \\frac{y^2}{4} = 1$ 的两焦点为 $F_1, F_2$，点 $P, Q$ 关于原点对称，且 $|PQ| = |F_1F_2|$。计算得 $c^2 = 16 - 4 = 12$，$|F_1F_2| = 4\\sqrt{3}$，四边形 $PF_1QF_2$ 为矩形，$\\angle F_1PF_2 = 90^\\circ$。由 $|PF_1| + |PF_2| = 8$ 与 $|PF_1|^2 + |PF_2|^2 = 48$，得 $|PF_1||PF_2| = \\frac{64 - 48}{2} = 8$，面积为 8。因此，B 的值为 8。 [资料包条目 NLC-01-031]",
+                "evidence_ids": [
+                  "doc-012100"
+                ]
+              },
+              {
+                "number": 3,
+                "text": "根据参考资料 [3]（证据 ID：doc-011864），2019 年北京文科卷第 11 题中，抛物线 $y^2 = 4x$ 的焦点为 $F(1, 0)$，准线为 $x = -1$。以 $F$ 为圆心且与准线相切的圆，半径为圆心到准线的距离 $r = |1 - (-1)| = 2$，圆的方程为 $(x - 1)^2 + y^2 = 4$。因此，半径平方 $C = 2^2 = 4$。 [资料包条目 NLC-01-063]",
+                "evidence_ids": [
+                  "doc-011864"
+                ]
+              },
+              {
+                "number": 4,
+                "text": "计算校核值：$A + 2B - C = 1 + 2 \\times 8 - 4 = 1 + 16 - 4 = 13$。",
+                "evidence_ids": []
+              }
+            ],
+            "next_question": "",
+            "format_attempts": 1,
+            "answer": "第1步：根据参考资料 [1]（证据 ID：doc-010231），2014 年全国卷一文科第 10 题中，抛物线 $y^2 = x$ 的焦点为 $F(1/4, 0)$，点 $A(x_0, y_0)$ 在抛物线上，且 $|AF| = \\frac{5}{4}x_0$。由抛物线性质，$|AF| = x_0 + \\frac{1}{4}$，代入条件得方程 $x_0 + \\frac{1}{4} = \\frac{5}{4}x_0$，解得 $x_0 = 1$。因此，A 的值为 1。 [资料包条目 NLC-01-006] [证据: doc-010231]\n\n第2步：根据参考资料 [2]（证据 ID：doc-012100），2021 年全国甲卷文科第 16 题中，椭圆 $\\frac{x^2}{16} + \\frac{y^2}{4} = 1$ 的两焦点为 $F_1, F_2$，点 $P, Q$ 关于原点对称，且 $|PQ| = |F_1F_2|$。计算得 $c^2 = 16 - 4 = 12$，$|F_1F_2| = 4\\sqrt{3}$，四边形 $PF_1QF_2$ 为矩形，$\\angle F_1PF_2 = 90^\\circ$。由 $|PF_1| + |PF_2| = 8$ 与 $|PF_1|^2 + |PF_2|^2 = 48$，得 $|PF_1||PF_2| = \\frac{64 - 48}{2} = 8$，面积为 8。因此，B 的值为 8。 [资料包条目 NLC-01-031] [证据: doc-012100]\n\n第3步：根据参考资料 [3]（证据 ID：doc-011864），2019 年北京文科卷第 11 题中，抛物线 $y^2 = 4x$ 的焦点为 $F(1, 0)$，准线为 $x = -1$。以 $F$ 为圆心且与准线相切的圆，半径为圆心到准线的距离 $r = |1 - (-1)| = 2$，圆的方程为 $(x - 1)^2 + y^2 = 4$。因此，半径平方 $C = 2^2 = 4$。 [资料包条目 NLC-01-063] [证据: doc-011864]\n\n第4步：计算校核值：$A + 2B - C = 1 + 2 \\times 8 - 4 = 1 + 16 - 4 = 13$。",
+            "retrieval": "hybrid",
+            "retrieved_evidence_ids": [
+              "doc-010231",
+              "doc-012100",
+              "doc-011864"
+            ],
+            "unresolved_evidence_ids": [],
+            "citations": [
+              {
+                "source": "gaokao/2014/2014_数学真题_全国1文_含解析.md",
+                "year": "2014",
+                "exam": "全国卷Ⅰ·文科",
+                "snippet": "【题目】已知抛物线 $C:y^2=x$ 的焦点为 $F$，$A(x_0,y_0)$ 是 $C$ 上一点，$|AF|=\\dfrac54x_0$，则 $x_0=$（　　）\n\n（A）$4$　　（B）$2$　　（C）$1$　　（D）$8$\n【解析】抛物线 $y^2=x$ 的焦点为 $(1/4,0)$。对抛物线上点 $A(x_0,y_0)$，有 $|AF|=x_0+1/4$。由题设\n\n$$\nx_0+\\fra",
+                "id": "doc-010231"
+              },
+              {
+                "source": "gaokao/2021/2021_数学真题_全国甲文_含解析.md",
+                "year": "2021",
+                "exam": "全国甲文",
+                "snippet": "【题目】已知 $F_1$，$F_2$ 为椭圆 $C:\\dfrac{x^{2}}{16}+\\dfrac{y^{2}}4=1$ 的两个焦点，$P$，$Q$ 为 $C$ 上关于坐标原点对称的两点，且 $|PQ|=|F_1F_2|$，则四边形 $PF_1QF_2$ 的面积为 \\_\\_\\_\\_\\_\\_．\n【解析】椭圆 $\\dfrac{x^2}{16}+\\dfrac{y^2}4=1$，$P,Q$ 关于原点对称",
+                "id": "doc-012100"
+              },
+              {
+                "source": "gaokao/2019/2019_数学真题_北京卷文_含解析.md",
+                "year": "2019",
+                "exam": "北京卷文",
+                "snippet": "【题目】设抛物线 $y^2 = 4x$ 的焦点为 $F$, 准线为 $l$. 则以 $F$ 为圆心, 且与 $l$ 相切的圆的方程为 ______。\n【解析】抛物线方程为 $y^2 = 4x$，其中 $2p = 4 \\implies p = 2$。\n焦点坐标为 $F(1, 0)$，准线方程为 $l: x = -1$。\n所求圆以焦点 $F(1, 0)$ 为圆心，且与准线 $x = -1$ 相切。\n圆",
+                "id": "doc-011864"
+              }
+            ],
+            "retrieval_ms": 29.33,
+            "retrieved": [
+              {
+                "id": "doc-010231",
+                "source": "gaokao/2014/2014_数学真题_全国1文_含解析.md",
+                "year": "2014",
+                "exam": "全国卷Ⅰ·文科"
+              },
+              {
+                "id": "doc-012100",
+                "source": "gaokao/2021/2021_数学真题_全国甲文_含解析.md",
+                "year": "2021",
+                "exam": "全国甲文"
+              },
+              {
+                "id": "doc-011864",
+                "source": "gaokao/2019/2019_数学真题_北京卷文_含解析.md",
+                "year": "2019",
+                "exam": "北京卷文"
+              }
+            ],
+            "completions": [
+              {
+                "elapsed_ms": 109715.3,
+                "model": "qwen3-4b-instruct-2507-q4_k_m",
+                "prompt_tokens": 39812,
+                "completion_tokens": 730,
+                "response_text": "```json\n{\n  \"steps\": [\n    {\n      \"text\": \"根据参考资料 [1]（证据 ID：doc-010231），2014 年全国卷一文科第 10 题中，抛物线 $y^2 = x$ 的焦点为 $F(1/4, 0)$，点 $A(x_0, y_0)$ 在抛物线上，且 $|AF| = \\\\frac{5}{4}x_0$。由抛物线性质，$|AF| = x_0 + \\\\frac{1}{4}$，代入条件得方程 $x_0 + \\\\frac{1}{4} = \\\\frac{5}{4}x_0$，解得 $x_0 = 1$。因此，A 的值为 1。\",\n      \"evidence_ids\": [\"doc-010231\"]\n    },\n    {\n      \"text\": \"根据参考资料 [2]（证据 ID：doc-012100），2021 年全国甲卷文科第 16 题中，椭圆 $\\\\frac{x^2}{16} + \\\\frac{y^2}{4} = 1$ 的两焦点为 $F_1, F_2$，点 $P, Q$ 关于原点对称，且 $|PQ| = |F_1F_2|$。计算得 $c^2 = 16 - 4 = 12$，$|F_1F_2| = 4\\\\sqrt{3}$，四边形 $PF_1QF_2$ 为矩形，$\\\\angle F_1PF_2 = 90^\\\\circ$。由 $|PF_1| + |PF_2| = 8$ 与 $|PF_1|^2 + |PF_2|^2 = 48$，得 $|PF_1||PF_2| = \\\\frac{64 - 48}{2} = 8$，面积为 8。因此，B 的值为 8。\",\n      \"evidence_ids\": [\"doc-012100\"]\n    },\n    {\n      \"text\": \"根据参考资料 [3]（证据 ID：doc-011864），2019 年北京文科卷第 11 题中，抛物线 $y^2 = 4x$ 的焦点为 $F(1, 0)$，准线为 $x = -1$。以 $F$ 为圆心且与准线相切的圆，半径为圆心到准线的距离 $r = |1 - (-1)| = 2$，圆的方程为 $(x - 1)^2 + y^2 = 4$。因此，半径平方 $C = 2^2 = 4$。\",\n      \"evidence_ids\": [\"doc-011864\"]\n    },\n    {\n      \"text\": \"计算校核值：$A + 2B - C = 1 + 2 \\\\times 8 - 4 = 1 + 16 - 4 = 13$。\",\n      \"evidence_ids\": []\n    }\n  ],\n  \"next_question\": \"\"\n}\n```",
+                "finish_reason": "stop",
+                "input_audit": {
+                  "reference_context": "[1] 证据 ID：doc-010231 | 类型：题目 | 来源：gaokao/2014/2014_数学真题_全国1文_含解析.md\n【题目】已知抛物线 $C:y^2=x$ 的焦点为 $F$，$A(x_0,y_0)$ 是 $C$ 上一点，$|AF|=\\dfrac54x_0$，则 $x_0=$（　　）\n\n（A）$4$　　（B）$2$　　（C）$1$　　（D）$8$\n【解析】抛物线 $y^2=x$ 的焦点为 $(1/4,0)$。对抛物线上点 $A(x_0,y_0)$，有 $|AF|=x_0+1/4$。由题设\n\n$$\nx_0+\\frac14=\\frac54x_0\n$$\n\n得 $x_0=1$，选 C。\n【答案】C\n\n[2] 证据 ID：doc-012100 | 类型：题目 | 来源：gaokao/2021/2021_数学真题_全国甲文_含解析.md\n【题目】已知 $F_1$，$F_2$ 为椭圆 $C:\\dfrac{x^{2}}{16}+\\dfrac{y^{2}}4=1$ 的两个焦点，$P$，$Q$ 为 $C$ 上关于坐标原点对称的两点，且 $|PQ|=|F_1F_2|$，则四边形 $PF_1QF_2$ 的面积为 \\_\\_\\_\\_\\_\\_．\n【解析】椭圆 $\\dfrac{x^2}{16}+\\dfrac{y^2}4=1$，$P,Q$ 关于原点对称且 $|PQ|=|F_1F_2|$，求四边形 $PF_1QF_2$ 面积\n\n$c^2=16-4=12$，$|F_1F_2|=4\\sqrt3$。两对角线互相平分且相等 $\\Rightarrow PF_1QF_2$ 为矩形，$\\angle F_1PF_2=90^\\circ$。\n由 $|PF_1|+|PF_2|=8$ 与 $|PF_1|^2+|PF_2|^2=48$ 得 $|PF_1||PF_2|=\\dfrac{64-48}2=8$，面积为 $8$。\n【另法】$P$ 在 $x^2+y^2=12$ 与椭圆的交点上，解得 $3y^2=4$，面积 $=|F_1F_2|\\cdot|y|=4\\sqrt3\\cdot\\tfrac2{\\sqrt3}=8$ ✓\n【答案】$8$\n\n[3] 证据 ID：doc-011864 | 类型：题目 | 来源：gaokao/2019/2019_数学真题_北京卷文_含解析.md\n【题目】设抛物线 $y^2 = 4x$ 的焦点为 $F$, 准线为 $l$. 则以 $F$ 为圆心, 且与 $l$ 相切的圆的方程为 ______。\n【解析】抛物线方程为 $y^2 = 4x$，其中 $2p = 4 \\implies p = 2$。\n焦点坐标为 $F(1, 0)$，准线方程为 $l: x = -1$。\n所求圆以焦点 $F(1, 0)$ 为圆心，且与准线 $x = -1$ 相切。\n圆的半径为圆心到准线的距离：\n$$r = |1 - (-1)| = 2.$$\n因此，圆的方程为：\n$$(x - 1)^2 + y^2 = 4.$$\n【答案】$(x - 1)^2 + y^2 = 4$",
+                  "long_packet": {
+                    "case_id": "NLC-01",
+                    "packet_occurrences": 1,
+                    "packet_sha256": "2fb3f24a7a93b510cb836b8cf62ba44fe08cb182354d82a93fafd4546853cf7a",
+                    "packet_start_char": 4160,
+                    "messages": [
+                      {
+                        "role": "system",
+                        "chars": 2862
+                      },
+                      {
+                        "role": "user",
+                        "chars": 56950
+                      }
+                    ],
+                    "message_chars_including_separator": 59813,
+                    "anchors": [
+                      {
+                        "position": "front",
+                        "id": "doc-010231",
+                        "locator": "NLC-01-006",
+                        "char_offset": 10173,
+                        "char_fraction": 0.1701,
+                        "fingerprint_outside_packet": true
+                      },
+                      {
+                        "position": "middle",
+                        "id": "doc-012100",
+                        "locator": "NLC-01-031",
+                        "char_offset": 32389,
+                        "char_fraction": 0.5415,
+                        "fingerprint_outside_packet": true
+                      },
+                      {
+                        "position": "end",
+                        "id": "doc-011864",
+                        "locator": "NLC-01-063",
+                        "char_offset": 54216,
+                        "char_fraction": 0.9064,
+                        "fingerprint_outside_packet": true
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "elapsed_ms": 109750.14
+          }
+        ]
+      }
+    },
+    "NLC-02": {
+      "category": "long",
+      "arms": {
+        "current": [
+          {
+            "turn": 1,
+            "level_requested": 3,
+            "query": "核对数列练习卡的三个格子。A 取 2014 年全国Ⅰ卷文科第 17 题第一小问给出的通项在 n=10 时的值。B 取 2021 年全国甲卷文科第 9 题所求的前六项和。C 用 2009 年浙江文科卷第 11 题中的前四项和除以第四项。三格核对完后计算 (B+C)/A。\n\n按 A、B、C 分别写取自资料包的条目编号、必要数据与推导，再计算组合式。",
+            "status": "ok",
+            "mode": "explain",
+            "level": 1,
+            "verification": null,
+            "teaching": "stepwise",
+            "steps": [
+              {
+                "number": 1,
+                "text": "根据学生问题，首先核对 A：2014年全国Ⅰ卷文科第17题（证据ID：doc-010238）第一小问中当 $n=10$ 时的通项值。由题意，数列通项为 $a_n = \\dfrac{n+2}{2}$，代入 $n=10$ 得 $a_{10} = \\dfrac{10+2}{2} = 6$。 [资料包条目 NLC-02-005]",
+                "evidence_ids": [
+                  "doc-010238"
+                ]
+              },
+              {
+                "number": 2,
+                "text": "核对 B：2021年全国甲卷文科第9题（证据ID：doc-012093）所求的 $S_6$ 值。题设 $S_2=4$，$S_4=6$，由等比数列性质 $S_4 - S_2 = q^2 S_2$ 得 $2 = 4q^2$，解得 $q^2 = \\dfrac{1}{2}$，进而 $S_6 - S_4 = q^2(S_4 - S_2) = 1$，故 $S_6 = 7$。 [资料包条目 NLC-02-041]",
+                "evidence_ids": [
+                  "doc-012093"
+                ]
+              },
+              {
+                "number": 3,
+                "text": "核对 C：2009年浙江文科卷第11题（证据ID：doc-007666）中前四项和除以第四项。题设公比 $q = \\dfrac{1}{2}$，前 $n$ 项和 $S_n = \\dfrac{a_1(1 - q^n)}{1 - q}$，代入 $n=4$ 得 $S_4 = \\dfrac{a_1(1 - (1/2)^4)}{1 - 1/2} = a_1(1 - 1/16) \\cdot 2 = a_1 \\cdot \\dfrac{30}{16} = \\dfrac{15}{8}a_1$。第四项 $a_4 = a_1 q^3 = a_1 \\cdot (1/8)$。因此 $C = \\dfrac{S_4}{a_4} = \\dfrac{15/8 a_1}{1/8 a_1} = 15$。 [资料包条目 NLC-02-064]",
+                "evidence_ids": [
+                  "doc-007666"
+                ]
+              },
+              {
+                "number": 4,
+                "text": "将 A、B、C 的值代入组合式 $\\dfrac{B+C}{A}$：$A = 6$，$B = 7$，$C = 15$，故 $\\dfrac{B+C}{A} = \\dfrac{7+15}{6} = \\dfrac{22}{6} = \\dfrac{11}{3}$。",
+                "evidence_ids": []
+              }
+            ],
+            "next_question": "",
+            "format_attempts": 1,
+            "answer": "第1步：根据学生问题，首先核对 A：2014年全国Ⅰ卷文科第17题（证据ID：doc-010238）第一小问中当 $n=10$ 时的通项值。由题意，数列通项为 $a_n = \\dfrac{n+2}{2}$，代入 $n=10$ 得 $a_{10} = \\dfrac{10+2}{2} = 6$。 [资料包条目 NLC-02-005] [证据: doc-010238]\n\n第2步：核对 B：2021年全国甲卷文科第9题（证据ID：doc-012093）所求的 $S_6$ 值。题设 $S_2=4$，$S_4=6$，由等比数列性质 $S_4 - S_2 = q^2 S_2$ 得 $2 = 4q^2$，解得 $q^2 = \\dfrac{1}{2}$，进而 $S_6 - S_4 = q^2(S_4 - S_2) = 1$，故 $S_6 = 7$。 [资料包条目 NLC-02-041] [证据: doc-012093]\n\n第3步：核对 C：2009年浙江文科卷第11题（证据ID：doc-007666）中前四项和除以第四项。题设公比 $q = \\dfrac{1}{2}$，前 $n$ 项和 $S_n = \\dfrac{a_1(1 - q^n)}{1 - q}$，代入 $n=4$ 得 $S_4 = \\dfrac{a_1(1 - (1/2)^4)}{1 - 1/2} = a_1(1 - 1/16) \\cdot 2 = a_1 \\cdot \\dfrac{30}{16} = \\dfrac{15}{8}a_1$。第四项 $a_4 = a_1 q^3 = a_1 \\cdot (1/8)$。因此 $C = \\dfrac{S_4}{a_4} = \\dfrac{15/8 a_1}{1/8 a_1} = 15$。 [资料包条目 NLC-02-064] [证据: doc-007666]\n\n第4步：将 A、B、C 的值代入组合式 $\\dfrac{B+C}{A}$：$A = 6$，$B = 7$，$C = 15$，故 $\\dfrac{B+C}{A} = \\dfrac{7+15}{6} = \\dfrac{22}{6} = \\dfrac{11}{3}$。",
+            "retrieval": "hybrid",
+            "retrieved_evidence_ids": [
+              "doc-010238",
+              "doc-012093",
+              "doc-007666"
+            ],
+            "unresolved_evidence_ids": [],
+            "citations": [
+              {
+                "source": "gaokao/2014/2014_数学真题_全国1文_含解析.md",
+                "year": "2014",
+                "exam": "全国卷Ⅰ·文科",
+                "snippet": "【题目】已知 $\\{a_n\\}$ 是递增的等差数列，$a_2,a_4$ 是方程 $x^2-5x+6=0$ 的根。\n\n(1) 求 $\\{a_n\\}$ 的通项公式；\n\n(2) 求数列 $\\left\\{\\dfrac{a_n}{2^n}\\right\\}$ 的前 $n$ 项和。\n【解析】#### (1) 求通项\n\n方程两根为 $2,3$。数列递增，故 $a_2=2,a_4=3$，从而公差 $d=1/2$，首",
+                "id": "doc-010238"
+              },
+              {
+                "source": "gaokao/2021/2021_数学真题_全国甲文_含解析.md",
+                "year": "2021",
+                "exam": "全国甲文",
+                "snippet": "【题目】记 $S_n$ 为等比数列 $\\{a_n\\}$ 的前 $n$ 项和。若 $S_2=4$，$S_4=6$，则 $S_6=$（　　）\n\n A．$7$　　B．$8$　　C．$9$　　D．$10$\n【解析】等比数列 $S_2=4$，$S_4=6$，求 $S_6$\n\n连续等长段成等比：$S_4-S_2=q^2S_2\\Rightarrow2=4q^2\\Rightarrow q^2=\\tfrac12$；",
+                "id": "doc-012093"
+              },
+              {
+                "source": "gaokao/2009/2009_数学真题_浙江文_含解析.md",
+                "year": "2009",
+                "exam": "普通高考浙江卷",
+                "snippet": "【题目】设等比数列 $\\{a_n\\}$ 的公比 $q=\\dfrac12$，前 $n$ 项和为 $S_n$，则 $\\dfrac{S_4}{a_4}=$______．\n【解析】$S_4=\\dfrac{a_1(1-q^4)}{1-q}$，$a_4=a_1q^3$。当 $q=\\dfrac12$ 时，\n\n$$\\frac{S_4}{a_4}\n=\\frac{1-q^4}{(1-q)q^3}\n=\\frac{1+q",
+                "id": "doc-007666"
+              }
+            ],
+            "retrieval_ms": 31.91,
+            "retrieved": [
+              {
+                "id": "doc-010238",
+                "source": "gaokao/2014/2014_数学真题_全国1文_含解析.md",
+                "year": "2014",
+                "exam": "全国卷Ⅰ·文科"
+              },
+              {
+                "id": "doc-012093",
+                "source": "gaokao/2021/2021_数学真题_全国甲文_含解析.md",
+                "year": "2021",
+                "exam": "全国甲文"
+              },
+              {
+                "id": "doc-007666",
+                "source": "gaokao/2009/2009_数学真题_浙江文_含解析.md",
+                "year": "2009",
+                "exam": "普通高考浙江卷"
+              }
+            ],
+            "completions": [
+              {
+                "elapsed_ms": 107591.4,
+                "model": "qwen3-4b-instruct-2507-q4_k_m",
+                "prompt_tokens": 39811,
+                "completion_tokens": 693,
+                "response_text": "```json\n{\n  \"steps\": [\n    {\n      \"text\": \"根据学生问题，首先核对 A：2014年全国Ⅰ卷文科第17题（证据ID：doc-010238）第一小问中当 $n=10$ 时的通项值。由题意，数列通项为 $a_n = \\\\dfrac{n+2}{2}$，代入 $n=10$ 得 $a_{10} = \\\\dfrac{10+2}{2} = 6$。\",\n      \"evidence_ids\": [\"doc-010238\"]\n    },\n    {\n      \"text\": \"核对 B：2021年全国甲卷文科第9题（证据ID：doc-012093）所求的 $S_6$ 值。题设 $S_2=4$，$S_4=6$，由等比数列性质 $S_4 - S_2 = q^2 S_2$ 得 $2 = 4q^2$，解得 $q^2 = \\\\dfrac{1}{2}$，进而 $S_6 - S_4 = q^2(S_4 - S_2) = 1$，故 $S_6 = 7$。\",\n      \"evidence_ids\": [\"doc-012093\"]\n    },\n    {\n      \"text\": \"核对 C：2009年浙江文科卷第11题（证据ID：doc-007666）中前四项和除以第四项。题设公比 $q = \\\\dfrac{1}{2}$，前 $n$ 项和 $S_n = \\\\dfrac{a_1(1 - q^n)}{1 - q}$，代入 $n=4$ 得 $S_4 = \\\\dfrac{a_1(1 - (1/2)^4)}{1 - 1/2} = a_1(1 - 1/16) \\\\cdot 2 = a_1 \\\\cdot \\\\dfrac{30}{16} = \\\\dfrac{15}{8}a_1$。第四项 $a_4 = a_1 q^3 = a_1 \\\\cdot (1/8)$。因此 $C = \\\\dfrac{S_4}{a_4} = \\\\dfrac{15/8 a_1}{1/8 a_1} = 15$。\",\n      \"evidence_ids\": [\"doc-007666\"]\n    },\n    {\n      \"text\": \"将 A、B、C 的值代入组合式 $\\\\dfrac{B+C}{A}$：$A = 6$，$B = 7$，$C = 15$，故 $\\\\dfrac{B+C}{A} = \\\\dfrac{7+15}{6} = \\\\dfrac{22}{6} = \\\\dfrac{11}{3}$。\",\n      \"evidence_ids\": []\n    }\n  ],\n  \"next_question\": \"\"\n}\n```",
+                "finish_reason": "stop",
+                "input_audit": {
+                  "reference_context": "[1] 证据 ID：doc-010238 | 类型：题目 | 来源：gaokao/2014/2014_数学真题_全国1文_含解析.md\n【题目】已知 $\\{a_n\\}$ 是递增的等差数列，$a_2,a_4$ 是方程 $x^2-5x+6=0$ 的根。\n\n(1) 求 $\\{a_n\\}$ 的通项公式；\n\n(2) 求数列 $\\left\\{\\dfrac{a_n}{2^n}\\right\\}$ 的前 $n$ 项和。\n【解析】#### (1) 求通项\n\n方程两根为 $2,3$。数列递增，故 $a_2=2,a_4=3$，从而公差 $d=1/2$，首项 $a_1=3/2$。所以\n\n$$\na_n=\\frac{n+2}{2}.\n$$\n\n#### (2) 求前 $n$ 项和\n\n$$\n\\frac{a_k}{2^k}=\\frac{k+2}{2^{k+1}}.\n$$\n\n用 $\\sum_{k=1}^n k/2^k=2-(n+2)/2^n$ 和等比数列求和，得\n\n$$\n\\sum_{k=1}^n\\frac{a_k}{2^k}\n=\\frac12\\sum_{k=1}^n\\frac{k+2}{2^k}\n=2-\\frac{n+4}{2^{n+1}}.\n$$\n【答案】（1）：$a_n=\\dfrac{n+2}{2}$\n\n[2] 证据 ID：doc-012093 | 类型：题目 | 来源：gaokao/2021/2021_数学真题_全国甲文_含解析.md\n【题目】记 $S_n$ 为等比数列 $\\{a_n\\}$ 的前 $n$ 项和。若 $S_2=4$，$S_4=6$，则 $S_6=$（　　）\n\n A．$7$　　B．$8$　　C．$9$　　D．$10$\n【解析】等比数列 $S_2=4$，$S_4=6$，求 $S_6$\n\n连续等长段成等比：$S_4-S_2=q^2S_2\\Rightarrow2=4q^2\\Rightarrow q^2=\\tfrac12$；$S_6-S_4=q^2(S_4-S_2)=1$，故 $S_6=7$。\n【答案】A\n\n[3] 证据 ID：doc-007666 | 类型：题目 | 来源：gaokao/2009/2009_数学真题_浙江文_含解析.md\n【题目】设等比数列 $\\{a_n\\}$ 的公比 $q=\\dfrac12$，前 $n$ 项和为 $S_n$，则 $\\dfrac{S_4}{a_4}=$______．\n【解析】$S_4=\\dfrac{a_1(1-q^4)}{1-q}$，$a_4=a_1q^3$。当 $q=\\dfrac12$ 时，\n\n$$\\frac{S_4}{a_4}\n=\\frac{1-q^4}{(1-q)q^3}\n=\\frac{1+q+q^2+q^3}{q^3}\n=\\frac{1}{q^3}+\\frac1{q^2}+\\frac1q+1.$$\n\n代入 $q=\\dfrac12$：\n\n$$\\frac{S_4}{a_4}=8+4+2+1=15.$$\n【答案】$15$。",
+                  "long_packet": {
+                    "case_id": "NLC-02",
+                    "packet_occurrences": 1,
+                    "packet_sha256": "26689a395ed0107b43cd15a561bc01c4193ce282631237fd526c179300dbaa9e",
+                    "packet_start_char": 4121,
+                    "messages": [
+                      {
+                        "role": "system",
+                        "chars": 2861
+                      },
+                      {
+                        "role": "user",
+                        "chars": 53276
+                      }
+                    ],
+                    "message_chars_including_separator": 56138,
+                    "anchors": [
+                      {
+                        "position": "front",
+                        "id": "doc-010238",
+                        "locator": "NLC-02-005",
+                        "char_offset": 7837,
+                        "char_fraction": 0.1396,
+                        "fingerprint_outside_packet": true
+                      },
+                      {
+                        "position": "middle",
+                        "id": "doc-012093",
+                        "locator": "NLC-02-041",
+                        "char_offset": 30075,
+                        "char_fraction": 0.5357,
+                        "fingerprint_outside_packet": true
+                      },
+                      {
+                        "position": "end",
+                        "id": "doc-007666",
+                        "locator": "NLC-02-064",
+                        "char_offset": 52972,
+                        "char_fraction": 0.9436,
+                        "fingerprint_outside_packet": true
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "elapsed_ms": 107628.24
+          }
+        ]
+      }
+    }
+  }
+}

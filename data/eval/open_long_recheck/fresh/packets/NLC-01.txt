@@ -1,0 +1,1666 @@
+【公开真题资料包 NLC-01】圆锥曲线核对资料
+来源 https://github.com/LightYourJourney/gaokao-math-latex · CC BY 4.0
+以下是归档真题原文及讲解，条目编号供后续答题时核查出处。
+
+【条目 NLC-01-001｜doc-002917｜2002 春季京蒙皖卷·文科 第13题｜gaokao/2002/2002_数学真题_春季京蒙皖文_含解析.md】
+【题目】若双曲线
+
+$$
+\frac{x^2}{4}-\frac{y^2}{m}=1
+$$
+
+的渐近线方程为 $y=\pm\dfrac{\sqrt3}{2}x$，则双曲线的焦点坐标是\_\_\_\_\_\_。
+【解析】渐近线斜率为 $b/a=\sqrt3/2$，且 $a=2$，故 $b^2=m=3$。于是
+
+$$
+c^2=a^2+b^2=4+3=7,
+$$
+
+焦点为 $(\pm\sqrt7,0)$。
+【答案】$(\pm\sqrt7,0)$。
+
+【条目 NLC-01-002｜doc-004346｜2005 春季北京卷 第6题｜gaokao/2005/2005_数学真题_春季北京文_含解析.md】
+【题目】直线 $x+\sqrt{3}\,y-2=0$ 被圆 $(x-1)^2+y^2=1$ 所截得的线段的长为（　　）。
+
+（A）$1$　　（B）$\sqrt{2}$　　（C）$\sqrt{3}$　　（D）$2$
+【解析】圆 $(x-1)^2+y^2=1$ 的圆心为 $(1,0)$，半径为 $1$。圆心到直线 $x+\sqrt3y-2=0$ 的距离是
+\[
+d=\frac{|1-2|}{\sqrt{1+3}}=\frac12.
+\]
+弦长为
+\[
+2\sqrt{1-d^2}=2\sqrt{1-\frac14}=\sqrt3.
+\]
+【答案】C，$\sqrt3$
+
+【条目 NLC-01-003｜doc-003208｜2003 春季北京卷 第21题｜gaokao/2003/2003_数学真题_春季北京理_含解析.md】
+【题目】如图，在边长为 $l$ 的等边 $\triangle ABC$ 中，圆 $O_1$ 为 $\triangle ABC$ 的内切圆，圆 $O_2$ 与圆 $O_1$ 外切，且与 $AB,BC$ 相切，$\cdots$，圆 $O_{n+1}$ 与圆 $O_n$ 外切，且与 $AB,BC$ 相切，如此无限继续下去。记圆 $O_n$ 的面积为 $a_n$（$n\in\mathbb N$）。
+
+（1） 证明 $\{a_n\}$ 是等比数列；
+
+（2） 求 $\lim_{n\to\infty}(a_1+a_2+\cdots+a_n)$ 的值。
+
+第 21 题图
+【解析】#### (1)
+
+$\angle B=60^\circ$，圆心在角平分线上，距 $B$ 为半径两倍。相邻圆外切给出 $2(r_n-r_{n+1})=r_n+r_{n+1}$，所以 $r_{n+1}=r_n/3$，面积比为 $1/9$。
+
+#### (2)
+
+首圆为边长 $l$ 的正三角形内切圆，半径 $l\sqrt3/6$，$a_1=\pi l^2/12$。故面积级数和 $a_1/(1-1/9)=3\pi l^2/32$。
+【答案】（1）：证明见解析。
+
+【条目 NLC-01-004｜doc-004244｜2005 天津卷 第12题｜gaokao/2005/2005_数学真题_天津理科_含解析.md】
+【题目】如图，$PA \perp$ 平面 $ABC$，$\angle ACB = 90^\circ$ 且 $PA = AC = BC = a$，则异面直线 $PB$ 与 $AC$ 所成角的正切值等于 $\underline{\hspace{2em}}$．
+
+第 12 题图
+【解析】以点 $C$ 为原点，以 $CA$ 为 $x$ 轴，$CB$ 为 $y$ 轴，过点 $C$ 作垂直于底面 $ABC$ 的垂线为 $z$ 轴建立空间直角坐标系．
+则各点坐标为：
+$$
+C(0, 0, 0), \quad A(a, 0, 0), \quad B(0, a, 0).
+$$
+因为 $PA \perp \text{平面 } ABC$ 且 $PA = a$，所以点 $P$ 的坐标为 $(a, 0, a)$．
+向量 $\vec{AC}$ 与 $\vec{PB}$ 分别为：
+$$
+\vec{AC} = (0 - a, 0 - 0, 0 - 0) = (-a, 0, 0),
+$$
+$$
+\vec{PB} = (0 - a, a - 0, 0 - a) = (-a, a, -a).
+$$
+模长分别为 $|\vec{AC}| = a$，$|\vec{PB}| = \sqrt{(-a)^2 + a^2 + (-a)^2} = \sqrt{3}a$．
+两向量的数量积为：
+$$
+\vec{AC} \cdot \vec{PB} = (-a)(-a) + 0 \cdot a + 0 \cdot (-a) = a^2.
+$$
+设异面直线 $PB$ 与 $AC$ 所成角为 $\theta$（$0 < \theta \leqslant \dfrac{\pi}{2}$），则：
+$$
+\cos \theta = \dfrac{|\vec{AC} \cdot \vec{PB}|}{|\vec{AC}| |\vec{PB}|} = \dfrac{a^2}{a \cdot \sqrt{3}a} = \dfrac{1}{\sqrt{3}}.
+$$
+由同角三角函数基本关系式：
+$$
+\sin \theta = \sqrt{1 - \cos^2 \theta} = \sqrt{1 - \dfrac{1}{3}} = \dfrac{\sqrt{6}}{3}.
+$$
+因此：
+$$
+\tan \theta = \dfrac{\sin \theta}{\cos \theta} = \dfrac{\sqrt{6}/3}{\sqrt{3}/3} = \sqrt{2}.
+$$
+【答案】$\sqrt{2}$。
+
+【条目 NLC-01-005｜doc-004232｜2005 天津卷 第23题｜gaokao/2005/2005_数学真题_天津文科_含解析.md】
+【题目】（本小题满分 12 分）
+抛物线 $C$ 的方程为 $y = ax^2$ ($a < 0$)，过抛物线 $C$ 上一点 $P(x_0, y_0)$ ($x_0 \neq 0$) 作斜率为 $k_1, k_2$ 的两条直线分别交抛物线 $C$ 于 $A(x_1, y_1)$、$B(x_2, y_2)$ 两点（$P, A, B$ 三点互不相同），且满足 $k_2 + \lambda k_1 = 0$ ($\lambda \neq 0, \lambda \neq -1$)．
+(1) 求抛物线 $C$ 的焦点坐标和准线方程；
+(2) 设直线 $AB$ 上一点 $M$，满足 $\vec{BM} = \lambda \vec{MA}$，证明线段 $PM$ 的中点在 $y$ 轴上；
+(3) 当 $\lambda = 1$ 时，若点 $P$ 的坐标为 $(1, -1)$，求 $\angle PAB$ 为钝角时点 $A$ 的纵坐标 $y_1$ 的取值范围．
+【解析】**(1)**
+抛物线方程为 $y = ax^2$ ($a < 0$)，化为标准形式：
+$$
+x^2 = \dfrac{1}{a}y.
+$$
+令 $2p = -\dfrac{1}{a} > 0$，开口向下，其焦点在 $y$ 轴负半轴上，焦点坐标为 $\left(0, \dfrac{1}{4a}\right)$；
+准线垂直于 $y$ 轴，准线方程为 $y = -\dfrac{1}{4a}$．
+
+**(2)**
+设 $P(x_0, y_0)$，$A(x_1, y_1)$，$B(x_2, y_2)$ 为抛物线 $y = ax^2$ 上的相异三点．
+割线 $PA$ 的斜率为：
+$$
+k_1 = \dfrac{y_1 - y_0}{x_1 - x_0} = \dfrac{ax_1^2 - ax_0^2}{x_1 - x_0} = a(x_1 + x_0).
+$$
+同理，割线 $PB$ 的斜率为：
+$$
+k_2 = \dfrac{y_2 - y_0}{x_2 - x_0} = a(x_2 + x_0).
+$$
+已知 $k_2 + \lambda k_1 = 0$，代入得：
+$$
+a(x_2 + x_0) + \lambda a(x_1 + x_0) = 0.
+$$
+因为 $a < 0$，两边除以 $a$：
+$$
+(x_2 + x_0) + \lambda(x_1 + x_0) = 0 \iff x_2 + \lambda x_1 + (1 + \lambda)x_0 = 0.
+$$
+由条件 $\vec{BM} = \lambda \vec{MA}$，设点 $M$ 的坐标为 $(x_M, y_M)$，则：
+$$
+x_M - x_2 = \lambda(x_1 - x_M) \implies (1 + \lambda)x_M = x_2 + \lambda x_1.
+$$
+因为 $\lambda \neq -1$，所以：
+$$
+x_M = \dfrac{x_2 + \lambda x_1}{1 + \lambda}.
+$$
+将 $x_2 + \lambda x_1 = -(1 + \lambda)x_0$ 代入，得：
+$$
+x_M = \dfrac{-(1 + \lambda)x_0}{1 + \lambda} = -x_0.
+$$
+线段 $PM$ 的中点横坐标为：
+$$
+x_{\text{mid}} = \dfrac{x_P + x_M}{2} = \dfrac{x_0 + (-x_0)}{2} = 0.
+$$
+因为线段 $PM$ 中点的横坐标恒为 $0$，所以线段 $PM$ 的中点必在 $y$ 轴上．
+
+**(3)**
+当 $\lambda = 1$ 时，点 $P(1, -1)$ 在抛物线 $y = ax^2$ 上，代入得 $-1 = a(1)^2 \implies a = -1$．
+抛物线方程为 $y = -x^2$．
+由 $\lambda = 1$ 且 $x_0 = 1$，条件 $x_2 + \lambda x_1 + (1 + \lambda)x_0 = 0$ 成为：
+$$
+x_2 + x_1 + 2 = 0 \implies x_2 = -x_1 - 2.
+$$
+因为 $P, A, B$ 为互不相同的点：
+$A \neq P \implies x_1 \neq 1$；
+$B \neq P \implies x_2 \neq 1 \iff -x_1 - 2 \neq 1 \implies x_1 \neq -3$；
+$A \neq B \implies x_1 \neq x_2 \iff x_1 \neq -x_1 - 2 \implies x_1 \neq -1$．
+故 $x_1 \notin \{-3, -1, 1\}$．
+各点坐标为 $P(1, -1)$，$A(x_1, -x_1^2)$，$B(-x_1-2, -(-x_1-2)^2)$．
+计算向量：
+$$
+\vec{AP} = (1 - x_1, -1 - (-x_1^2)) = (1 - x_1, x_1^2 - 1) = (1 - x_1)(1, -(x_1 + 1)),
+$$
+$$
+\vec{AB} = (x_2 - x_1, -x_2^2 - (-x_1^2)) = (x_2 - x_1)(1, -(x_1 + x_2)).
+$$
+将 $x_2 - x_1 = -2x_1 - 2 = -2(x_1 + 1)$ 及 $x_1 + x_2 = -2$ 代入：
+$$
+\vec{AB} = -2(x_1 + 1)(1, 2).
+$$
+$\angle PAB$ 为钝角的充要条件是 $\vec{AP}\cdot\vec{AB} < 0$ 且两向量不共线（三点在抛物线上显然不共线）：
+$$
+\begin{aligned}
+\vec{AP}\cdot\vec{AB} &= (1 - x_1)(-2(x_1 + 1))\Big[1 \times 1 + (-(x_1 + 1)) \times 2\Big] \\
+&= -2(1 - x_1)(x_1 + 1)(1 - 2x_1 - 2) = -2(1 - x_1)(x_1 + 1)(-2x_1 - 1).
+\end{aligned}
+$$
+化简：
+$$
+\vec{AP}\cdot\vec{AB} = 2(1 - x_1^2)(2x_1 + 1) = -2(x_1^2 - 1)(2x_1 + 1).
+$$
+令 $\vec{AP}\cdot\vec{AB} < 0$：
+$$
+-2(x_1^2 - 1)(2x_1 + 1) < 0 \iff (x_1^2 - 1)(2x_1 + 1) > 0 \iff (x_1 - 1)(x_1 + 1)(2x_1 + 1) > 0.
+$$
+解此一元三次不等式，根为 $-1, -\dfrac{1}{2}, 1$：
+$$
+-1 < x_1 < -\dfrac{1}{2} \quad \text{或} \quad x_1 > 1.
+$$
+（注意到 $-3, -1, 1$ 均不在该解集内，自然满足相异性）．
+点 $A$ 的纵坐标为 $y_1 = -x_1^2$：
+1. 当 $-1 < x_1 < -\dfrac{1}{2}$ 时，$x_1^2 \in \left(\dfrac{1}{4}, 1\right)$，则 $y_1 = -x_1^2 \in \left(-1, -\dfrac{1}{4}\right)$；
+2. 当 $x_1 > 1$ 时，$x_1^2 \in (1, +\infty)$，则 $y_1 = -x_1^2 \in (-\infty, -1)$．
+综上所述，点 $A$ 的纵坐标 $y_1$ 的取值范围为：
+$$
+(-\infty, -1) \cup \left(-1, -\dfrac{1}{4}\right).
+$$
+【答案】（1）：焦点坐标为 $\left(0, \dfrac{1}{4a}\right)$，准线方程为 $y = -\dfrac{1}{4a}$。
+
+【条目 NLC-01-006｜doc-010231｜2014 全国卷Ⅰ·文科 第10题｜gaokao/2014/2014_数学真题_全国1文_含解析.md】
+【题目】已知抛物线 $C:y^2=x$ 的焦点为 $F$，$A(x_0,y_0)$ 是 $C$ 上一点，$|AF|=\dfrac54x_0$，则 $x_0=$（　　）
+
+（A）$4$　　（B）$2$　　（C）$1$　　（D）$8$
+【解析】抛物线 $y^2=x$ 的焦点为 $(1/4,0)$。对抛物线上点 $A(x_0,y_0)$，有 $|AF|=x_0+1/4$。由题设
+
+$$
+x_0+\frac14=\frac54x_0
+$$
+
+得 $x_0=1$，选 C。
+【答案】C
+
+【条目 NLC-01-007｜doc-012363｜2023 全国甲文 第12题｜gaokao/2023/2023_数学真题_全国甲文_含解析.md】
+【题目】函数 $y=f(x)$ 的图象由函数 $y=\cos\left(2x+\dfrac\pi6\right)$ 的图象向左平移 $\dfrac\pi6$ 个单位长度得到，则 $y=f(x)$ 的图象与直线 $y=\dfrac12x-\dfrac12$ 的交点个数为（　　）
+
+ A．$1$　　B．$2$　　C．$3$　　D．$4$
+【解析】原函数图象向左平移 $\pi/6$ 后，
+
+$$
+f(x)=\cos\left(2\left(x+\frac\pi6\right)+\frac\pi6\right)
+=\cos\left(2x+\frac\pi2\right)=-\sin2x.
+$$
+
+令 $H(x)=-\sin2x-\dfrac x2+\dfrac12$。
+
+交点横坐标就是 $H(x)=0$ 的根。由于 $-\sin2x\in[-1,1]$，有根时必有 $x/2-1/2\in[-1,1]$，即 $x\in[-1,3]$。当 $x\in[-1,0]$ 时，$2x\in[-2,0]\subset(-\pi,0]$，故 $-\sin2x\geqslant0$，且 $-x/2+1/2>0$，所以该段无根。
+
+设 $\beta=\dfrac12\arccos\left(-\dfrac14\right)$。
+
+由
+
+$$
+H'(x)=-2\cos2x-\frac12
+$$
+
+可知，在 $(0,3)$ 内只有两个驻点 $\beta$、$\pi-\beta$，并且 $H$ 在
+
+$$
+(0,\beta),\quad(\beta,\pi-\beta),\quad(\pi-\beta,3)
+$$
+
+上依次单调递减、单调递增、单调递减。下面给出不依赖数值扫描的符号判定：
+
+$$
+H(0)=\frac12>0,
+$$
+
+而 $\sin(2\beta)=\sqrt{15}/4$，故
+
+$$
+H(\beta)=\frac12-\frac{\sqrt{15}}4-\frac\beta2<0.
+$$
+
+又因 $\arccos(-1/4)<2\pi/3$，所以 $\beta<\pi/3$，从而
+
+$$
+\beta<2<\pi-\beta.
+$$
+
+并且 $7\pi/6<4<3\pi/2$，故 $\sin4<-1/2$，于是
+
+$$
+H(2)=-\sin4-\frac12>0.
+$$
+
+最后，$3\pi/2<6<2\pi$，故 $-1<\sin6<0$，从而
+
+$$
+H(3)=-\sin6-1<0.
+$$
+
+因此，三个单调区间上分别恰有一个根，而 $[-1,0]$ 上没有根。交点个数恰为 $3$。
+【答案】C
+
+【条目 NLC-01-008｜doc-011161｜2016 山东文 第14题｜gaokao/2016/2016_数学真题_山东文_含解析.md】
+【题目】已知双曲线 \(E\)：\(\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1\)（\(a>0\)，\(b>0\)）。矩形 \(ABCD\) 的四个顶点在 \(E\) 上，\(AB\)，\(CD\) 的中点为 \(E\) 的两个焦点，且 \(2|AB|=3|BC|\)，则 \(E\) 的离心率是 \(\underline{\qquad}\)。
+【解析】设半焦距为 \(c\)。由 \(AB\)，\(CD\) 的中点为两焦点，矩形的两竖边过 \(F_{1}(-c,0)\)、\(F_{2}(c,0)\)，可设 \(A\left(c,\dfrac{|AB|}{2}\right)\)，则 \(D\left(-c,\dfrac{|AB|}{2}\right)\)、\(|BC|=2c\)。由 \(2|AB|=3|BC|\) 得 \(|AB|=3c\)，故点 \(A\left(c,\dfrac{3c}{2}\right)\) 在双曲线上：
+
+\[
+\dfrac{c^{2}}{a^{2}}-\dfrac{9c^{2}}{4b^{2}}=1.
+\]
+
+记离心率 \(e=\dfrac{c}{a}\)，\(b^{2}=c^{2}-a^{2}=a^{2}(e^{2}-1)\)，代入得 \(e^{2}-\dfrac{9e^{2}}{4(e^{2}-1)}=1\)，即 \(4e^{4}-17e^{2}+4=0\)，解得 \(e^{2}=4\) 或 \(e^{2}=\dfrac{1}{4}\)。因 \(e>1\)，故 \(e=2\)。
+【答案】\(2\)
+
+【条目 NLC-01-009｜doc-010249｜2014 全国卷Ⅰ·理科 第4题｜gaokao/2014/2014_数学真题_全国1理_含解析.md】
+【题目】已知 $F$ 是双曲线 $C:x^2-my^2=3m (m>0)$ 的一个焦点，则点 $F$ 到 $C$ 的一条渐近线的距离为（　　）
+
+（A）$\sqrt3$　　（B）$3$　　（C）$\sqrt{3m}$　　（D）$3m$
+【解析】将方程化为 $\dfrac{x^2}{3m}-\dfrac{y^2}{3}=1$。焦点为 $(\sqrt{3(m+1)},0)$，一条渐近线可写为 $x-\sqrt m\,y=0$，焦点到此线的距离为
+
+$$
+\frac{\sqrt{3(m+1)}}{\sqrt{1+m}}=\sqrt3.
+$$
+【答案】A
+
+【条目 NLC-01-010｜doc-006663｜2008 普通高考广东卷 第15题｜gaokao/2008/2008_数学真题_广东文_含解析.md】
+【题目】已知 $PA$ 是圆 $O$ 的切线，切点为 $A$，$PA=2$。$AC$ 是圆 $O$ 的直径，$PC$ 与圆 $O$ 交于点 $B$，$PB=1$，则圆 $O$ 的半径 $R=$______。
+【解析】由切割线定理
+
+$$PA^2=PB\cdot PC\ \Longrightarrow\ 4=1\cdot PC\ \Longrightarrow\ PC=4,$$
+
+故 $BC=3$。
+
+$AC$ 为直径，故 $\angle ABC=90^\circ$，$AB^2=AC^2-BC^2=4R^2-9$。
+
+又切线弦定理给 $\angle PAB=\angle ACB$，故 $\triangle PAB\sim\triangle PCA$，
+
+$$\frac{AB}{CA}=\frac{PB}{PA}=\frac12\ \Longrightarrow\ AB=R.$$
+
+于是 $R^2=4R^2-9$，$R^2=3$，$R=\sqrt3$。
+【答案】$\sqrt3$。
+
+【条目 NLC-01-011｜doc-004062｜2005 全国卷Ⅰ 第3题｜gaokao/2005/2005_数学真题_全国1理_含解析.md】
+【题目】一个与球心距离为 $1$ 的平面截球所得的圆面面积为 $\pi$，则球的表面积为（　　）
+
+（A）$8\sqrt2\pi$\quad（B）$8\pi$\quad（C）$4\sqrt2\pi$\quad（D）$4\pi$
+【解析】截面圆半径为 $1$，球心距截面距离为 $1$，所以 $R^2=2$，表面积为 $8\pi$。
+【答案】B
+
+【条目 NLC-01-012｜doc-007740｜2009 普通高考湖北卷 第20题｜gaokao/2009/2009_数学真题_湖北理_含解析.md】
+【题目】过抛物线 $y^2=2px$（$p>0$）的对称轴上一点 $A(a,0)$（$a>0$）的直线与抛物线相交于 $M$、$N$ 两点，自 $M$、$N$ 向直线 $l:x=-a$ 作垂线，垂足分别为 $M_1$、$N_1$．
+
+（1）当 $a=\dfrac p2$ 时，求证：$AM_1\perp AN_1$；
+
+（2）记 $\triangle AMM_1$、$\triangle AM_1N_1$、$\triangle ANN_1$ 的面积分别为 $S_1$、$S_2$、$S_3$，是否存在 $\lambda$，使得对任意的 $a>0$，都有 $S_2^2=\lambda S_1S_3$ 成立．若存在，求出 $\lambda$ 的值；若不存在，说明理由．
+【解析】（1）$a=\dfrac p2$ 时 $A\left(\dfrac p2,0\right)$ 即焦点，$l:x=-\dfrac p2$ 即准线。设 $M(x_1,y_1)$，$N(x_2,y_2)$，则 $M_1\left(-\dfrac p2,y_1\right)$，$N_1\left(-\dfrac p2,y_2\right)$。
+
+过 $A$ 的直线若斜率存在，设为 $x=my+\dfrac p2$，代入 $y^2=2px$：
+
+$$y^2-2pmy-p^2=0\quad\Longrightarrow\quad y_1+y_2=2pm,\quad y_1y_2=-p^2.$$
+
+（若直线垂直于 $x$ 轴，即 $x=\dfrac p2$，则 $y_{1,2}=\pm p$，$y_1y_2=-p^2$ 仍成立。）
+
+于是
+
+$$\overrightarrow{AM_1}=\left(-p,y_1\right),\qquad\overrightarrow{AN_1}=\left(-p,y_2\right),$$
+
+$$\overrightarrow{AM_1}\cdot\overrightarrow{AN_1}=p^2+y_1y_2=p^2-p^2=0,$$
+
+故 $AM_1\perp AN_1$。
+
+（2）对一般的 $a>0$，设过 $A(a,0)$ 的直线为 $x=my+a$，代入 $y^2=2px$：
+
+$$y^2-2pmy-2pa=0\quad\Longrightarrow\quad y_1+y_2=2pm,\quad y_1y_2=-2pa.$$
+
+由 $x_i=\dfrac{y_i^2}{2p}$ 知 $MM_1$ 的长为 $x_1+a$，$NN_1$ 的长为 $x_2+a$，又 $|M_1N_1|=|y_1-y_2|$，$A$ 到直线 $l$ 的距离为 $2a$，故
+
+$$S_1=\frac12\left(x_1+a\right)|y_1|,\qquad
+S_3=\frac12\left(x_2+a\right)|y_2|,\qquad
+S_2=\frac12|y_1-y_2|\cdot2a=a|y_1-y_2|.$$
+
+于是
+
+$$S_2^2=a^2\left[(y_1+y_2)^2-4y_1y_2\right]=a^2\left(4p^2m^2+8pa\right).$$
+
+另一方面，$|y_1y_2|=2pa$，且
+
+$$S_1S_3=\frac14\left(\frac{y_1^2}{2p}+a\right)\left(\frac{y_2^2}{2p}+a\right)|y_1y_2|
+=\frac{pa}{2}\left(\frac{y_1^2y_2^2}{4p^2}+\frac{a\left(y_1^2+y_2^2\right)}{2p}+a^2\right).$$
+
+代入 $y_1^2y_2^2=4p^2a^2$ 与 $y_1^2+y_2^2=(y_1+y_2)^2-2y_1y_2=4p^2m^2+4pa$，括号内为
+
+$$a^2+\frac{a\left(4p^2m^2+4pa\right)}{2p}+a^2=a^2+2pam^2+2a^2+a^2=4a^2+2pam^2.$$
+
+故
+
+$$S_1S_3=\frac{pa}{2}\left(4a^2+2pam^2\right)=2pa^3+p^2a^2m^2,\qquad
+4S_1S_3=8pa^3+4p^2a^2m^2=S_2^2.$$
+
+即对任意 $a>0$ 与任意直线（任意 $m$），都有 $S_2^2=4S_1S_3$。又 $S_1S_3=2pa^3+p^2a^2m^2>0$，比值 $\dfrac{S_2^2}{S_1S_3}$ 被唯一确定，故存在且唯一的 $\lambda=4$。
+【答案】（1）证明见解析；（2）存在，$\lambda=4$。
+
+【条目 NLC-01-013｜doc-002433｜2000 春季上海卷 第17题｜gaokao/2000/2000_数学真题_春季上海_含解析.md】
+【题目】（本题满分 10 分）：
+
+设 $f(x)$ 为定义在 $\mathbb{R}$ 上的偶函数。当 $x\le -1$ 时，$y=f(x)$ 的图像是经过点 $(-2,0)$、斜率为 $1$ 的射线；又在 $y=f(x)$ 的图像中有一部分是顶点在 $(0,2)$，且过点 $(-1,1)$ 的一段抛物线。试写出函数 $f(x)$ 的表达式，并作出其图像。
+
+图稿（TikZ 源）
+【解析】当 $x\le-1$ 时，射线斜率为 $1$ 且过 $(-2,0)$，故 $f(x)=x+2$。在 $-1<x<1$ 的抛物线顶点为 $(0,2)$，设其为 $f(x)=ax^2+2$；代入 $(-1,1)$ 得 $a=-1$。由偶函数性质，$x\ge1$ 时 $f(x)=f(-x)=-x+2$。因此
+
+$$
+f(x)=\begin{cases}
+x+2,&x\le-1,\\
+2-x^2,&-1<x<1,\\
+-x+2,&x\ge1.
+\end{cases}
+$$
+
+各段在 $x=\pm1$ 处均取值 $1$，端点归属与题设一致；图见题面 TikZ 图稿。
+【答案】$f(x)=\begin{cases}x+2,&x\le-1,\\2-x^2,&-1<x<1,\\-x+2,&x\ge1.\end{cases}$；图见题面图稿。
+
+【条目 NLC-01-014｜doc-007170｜2009 普通高考上海卷 第18题｜gaokao/2009/2009_数学真题_上海理_含解析.md】
+【题目】过圆 $C:(x-1)^2+(y-1)^2=1$ 的圆心，作直线分别交 $x$、$y$ 正半轴于点 $A$、$B$，$\triangle AOB$ 被圆分成四部分（如图），若这四部分图形面积满足 $S_{\mathrm I}+S_{\mathrm{IV}}=S_{\mathrm{II}}+S_{\mathrm{III}}$，则直线 $AB$ 有（　）
+
+第18题图
+
+（A）$0$ 条
+
+（B）$1$ 条
+
+（C）$2$ 条
+
+（D）$3$ 条
+【解析】设 $\angle BAO=x\in\left(0,\frac\pi2\right)$。令
+
+$$f(x)=(S_{\mathrm I}+S_{\mathrm{IV}})-(S_{\mathrm{II}}+S_{\mathrm{III}}).$$
+
+当 $x$ 增大（直线 $AB$ 顺时针旋转）时，$\triangle AOB$ 的形状随之变化：$S_{\mathrm I}+S_{\mathrm{IV}}$ 单调递减，而 $S_{\mathrm{II}}+S_{\mathrm{III}}$ 单调递增，故 $f$ 严格递减且连续。
+
+当 $x\to0^+$ 时直线趋近于 $y$ 轴，$S_{\mathrm I}+S_{\mathrm{IV}}$ 较大，$f>0$；当 $x\to\frac\pi2^-$ 时直线趋近于 $x$ 轴，$S_{\mathrm I}+S_{\mathrm{IV}}$ 较小，$f<0$。
+
+由零点定理与严格单调性，$f(x)=0$ 在 $\left(0,\frac\pi2\right)$ 内恰有一个解。故这样的直线有且仅有 $1$ 条，选 B。
+【答案】B（$1$ 条）。
+
+【条目 NLC-01-015｜doc-003670｜2004 春季北京理科卷 第5题｜gaokao/2004/2004_数学真题_春季北京理_含解析.md】
+【题目】在极坐标系中，圆心在 $(\sqrt2,\pi)$ 且过极点的圆的方程为（　　）
+
+（A）$\rho=2\sqrt2\cos\theta$　　（B）$\rho=-2\sqrt2\cos\theta$
+
+（C）$\rho=2\sqrt2\sin\theta$　　（D）$\rho=-2\sqrt2\sin\theta$
+【解析】极坐标圆心 $(\sqrt2,\pi)$ 对应直角坐标 $(-\sqrt2,0)$。圆过原点，因此半径为 $\sqrt2$，圆方程为
+
+$$x^2+y^2+2\sqrt2x=0.$$
+
+代入 $x=\rho\cos\theta$、$x^2+y^2=\rho^2$，并约去过原点的因子 $\rho$，得 $\rho=-2\sqrt2\cos\theta$。
+【答案】B
+
+【条目 NLC-01-016｜doc-012341｜2023 全国乙理 第13题｜gaokao/2023/2023_数学真题_全国乙理_含解析.md】
+【题目】已知点 $A(1,\sqrt5)$ 在抛物线 $C:y^2=2px$ 上，则 $A$ 到 $C$ 的准线的距离为\_\_\_\_\_\_．
+【解析】由 $A(1,\sqrt5)$ 在 $y^2=2px$ 上，得 $5=2p$，故准线为 $x=-p/2=-5/4$。点 $A$ 到该直线的距离为 $1+5/4=9/4$。
+【答案】$\dfrac94$
+
+【条目 NLC-01-017｜doc-004832｜2006 北京文 第17题｜gaokao/2006/2006_数学真题_北京文_含解析.md】
+【题目】如图，$ABCD-A_1B_1C_1D_1$ 是正四棱柱。
+
+（1） 求证：$BD\perp$ 平面 $ACC_1A_1$；
+
+（2） 若二面角 $C_1-BD-C$ 的大小为 $60^\circ$，求异面直线 $BC_1$ 与 $AC$ 所成角的大小。
+
+图稿：按固定 PDF 第1页重绘的正四棱柱空间图，含图示隐藏棱、对角线及线段 $BC_1$
+
+> 以下第18—20题位于固定 PDF 第2页（印刷页283）。
+【解析】#### (1)
+
+令 $O=AC\cap BD$。底面正方形的对角线垂直，故 $BD\perp AC$。正四棱柱的侧棱垂直底面，因此 $BD\perp AA_1$。直线 $AC$、$AA_1$ 相交且同在平面 $ACC_1A_1$ 内，故
+\[
+BD\perp\text{平面 }ACC_1A_1.
+\]
+
+#### (2)
+
+设底面边长为 $s$、高为 $h$。在垂直于 $BD$ 的截面内，题设二面角的平面角为 $\angle C_1OC=60^\circ$，其中 $OC=s/\sqrt2$，所以
+\[
+h=OC\tan60^\circ=s\sqrt{\frac32}.
+\]
+取坐标 $A=(0,0,0)$、$B=(s,0,0)$、$C=(s,s,0)$、$C_1=(s,s,h)$，则
+\[
+\overrightarrow{AC}=(s,s,0),\qquad \overrightarrow{BC_1}=(0,s,h).
+\]
+故两直线所成锐角 $\theta$ 满足
+\[
+\cos\theta
+=\frac{|\overrightarrow{AC}\cdot\overrightarrow{BC_1}|}{|AC|\,|BC_1|}
+=\frac{s^2}{s\sqrt2\cdot s\sqrt{5/2}}
+=\frac1{\sqrt5}.
+\]
+所求角为 $\arccos(1/\sqrt5)$。
+【答案】（1）：证明见解析。
+
+【条目 NLC-01-018｜doc-009002｜2011 四川卷 第14题｜gaokao/2011/2011_数学真题_四川文_含解析.md】
+【题目】双曲线 $\dfrac{x^2}{64}-\dfrac{y^2}{36}=1$ 上一点 $P$ 到双曲线右焦点的距离是 $4$，那么点 $P$ 到左准线的距离是\gkblank{}。
+【解析】双曲线 $\dfrac{x^2}{64}-\dfrac{y^2}{36}=1$ 中 $a=8$，$b=6$，$c=\sqrt{64+36}=10$，离心率 $e=\dfrac ca=\dfrac54$；右焦点 $F_2(10,0)$，左准线 $x=-\dfrac{a^2}{c}=-\dfrac{32}{5}$。
+
+右支上点 $P(x,y)$ 满足 $PF_2=e\left(x-\dfrac{a^2}{c}\right)=\dfrac54\left(x-\dfrac{32}{5}\right)$。由 $PF_2=4$：
+$$
+\frac54\left(x-\frac{32}{5}\right)=4\ \Longrightarrow\ x-\frac{32}{5}=\frac{16}{5}\ \Longrightarrow\ x=\frac{48}{5}.
+$$
+（$x=\dfrac{48}{5}=9.6\geqslant a=8$，确实在右支上；左支上的点满足 $x\leqslant-8$，到右焦点的距离至少为 $18$，不可能等于 $4$。）
+
+点 $P$ 到左准线的距离为
+$$
+x+\frac{32}{5}=\frac{48}{5}+\frac{32}{5}=16.
+$$
+
+代回验证（第二定义）：由 $PF_2=4$ 与 $PF_1-PF_2=2a=16$ 得 $PF_1=20$；而 $PF_1=e\left(x+\dfrac{a^2}{c}\right)=\dfrac54\times16=20$，两种算法一致。再由 $y^2=36\left(\dfrac{x^2}{64}-1\right)=36\times\dfrac{44}{100}=\dfrac{396}{25}$ 得 $y=\pm\dfrac{6\sqrt{11}}{5}$，直接计算 $PF_2^2=\left(\dfrac{48}{5}-10\right)^2+y^2=\dfrac{4}{25}+\dfrac{396}{25}=16$，与题设距离 $4$ 相符。故点 $P$ 到左准线的距离为 $16$。
+【答案】$16$。
+
+【条目 NLC-01-019｜doc-012133｜2021 新高考 I 卷 第5题｜gaokao/2021/2021_数学真题_含解析.md】
+【题目】已知 $F_1$，$F_2$ 是椭圆 $C:\dfrac{x^{2}}9+\dfrac{y^{2}}4=1$ 的两个焦点，点 $M$ 在 $C$ 上，则 $\left|MF_1\right|\cdot\left|MF_2\right|$ 的最大值为（　　）
+
+ A．$13$　　B．$12$　　C．$9$　　D．$6$
+【解析】**第一步，抓住椭圆定义提供的"和为定值"。**
+
+由 $a^{2}=9$ 得 $a=3$，椭圆定义给出
+$$\left|MF_1\right|+\left|MF_2\right|=2a=6$$
+
+**第二步，"和定则积有最大值"——基本不等式。**
+
+对任意正数 $m$、$n$：
+$$mn\le\left(\frac{m+n}2\right)^{2}$$
+
+代入：
+$$\left|MF_1\right|\cdot\left|MF_2\right|\le\left(\frac62\right)^{2}=9$$
+
+**第三步，检验等号能否取到。**
+
+等号成立当且仅当 $\left|MF_1\right|=\left|MF_2\right|=3$。
+
+这意味着 $M$ 到两焦点等距，即 $M$ 在 $y$ 轴上——正是椭圆的**短轴端点** $(0,\pm2)$。
+
+验证：$b^{2}=4$，$c^{2}=9-4=5$，短轴端点到焦点的距离
+$$\sqrt{b^{2}+c^{2}}=\sqrt{4+5}=3\quad\checkmark$$
+
+等号可以取到。
+
+> **方法总结**：椭圆中出现"$\left|MF_1\right|\cdot\left|MF_2\right|$"、"$\left|MF_1\right|^{2}+\left|MF_2\right|^{2}$"这类对称式，第一反应就是用定义把**和**换成 $2a$，再用基本不等式或完全平方公式处理。这是圆锥曲线中最常用的一类转化。
+【答案】C（$9$）
+
+【条目 NLC-01-020｜doc-010076｜2013 天津卷 第5题｜gaokao/2013/2013_数学真题_天津文_含解析.md】
+【题目】已知过点 $P(2,2)$ 的直线与圆 $(x-1)^2+y^2=5$ 相切，且与直线 $ax-y+1=0$ 垂直，则 $a=$（　　）
+
+（A）$-\dfrac12$；（B）$1$；（C）$2$；（D）$\dfrac12$。
+【解析】点 $P(2,2)$ 到圆心 $(1,0)$ 的距离为 $\sqrt{(2-1)^2+2^2}=\sqrt5$，等于半径，故 $P$ 在圆上，过 $P$ 的切线只有一条。
+
+设切线为 $y-2=k(x-2)$，即 $kx-y+(2-2k)=0$。由圆心到切线的距离等于半径：
+$$\frac{|k\cdot1-0+2-2k|}{\sqrt{k^2+1}}=\sqrt5\Longrightarrow(2-k)^2=5(k^2+1).$$
+展开得
+$$4-4k+k^2=5k^2+5\Longrightarrow4k^2+4k+1=0\Longrightarrow(2k+1)^2=0\Longrightarrow k=-\frac12.$$
+直线 $ax-y+1=0$ 的斜率为 $a$，两直线垂直，故
+$$a\cdot\left(-\frac12\right)=-1\Longrightarrow a=2.$$
+选 C。
+【答案】C。
+
+【条目 NLC-01-021｜doc-003782｜2004 浙江卷 第9题｜gaokao/2004/2004_数学真题_浙江理科_含解析.md】
+【题目】若椭圆 $\dfrac{x^2}{a^2} + \dfrac{y^2}{b^2} = 1$（$a > b > 0$）的左、右焦点分别为 $F_1$、$F_2$，线段 $F_1 F_2$ 被抛物线 $y^2 = 2bx$ 的焦点分成 $5 : 3$ 两段，则此椭圆的离心率为（　　）
+
+A．$\dfrac{16}{17}$
+
+B．$\dfrac{4\sqrt{17}}{17}$
+
+C．$\dfrac{4}{5}$
+
+D．$\dfrac{2\sqrt{5}}{5}$
+【解析】椭圆 $\dfrac{x^2}{a^2} + \dfrac{y^2}{b^2} = 1$（$a > b > 0$）的左、右焦点分别为 $F_1(-c, 0)$、$F_2(c, 0)$，其中 $c = \sqrt{a^2 - b^2}$．
+抛物线 $y^2 = 2bx$ 的焦点坐标为 $F\left(\dfrac{b}{2}, 0\right)$．
+因为 $b > 0$，所以抛物线焦点 $F$ 位于 $x$ 轴正半轴上．
+线段 $F_1 F_2$ 的端点坐标为 $-c$ 与 $c$．
+点 $F$ 将线段 $F_1 F_2$ 分为两段，其长度分别为
+$$
+|F_1 F| = \frac{b}{2} - (-c) = c + \frac{b}{2}, \quad |F F_2| = c - \frac{b}{2}.
+$$
+因为 $b > 0$，显然 $|F_1 F| > |F F_2|$．
+由题意，两段长度之比为 $5 : 3$，即
+$$
+\frac{c + \dfrac{b}{2}}{c - \dfrac{b}{2}} = \frac{5}{3}.
+$$
+去分母整理得
+$$
+3\left(c + \frac{b}{2}\right) = 5\left(c - \frac{b}{2}\right) \implies 3c + \frac{3}{2}b = 5c - \frac{5}{2}b \implies 2c = 4b \implies c = 2b.
+$$
+因此 $b = \dfrac{c}{2}$．
+代入椭圆关系式 $b^2 = a^2 - c^2$：
+$$
+\frac{c^2}{4} = a^2 - c^2 \implies \frac{5}{4}c^2 = a^2.
+$$
+两边除以 $a^2$：
+$$
+\frac{5}{4}e^2 = 1 \implies e^2 = \frac{4}{5} \implies e = \frac{2}{\sqrt{5}} = \frac{2\sqrt{5}}{5}.
+$$
+故选 D．
+【答案】D
+
+【条目 NLC-01-022｜doc-010166｜2013 湖南卷 第11题｜gaokao/2013/2013_数学真题_湖南文_含解析.md】
+【题目】在平面直角坐标系 $xOy$ 中，若直线
+$$l_1:\begin{cases}x=2s+1,\\[2pt] y=s,\end{cases}\quad (s\ \text{为参数})$$
+和直线
+$$l_2:\begin{cases}x=at,\\[2pt] y=2t-1,\end{cases}\quad (t\ \text{为参数})$$
+平行，则常数 $a$ 的值为______。
+【解析】$l_1$ 的方向向量为 $(2,1)$，$l_2$ 的方向向量为 $(a,2)$。两直线平行，方向向量共线，故
+$$\begin{vmatrix}2&1\\ a&2\end{vmatrix}=4-a=0,$$
+解得
+$$a=4.$$
+【答案】$4$。
+
+【条目 NLC-01-023｜doc-008401｜2010 春季上海卷 第7题｜gaokao/2010/2010_数学真题_春季上海_含解析.md】
+【题目】已知双曲线 $C$ 经过点 $(1,1)$，它的一条渐近线方程为 $y=\sqrt3x$，则双曲线 $C$ 的标准方程是 $\underline{\qquad}$。
+【解析】若双曲线焦点在 $x$ 轴上，标准形式为 $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$，渐近线为 $y=\pm\dfrac ba x$。由 $y=\sqrt3x$ 得
+$$\frac{b}{a}=\sqrt3,\qquad b^2=3a^2.$$
+代入点 $(1,1)$：
+$$\frac1{a^2}-\frac1{b^2}=1\iff\frac1{a^2}-\frac1{3a^2}=1\iff\frac{2}{3a^2}=1\iff a^2=\frac23,$$
+从而 $b^2=3\times\dfrac23=2$，方程为
+$$\frac{x^2}{2/3}-\frac{y^2}{2}=1.$$
+排除另一种定向：若焦点在 $y$ 轴，方程为 $\dfrac{y^2}{a^2}-\dfrac{x^2}{b^2}=1$，渐近线 $y=\pm\dfrac ab x$ 给出 $a^2=3b^2$，代入 $(1,1)$ 得 $\dfrac1{3b^2}-\dfrac1{b^2}=-\dfrac{2}{3b^2}=1$，无正数解，故不可能。
+代回验证：$\dfrac{1}{2/3}-\dfrac12=\dfrac32-\dfrac12=1$，点在曲线上；$\dfrac{x^2}{2/3}-\dfrac{y^2}{2}=0\iff y^2=3x^2$，渐近线正是 $y=\pm\sqrt3x$，含 $y=\sqrt3x$。
+【答案】$\dfrac{x^2}{2/3}-\dfrac{y^2}{2}=1$。
+
+【条目 NLC-01-024｜doc-008008｜2010 全国大纲卷Ⅰ 第6题｜gaokao/2010/2010_数学真题_全国1文_含解析.md】
+【题目】直三棱柱 $ABC-A_1B_1C_1$ 中，若 $\angle BAC=90^\circ$，$AB=AC=AA_1$，则异面直线 $BA_1$ 与 $AC_1$ 所成的角等于（　　）
+
+（A）$30^\circ$\quad（B）$45^\circ$\quad（C）$60^\circ$\quad（D）$90^\circ$
+【解析】取 $A=(0,0,0)$、$B=(1,0,0)$、$C=(0,1,0)$、$A_1=(0,0,1)$，则
+$$
+\overrightarrow{BA_1}=(-1,0,1),\qquad
+\overrightarrow{AC_1}=(0,1,1).
+$$
+两向量的夹角余弦为 $1/2$，故所成角为 $60^\circ$，选 C。
+【答案】C
+
+【条目 NLC-01-025｜doc-010904｜2016 全国1文 第23题｜gaokao/2016/2016_数学真题_全国1文_含解析.md】
+【题目】在直角坐标系 \(xOy\) 中，曲线 \(C_1\) 的参数方程为
+\[
+\begin{cases}
+x=a\cos t,\\
+y=1+a\sin t,
+\end{cases}\qquad(t\text{ 为参数},\ a>0).
+\]
+在以坐标原点为极点，\(x\) 轴正半轴为极轴的极坐标系中，曲线 \(C_2:\rho=4\cos\theta\)。
+
+ （1）　说明 \(C_1\) 是哪种曲线，并将 \(C_1\) 的方程化为极坐标方程；
+
+ （2）　直线 \(C_3\) 的极坐标方程为 \(\theta=\alpha_0\)，其中 \(\alpha_0\) 满足 \(\tan\alpha_0=2\)。若曲线 \(C_1\) 与 \(C_2\) 的公共点都在 \(C_3\) 上，求 \(a\)。
+【解析】#### (1)
+
+消去参数得 \(x^2+(y-1)^2=a^2\)，所以 \(C_1\) 是圆心 \((0,1)\)、半径 \(a\) 的圆。代入 \(x=\rho\cos\theta,\ y=\rho\sin\theta\)，得极坐标方程
+\[
+\rho^2-2\rho\sin\theta+1-a^2=0.
+\]
+
+#### (2)
+
+\(C_2:\rho=4\cos\theta\) 化为直角坐标方程 \((x-2)^2+y^2=4\)，圆心为 \((2,0)\)、半径为 \(2\)。两圆圆心距为 \(\sqrt5\)，相减所得根轴为
+\[
+y=2x+\frac{1-a^2}{2}.
+\]
+直线 \(C_3\) 为 \(y=2x\)。若另加“\(C_1,C_2\) 有非空公共点”的前提，则两个交点都在 \(C_3\) 时根轴与 \(C_3\) 重合，得到 \(a=1\)；相切时公共点也须为 \(C_2\cap C_3\) 上的点，这两点到 \((0,1)\) 的距离均为 \(1\)，仍得 \(a=1\)。
+
+原卷只写“公共点都在 \(C_3\) 上”，未明示交集非空。若 \(C_1,C_2\) 不相交，该全称条件按字面空真；不相交还允许 \(0<a<\sqrt5-2\) 或 \(a>\sqrt5+2\)。因此按原文不能确定唯一的 \(a\)，本小问标 U，见 ISSUE-0932。
+【答案】（1）：圆心 \((0,1)\)、半径 \(a\) 的圆；\(\rho^2-2\rho\sin\theta+1-a^2=0\)
+
+【条目 NLC-01-026｜doc-008625｜2010 福建文 第13题｜gaokao/2010/2010_数学真题_福建文_含解析.md】
+【题目】若双曲线 $\dfrac{x^2}{4}-\dfrac{y^2}{b^2}=1$（$b>0$）的渐近线方程为 $y=\pm\dfrac12x$，则 $b$ 等于 $\underline{\qquad}$。
+【解析】双曲线 $\dfrac{x^2}{4}-\dfrac{y^2}{b^2}=1$ 的渐近线为 $\dfrac{x^2}{4}-\dfrac{y^2}{b^2}=0$，即
+$$y=\pm\frac{b}{2}x.$$
+题给渐近线为 $y=\pm\dfrac12x$，故 $\dfrac b2=\dfrac12$，得 $b=1$（满足 $b>0$）。
+代回验证：$b=1$ 时双曲线为 $\dfrac{x^2}{4}-y^2=1$，其渐近线为 $y=\pm\dfrac x2$，与题设一致。
+故填 $1$。
+【答案】$1$。
+
+【条目 NLC-01-027｜doc-008241｜2010 普通高考天津卷 第19题｜gaokao/2010/2010_数学真题_天津文_含解析.md】
+【题目】如图，在五面体 $ABCDEF$ 中，四边形 $ADEF$ 是正方形，$FA\perp$ 平面 $ABCD$，$BC\parallel AD$，$CD=1$，$AD=2\sqrt2$，$\angle BAD=\angle CDA=45^\circ$。
+
+（1）求异面直线 $CE$ 与 $AF$ 所成角的余弦值；
+
+（2）证明 $CD\perp$ 平面 $ABF$；
+
+（3）求二面角 $B-EF-A$ 的正切值。
+
+第19题图：五面体 $ABCDEF$
+【解析】以 $A$ 为原点，$AD$ 为 $x$ 轴，平面 $ABCD$ 为 $xOy$ 平面建系：
+
+$$A(0,0,0),\quad D(2\sqrt2,0,0),\quad F(0,0,2\sqrt2),\quad E(2\sqrt2,0,2\sqrt2).$$
+
+由 $CD=1$、$\angle CDA=45^\circ$ 得 $C\left(\dfrac{3\sqrt2}2,-\dfrac{\sqrt2}2,0\right)$；由 $BC\parallel AD$、$\angle BAD=45^\circ$ 得 $B\left(\dfrac{\sqrt2}2,-\dfrac{\sqrt2}2,0\right)$。
+
+（1）
+
+$$\overrightarrow{CE}=\left(\frac{\sqrt2}2,\frac{\sqrt2}2,2\sqrt2\right),\qquad
+\overrightarrow{AF}=(0,0,2\sqrt2).$$
+
+故 $|\overrightarrow{CE}|=3$，$|\overrightarrow{AF}|=2\sqrt2$，
+
+$$\cos\theta=\frac{\overrightarrow{CE}\cdot\overrightarrow{AF}}{|\overrightarrow{CE}||\overrightarrow{AF}|}
+=\frac{8}{6\sqrt2}=\frac{2\sqrt2}3.$$
+
+（2）$\overrightarrow{CD}=\left(\dfrac{\sqrt2}2,\dfrac{\sqrt2}2,0\right)$，而
+
+$$\overrightarrow{CD}\cdot\overrightarrow{AB}
+=\frac12-\frac12=0,\qquad
+\overrightarrow{CD}\cdot\overrightarrow{AF}=0.$$
+
+又 $AB$ 与 $AF$ 是平面 $ABF$ 内两条相交直线，故 $CD\perp$ 平面 $ABF$。
+
+（3）平面 $AEF$ 的法向量可取 $\boldsymbol n_1=(0,1,0)$；平面 $BEF$ 中
+
+$$\overrightarrow{EF}=(-2\sqrt2,0,0),\quad
+\overrightarrow{EB}=\left(-\frac{3\sqrt2}2,-\frac{\sqrt2}2,-2\sqrt2\right),$$
+
+取 $\boldsymbol n_2=(0,-4,1)$。于是
+
+$$\cos\theta=\frac{|\boldsymbol n_1\cdot\boldsymbol n_2|}{|\boldsymbol n_1||\boldsymbol n_2|}
+=\frac4{\sqrt{17}},\qquad
+\tan\theta=\frac14.$$
+【答案】（1）$\dfrac{2\sqrt2}3$；（2）证明；（3）$\dfrac14$。
+
+【条目 NLC-01-028｜doc-006833｜2008 普通高考浙江卷 第7题｜gaokao/2008/2008_数学真题_浙江文_含解析.md】
+【题目】在同一平面直角坐标系中，函数 $y=\cos\left(\dfrac x2+\dfrac{3\pi}2\right)$（$x\in[0,2\pi]$）的图象和直线 $y=\dfrac12$ 的交点个数是（　）
+
+（A）$0$
+
+（B）$1$
+
+（C）$2$
+
+（D）$4$
+【解析】计算如下：
+
+$$\cos\left(\frac x2+\frac{3\pi}2\right)=\sin\frac x2,$$
+
+$x\in[0,2\pi]$ 时 $\dfrac x2\in[0,\pi]$，方程 $\sin\dfrac x2=\dfrac12$ 在 $[0,\pi]$ 内有两解 $\dfrac x2=\dfrac{\pi}6,\dfrac{5\pi}6$，即 $x=\dfrac{\pi}3,\dfrac{5\pi}3$。
+【答案】C。
+
+【条目 NLC-01-029｜doc-007738｜2009 普通高考湖北卷 第18题｜gaokao/2009/2009_数学真题_湖北理_含解析.md】
+【题目】如图，四棱锥 $S-ABCD$ 的底面是正方形，$SD\perp$ 平面 $ABCD$，$SD=2a$，$AD=\sqrt2a$，点 $E$ 是 $SD$ 上的点，且 $DE=\lambda a$（$0<\lambda\leqslant2$）．
+
+（1）求证：对任意的 $\lambda\in(0,2]$，都有 $AC\perp BE$；
+
+（2）设二面角 $C-AE-D$ 的大小为 $\theta$，直线 $BE$ 与平面 $ABCD$ 所成的角为 $\varphi$．若 $\tan\theta\cdot\tan\varphi=1$，求 $\lambda$ 的值．
+
+第18题图
+【解析】（1）以 $D$ 为原点，$\overrightarrow{DA}$，$\overrightarrow{DC}$，$\overrightarrow{DS}$ 的方向分别为 $x$，$y$，$z$ 轴正方向建系。底面是边长 $\sqrt2a$ 的正方形，$SD=2a$，故
+
+$$D(0,0,0),\quad A(\sqrt2a,0,0),\quad C(0,\sqrt2a,0),\quad B(\sqrt2a,\sqrt2a,0),\quad S(0,0,2a),$$
+
+$E$ 在 $SD$ 上且 $DE=\lambda a$，故 $E(0,0,\lambda a)$。
+
+$$\overrightarrow{AC}=(-\sqrt2a,\sqrt2a,0),\qquad\overrightarrow{BE}=(-\sqrt2a,-\sqrt2a,\lambda a),$$
+
+$$\overrightarrow{AC}\cdot\overrightarrow{BE}=(-\sqrt2a)(-\sqrt2a)+\sqrt2a\cdot(-\sqrt2a)+0\cdot\lambda a=2a^2-2a^2+0=0.$$
+
+故 $AC\perp BE$，与 $\lambda$ 无关，对任意 $\lambda\in(0,2]$ 成立。
+
+（2）平面 $AED$ 就是 $y=0$ 平面（它含 $D$，$A$，$E$ 三点），法向量可取 $\boldsymbol n_1=(0,1,0)$。
+
+平面 $CAE$：$\overrightarrow{AE}=(-\sqrt2a,0,\lambda a)$，$\overrightarrow{AC}=(-\sqrt2a,\sqrt2a,0)$，
+
+$$\boldsymbol n_2=\overrightarrow{AE}\times\overrightarrow{AC}
+=\begin{vmatrix}
+\boldsymbol i&\boldsymbol j&\boldsymbol k\\
+-\sqrt2a&0&\lambda a\\
+-\sqrt2a&\sqrt2a&0
+\end{vmatrix}
+=(-\sqrt2\lambda a^2,\,-\sqrt2\lambda a^2,\,-2a^2),$$
+
+可取 $\boldsymbol n_2=(\lambda,\lambda,\sqrt2)$。于是
+
+$$\cos\theta=\frac{|\boldsymbol n_1\cdot\boldsymbol n_2|}{|\boldsymbol n_1||\boldsymbol n_2|}=\frac{\lambda}{\sqrt{2\lambda^2+2}},$$
+
+从而（$\theta$ 为锐角，$\cos\theta>0$）
+
+$$\tan\theta=\frac{\sqrt{1-\cos^2\theta}}{\cos\theta}=\frac{\sqrt{2\lambda^2+2-\lambda^2}}{\lambda}=\frac{\sqrt{\lambda^2+2}}{\lambda}.$$
+
+直线 $BE$ 的方向向量即 $\overrightarrow{BE}=(-\sqrt2a,-\sqrt2a,\lambda a)$，平面 $ABCD$ 的法向量为 $(0,0,1)$，故 $BE$ 与平面所成角 $\varphi$ 满足
+
+$$\sin\varphi=\frac{|\lambda a|}{a\sqrt{2+2+\lambda^2}}=\frac{\lambda}{\sqrt{4+\lambda^2}},\qquad
+\tan\varphi=\frac{\lambda}{\sqrt{4+\lambda^2-\lambda^2}}=\frac{\lambda}{2}.$$
+
+由 $\tan\theta\tan\varphi=1$：
+
+$$\frac{\sqrt{\lambda^2+2}}{\lambda}\cdot\frac{\lambda}{2}=1\quad\Longrightarrow\quad\sqrt{\lambda^2+2}=2\quad\Longrightarrow\quad\lambda^2=2.$$
+
+因 $\lambda>0$，得 $\lambda=\sqrt2$，且 $\sqrt2\in(0,2]$，符合题设范围。
+【答案】（1）证明见解析；（2）$\sqrt2$。
+
+【条目 NLC-01-030｜doc-009198｜2011 普通高考广东卷 第19题｜gaokao/2011/2011_数学真题_广东理_含解析.md】
+【题目】设圆 $C$ 与两圆 $(x+\sqrt5)^2+y^2=4$，$(x-\sqrt5)^2+y^2=4$ 中的一个内切，另一个外切。
+
+（1） 求 $C$ 的圆心轨迹 $L$ 的方程。
+
+（2） 已知点 $M\left(\dfrac{3\sqrt5}{5},\dfrac{4\sqrt5}{5}\right)$，$F(\sqrt5,0)$，且 $P$ 为 $L$ 上动点，求 $\bigl||MP|-|FP|\bigr|$ 的最大值及此时点 $P$ 的坐标。
+【解析】记已知两圆的圆心 $F_1(-\sqrt5,0)$、$F_2(\sqrt5,0)$，半径均为 $2$。设圆 $C$ 的圆心为 $(x,y)$，半径为 $R>0$。
+
+#### (1)
+先设圆 $C$ 与圆 $F_1$ 内切、与圆 $F_2$ 外切。外切给出 $|CF_2|=R+2$；内切分两种：若圆 $C$ 在圆 $F_1$ 内部，则 $|CF_1|=2-R$，得
+$$|CF_1|+|CF_2|=2-R+R+2=4<2\sqrt5=|F_1F_2|,$$
+与三角形不等式矛盾，故这种情形不可能；于是圆 $F_1$ 在圆 $C$ 内部，$|CF_1|=R-2$，从而
+$$|CF_2|-|CF_1|=4.$$
+这是以 $F_1$、$F_2$ 为焦点、实半轴 $a=2$、半焦距 $c=\sqrt5$ 的双曲线右支，$b^2=c^2-a^2=1$。
+
+若圆 $C$ 与圆 $F_1$ 外切、与圆 $F_2$ 内切，同法得 $|CF_1|-|CF_2|=4$，即左支。两种情形合起来，$C$ 的圆心轨迹为
+$$L:\ \frac{x^2}{4}-y^2=1.$$
+
+二次复算：取右支上一点 $(2,0)$，$|CF_2|=|2-\sqrt5|\approx0.236$，$|CF_1|=2+\sqrt5\approx4.236$，差为 $4$，且 $R=|CF_1|+2\approx6.236>2$，与内切条件 $|CF_1|=R-2$ 相符。
+
+#### (2)
+对任意 $P$，由三角不等式
+$$\bigl||MP|-|FP|\bigr|\leqslant|MF|,$$
+而
+$$|MF|=\sqrt{\left(\frac{3\sqrt5}{5}-\sqrt5\right)^2+\left(\frac{4\sqrt5}{5}\right)^2}=\sqrt{\frac{20}{25}+\frac{80}{25}}=\sqrt4=2,$$
+故所求最大值不超过 $2$，等号当 $F$ 落在 $M$ 与 $P$ 之间（即 $P$ 在射线 $MF$ 上）时取得。
+
+直线 $MF$ 的斜率 $k=\dfrac{0-\frac{4\sqrt5}{5}}{\sqrt5-\frac{3\sqrt5}{5}}=\dfrac{-\frac{4\sqrt5}{5}}{\frac{2\sqrt5}{5}}=-2$，方程为 $y=-2(x-\sqrt5)$。代入 $\dfrac{x^2}{4}-y^2=1$：
+$$\frac{x^2}{4}-4(x-\sqrt5)^2=1\ \Longleftrightarrow\ x^2-16(x^2-2\sqrt5x+5)=4,$$
+即 $15x^2-32\sqrt5x+84=0$，解得
+$$x=\frac{32\sqrt5\pm\sqrt{5120-5040}}{30}=\frac{32\sqrt5\pm4\sqrt5}{30},$$
+即 $x=\dfrac{6\sqrt5}{5}$ 或 $x=\dfrac{14\sqrt5}{15}$，两点都在右支（$x>2$）。取 $x=\dfrac{6\sqrt5}{5}\approx2.683>\sqrt5$，得
+$$y=-2\left(\frac{6\sqrt5}{5}-\sqrt5\right)=-2\cdot\frac{\sqrt5}{5}=-\frac{2\sqrt5}{5},$$
+即 $P\left(\dfrac{6\sqrt5}{5},-\dfrac{2\sqrt5}{5}\right)$；此时 $x_P>\sqrt5>x_M=\dfrac{3\sqrt5}{5}$，$F$ 确实在 $M$、$P$ 之间。
+
+二次复算：直接验证数值，
+$$
+\begin{aligned}
+|MP|&=\sqrt{\left(\frac{3\sqrt5}{5}\right)^2+\left(\frac{6\sqrt5}{5}\right)^2}=\sqrt{\frac{45}{25}+\frac{180}{25}}=\sqrt9=3,\\
+|FP|&=\sqrt{\left(\frac{\sqrt5}{5}\right)^2+\left(\frac{2\sqrt5}{5}\right)^2}=\sqrt{\frac{5}{25}+\frac{20}{25}}=1,
+\end{aligned}
+$$
+故 $\bigl||MP|-|FP|\bigr|=|3-1|=2=|MF|$，取到等号；另取 $P\left(\dfrac{14\sqrt5}{15},\cdot\right)$ 时，$M$ 与 $F$ 在同侧，差小于 $2$，不是最大值。
+【答案】（1）：$\dfrac{x^2}{4}-y^2=1$
+
+【条目 NLC-01-031｜doc-012100｜2021 全国甲文 第16题｜gaokao/2021/2021_数学真题_全国甲文_含解析.md】
+【题目】已知 $F_1$，$F_2$ 为椭圆 $C:\dfrac{x^{2}}{16}+\dfrac{y^{2}}4=1$ 的两个焦点，$P$，$Q$ 为 $C$ 上关于坐标原点对称的两点，且 $|PQ|=|F_1F_2|$，则四边形 $PF_1QF_2$ 的面积为 \_\_\_\_\_\_．
+【解析】椭圆 $\dfrac{x^2}{16}+\dfrac{y^2}4=1$，$P,Q$ 关于原点对称且 $|PQ|=|F_1F_2|$，求四边形 $PF_1QF_2$ 面积
+
+$c^2=16-4=12$，$|F_1F_2|=4\sqrt3$。两对角线互相平分且相等 $\Rightarrow PF_1QF_2$ 为矩形，$\angle F_1PF_2=90^\circ$。
+由 $|PF_1|+|PF_2|=8$ 与 $|PF_1|^2+|PF_2|^2=48$ 得 $|PF_1||PF_2|=\dfrac{64-48}2=8$，面积为 $8$。
+【另法】$P$ 在 $x^2+y^2=12$ 与椭圆的交点上，解得 $3y^2=4$，面积 $=|F_1F_2|\cdot|y|=4\sqrt3\cdot\tfrac2{\sqrt3}=8$ ✓
+【答案】$8$
+
+【条目 NLC-01-032｜doc-004751｜2006 全国卷Ⅰ 第2题｜gaokao/2006/2006_数学真题_全国1理_含解析.md】
+【题目】已知函数 $y=e^x$ 的图象与函数 $y=f(x)$ 的图象关于直线 $y=x$ 对称，则（　　）
+
+（A）$f(2x)=e^{2x}\ (x\in\mathbb R)$\quad（B）$f(2x)=\ln2\cdot\ln x\ (x>0)$
+
+（C）$f(2x)=2e^x\ (x\in\mathbb R)$\quad（D）$f(2x)=\ln x+\ln2\ (x>0)$
+【解析】$y=e^x$ 的反函数为 $y=\ln x\ (x>0)$，故 $f(2x)=\ln(2x)=\ln x+\ln2\ (x>0)$。
+【答案】D
+
+【条目 NLC-01-033｜doc-009772｜2012 天津卷 第8题｜gaokao/2012/2012_数学真题_天津理_含解析.md】
+【题目】设 $m$，$n\in\mathbf R$，若直线 $(m+1)x+(n+1)y-2=0$ 与圆 $(x-1)^2+(y-1)^2=1$ 相切，则 $m+n$ 的取值范围是（　　）
+
+（A）$[1-\sqrt3,1+\sqrt3]$；（B）$(-\infty,1-\sqrt3]\cup[1+\sqrt3,+\infty)$；（C）$[2-2\sqrt2,2+2\sqrt2]$；（D）$(-\infty,2-2\sqrt2]\cup[2+2\sqrt2,+\infty)$。
+【解析】圆心 $(1,1)$ 到直线的距离等于半径 $1$：
+$$\frac{|(m+1)+(n+1)-2|}{\sqrt{(m+1)^2+(n+1)^2}}=1,$$
+即 $(m+n)^2=(m+1)^2+(n+1)^2$。设 $s=m+n$，$p=mn$，则右边 $=s^2-2p+2s+2$，故
+$$p=s+1.$$
+由 $m$，$n$ 为实数，需 $s^2-4p\geqslant0$，即
+$$s^2-4s-4\geqslant0,$$
+解得 $s\leqslant2-2\sqrt2$ 或 $s\geqslant2+2\sqrt2$。选 C。
+【答案】C。
+
+【条目 NLC-01-034｜doc-007187｜2009 全国大纲卷Ⅰ 第12题｜gaokao/2009/2009_数学真题_全国1文_含解析.md】
+【题目】已知椭圆 $C:\dfrac{x^2}{2}+y^2=1$ 的右焦点为 $F$，右准线为 $l$，点 $A\in l$，线段 $AF$ 交 $C$ 于点 $B$。若 $\overrightarrow{FA}=3\overrightarrow{FB}$，则 $|\overrightarrow{AF}|=$（　　）
+
+（A）$\sqrt2$\quad（B）$2$\quad（C）$\sqrt3$\quad（D）$3$
+【解析】右焦点为 $F=(1,0)$，右准线为 $x=2$。设 $A=(2,t)$，则
+$B=F+\dfrac13(A-F)=\left(\dfrac43,\dfrac t3\right)$。代入椭圆方程得
+$t^2=1$，所以 $|AF|=\sqrt2$，选 A。
+【答案】A
+
+【条目 NLC-01-035｜doc-012394｜2023 全国甲理 第20题｜gaokao/2023/2023_数学真题_全国甲理_含解析.md】
+【题目】已知直线 $x-2y+1=0$ 与抛物线 $C:y^2=2px$（$p>0$）交于 $A$，$B$ 两点，$|AB|=4\sqrt{15}$。
+
+ (1) 求 $p$；
+
+ (2) 设 $F$ 为 $C$ 的焦点，$M$，$N$ 为 $C$ 上两点，且 $\overrightarrow{FM}\cdot\overrightarrow{FN}=0$，求 $\triangle MFN$ 面积的最小值。
+【解析】**(1)** 由直线得 $x=2y-1$。代入抛物线：
+
+$$
+y^2=2p(2y-1),\qquad y^2-4py+2p=0.
+$$
+
+两交点纵坐标之差的绝对值为 $\sqrt{16p^2-8p}$；由于直线斜率为 $1/2$，弦长为其 $\sqrt5$ 倍。于是
+
+$$
+\sqrt{5(16p^2-8p)}=4\sqrt{15},
+$$
+
+即 $2p^2-p-6=0$。取满足 $p>0$ 的根，得 $p=2$。
+
+**(2)** 当 $p=2$ 时，抛物线为 $y^2=4x$，焦点 $F=(1,0)$。参数化
+
+$$
+M=(t^2,2t),\qquad N=(s^2,2s).
+$$
+
+设 $u=ts$、$v=t-s$。焦半径向量点积为
+
+$$
+\overrightarrow{FM}\cdot\overrightarrow{FN}
+=(t^2-1)(s^2-1)+4ts
+=(u+1)^2-v^2.
+$$
+
+垂直条件给出 $v^2=(u+1)^2$。三角形面积为
+
+$$
+\frac12\left|\det
+\begin{pmatrix}
+t^2-1&2t\\
+s^2-1&2s
+\end{pmatrix}\right|
+=|v(u+1)|=(u+1)^2.
+$$
+
+而 $t,s$ 为实数要求
+
+$$
+(t+s)^2=(t-s)^2+4ts=(u+1)^2+4u=u^2+6u+1\geqslant0.
+$$
+
+所以 $u\leqslant-3-2\sqrt2$ 或 $u\geqslant-3+2\sqrt2$。在后一范围，面积最小值在 $u=-3+2\sqrt2$ 取得，数值为
+
+$$
+(-2+2\sqrt2)^2=12-8\sqrt2.
+$$
+
+\Needspace{8\baselineskip}
+
+边界处 $(t+s)^2=0$，可取 $s=-t$ 且 $t^2=3-2\sqrt2$，故该下界可以达到；另一范围的 $(u+1)^2$ 更大。
+【答案】（1）：$p=2$
+
+【条目 NLC-01-036｜doc-004908｜2006 天津文 第9题｜gaokao/2006/2006_数学真题_天津文_含解析.md】
+【题目】已知函数 $f(x)=a\sin x-b\cos x$（$a、b$为常数，$a\ne0，x\in\mathbb R$）的图象关于直线 $x=\frac\pi4$ 对称，则函数 $y=f(\frac{3\pi}4-x)$ 是（　　）。
+
+（A）偶函数且图象关于点 $(\pi,0)$ 对称
+
+（B）偶函数且图象关于点 $(\frac{3\pi}2,0)$ 对称
+
+（C）奇函数且图象关于点 $(\frac{3\pi}2,0)$ 对称
+
+（D）奇函数且图象关于点 $(\pi,0)$ 对称
+【解析】图象关于 $x=\pi/4$ 对称给出 $a=-b$，从而 $f(x)=a(\sin x+\cos x)$。于是 $f(3\pi/4-x)=\sqrt2a\sin x$，为奇函数，且图象关于 $(\pi,0)$ 中心对称，选D。
+【答案】D。
+
+【条目 NLC-01-037｜doc-004886｜2006 四川理 第9题｜gaokao/2006/2006_数学真题_四川理_含解析.md】
+【题目】直线 $y=x-3$ 与抛物线 $y^2=4x$ 交于 $A、B$ 两点，过 $A、B$ 两点向抛物线的准线作垂线，垂足分别为 $P、Q$，则梯形 $APQB$ 的面积为（　　）。
+
+（A）$48$　　（B）$56$　　（C）$64$　　（D）$72$
+【解析】联立 $y=x-3$ 与 $y^2=4x$，得交点 $(1,-2)、(9,6)$。抛物线准线为 $x=-1$，故 $AP=2、BQ=10$；两平行边间距为 $6-(-2)=8$。梯形面积为 $\frac{2+10}{2}\cdot8=48$。
+【答案】A
+
+【条目 NLC-01-038｜doc-005459｜2007 普通高考上海卷 第21题｜gaokao/2007/2007_数学真题_上海文_含解析.md】
+【题目】我们把由半椭圆 $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1\ (x\geqslant0)$ 与半椭圆 $\dfrac{y^2}{b^2}+\dfrac{x^2}{c^2}=1\ (x\leqslant0)$ 合成的曲线称作“果圆”，其中 $a^2=b^2+c^2$，$a>0$，$b>c>0$。如图，设点 $F_0$、$F_1$、$F_2$ 是相应椭圆的焦点，$A_1$、$A_2$ 和 $B_1$、$B_2$ 分别是“果圆”与 $x$、$y$ 轴的交点，$M$ 是线段 $A_1A_2$ 的中点。
+
+（1） 若 $\triangle F_0F_1F_2$ 是边长为 $1$ 的等边三角形，求该“果圆”的方程；
+
+（2） 设 $P$ 是“果圆”的半椭圆 $\dfrac{y^2}{b^2}+\dfrac{x^2}{c^2}=1\ (x\leqslant0)$ 上任意一点。求证：当 $|PM|$ 取得最小值时，$P$ 在点 $B_1$、$B_2$ 或 $A_1$ 处；
+
+（3） 若 $P$ 是“果圆”上任意一点，求 $|PM|$ 取得最小值时点 $P$ 的横坐标。
+
+第 21 题果圆示意图
+【解析】#### (1) 焦点与方程
+
+设左半椭圆焦点的纵坐标绝对值为 $d=\sqrt{b^2-c^2}$。三个焦点可写为 $F_0=(c,0)$、$F_1=(0,d)$、$F_2=(0,-d)$。等边条件给出 $2d=1$，且 $F_0F_1=\sqrt{c^2+d^2}=1$。由此 $d=1/2$、$c^2=3/4$，再得 $b^2=c^2+d^2=1$、$a^2=b^2+c^2=7/4$。代入两段半椭圆的标准式即可写出果圆方程。
+
+#### (2) 左半椭圆上的最小距离
+
+记 $m=(a-c)/2$，则 $M=(m,0)$。令 $u=-x$，左半椭圆上 $0\le u\le c$ 且 $y^2=b^2(1-u^2/c^2)$。于是
+\[
+|PM|^2=(u+m)^2+b^2\left(1-\frac{u^2}{c^2}\right)
+=m^2+b^2+2mu+\left(1-\frac{b^2}{c^2}\right)u^2.
+\]
+因为 $b>c$，这是关于 $u$ 的严格凹二次函数，区间上的最小值只能在端点取得。$u=0$ 对应 $B_1,B_2$，$u=c$ 对应 $A_1$，故最小点属于这三点。
+
+#### (3) 全果圆上的最小距离
+
+令 $t=c/a\in(0,1/\sqrt2)$、$m=(a-c)/2$。
+
+右半椭圆上，
+\[
+D_R(x)=|PM|^2=(x-m)^2+b^2\left(1-\frac{x^2}{a^2}\right)
+=m^2+b^2-2mx+\frac{c^2}{a^2}x^2,\quad 0\le x\le a.
+\]
+顶点横坐标为 $x_*=ma^2/c^2$；当 $t\ge1/2$ 时 $x_*\le a$，否则右半椭圆上的最小值取于 $A_2$。左半椭圆上的距离平方是（2）中的凹函数，最小候选为 $A_1,B_1,B_2$；又 $|A_1M|=|A_2M|$，且 $|B_1M|^2-|A_1M|^2=a^2(1-t-t^2)>0$ 对 $0<t\le1/2$ 成立。
+因此，$0<t\le1/2$ 时全局最小点为 $A_1,A_2$；$t>1/2$ 时右半椭圆内顶点的值严格小于两端点值，也小于左半椭圆的最小候选值，全局最小点唯一，横坐标为 $x_*$。
+
+若本问承接（1）的等边焦点特例，则 $t=\sqrt{3/7}>1/2$，横坐标为 $x_*=7(\sqrt7-\sqrt3)/12$。题面及固定 PDF 均未说明是否承接该特例，故答案仍保留 U/PENDING，不裁为唯一结论。
+【答案】（1）：$a=\dfrac{\sqrt7}{2},\ b=1,\ c=\dfrac{\sqrt3}{2}$；右半椭圆 $\dfrac{x^2}{7/4}+y^2=1\ (x\ge0)$；左半椭圆 $y^2+\dfrac{x^2}{3/4}=1\ (x\le0)$
+
+【条目 NLC-01-039｜doc-011707｜2018 春季上海卷 第12题｜gaokao/2018/2018_数学真题_春季上海_含解析.md】
+【题目】如图，正方形 $ABCD$ 的边长为 20 米，圆 $O$ 的半径为 1 米，圆心是正方形的中心，点 $P、Q$ 分别在线段 $AD、CB$ 上，若线段 $PQ$ 与圆 $O$ 有公共点，则称点 $Q$ 在点 $P$ 的“盲区”中，已知点 $P$ 以 1.5 米/秒的速度从 $A$ 出发向 $D$ 移动，同时，点 $Q$ 以 1 米/秒的速度从 $C$ 出发向 $B$ 移动，则在点 $P$ 从 $A$ 移动到 $D$ 的过程中，点 $Q$ 在点 $P$ 的盲区中的时长约为 $\underline{\qquad}$ 秒（精确到 0.1）。
+
+图12：正方形、内切圆与线段 $PQ$，按原卷关系矢量重绘，投影不按比例。源页：PDF第1页。
+【解析】盲区运动示意图
+
+按图设正方形坐标为 $A=(0,0)$、$D=(0,20)$、$C=(20,20)$、$B=(20,0)$，时间为 $t$ 秒，则 $P=(0,1.5t)$、$Q=(20,20-t)$，圆心 $O=(10,10)$。直线 $PQ$ 可写为
+$$
+(20-2.5t)x-20y+30t=0。
+$$
+圆心到该直线的距离为 $\dfrac{5t}{\sqrt{(20-2.5t)^2+400}}$。令距离不大于圆半径 $1$，得
+$$
+3t^2+16t-128\leq0。
+$$
+非负时间解为 $0\leq t\leq\dfrac83(\sqrt7-1)\approx4.3887$。在该区间内垂足落在线段 $PQ$ 上，故盲区时长约为 $4.4$ 秒。水平运动坐标会与源图的 $AD$、$CB$ 方向不符，不能据此计算。
+【答案】约 $4.4$ 秒
+
+【条目 NLC-01-040｜doc-004786｜2006 全国卷Ⅱ 第15题｜gaokao/2006/2006_数学真题_全国2文_含解析.md】
+【题目】过点 $(1,\sqrt2)$ 的直线 $l$ 将圆 $(x-2)^2+y^2=4$ 分成两段弧，当劣弧所对的圆心角最小时，直线 $l$ 的斜率 $k=$\_\_\_\_。
+【解析】圆心为 $O(2,0)$，$OP=\sqrt3<2$。过圆内点 $P$ 的弦中，弦长最小时直线到圆心的距离最大，故直线应垂直于 $OP$。$OP$ 的斜率为 $-\sqrt2$，所以所求斜率为 $\dfrac1{\sqrt2}=\dfrac{\sqrt2}{2}$。
+【答案】$\dfrac{\sqrt2}{2}$
+
+【条目 NLC-01-041｜doc-010643｜2015 山东文 第20题｜gaokao/2015/2015_数学真题_山东文_含解析.md】
+【题目】设函数 \(f(x)=(x+a)\ln x\)，\(g(x)=\dfrac{x^2}{e^x}\)．已知曲线 \(y=f(x)\) 在点 \((1,f(1))\) 处的切线与直线 \(2x-y=0\) 平行．
+
+（1） 求 \(a\) 的值；
+
+（2） 是否存在自然数 \(k\)，使得方程 \(f(x)=g(x)\) 在 \((k,k+1)\) 内存在唯一的根？如果存在，求出 \(k\)；如果不存在，请说明理由；
+
+（3） 设函数 \(m(x)=\min\{f(x),g(x)\}\)（\(\min\{p,q\}\) 表示 \(p,q\) 中的较小值），求 \(m(x)\) 的最大值．
+【解析】#### （1）
+
+\(f'(x)=\ln x+1+a/x\)，由 \(f'(1)=2\)，得 \(a=1\)。
+
+#### （2）
+
+令 \(h(x)=(x+1)\ln x-x^2e^{-x}\)。有 \(h(1)<0\)，\(h(2)=3\ln2-4/e^2>0\)。在 \(1\leqslant x\leqslant2\)，\(f'(x)=\ln x+1+1/x\geqslant2\)（该式在此区间递增），而 \(g'(x)=x(2-x)e^{-x}\leqslant1/e\)，所以 \(h'>0\)，在 \((1,2)\) 内恰有一根。
+
+当 \(0<x\leqslant1\) 时 \(f(x)\leqslant0<g(x)\)；当 \(x\geqslant2\) 时，\(f(x)\geqslant3\ln2>4/e^2\geqslant g(x)\)。因此全定义域仅此一根，所求 \(k=1\)。
+
+这里 \(3\ln2>4/e^2\) 可不用近似数证明：\(\ln2=\int_1^2dt/t>1/2\)，且 \(e>2\)，故左侧大于 \(3/2\)，右侧小于1。
+
+#### （3）
+
+对所有 \(x>0\)，\(m(x)\leqslant g(x)\leqslant g(2)=4/e^2\)。在 \(x=2\) 时 \(f(2)>g(2)\)，所以 \(m(2)=4/e^2\)，即所求最大值。
+【答案】（1）：\(a=1\)．
+
+【条目 NLC-01-042｜doc-008233｜2010 普通高考天津卷 第11题｜gaokao/2010/2010_数学真题_天津文_含解析.md】
+【题目】如图，四边形 $ABCD$ 是圆 $O$ 的内接四边形，延长 $AB$ 和 $DC$ 相交于点 $P$。若 $PB=1$，$PD=3$。
+
+则 $\dfrac{BC}{AD}$ 的值为$\underline{\qquad}$。
+
+第11题图：圆内接四边形与点 $P$
+【解析】四边形 $ABCD$ 内接于圆，故 $\angle PBC=\angle PDA$，$\angle PCB=\angle PAD$，于是 $\triangle PBC\sim\triangle PDA$。
+
+$$\frac{BC}{AD}=\frac{PB}{PD}=\frac13.$$
+【答案】$\dfrac13$。
+
+【条目 NLC-01-043｜doc-002900｜2002 春季上海卷 第18题｜gaokao/2002/2002_数学真题_春季上海_含解析.md】
+【题目】已知 $F_1、F_2$ 为双曲线
+
+$$
+\frac{x^2}{a^2}-\frac{y^2}{b^2}=1\qquad(a>0,\ b>0)
+$$
+
+的焦点。过 $F_2$ 作垂直 $x$ 轴的直线交双曲线于点 $P$，且 $\angle PF_1F_2=30^\circ$，求双曲线的渐近方程。
+【解析】设焦半距为 $c$，则 $c^2=a^2+b^2$，焦点为 $F_1(-c,0)$、$F_2(c,0)$。过 $F_2$ 的竖线与双曲线交于 $P$，故
+
+$$
+|y_P|=\frac{b^2}{a}.
+$$
+
+在直角坐标中，$\overrightarrow{F_1F_2}$ 为水平向量，故由 $\angle PF_1F_2=30^\circ$，
+
+$$
+\tan30^\circ=\frac{b^2/a}{2c},
+\qquad
+\frac{b^2}{a}=\frac{2c}{\sqrt3}.
+$$
+
+令 $r=b^2/a^2$，代入 $c=a\sqrt{1+r}$，得
+
+$$
+r=\frac2{\sqrt3}\sqrt{1+r}.
+$$
+
+平方并取正根：
+
+$$
+3r^2=4(1+r)
+\Longrightarrow
+3r^2-4r-4=0
+\Longrightarrow r=2.
+$$
+
+所以 $b^2=2a^2$，双曲线的渐近线为
+
+$$
+y=\pm\frac ba x=\pm\sqrt2\,x.
+$$
+【答案】$y=\pm\sqrt2x$。
+
+【条目 NLC-01-044｜doc-009129｜2011 山东卷 第15题｜gaokao/2011/2011_数学真题_山东文_含解析.md】
+【题目】已知双曲线 $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$（$a>0$，$b>0$）和椭圆 $\dfrac{x^2}{16}+\dfrac{y^2}{9}=1$ 有相同的焦点，且双曲线的离心率是椭圆离心率的两倍，则双曲线的方程为\gkblank{}。
+【解析】椭圆 $\dfrac{x^2}{16}+\dfrac{y^2}{9}=1$ 中 $a_{\text{椭}}^2=16$、$b_{\text{椭}}^2=9$，故
+$$
+c_{\text{椭}}=\sqrt{16-9}=\sqrt7,\qquad e_{\text{椭}}=\frac{\sqrt7}{4}.
+$$
+双曲线与椭圆有相同的焦点，故双曲线的 $c=\sqrt7$，即
+$$
+a^2+b^2=7.
+$$
+双曲线离心率是椭圆的 $2$ 倍：
+$$
+e_{\text{双}}=\frac{c}{a}=\frac{\sqrt7}{a}=2\times\frac{\sqrt7}{4}=\frac{\sqrt7}{2}\ \Longrightarrow\ a=2,\quad a^2=4.
+$$
+于是 $b^2=7-4=3$，双曲线方程为
+$$
+\frac{x^2}{4}-\frac{y^2}{3}=1.
+$$
+
+代回验证：$c=\sqrt{4+3}=\sqrt7$ 与椭圆焦点 $(\pm\sqrt7,0)$ 相同 ✓；离心率 $\dfrac{\sqrt7}{2}=2\times\dfrac{\sqrt7}{4}$ ✓。
+
+填 $\dfrac{x^2}{4}-\dfrac{y^2}{3}=1$。
+【答案】$\dfrac{x^2}{4}-\dfrac{y^2}{3}=1$。
+
+【条目 NLC-01-045｜doc-012259｜2022 全国甲理 第9题｜gaokao/2022/2022_数学真题_全国甲理_含解析.md】
+【题目】甲、乙两个圆锥的母线长相等，侧面展开图的圆心角之和为 $2\pi$，侧面积分别为 $S_{\text{甲}}$ 和 $S_{\text{乙}}$，体积分别为 $V_{\text{甲}}$ 和 $V_{\text{乙}}$。若 $\dfrac{S_{\text{甲}}}{S_{\text{乙}}}=2$，则 $\dfrac{V_{\text{甲}}}{V_{\text{乙}}}=$（　　）
+
+（A）$\sqrt5$　　（B）$2\sqrt2$　　（C）$\sqrt{10}$　　（D）$\dfrac{5\sqrt{10}}4$
+
+<!-- PDF第1页；纸面第1161页 -->
+【解析】设两圆锥母线长均为 $l$，展开圆心角为 $\theta_1,\theta_2$。侧面积 $S=\frac12l^2\theta$，故 $\theta_1/\theta_2=2$；又 $\theta_1+\theta_2=2\pi$，得 $\theta_1=4\pi/3,\theta_2=2\pi/3$。底面半径 $r=l\theta/(2\pi)$，所以 $r_1=2l/3,r_2=l/3$；高分别为 $h_1=\sqrt5l/3,h_2=2\sqrt2l/3$。于是
+\[
+\frac{V_1}{V_2}=\frac{r_1^2h_1}{r_2^2h_2}=4\cdot\frac{\sqrt5}{2\sqrt2}=\sqrt{10}.
+\]
+【答案】C（$\sqrt{10}$）
+
+【条目 NLC-01-046｜doc-010959｜2016 全国2理 第6题｜gaokao/2016/2016_数学真题_全国2理_含解析.md】
+【题目】如图是由圆柱与圆锥组合而成的几何体的三视图，则该几何体的表面积为（　）
+
+图稿
+
+ (A) \(20\pi\)　　(B) \(24\pi\)　　(C) \(28\pi\)　　(D) \(32\pi\)
+【解析】由三视图得圆柱与圆锥的底面半径均为 2，圆柱高为 4，圆锥高为 \(2\sqrt3\)，圆锥母线长为
+\[
+\sqrt{(2\sqrt3)^2+2^2}=4.
+\]
+组合体外露面积由圆柱侧面、下底面和圆锥侧面组成：
+\[
+2\pi\cdot2\cdot4+\pi\cdot2^2+\pi\cdot2\cdot4=28\pi,
+\]
+故选 C。
+【答案】C，\(28\pi\)
+
+【条目 NLC-01-047｜doc-005986｜2007 普通高考浙江卷 第9题｜gaokao/2007/2007_数学真题_浙江理_含解析.md】
+【题目】已知双曲线 $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$（$a>0$，$b>0$）的左、右焦点分别为 $F_1$，$F_2$，$P$ 是准线上一点，且 $PF_1\perp PF_2$，$|PF_1|\cdot|PF_2|=4ab$，则双曲线的离心率是（　）
+
+（A）$\sqrt2$
+
+（B）$\sqrt3$
+
+（C）$2$
+
+（D）$3$
+【解析】设 $P$ 在右准线 $x=\dfrac{a^2}{c}$ 上。由 $PF_1\perp PF_2$ 得 $x_P^2+y_P^2=c^2$，故
+
+$$y_P^2=c^2-\frac{a^4}{c^2}.$$
+
+计算得
+
+$$|PF_1|^2=2(a^2+c^2),\qquad |PF_2|^2=2(c^2-a^2).$$
+
+由乘积条件：
+
+$$2\sqrt{c^4-a^4}=4ab\ \Rightarrow\ c^4-a^4=4a^2(c^2-a^2).$$
+
+令 $e=\dfrac ca$，得
+
+$$(e^2-1)(e^2-3)=0,$$
+
+故 $e=\sqrt3$。
+【答案】B。
+
+【条目 NLC-01-048｜doc-003135｜2003 北京普通卷 第12题｜gaokao/2003/2003_数学真题_北京理_含解析.md】
+【题目】以双曲线
+ \[
+ \frac{x^2}{16}-\frac{y^2}{9}=1
+ \]
+ 右顶点为顶点、左焦点为焦点的抛物线的方程是________。
+【解析】双曲线焦点为 \((\pm5,0)\)，左焦点为 \((-5,0)\)；右顶点为 \((4,0)\)。抛物线顶点至焦点的有向距离参数为 \(p=-9\)，故
+\[
+y^2=4p(x-4)=-36(x-4)
+\]
+。
+【答案】\(y^2=-36(x-4)\)
+
+【条目 NLC-01-049｜doc-009628｜2012 全国大纲卷 第16题｜gaokao/2012/2012_数学真题_全国大纲文_含解析.md】
+【题目】已知正方体 $ABCD-A_1B_1C_1D_1$ 中，$E,F$ 分别为 $BB_1,CC_1$ 的中点，那么异面直线 $AE$ 与 $D_1F$ 所成角的余弦值为\underline{\hspace{2cm}}。
+【解析】设正方体棱长为 $1$，取
+
+$$
+A(0,0,0),\quad E(1,0,1/2),\quad D_1(0,1,1),\quad F(1,1,1/2).
+$$
+
+则两条异面直线的方向向量可取 $(1,0,1/2)$、$(1,0,-1/2)$，所以
+
+$$
+\cos\theta=\frac{|1-1/4|}{\sqrt{5/4}\sqrt{5/4}}=\frac35.
+$$
+【答案】$\dfrac35$
+
+【条目 NLC-01-050｜doc-006700｜2008 普通高考新课标卷（琼、宁卷） 第10题｜gaokao/2008/2008_数学真题_新课标文_含解析.md】
+【题目】点 $P(x,y)$ 在直线 $4x+3y=0$ 上，且 $x$，$y$ 满足 $-14\leqslant x-y\leqslant7$，则点 $P$ 到坐标原点距离的取值范围是（　）
+
+（A）$[0,5]$
+
+（B）$[0,10]$
+
+（C）$[5,10]$
+
+（D）$[5,15]$
+【解析】由 $4x+3y=0$ 得 $y=-\dfrac43x$，故 $x-y=\dfrac73x\in[-14,7]$，$x\in[-6,3]$。又 $|OP|=\sqrt{x^2+y^2}=\dfrac53|x|$，故 $|OP|\in[0,10]$。
+【答案】B。
+
+【条目 NLC-01-051｜doc-008584｜2010 湖南文 第14题｜gaokao/2010/2010_数学真题_湖南文_含解析.md】
+【题目】若不同两点 $P$，$Q$ 的坐标分别为 $(a,b)$，$(3-b,3-a)$，则线段 $PQ$ 的垂直平分线 $l$ 的斜率为 $\underline{\qquad}$，圆 $(x-2)^2+(y-3)^2=1$ 关于直线 $l$ 对称的圆的方程为 $\underline{\qquad}$。
+【解析】【源疑点】原页“则线段 $PQ$ 的垂直平分线 $l$ 的斜率为”之后直接接“，圆……”，第一个空的下划线在印刷中缺失；此处按两个空（斜率、对称圆的方程）处理，题面文字照录。
+
+由 $P(a,b)$，$Q(3-b,3-a)$，且 $P\neq Q$，得
+$$k_{PQ}=\frac{(3-a)-b}{(3-b)-a}=\frac{3-a-b}{3-b-a}=1,$$
+故垂直平分线 $l$ 的斜率为 $-1$。
+又 $PQ$ 的中点坐标为
+$$\left(\frac{a+3-b}{2},\ \frac{b+3-a}{2}\right),$$
+其横、纵坐标之和为 $\dfrac{(a+3-b)+(b+3-a)}{2}=3$，故中点恒在直线 $x+y=3$ 上。于是
+$$l:\ x+y=3.$$
+圆心 $C(2,3)$ 关于 $l$ 的对称点：直线 $x+y-3=0$ 的法向量方向为 $(1,1)$，$C$ 到 $l$ 的有向距离参数为 $\dfrac{2+3-3}{2}=1$，故对称点为
+$$C'=(2,3)-2\times1\times(1,1)=(0,1).$$
+半径不变，所求圆的方程为
+$$x^2+(y-1)^2=1.$$
+检验：$(0,1)$ 与 $(2,3)$ 的中点为 $(1,2)$，满足 $1+2=3$；且 $CC'\perp l$（$k_{CC'}=1$），符合轴对称。
+故填 $-1$；$x^2+(y-1)^2=1$。
+【答案】$-1$；$x^2+(y-1)^2=1$。
+
+【条目 NLC-01-052｜doc-004469｜2005 浙江理科 第2题｜gaokao/2005/2005_数学真题_浙江理科_含解析.md】
+【题目】点 $(1, -1)$ 到直线 $x - y + 1 = 0$ 的距离是（　　）
+
+A．$\dfrac{1}{2}$
+
+B．$\dfrac{3}{2}$
+
+C．$\dfrac{\sqrt{2}}{2}$
+
+D．$\dfrac{3\sqrt{2}}{2}$
+【解析】$d = \dfrac{|1 + 1 + 1|}{\sqrt{2}} = \dfrac{3\sqrt{2}}{2}$。
+【答案】D。
+
+【条目 NLC-01-053｜doc-012382｜2023 全国甲理 第8题｜gaokao/2023/2023_数学真题_全国甲理_含解析.md】
+【题目】已知双曲线 $C:\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$（$a>0$，$b>0$）的离心率为 $\sqrt5$，$C$ 的一条渐近线与圆 $(x-2)^2+(y-3)^2=1$ 交于 $A$，$B$ 两点，则 $|AB|=$（　　）
+
+ A．$\dfrac{\sqrt5}{5}$　　B．$\dfrac{2\sqrt5}{5}$　　C．$\dfrac{3\sqrt5}{5}$　　D．$\dfrac{4\sqrt5}{5}$
+【解析】双曲线离心率满足
+
+$$
+\frac ca=\sqrt{1+\frac{b^2}{a^2}}=\sqrt5,
+$$
+
+故 $b/a=2$，渐近线为 $y=\pm2x$。圆心 $(2,3)$ 到 $y=2x$ 的距离为 $|4-3|/\sqrt5=1/\sqrt5$；到 $y=-2x$ 的距离为 $|4+3|/\sqrt5=7/\sqrt5>1$，所以只有前一条渐近线截圆。弦长为
+
+$$
+2\sqrt{1-\left(\frac1{\sqrt5}\right)^2}=\frac{4\sqrt5}{5},
+$$
+
+选 D。
+【答案】D
+
+【条目 NLC-01-054｜doc-002694｜2001 豫粤卷 第10题｜gaokao/2001/2001_数学真题_豫粤_含解析.md】
+【题目】对于抛物线 $y^2=4x$ 上任意一点 $Q$，点 $P(a,0)$ 都满足 $|PQ|\ge|a|$，则 $a$ 的取值范围是（　　）
+
+（A）$(-\infty,0)$　　（B）$(-\infty,2]$　　（C）$[0,2]$　　（D）$(0,2)$
+【解析】抛物线 $y^2=4x$ 上点可表示为
+
+$$
+Q=(t^2,2t).
+$$
+
+于是
+
+$$
+\begin{aligned}
+|PQ|^2-|a|^2
+&=(t^2-a)^2+4t^2-a^2\\
+&=t^2(t^2+4-2a).
+\end{aligned}
+$$
+
+要对任意实数 $t$ 非负，必须且只需 $4-2a\ge0$，即 $a\le2$。故 $a\in(-\infty,2]$，选 B。
+【答案】B
+
+【条目 NLC-01-055｜doc-002384｜2000 全国旧课程卷 第12题｜gaokao/2000/2000_数学真题_全国旧课程理_含解析.md】
+【题目】如图，$OA$ 是圆锥底面中心 $O$ 到母线的垂线，$OA$ 绕轴旋转一周所得曲面将圆锥分成体积相等的两部分，则母线与轴的夹角为（　　）
+
+（A）$\arccos\dfrac1{\sqrt[3]{2}}$　　（B）$\arccos\dfrac12$　　（C）$\arccos\dfrac1{\sqrt2}$　　（D）$\arccos\dfrac1{\sqrt[4]{2}}$
+【解析】设圆锥底面半径为 $R$、高为 $H$，母线与轴的夹角为锐角 $\theta$。在轴截面中取底面中心 $O=(0,0)$、顶点 $V=(0,H)$、底缘点 $B=(R,0)$，则母线 $VB$ 的方程为
+
+$$
+Hx+Rz=HR.
+$$
+
+由点到直线的垂足公式，$O$ 到母线的垂足 $A$ 为
+
+$$
+A=\left(\frac{RH^2}{R^2+H^2},\frac{HR^2}{R^2+H^2}\right)
+=(R\cos^2\theta,\,H\sin^2\theta),
+$$
+
+因为 $\cos\theta=H/\sqrt{R^2+H^2}$、$\sin\theta=R/\sqrt{R^2+H^2}$。旋转线段 $OA$ 得到的内锥底面半径为 $R\cos^2\theta$，高为 $H\sin^2\theta$；外侧整锥的半径、高分别是 $R,H$。所以体积比为
+
+$$
+\frac{V_{\rm 内}}{V_{\rm 原}}
+=\frac{(R\cos^2\theta)^2(H\sin^2\theta)}{R^2H}
+=\cos^4\theta\sin^2\theta.
+$$
+
+令 $u=\cos^2\theta\in[0,1]$，则该比值为 $u^2(1-u)$，其最大值在 $u=2/3$ 处取得，为 $4/27<1/2$。因此按当前固定题面，旋转曲面不可能把圆锥分成体积相等的两部分。此前答案 D 的推导把内锥高度误当作整锥高度；A–D 均不能据此确认为本题答案。答案保留为 U/PENDING（ISSUE-1196），等待可追溯勘误或可靠版本。
+【答案】U/PENDING；题面与等体积条件矛盾，待核固定源是否有勘误（ISSUE-1196）。
+
+【条目 NLC-01-056｜doc-010374｜2015 全国1文 第11题｜gaokao/2015/2015_数学真题_全国1文_含解析.md】
+【题目】圆柱被一个平面截去一部分后与半球（半径为 $r$）组成一个几何体，该几何体三视图中的正视图和俯视图如图所示。若该几何体的表面积为 $16+20\pi$，则 $r=$（　）
+
+正视图
+
+俯视图
+
+(A) 1　(B) 2　(C) 4　(D) 8
+【解析】按两个投影视图，外露曲面由半圆柱侧面 $2\pi r^2$ 与半球面 $2\pi r^2$ 构成，外露圆形端/底面合计 $\pi r^2$，平面截面为 $4r^2$；表面积 $5\pi r^2+4r^2=16+20\pi$，所以 $r=2$。
+【答案】B，$2$
+
+【条目 NLC-01-057｜doc-010406｜2015 全国1理 第19题｜gaokao/2015/2015_数学真题_全国1理_含解析.md】
+【题目】某公司为确定下一年度投入某产品的宣传费，需了解年宣传费 $x$（单位：千元）对年销售量 $y$（单位：t）和年利润 $z$（单位：千元）的影响．对近 $8$ 年的年宣传费 $x_i$ 和年销售量 $y_i$（$i=1,2,\cdots,8$）数据作了初步处理，得到下面的散点图及一些统计量的值．
+
+题图
+
+| $\overline x$ | $\overline y$ | $\overline w$ | $\sum_{i=1}^{8}(x_i-\overline x)^2$ | $\sum_{i=1}^{8}(w_i-\overline w)^2$ |
+|---:|---:|---:|---:|---:|
+| $46.6$ | $563$ | $6.8$ | $289.8$ | $1.6$ |
+
+| $\sum_{i=1}^{8}(x_i-\overline x)(y_i-\overline y)$ | $\sum_{i=1}^{8}(w_i-\overline w)(y_i-\overline y)$ |
+|---:|---:|
+| $1.469$ | $108.8$ |
+
+表中 $w_i=\sqrt{x_i}$，$\overline w=\dfrac18\sum_{i=1}^{8}w_i$．
+
+(1) 根据散点图判断，$y=a+bx$ 与 $y=c+d\sqrt x$ 哪一个适宜作为年销售量 $y$ 关于年宣传费 $x$ 的回归方程类型？（给出判断即可，不必说明理由）
+
+(2) 根据 (1) 的判断结果及表中数据，建立 $y$ 关于 $x$ 的回归方程；
+
+(3) 已知这种产品的年利润 $z$ 与 $x,y$ 的关系为 $z=0.2y-x$．根据 (2) 的结果回答下列问题：
+
+① 年宣传费 $x=49$ 时，年销售量及年利润的预报值是多少？
+
+② 年宣传费 $x$ 为何值时，年利润的预报值最大？
+
+附：对于一组数据 $(u_1,v_1),(u_2,v_2),\cdots,(u_n,v_n)$，其回归直线 $v=\alpha+\beta u$ 的斜率和截距的最小二乘估计分别为 $\widehat\beta=\dfrac{\sum_{i=1}^{n}(u_i-\overline u)(v_i-\overline v)}{\sum_{i=1}^{n}(u_i-\overline u)^2}$，$\widehat\alpha=\overline v-\widehat\beta\,\overline u$．
+【解析】#### (1)
+
+散点随 $x$ 增大而增速减缓，选择 $y=c+d\sqrt x$。
+
+#### (2)
+
+用 $w=\sqrt x$ 回归，$d=108.8/1.6=68$，$c=563-68\cdot6.8=100.6$，故 $\widehat y=100.6+68\sqrt x$（$y$ 单位 t，$x$ 单位千元）。
+
+#### (3)
+
+① $x=49$ 时 $\widehat y=100.6+68\cdot7=576.6$ t，$\widehat z=0.2\cdot576.6-49=66.32$ 千元。② $\widehat z=20.12+13.6\sqrt x-x=66.36-(\sqrt x-6.8)^2$，故 $x=46.24$ 千元时最大，最大预报利润 $66.36$ 千元。表中另一离差积和印成 `1.469`，没有用于本模型；其疑点见本卷问题记录。
+【答案】（1）：$y=c+d\sqrt x$
+
+【条目 NLC-01-058｜doc-007144｜2009 普通高考上海卷 第15题｜gaokao/2009/2009_数学真题_上海文_含解析.md】
+【题目】已知直线 $l_1:(k-3)x+(4-k)y+1=0$ 与 $l_2:2(k-3)x-2y+3=0$ 平行，则 $k$ 的值是（　）
+
+（A）$1$ 或 $3$
+
+（B）$1$ 或 $5$
+
+（C）$3$ 或 $5$
+
+（D）$1$ 或 $2$
+【解析】两直线平行需 $A_1B_2-A_2B_1=0$：
+
+$$(k-3)\cdot(-2)-2(k-3)(4-k)=0
+\ \Longrightarrow\ (k-3)\left[-2-2(4-k)\right]=0
+\ \Longrightarrow\ (k-3)(2k-10)=0 .$$
+
+故 $k=3$ 或 $k=5$，选 C。
+
+（$k=3$ 时两直线分别为 $y+1=0$ 与 $-2y+3=0$，均水平；$k=5$ 时分别为 $2x-y+1=0$ 与 $4x-2y+3=0$，斜率均为 $2$。）
+【答案】C。
+
+【条目 NLC-01-059｜doc-011558｜2018 全国2理 第12题｜gaokao/2018/2018_数学真题_全国2理_含解析.md】
+【题目】已知 $F_1, F_2$ 是椭圆 $C: \dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$ ($a>b>0$) 的左、右焦点，$A$ 是 $C$ 的左顶点，点 $P$ 在过 $A$ 且斜率为 $\dfrac{\sqrt3}{6}$ 的直线上，$\triangle PF_1F_2$ 为等腰三角形，$\angle F_1F_2P = 120^\circ$，则 $C$ 的离心率为（ ）。
+
+(A) $\dfrac23$　(B) $\dfrac12$　(C) $\dfrac13$　(D) $\dfrac14$
+【解析】由题意可知，$F_1(-c,0), F_2(c,0)$，焦点距离 $|F_1F_2| = 2c$。
+左顶点 $A(-a,0)$，过点 $A$ 且斜率为 $\dfrac{\sqrt3}{6}$ 的直线方程为 $y = \dfrac{\sqrt3}{6}(x+a)$。
+在 $\triangle PF_1F_2$ 中，$\angle F_1F_2P = 120^\circ$ 为钝角，
+因为钝角三角形的两腰只能是夹钝角的两边，所以 $|PF_2| = |F_1F_2| = 2c$。
+又直线经过点 $A(-a,0)$ 且斜率大于 0，点 $P$ 位于第一象限（$y_P>0$）。
+射线 $F_2F_1$ 为 $x$ 轴负半轴，倾角为 $180^\circ$，因为 $\angle F_1F_2P = 120^\circ$，
+所以射线 $F_2P$ 的倾角为 $180^\circ - 120^\circ = 60^\circ$。
+由此可得点 $P$ 的坐标为：
+$$x_P = c + 2c\cos 60^\circ = c + c = 2c,$$
+$$y_P = 2c\sin 60^\circ = \sqrt3 c.$$
+将 $P(2c, \sqrt3 c)$ 代入直线方程得：
+$$\sqrt3 c = \dfrac{\sqrt3}{6}(2c+a) \implies 6c = 2c+a \implies 4c = a.$$
+故椭圆的离心率为 $e = \dfrac ca = \dfrac14$。选 **D**。
+【答案】D
+
+【条目 NLC-01-060｜doc-011094｜2016 四川理 第8题｜gaokao/2016/2016_数学真题_四川理_含解析.md】
+【题目】设 \(O\) 为坐标原点，\(P\) 是以 \(F\) 为焦点的抛物线 \(y^{2}=2px\)（\(p>0\)）上任意一点，\(M\) 是线段 \(PF\) 上的点，且 \(|PM|=2|MF|\)，则直线 \(OM\) 的斜率的最大值为（　）
+
+（A）\(\dfrac{\sqrt{3}}{3}\)　（B）\(\dfrac{2}{3}\)　（C）\(\dfrac{\sqrt{2}}{2}\)　（D）\(1\)
+【解析】焦点 \(F\left(\dfrac{p}{2},0\right)\)。设 \(P\left(\dfrac{y_0^{2}}{2p},y_0\right)\)。由 \(|PM|=2|MF|\) 得 \(M\) 内分 \(PF\) 使 \(PM:MF=2:1\)，故
+
+\[
+M=\frac{P+2F}{3}=\left(\frac{1}{3}\left(\frac{y_0^{2}}{2p}+p\right),\ \frac{y_0}{3}\right).
+\]
+
+直线 \(OM\) 的斜率
+
+\[
+k=\frac{y_0/3}{\frac{1}{3}\left(\frac{y_0^{2}}{2p}+p\right)}=\frac{2py_0}{y_0^{2}+2p^{2}}.
+\]
+
+由 \(y_0^{2}+2p^{2}\geqslant2\sqrt{2}\,py_0\) 得 \(k\leqslant\dfrac{2py_0}{2\sqrt{2}\,py_0}=\dfrac{\sqrt{2}}{2}\)，等号当且仅当 \(y_0^{2}=2p^{2}\)（即 \(y_0=\sqrt{2}p\)）时成立。故最大值为 \(\dfrac{\sqrt{2}}{2}\)。
+【答案】C，\(\dfrac{\sqrt{2}}{2}\)
+
+【条目 NLC-01-061｜doc-009020｜2011 普通高考四川卷 第10题｜gaokao/2011/2011_数学真题_四川理_含解析.md】
+【题目】在抛物线 $y=x^2+ax-5$（$a\neq0$）上取横坐标为 $x_1=-4$，$x_2=2$ 的两点，经过两点引一条割线，有平行于该割线的一条直线同时与抛物线和圆 $5x^2+5y^2=36$ 相切，则抛物线顶点的坐标为（　　）
+
+（A）$(-2,-9)$
+
+（B）$(0,-5)$
+
+（C）$(2,-9)$
+
+（D）$(1,-6)$
+【解析】抛物线 $y=x^2+ax-5$ 上横坐标为 $-4$，$2$ 的两点为
+$$(-4,\,11-4a),\qquad (2,\,2a-1),$$
+割线斜率
+$$k=\frac{(2a-1)-(11-4a)}{2-(-4)}=\frac{6a-12}{6}=a-2.$$
+（这也等于抛物线在 $x=\dfrac{-4+2}{2}=-1$ 处的导数 $2(-1)+a=a-2$。）
+
+设与该割线平行的切线为 $y=(a-2)x+b$。与抛物线联立：
+$$x^2+ax-5=(a-2)x+b\iff x^2+2x-(5+b)=0,$$
+相切要求判别式为 $0$：$4+4(5+b)=0$，得 $b=-6$。故切线为 $(a-2)x-y-6=0$。
+
+圆 $5x^2+5y^2=36$ 即 $x^2+y^2=\dfrac{36}{5}$，半径 $r=\dfrac{6}{\sqrt5}$。切线与之相切，圆心到直线距离等于半径：
+$$\frac{6}{\sqrt{(a-2)^2+1}}=\frac{6}{\sqrt5}\iff (a-2)^2+1=5\iff (a-2)^2=4,$$
+故 $a=4$ 或 $a=0$；题设 $a\neq0$，取 $a=4$。
+
+顶点坐标：$x=-\dfrac a2=-2$，$y=-\dfrac{a^2}{4}-5=-4-5=-9$，即 $(-2,-9)$。
+
+二次复算：$a=4$ 时抛物线 $y=x^2+4x-5$，割线斜率 $2$，与它平行且与抛物线相切的直线为 $y=2x-6$（$x^2+4x-5=2x-6$ 即 $(x+1)^2=0$），原点到 $2x-y-6=0$ 的距离为 $\dfrac{6}{\sqrt5}=r$，确与圆相切。
+故选 A。
+【答案】A。
+
+【条目 NLC-01-062｜doc-006290｜2008 普通高考上海卷 第11题｜gaokao/2008/2008_数学真题_上海理_含解析.md】
+【题目】方程 $x^2+\sqrt2x-1=0$ 的解可视为函数 $y=x+\sqrt2$ 的图象与函数 $y=\dfrac1x$ 的图象交点的横坐标。若 $x^4+ax-4=0$ 的各个实根 $x_1$，$x_2$，$\cdots$，$x_k$（$k\leqslant4$）所对应的点 $\left(x_i,\dfrac4{x_i}\right)$（$i=1,2,\cdots,k$）均在直线 $y=x$ 的同侧，则实数 $a$ 的取值范围是______。
+【解析】点 $\left(x_i,\dfrac4{x_i}\right)$ 均在 $y=x$ 同侧，等价于 $\dfrac4{x_i}-x_i=\dfrac{4-x_i^2}{x_i}$ 对一切实根同号。该式在
+
+$$(0,2)\cup(-\infty,-2)$$
+
+上为正，在 $(2,+\infty)\cup(-2,0)$ 上为负。记
+
+$$h(x)=x^4+ax-4,\qquad h(0)=-4,\ h(2)=12+2a,\ h(-2)=12-2a.$$
+
+若 $a<-6$：$h(2)<0$，$h(-2)>0$。$h'(x)=4x^3+a$ 只有一个实零点且为正，故 $h$ 恰有两个实根，分别在 $(-2,0)$ 与 $(2,+\infty)$，都属于“负”侧。
+
+若 $a>6$：$h(2)>0$，$h(-2)<0$，同理恰有两个实根，分别在 $(0,2)$ 与 $(-\infty,-2)$，都属于“正”侧。
+
+若 $-6<a<6$：$h(0)<0$ 而 $h(2)>0$，$h(-2)>0$，故在 $(0,2)$ 与 $(-2,0)$ 各有一根，两侧符号不同，不符。
+
+$a=\pm6$ 时根落在 $y=x$ 上，不符“同侧”。故
+
+$$a<-6\ \text{或}\ a>6.$$
+【答案】$a<-6$ 或 $a>6$。
+
+【条目 NLC-01-063｜doc-011864｜2019 北京卷文 第11题｜gaokao/2019/2019_数学真题_北京卷文_含解析.md】
+【题目】设抛物线 $y^2 = 4x$ 的焦点为 $F$, 准线为 $l$. 则以 $F$ 为圆心, 且与 $l$ 相切的圆的方程为 ______。
+【解析】抛物线方程为 $y^2 = 4x$，其中 $2p = 4 \implies p = 2$。
+焦点坐标为 $F(1, 0)$，准线方程为 $l: x = -1$。
+所求圆以焦点 $F(1, 0)$ 为圆心，且与准线 $x = -1$ 相切。
+圆的半径为圆心到准线的距离：
+$$r = |1 - (-1)| = 2.$$
+因此，圆的方程为：
+$$(x - 1)^2 + y^2 = 4.$$
+【答案】$(x - 1)^2 + y^2 = 4$
+
+【条目 NLC-01-064｜doc-007606｜2009 普通高考江苏卷 第18题｜gaokao/2009/2009_数学真题_江苏_含解析.md】
+【题目】在平面直角坐标系 $xOy$ 中，已知圆 $C_1$ 的方程为 $(x+3)^2+(y-1)^2=4$，圆 $C_2$ 的方程为 $(x-4)^2+(y-5)^2=4$。
+
+（1）若直线 $l$ 过点 $A(4,0)$，且被圆 $C_1$ 截得的弦长为 $2\sqrt3$，求直线 $l$ 的方程；
+
+（2）设 $P$ 为平面上的点，满足：存在过点 $P$ 的无穷多对互相垂的直线 $l_1$ 和 $l_2$，它们分别与圆 $C_1$ 和圆 $C_2$ 相交，且直线 $l_1$ 被圆 $C_1$ 截得的弦长与直线 $l_2$ 被圆 $C_2$ 截得的弦长相等，试求所有满足条件的点 $P$ 的坐标。
+
+第18题图
+【解析】（1）圆 $C_1$ 的圆心为 $O_1(-3,1)$，半径 $r=2$。弦长为 $2\sqrt3$，故圆心到直线 $l$ 的距离为
+
+$$d=\sqrt{r^2-\left(\frac{2\sqrt3}2\right)^2}=\sqrt{4-3}=1 .$$
+
+若 $l$ 的斜率不存在，则 $l:x=4$，$O_1$ 到它的距离为 $7\neq1$，不合。
+
+设 $l:y=k(x-4)$，即 $kx-y-4k=0$，则
+
+$$\frac{|-3k-1-4k|}{\sqrt{k^2+1}}=1\ \Longrightarrow\ (7k+1)^2=k^2+1 .$$
+
+展开得 $48k^2+14k=0$，即 $2k(24k+7)=0$，故 $k=0$ 或 $k=-\dfrac7{24}$。
+
+对应的直线为
+
+$$y=0\quad\text{或}\quad y=-\frac7{24}(x-4),$$
+
+后者即 $7x+24y-28=0$。
+
+（2）设 $P(x_0,y_0)$。取 $l_1$ 的单位方向向量为 $(\cos\theta,\sin\theta)$，与 $l_1$ 垂直的 $l_2$ 的方向向量可取 $(-\sin\theta,\cos\theta)$。
+
+两圆半径都是 $2$，故弦长相等等价于 $O_1$ 到 $l_1$ 的距离等于 $O_2$ 到 $l_2$ 的距离：
+
+$$|(-3-x_0)\sin\theta-(1-y_0)\cos\theta|=|(4-x_0)\cos\theta+(5-y_0)\sin\theta| .$$
+
+记 $A=-3-x_0$，$B=1-y_0$，$C=4-x_0$，$D=5-y_0$。要让上式对无穷多个 $\theta$ 成立，两边平方后 $\sin^2\theta$、$\cos^2\theta$、$\sin\theta\cos\theta$ 的系数必须分别相等：
+
+$$A^2=D^2,\qquad B^2=C^2,\qquad -2AB=2CD .$$
+
+情形一：$A=D$，$B=-C$。由 $A=D$ 得 $y_0=x_0+8$，由 $B=-C$ 得 $y_0=5-x_0$，联立得 $x_0=-\dfrac32$，$y_0=\dfrac{13}2$。
+
+情形二：$A=-D$，$B=C$。由 $A=-D$ 得 $y_0=2-x_0$，由 $B=C$ 得 $y_0=x_0-3$，联立得 $x_0=\dfrac52$，$y_0=-\dfrac12$。
+
+两点到 $O_1$、$O_2$ 的距离都是 $\sqrt{\left(\dfrac32\right)^2+\left(\dfrac{11}2\right)^2}=\dfrac{\sqrt{130}}2>2$，故过每一点都有无穷多对满足条件的直线。
+
+所求点为 $\left(-\dfrac32,\dfrac{13}2\right)$ 与 $\left(\dfrac52,-\dfrac12\right)$。
+【答案】（1）$y=0$ 或 $7x+24y-28=0$；（2）$\left(-\dfrac32,\dfrac{13}2\right)$、$\left(\dfrac52,-\dfrac12\right)$。
+
+【条目 NLC-01-065｜doc-011635｜2018 北京卷 · 文科 第20题｜gaokao/2018/2018_数学真题_北京卷文_含解析.md】
+【题目】已知椭圆 $M:\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1\ (a>b>0)$ 的离心率为 $\dfrac{\sqrt6}{3}$，焦距为 $2\sqrt2$，斜率为 $k$ 的直线 $l$ 与椭圆 $M$ 有两个不同的交点 $A,B$。
+
+（1） 求椭圆 $M$ 的方程；
+
+（2） 若 $k=1$，求 $|AB|$ 的最大值；
+
+（3） 设 $P(-2,0)$，直线 $PA$ 与椭圆 $M$ 的另一个交点为 $C$，直线 $PB$ 与椭圆 $M$ 的另一个交点为 $D$。若 $C,D$ 和点 $Q\left(-\dfrac74,\dfrac14\right)$ 共线，求 $k$。
+【解析】**(1) 解析**
+
+焦距为 $2\sqrt2$，故焦半距 $c=\sqrt2$。离心率 $c/a=\sqrt6/3$，得 $a=\sqrt3$，$a^2=3$；又 $b^2=a^2-c^2=1$。椭圆为
+\[
+\frac{x^2}{3}+y^2=1.
+\]
+
+**(2) 解析**
+
+令直线斜率为 1，写作 $y=x+h$。代入椭圆得
+\[
+\frac{x^2}{3}+(x+h)^2=1.
+\]
+两交点弦长满足 $|AB|=\sqrt{1+1}\,|x_1-x_2|$。二次方程判别式化简可得
+\[
+(x_1-x_2)^2=\frac{12(4-h^2)}{16}=\frac34(4-h^2),\quad |AB|^2=\frac32(4-h^2)\le6.
+\]
+等号在 $h=0$ 时取到，故最大值为 $\sqrt6$。
+
+**(3) 解析** 设 $AB$ 为 $y=kx+h$。对椭圆点 $X=(x,y)$，过 $P=(-2,0)$ 的另一交点 $X'=P+\lambda(X-P)$；代入椭圆并利用 $X$ 在椭圆上，得 $\lambda=1/(4x+7)$，分母在椭圆上为正。
+
+记 $z=1/(4x+7)$，结合 $y=kx+h$，有
+\[
+X'_x=-\frac74+\frac z4,\qquad
+X'_y=\frac{k}{4}+\left(h-\frac{7k}{4}\right)z.
+\]
+$C,D$ 对应的 $z$ 值不同；$Q=(-7/4,1/4)$ 与它们共线当且仅当 $k/4=1/4$，故 $k=1$。取 $h=0$ 时直线与椭圆有两个不同交点，故该值可取。
+【答案】（1）：$x^2/3+y^2=1$
+
+【条目 NLC-01-066｜doc-010765｜2015 普通高考重庆卷 第21题｜gaokao/2015/2015_数学真题_重庆文_含解析.md】
+【题目】如图，椭圆 $\dfrac{x^{2}}{a^{2}}+\dfrac{y^{2}}{b^{2}}=1$（$a>b>0$）的左、右焦点分别为 $F_{1}$，$F_{2}$，过 $F_{2}$ 的直线交椭圆于 $P$，$Q$ 两点，且 $PQ\perp PF_{1}$．
+
+（1） 若 $|PF_{1}|=2+\sqrt{2}$，$|PF_{2}|=2-\sqrt{2}$，求椭圆标准方程；
+
+（2） 若 $|PQ|=\lambda|PF_{1}|$，且 $\dfrac{3}{4}\le\lambda<\dfrac{4}{3}$，试确定椭圆离心率 $e$ 的取值范围．
+
+第 21 题图：椭圆与焦点弦
+【解析】**（1）**由椭圆定义，
+
+\[
+2a=|PF_{1}|+|PF_{2}|=(2+\sqrt{2})+(2-\sqrt{2})=4,
+\]
+
+故 $a=2$。
+
+因为 $P$，$F_{2}$，$Q$ 共线，且 $PQ\perp PF_{1}$，所以 $PF_{1}\perp PF_{2}$，$\triangle PF_{1}F_{2}$ 是以 $F_{1}F_{2}=2c$ 为斜边的直角三角形。由勾股定理，
+
+\[
+(2c)^{2}=|PF_{1}|^{2}+|PF_{2}|^{2}
+=(2+\sqrt{2})^{2}+(2-\sqrt{2})^{2}=12,
+\]
+
+故 $c^{2}=3$，$b^{2}=a^{2}-c^{2}=4-3=1$。
+
+椭圆标准方程为
+
+\[
+\frac{x^{2}}{4}+y^{2}=1.
+\]
+
+**（2）**设 $\angle PF_{2}F_{1}=\theta$。在直角三角形 $PF_{1}F_{2}$ 中，斜边 $F_{1}F_{2}=2c$，故
+
+\[
+|PF_{1}|=2c\sin\theta,\qquad |PF_{2}|=2c\cos\theta.
+\]
+
+由椭圆定义，
+
+\[
+2a=2c(\sin\theta+\cos\theta)
+\implies
+e=\frac{c}{a}=\frac{1}{\sin\theta+\cos\theta}.
+\]
+
+过右焦点 $F_{2}$ 的弦 $PQ$ 满足焦点弦长公式
+
+\[
+|PQ|=\frac{2b^{2}}{a(1-e^{2}\cos^{2}\theta)}
+\]
+
+（由焦点极坐标方程 $r=\dfrac{b^{2}/a}{1-e\cos\alpha}$ 对弦的两个端点求和得到）。
+
+于是
+
+\[
+\lambda=\frac{|PQ|}{|PF_{1}|}
+=\frac{2b^{2}}{a(1-e^{2}\cos^{2}\theta)\cdot 2c\sin\theta}
+=\frac{1-e^{2}}{e\sin\theta(1-e^{2}\cos^{2}\theta)}.
+\]
+
+记 $s=\sin\theta$，$t=\cos\theta$，则 $e=\dfrac{1}{s+t}$，代入化简得
+
+\[
+\lambda=\frac{2t(s+t)}{s(s+2t)}.
+\]
+
+令 $r=\dfrac{t}{s}>0$，则
+
+\[
+\lambda=\frac{2r(1+r)}{1+2r},\qquad
+e=\frac{\sqrt{1+r^{2}}}{1+r}.
+\]
+
+由
+
+\[
+\frac{3}{4}\le\frac{2r(1+r)}{1+2r}<\frac{4}{3}
+\]
+
+分别解两端：
+
+\[
+\frac{2r(1+r)}{1+2r}=\frac{3}{4}
+\implies
+8r^{2}+2r-3=0
+\implies
+r=\frac{1}{2},
+\]
+
+\[
+\frac{2r(1+r)}{1+2r}=\frac{4}{3}
+\implies
+3r^{2}-r-2=0
+\implies
+r=1.
+\]
+
+又 $\lambda(r)$ 在 $r>0$ 上单调递增，故
+
+\[
+\frac{1}{2}\le r<1.
+\]
+
+而
+
+\[
+e^{2}=\frac{1+r^{2}}{(1+r)^{2}},
+\qquad
+\left(e^{2}\right)'=\frac{2(r-1)}{(1+r)^{3}}<0\quad\left(\frac{1}{2}\le r<1\right),
+\]
+
+即 $e$ 在此区间上单调递减。于是
+
+\[
+e\left(\frac{1}{2}\right)=\frac{\sqrt{5}}{3},\qquad
+e(1)=\frac{\sqrt{2}}{2}\ \text{（端点不取）}.
+\]
+
+所以离心率的取值范围为
+
+\[
+e\in\left(\frac{\sqrt{2}}{2},\frac{\sqrt{5}}{3}\right].
+\]
+【答案】（1）：$\dfrac{x^{2}}{4}+y^{2}=1$。

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 730 390" role="img" aria-label="冻结 60 题：证据命中数">
+<rect width="730" height="390" fill="#fff"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15" fill="#263444">
+<text x="42" y="37" font-size="22" font-weight="bold">冻结 60 题：证据命中数</text>
+<line x1="86" x2="638" y1="283.0" y2="283.0" stroke="#dbe2e8"/>
+<text x="75" y="288.0" text-anchor="end">0</text>
+<line x1="86" x2="638" y1="251.0" y2="251.0" stroke="#dbe2e8"/>
+<text x="75" y="256.0" text-anchor="end">10</text>
+<line x1="86" x2="638" y1="219.0" y2="219.0" stroke="#dbe2e8"/>
+<text x="75" y="224.0" text-anchor="end">20</text>
+<line x1="86" x2="638" y1="187.0" y2="187.0" stroke="#dbe2e8"/>
+<text x="75" y="192.0" text-anchor="end">30</text>
+<line x1="86" x2="638" y1="155.0" y2="155.0" stroke="#dbe2e8"/>
+<text x="75" y="160.0" text-anchor="end">40</text>
+<line x1="86" x2="638" y1="123.0" y2="123.0" stroke="#dbe2e8"/>
+<text x="75" y="128.0" text-anchor="end">50</text>
+<line x1="86" x2="638" y1="91.0" y2="91.0" stroke="#dbe2e8"/>
+<text x="75" y="96.0" text-anchor="end">60</text>
+<text x="100" y="313" text-anchor="middle">Hit@1</text>
+<text x="400" y="313" text-anchor="middle">Hit@5</text>
+<text x="625" y="313" text-anchor="middle">Hit@8</text>
+<polyline points="100,283.0 400,206.2 625,174.2" fill="none" stroke="#53667a" stroke-width="3"/>
+<circle cx="100" cy="283.0" r="4" fill="#53667a"/>
+<text x="107" y="275.0" fill="#53667a">0</text>
+<circle cx="400" cy="206.2" r="4" fill="#53667a"/>
+<text x="407" y="198.2" fill="#53667a">24</text>
+<circle cx="625" cy="174.2" r="4" fill="#53667a"/>
+<text x="632" y="166.2" fill="#53667a">34</text>
+<line x1="88" x2="105" y1="354" y2="354" stroke="#53667a" stroke-width="3"/>
+<text x="111" y="359">v1 原检索</text>
+<polyline points="100,231.8 400,180.6 625,155.0" fill="none" stroke="#936000" stroke-width="3"/>
+<circle cx="100" cy="231.8" r="4" fill="#936000"/>
+<text x="107" y="219.8" fill="#936000">16</text>
+<circle cx="400" cy="180.6" r="4" fill="#936000"/>
+<text x="407" y="168.6" fill="#936000">32</text>
+<circle cx="625" cy="155.0" r="4" fill="#936000"/>
+<text x="632" y="143.0" fill="#936000">40</text>
+<line x1="263" x2="280" y1="354" y2="354" stroke="#936000" stroke-width="3"/>
+<text x="286" y="359">混合 + 重排</text>
+<polyline points="100,228.6 400,180.6 625,148.6" fill="none" stroke="#086659" stroke-width="3"/>
+<circle cx="100" cy="228.6" r="4" fill="#086659"/>
+<text x="107" y="245.6" fill="#086659">17</text>
+<circle cx="400" cy="180.6" r="4" fill="#086659"/>
+<text x="407" y="197.6" fill="#086659">32</text>
+<circle cx="625" cy="148.6" r="4" fill="#086659"/>
+<text x="632" y="165.6" fill="#086659">42</text>
+<line x1="438" x2="455" y1="354" y2="354" stroke="#086659" stroke-width="3"/>
+<text x="461" y="359">混合 + 重排 + 分差补位</text>
+</g></svg>

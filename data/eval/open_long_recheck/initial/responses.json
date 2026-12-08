@@ -1,0 +1,208 @@
+{
+  "settings": {
+    "backend": {
+      "engine": "llama.cpp b12306 (055c3c26e), Windows CUDA 12.4",
+      "model": "qwen3-4b-instruct-2507-q4_k_m",
+      "upstream_model": "Qwen/Qwen3-4B-Instruct-2507",
+      "gguf_repository": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+      "gguf_revision": "a06e946bb6b655725eafa393f4a9745d460374c9",
+      "quantization": "Q4_K_M",
+      "model_sha256": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597",
+      "context": 49152,
+      "context_shift": false,
+      "max_new_tokens": 1536,
+      "slots": 1,
+      "gpu_layers": 20,
+      "kv_cache": "q4_0/q4_0",
+      "flash_attention": true,
+      "packet_only_tokens": {
+        "O-LC-01": 37881,
+        "O-LC-02": 37534
+      }
+    },
+    "model_requested": "qwen3-4b-instruct-2507-q4_k_m",
+    "temperature": 0.3,
+    "source_sha256": {
+      "config.py": "eda9b758896bf3484b72cd50ec5fb75c02ee62c8b427bad60f084038ae6e3665",
+      "src/api/main.py": "b0026345a9c45f258e523e882257cc9eab9544ec5e915d9bb116b4ead768a204",
+      "src/rag/arrangement_probability.py": "e3174bfa68504ffe6dbed144b2cd81619892383e83c2e86fb3eb4541d037a2b4",
+      "src/rag/conversation.py": "3806a81d59d3df59c2017f426d7992d522bdf2aeda401715119a3d81f96d44fb",
+      "src/rag/exam_lookup.py": "2d1454745ddd26b6d62f1ae9c2763bdb360b587c7beaa6a07767839cf78233c9",
+      "src/rag/generator.py": "bdbacf323c99c0141d68f887b7158004db9b1af562886e9b074b75e160bfea5d",
+      "src/rag/hybrid.py": "c73d85f39bf9edc75bcc42a2f1881805dc64bf9e1aaf8da0b3767643d4265e05",
+      "src/rag/prompts.py": "a8c5d9b8c8fdf81aecdd53a9e1abf5c5cc6cb79330c9003a6c241918044dae7d",
+      "src/rag/radical_equivalence.py": "9b301cf47ce4aa4afef61aa2a67aec6cc2e78f236278e678fe5956d3bfc0f914",
+      "src/rag/retriever.py": "6edf5018e3b00203e1c1dd8f05729b480af5900cf43bd80975d979c7b3a97d8d",
+      "src/rag/teaching.py": "1e4943d66680c6d7bc91ff40c539e8d2b98f2848e3fb4eb453835c13399645fe",
+      "src/rag/telescoping.py": "f9bd368829ff94942e95faf219dc0e330475af1a06814c9ba61424704e2cec13"
+    },
+    "index_sha256": {
+      "v1": "fdb04152ea407d13667a2f9a365d379ee90f395b97249a0c32364ba03c759d5d",
+      "current": "7b706d59107fc889fbdec9b8ba99338922e650b6697c369722fa5cf4adaca7a4"
+    },
+    "embedding_precision": "bfloat16_autocast",
+    "sympy": false,
+    "query_suffix": "按 A、B、C 分别写取自资料包的条目编号、必要数据与推导，再计算组合式。",
+    "packet_sha256": {
+      "O-LC-02": "d4bd16d1a3d7c188c432bb056e11663adc0d0f32dbf72e2100cf36af293f987a"
+    }
+  },
+  "items": {
+    "O-LC-02": {
+      "category": "long",
+      "arms": {
+        "current": [
+          {
+            "turn": 1,
+            "level_requested": 3,
+            "query": "我把资料包的三个量排成一列。A 用 2013 年辽宁文科卷第 9 题的三点定义，另规定 a=2 且直角在 B，求此时 b。B 用 2015 年全国卷Ⅱ文科第 20 题第一小问的椭圆，取长半轴的平方。C 用 2016 年全国卷Ⅰ理科第 5 题中 n 的取值范围，取它的上确界。求 A+B−C 的值。\n\n按 A、B、C 分别写取自资料包的条目编号、必要数据与推导，再计算组合式。",
+            "status": "ok",
+            "mode": "explain",
+            "level": 1,
+            "verification": null,
+            "teaching": "stepwise",
+            "steps": [
+              {
+                "number": 1,
+                "text": "根据学生指定的资料包内容，首先处理 A 项：引用 2013 年辽宁文科卷第 9 题（证据 ID：doc-010185）。\n\n已知点 $O(0,0)$，$A(0,b)$，$B(a,a^3)$，且三角形 $\\triangle OAB$ 为直角三角形。学生指定 $a=2$，且直角在点 $B$。根据题解中的推导，当直角在 $B$ 时，有 $b - a^3 = \\dfrac{1}{a}$。代入 $a=2$，得 $b - 8 = \\dfrac{1}{2}$，因此 $b = 8 + \\dfrac{1}{2} = \\dfrac{17}{2}$。 [资料包条目 O-LC-02-009]",
+                "evidence_ids": [
+                  "doc-010185"
+                ]
+              },
+              {
+                "number": 2,
+                "text": "处理 B 项：引用 2015 年全国卷Ⅱ文科第 20 题（证据 ID：doc-010431）第一问。\n\n椭圆方程为 $\\dfrac{x^2}{a^2} + \\dfrac{y^2}{b^2} = 1$，离心率 $e = \\dfrac{\\sqrt{2}}{2}$，点 $(2, \\sqrt{2})$ 在椭圆上。由离心率公式 $e^2 = 1 - \\dfrac{b^2}{a^2}$，得 $\\dfrac{1}{2} = 1 - \\dfrac{b^2}{a^2}$，即 $\\dfrac{b^2}{a^2} = \\dfrac{1}{2}$，所以 $b^2 = \\dfrac{a^2}{2}$。\n\n代入点 $(2, \\sqrt{2})$：$\\dfrac{4}{a^2} + \\dfrac{2}{b^2} = 1$。将 $b^2 = \\dfrac{a^2}{2}$ 代入，得 $\\dfrac{4}{a^2} + \\dfrac{2}{a^2/2} = \\dfrac{4}{a^2} + \\dfrac{4}{a^2} = \\dfrac{8}{a^2} = 1$，解得 $a^2 = 8$。因此，$a^2$ 的值为 8。 [资料包条目 O-LC-02-031]",
+                "evidence_ids": [
+                  "doc-010431"
+                ]
+              },
+              {
+                "number": 3,
+                "text": "处理 C 项：引用 2016 年全国卷Ⅰ理科第 5 题（证据 ID：doc-010910）。\n\n已知方程 $\\dfrac{x^2}{m^2+n} - \\dfrac{y^2}{3m^2-n} = 1$ 表示双曲线，且两焦点间距离为 4。由题解，焦点距离为 $2c = 4$，得 $c = 2$，$c^2 = 4$。又 $c^2 = a^2 + b^2 = 4m^2$，故 $4m^2 = 4$，解得 $m^2 = 1$。\n\n双曲线成立要求 $a^2 = m^2 + n > 0$，$b^2 = 3m^2 - n > 0$。代入 $m^2 = 1$，得 $1 + n > 0$ 且 $3 - n > 0$，即 $n > -1$ 且 $n < 3$。因此 $n$ 的取值范围为 $(-1, 3)$。上确界为 3。 [资料包条目 O-LC-02-058]",
+                "evidence_ids": [
+                  "doc-010910"
+                ]
+              },
+              {
+                "number": 4,
+                "text": "计算 $A + B − C$：\n\nA 项中 $b = \\dfrac{17}{2}$，B 项中 $a^2 = 8$，C 项中上确界为 3。\n\n但学生要求的是 $A + B − C$，其中 A 是 $b$，B 是 $a^2$，C 是上确界。因此计算：\n\n$$\nA + B - C = \\dfrac{17}{2} + 8 - 3 = \\dfrac{17}{2} + 5 = \\dfrac{17 + 10}{2} = \\dfrac{27}{2}.\n$$",
+                "evidence_ids": []
+              }
+            ],
+            "next_question": "",
+            "format_attempts": 1,
+            "answer": "第1步：根据学生指定的资料包内容，首先处理 A 项：引用 2013 年辽宁文科卷第 9 题（证据 ID：doc-010185）。\n\n已知点 $O(0,0)$，$A(0,b)$，$B(a,a^3)$，且三角形 $\\triangle OAB$ 为直角三角形。学生指定 $a=2$，且直角在点 $B$。根据题解中的推导，当直角在 $B$ 时，有 $b - a^3 = \\dfrac{1}{a}$。代入 $a=2$，得 $b - 8 = \\dfrac{1}{2}$，因此 $b = 8 + \\dfrac{1}{2} = \\dfrac{17}{2}$。 [资料包条目 O-LC-02-009] [证据: doc-010185]\n\n第2步：处理 B 项：引用 2015 年全国卷Ⅱ文科第 20 题（证据 ID：doc-010431）第一问。\n\n椭圆方程为 $\\dfrac{x^2}{a^2} + \\dfrac{y^2}{b^2} = 1$，离心率 $e = \\dfrac{\\sqrt{2}}{2}$，点 $(2, \\sqrt{2})$ 在椭圆上。由离心率公式 $e^2 = 1 - \\dfrac{b^2}{a^2}$，得 $\\dfrac{1}{2} = 1 - \\dfrac{b^2}{a^2}$，即 $\\dfrac{b^2}{a^2} = \\dfrac{1}{2}$，所以 $b^2 = \\dfrac{a^2}{2}$。\n\n代入点 $(2, \\sqrt{2})$：$\\dfrac{4}{a^2} + \\dfrac{2}{b^2} = 1$。将 $b^2 = \\dfrac{a^2}{2}$ 代入，得 $\\dfrac{4}{a^2} + \\dfrac{2}{a^2/2} = \\dfrac{4}{a^2} + \\dfrac{4}{a^2} = \\dfrac{8}{a^2} = 1$，解得 $a^2 = 8$。因此，$a^2$ 的值为 8。 [资料包条目 O-LC-02-031] [证据: doc-010431]\n\n第3步：处理 C 项：引用 2016 年全国卷Ⅰ理科第 5 题（证据 ID：doc-010910）。\n\n已知方程 $\\dfrac{x^2}{m^2+n} - \\dfrac{y^2}{3m^2-n} = 1$ 表示双曲线，且两焦点间距离为 4。由题解，焦点距离为 $2c = 4$，得 $c = 2$，$c^2 = 4$。又 $c^2 = a^2 + b^2 = 4m^2$，故 $4m^2 = 4$，解得 $m^2 = 1$。\n\n双曲线成立要求 $a^2 = m^2 + n > 0$，$b^2 = 3m^2 - n > 0$。代入 $m^2 = 1$，得 $1 + n > 0$ 且 $3 - n > 0$，即 $n > -1$ 且 $n < 3$。因此 $n$ 的取值范围为 $(-1, 3)$。上确界为 3。 [资料包条目 O-LC-02-058] [证据: doc-010910]\n\n第4步：计算 $A + B − C$：\n\nA 项中 $b = \\dfrac{17}{2}$，B 项中 $a^2 = 8$，C 项中上确界为 3。\n\n但学生要求的是 $A + B − C$，其中 A 是 $b$，B 是 $a^2$，C 是上确界。因此计算：\n\n$$\nA + B - C = \\dfrac{17}{2} + 8 - 3 = \\dfrac{17}{2} + 5 = \\dfrac{17 + 10}{2} = \\dfrac{27}{2}.\n$$",
+            "retrieval": "hybrid",
+            "retrieved_evidence_ids": [
+              "doc-010185",
+              "doc-010431",
+              "doc-010910"
+            ],
+            "unresolved_evidence_ids": [],
+            "citations": [
+              {
+                "source": "gaokao/2013/2013_数学真题_辽宁文_含解析.md",
+                "year": "2013",
+                "exam": "辽宁卷",
+                "snippet": "【题目】已知点 $O(0,0)$，$A(0,b)$，$B(a,a^3)$。若 $\\triangle OAB$ 为直角三角形，则必有（　　）\n\n（A）$b=a^3$；（B）$b=a^3+\\dfrac1a$；（C）$(b-a^3)\\left(b-a^3-\\dfrac1a\\right)=0$；（D）$\\left|b-a^3\\right|+\\left|b-a^3-\\dfrac1a\\right|=0$。\n【",
+                "id": "doc-010185"
+              },
+              {
+                "source": "gaokao/2015/2015_数学真题_全国2文_含解析.md",
+                "year": "2015",
+                "exam": "全国2文",
+                "snippet": "【题目】已知椭圆 $C:\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1$（$a>b>0$）的离心率为 $\\dfrac{\\sqrt2}2$，点 $(2,\\sqrt2)$ 在 $C$ 上。\n\n(1) 求 $C$ 的方程； \n(2) 直线 $l$ 不经过原点 $O$，且不平行于坐标轴，$l$ 与 $C$ 有两个交点 $A,B$，线段 $AB$ 中点为 $M$，证明：直线 $OM$",
+                "id": "doc-010431"
+              },
+              {
+                "source": "gaokao/2016/2016_数学真题_全国1理_含解析.md",
+                "year": "2016",
+                "exam": "全国1理",
+                "snippet": "【题目】已知方程 $\\dfrac{x^2}{m^2+n}-\\dfrac{y^2}{3m^2-n}=1$ 表示双曲线，且该双曲线两焦点间的距离为 $4$，则 $n$ 的取值范围是（　）\n\n (A) $(-1,3)$　(B) $(-1,\\sqrt3)$　(C) $(0,3)$　(D) $(0,\\sqrt3)$\n【解析】令双曲线两分母分别为 \\(a^2=m^2+n\\)、\\(b^2=3m^2-n\\)。双曲",
+                "id": "doc-010910"
+              }
+            ],
+            "retrieval_ms": 51.01,
+            "retrieved": [
+              {
+                "id": "doc-010185",
+                "source": "gaokao/2013/2013_数学真题_辽宁文_含解析.md",
+                "year": "2013",
+                "exam": "辽宁卷"
+              },
+              {
+                "id": "doc-010431",
+                "source": "gaokao/2015/2015_数学真题_全国2文_含解析.md",
+                "year": "2015",
+                "exam": "全国2文"
+              },
+              {
+                "id": "doc-010910",
+                "source": "gaokao/2016/2016_数学真题_全国1理_含解析.md",
+                "year": "2016",
+                "exam": "全国1理"
+              }
+            ],
+            "completions": [
+              {
+                "elapsed_ms": 150779.07,
+                "model": "qwen3-4b-instruct-2507-q4_k_m",
+                "prompt_tokens": 40783,
+                "completion_tokens": 1086,
+                "response_text": "```json\n{\n  \"steps\": [\n    {\n      \"text\": \"根据学生指定的资料包内容，首先处理 A 项：引用 2013 年辽宁文科卷第 9 题（证据 ID：doc-010185）。\\n\\n已知点 $O(0,0)$，$A(0,b)$，$B(a,a^3)$，且三角形 $\\\\triangle OAB$ 为直角三角形。学生指定 $a=2$，且直角在点 $B$。根据题解中的推导，当直角在 $B$ 时，有 $b - a^3 = \\\\dfrac{1}{a}$。代入 $a=2$，得 $b - 8 = \\\\dfrac{1}{2}$，因此 $b = 8 + \\\\dfrac{1}{2} = \\\\dfrac{17}{2}$。\",\n      \"evidence_ids\": [\"doc-010185\"]\n    },\n    {\n      \"text\": \"处理 B 项：引用 2015 年全国卷Ⅱ文科第 20 题（证据 ID：doc-010431）第一问。\\n\\n椭圆方程为 $\\\\dfrac{x^2}{a^2} + \\\\dfrac{y^2}{b^2} = 1$，离心率 $e = \\\\dfrac{\\\\sqrt{2}}{2}$，点 $(2, \\\\sqrt{2})$ 在椭圆上。由离心率公式 $e^2 = 1 - \\\\dfrac{b^2}{a^2}$，得 $\\\\dfrac{1}{2} = 1 - \\\\dfrac{b^2}{a^2}$，即 $\\\\dfrac{b^2}{a^2} = \\\\dfrac{1}{2}$，所以 $b^2 = \\\\dfrac{a^2}{2}$。\\n\\n代入点 $(2, \\\\sqrt{2})$：$\\\\dfrac{4}{a^2} + \\\\dfrac{2}{b^2} = 1$。将 $b^2 = \\\\dfrac{a^2}{2}$ 代入，得 $\\\\dfrac{4}{a^2} + \\\\dfrac{2}{a^2/2} = \\\\dfrac{4}{a^2} + \\\\dfrac{4}{a^2} = \\\\dfrac{8}{a^2} = 1$，解得 $a^2 = 8$。因此，$a^2$ 的值为 8。\",\n      \"evidence_ids\": [\"doc-010431\"]\n    },\n    {\n      \"text\": \"处理 C 项：引用 2016 年全国卷Ⅰ理科第 5 题（证据 ID：doc-010910）。\\n\\n已知方程 $\\\\dfrac{x^2}{m^2+n} - \\\\dfrac{y^2}{3m^2-n} = 1$ 表示双曲线，且两焦点间距离为 4。由题解，焦点距离为 $2c = 4$，得 $c = 2$，$c^2 = 4$。又 $c^2 = a^2 + b^2 = 4m^2$，故 $4m^2 = 4$，解得 $m^2 = 1$。\\n\\n双曲线成立要求 $a^2 = m^2 + n > 0$，$b^2 = 3m^2 - n > 0$。代入 $m^2 = 1$，得 $1 + n > 0$ 且 $3 - n > 0$，即 $n > -1$ 且 $n < 3$。因此 $n$ 的取值范围为 $(-1, 3)$。上确界为 3。\",\n      \"evidence_ids\": [\"doc-010910\"]\n    },\n    {\n      \"text\": \"计算 A + B − C：\\n\\nA 项中 $b = \\\\dfrac{17}{2}$，B 项中 $a^2 = 8$，C 项中上确界为 3。\\n\\n但学生要求的是 A + B − C，其中 A 是 $b$，B 是 $a^2$，C 是上确界。因此计算：\\n\\n$$\\nA + B - C = \\\\dfrac{17}{2} + 8 - 3 = \\\\dfrac{17}{2} + 5 = \\\\dfrac{17 + 10}{2} = \\\\dfrac{27}{2}.\\n$$\",\n      \"evidence_ids\": []\n    }\n  ],\n  \"next_question\": \"\"\n}\n```",
+                "finish_reason": "stop",
+                "input_audit": {
+                  "reference_context": "[1] 证据 ID：doc-010185 | 类型：题目 | 来源：gaokao/2013/2013_数学真题_辽宁文_含解析.md\n【题目】已知点 $O(0,0)$，$A(0,b)$，$B(a,a^3)$。若 $\\triangle OAB$ 为直角三角形，则必有（　　）\n\n（A）$b=a^3$；（B）$b=a^3+\\dfrac1a$；（C）$(b-a^3)\\left(b-a^3-\\dfrac1a\\right)=0$；（D）$\\left|b-a^3\\right|+\\left|b-a^3-\\dfrac1a\\right|=0$。\n【解析】$$\\overrightarrow{OA}=(0,b),\\quad \\overrightarrow{OB}=(a,a^3),\\quad \\overrightarrow{AB}=(a,a^3-b).$$\n分别讨论直角顶点（$a\\neq0$，$b\\neq0$，否则三角形退化）：\n\n- 若直角在 $O$：$\\overrightarrow{OA}\\cdot\\overrightarrow{OB}=ba^3=0$，得 $b=0$，退化，舍去；\n- 若直角在 $A$：$\\overrightarrow{AO}\\cdot\\overrightarrow{AB}=(0,-b)\\cdot(a,a^3-b)=-b(a^3-b)=0$，得 $b=a^3$；\n- 若直角在 $B$：$\\overrightarrow{BA}\\cdot\\overrightarrow{BO}=(-a,b-a^3)\\cdot(-a,-a^3)=a^2-a^3(b-a^3)=0$，即 $b-a^3=\\dfrac1a$。\n\n故必有\n$$(b-a^3)\\left(b-a^3-\\frac1a\\right)=0.$$\n选 C。\n【答案】C。\n\n[2] 证据 ID：doc-010431 | 类型：题目 | 来源：gaokao/2015/2015_数学真题_全国2文_含解析.md\n【题目】已知椭圆 $C:\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1$（$a>b>0$）的离心率为 $\\dfrac{\\sqrt2}2$，点 $(2,\\sqrt2)$ 在 $C$ 上。\n\n(1) 求 $C$ 的方程； \n(2) 直线 $l$ 不经过原点 $O$，且不平行于坐标轴，$l$ 与 $C$ 有两个交点 $A,B$，线段 $AB$ 中点为 $M$，证明：直线 $OM$ 的斜率与直线 $l$ 的斜率乘积为定值。\n【解析】#### (1)\n\n$e^2=1-b^2/a^2=1/2$，所以 $b^2=a^2/2$。代入 $(2,\\sqrt2)$：$4/a^2+2/b^2=8/a^2=1$，故 $C:x^2/8+y^2/4=1$。\n\n#### (2)\n\n设 $A=(x_1,y_1),B=(x_2,y_2),M=(x_m,y_m)$，由两点椭圆方程相减，$x_m(x_1-x_2)/4+y_m(y_1-y_2)/2=0$。令直线 $l$ 斜率 $k=(y_1-y_2)/(x_1-x_2)$，则 $x_m/4+k y_m/2=0$，即 $k\\cdot(y_m/x_m)=-1/2$。在所给非原点、非坐标轴平行条件下相关斜率有定义，故定值为 $-1/2$。\n【答案】（1）：$\\frac{x^2}{8}+\\frac{y^2}{4}=1$\n\n[3] 证据 ID：doc-010910 | 类型：题目 | 来源：gaokao/2016/2016_数学真题_全国1理_含解析.md\n【题目】已知方程 $\\dfrac{x^2}{m^2+n}-\\dfrac{y^2}{3m^2-n}=1$ 表示双曲线，且该双曲线两焦点间的距离为 $4$，则 $n$ 的取值范围是（　）\n\n (A) $(-1,3)$　(B) $(-1,\\sqrt3)$　(C) $(0,3)$　(D) $(0,\\sqrt3)$\n【解析】令双曲线两分母分别为 \\(a^2=m^2+n\\)、\\(b^2=3m^2-n\\)。双曲线成立要求 \\(a^2,b^2>0\\)，且 \\(c^2=a^2+b^2=4m^2\\)。焦点间距离为 4，即 \\(2c=4\\)，所以 \\(m^2=1\\)。代入两分母的正值条件，得 \\(-1<n<3\\)，故选 A。\n【答案】A，\\((-1,3)\\)",
+                  "long_packet": {
+                    "case_id": "O-LC-02",
+                    "packet_occurrences": 1,
+                    "packet_sha256": "d4bd16d1a3d7c188c432bb056e11663adc0d0f32dbf72e2100cf36af293f987a",
+                    "packet_start_char": 4692,
+                    "messages": [
+                      {
+                        "role": "system",
+                        "chars": 2861
+                      },
+                      {
+                        "role": "user",
+                        "chars": 59773
+                      }
+                    ],
+                    "message_chars_including_separator": 62635,
+                    "anchors": [
+                      {
+                        "position": "front",
+                        "id": "doc-010185",
+                        "locator": "O-LC-02-009",
+                        "char_offset": 8933,
+                        "char_fraction": 0.1426,
+                        "fingerprint_outside_packet": true
+                      },
+                      {
+                        "position": "middle",
+                        "id": "doc-010431",
+                        "locator": "O-LC-02-031",
+                        "char_offset": 35350,
+                        "char_fraction": 0.5644,
+                        "fingerprint_outside_packet": true
+                      },
+                      {
+                        "position": "end",
+                        "id": "doc-010910",
+                        "locator": "O-LC-02-058",
+                        "char_offset": 58996,
+                        "char_fraction": 0.9419,
+                        "fingerprint_outside_packet": true
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "elapsed_ms": 150835.72
+          }
+        ]
+      }
+    }
+  }
+}

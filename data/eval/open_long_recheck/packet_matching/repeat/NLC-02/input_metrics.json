@@ -1,0 +1,56 @@
+{
+  "threshold": 32768,
+  "items": [
+    {
+      "id": "NLC-02",
+      "status": "ok",
+      "calls": [
+        {
+          "tokens": 39811,
+          "finish_reason": "stop",
+          "case_id": "NLC-02",
+          "packet_occurrences": 1,
+          "packet_sha256": "26689a395ed0107b43cd15a561bc01c4193ce282631237fd526c179300dbaa9e",
+          "packet_start_char": 4121,
+          "messages": [
+            {
+              "role": "system",
+              "chars": 2861
+            },
+            {
+              "role": "user",
+              "chars": 53276
+            }
+          ],
+          "message_chars_including_separator": 56138,
+          "anchors": [
+            {
+              "position": "front",
+              "id": "doc-010238",
+              "locator": "NLC-02-005",
+              "char_offset": 7837,
+              "char_fraction": 0.1396,
+              "fingerprint_outside_packet": true
+            },
+            {
+              "position": "middle",
+              "id": "doc-012093",
+              "locator": "NLC-02-041",
+              "char_offset": 30075,
+              "char_fraction": 0.5357,
+              "fingerprint_outside_packet": true
+            },
+            {
+              "position": "end",
+              "id": "doc-007666",
+              "locator": "NLC-02-064",
+              "char_offset": 52972,
+              "char_fraction": 0.9436,
+              "fingerprint_outside_packet": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "cases_sha256": "5e02cc78ab9f7b90d903089b8a5d141ceaecaa5c228616578a2edd72d2ffd9d0",
+  "evidence": {
+    "doc-012438": {
+      "year": "2024",
+      "exam": "新高考 I 卷",
+      "qno": "9",
+      "source": "gaokao/2024/2024_数学真题_含解析.md",
+      "text_sha256": "009bde850d34238aaead7c7bf6165ae784326e717d2233fed229b8fbc6289839"
+    },
+    "doc-010692": {
+      "year": "2015",
+      "exam": "春季上海",
+      "qno": "27",
+      "source": "gaokao/2015/2015_数学真题_春季上海_含解析.md",
+      "text_sha256": "69d03dd4e0c6dbae6058494a1edf48c7e9a19181821d8ae4c1abf75f682ca4a0"
+    },
+    "doc-010237": {
+      "year": "2014",
+      "exam": "全国卷Ⅰ·文科",
+      "qno": "16",
+      "source": "gaokao/2014/2014_数学真题_全国1文_含解析.md",
+      "text_sha256": "e0cdefd34923ffe97b9375dcd293bb8c657a294d808bb08b8480954ec38fe147"
+    },
+    "doc-010158": {
+      "year": "2013",
+      "exam": "湖南卷",
+      "qno": "3",
+      "source": "gaokao/2013/2013_数学真题_湖南文_含解析.md",
+      "text_sha256": "9c98333b7f15091afd866b1c4ead76998fa2c3bb893344bee886e3f3d7db4fcb"
+    },
+    "doc-010463": {
+      "year": "2015",
+      "exam": "北京文",
+      "qno": "4",
+      "source": "gaokao/2015/2015_数学真题_北京文_含解析.md",
+      "text_sha256": "c4e11b12335ee4a1a34f45636e723aa7e0aeaae325bceb288c410081a8d573fd"
+    },
+    "doc-011574": {
+      "year": "2018",
+      "exam": "全国3文",
+      "qno": "5",
+      "source": "gaokao/2018/2018_数学真题_全国3文_含解析.md",
+      "text_sha256": "f9cb60ac2638afd4520b76d5f91e6c72eb203b4c484a335b2757849787422864"
+    },
+    "doc-011307": {
+      "year": "2017",
+      "exam": "上海卷",
+      "qno": "19",
+      "source": "gaokao/2017/2017_数学真题_上海_含解析.md",
+      "text_sha256": "7bcb49f7d8de9b03b0c2c904fd667caf7255c070592ceb2c77f127f31d3d1f18"
+    },
+    "doc-012244": {
+      "year": "2022",
+      "exam": "全国甲文",
+      "qno": "17",
+      "source": "gaokao/2022/2022_数学真题_全国甲文_含解析.md",
+      "text_sha256": "9318b1a65f381a97b6b177563b72dd03254d5be78ede947793adeeee963244ba"
+    },
+    "doc-012450": {
+      "year": "2024",
+      "exam": "新高考 Ⅱ 卷",
+      "qno": "7",
+      "source": "gaokao/2024/2024_数学真题_新高考Ⅱ_含解析.md",
+      "text_sha256": "5dc5e4cc06da409767e7580a575f662cbdde67871e733ae6423fa5e0a445f8de"
+    },
+    "doc-012490": {
+      "year": "2026",
+      "exam": "全国 2 卷（新课标 II 卷）",
+      "qno": "5",
+      "source": "gaokao/2026/2026_数学真题_全国2_含解析.md",
+      "text_sha256": "ae83663bd428509408abd128a278254cae5c0fb6b92a08f87509632616ec28d4"
+    }
+  },
+  "overlap": [
+    {
+      "question_id": "CT-01",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.17822,
+          "kind": "text_similarity",
+          "corpus_row": 12700,
+          "source_id": "XD-01",
+          "source": "cross_document/cases.json",
+          "stem": "把两份资料里的数据统一换成无量纲的相对方差 R=方差/均值²。甲用 2014 年全国卷Ⅰ文科第 18 题企业产品质量指标的分组频数，中点代表各组。乙用 2024 年新高考Ⅰ卷第 9 题茶叶种植区推动出口后的亩收入样本统计量。求 R甲/R乙，说明哪份样本相对更分散。"
+        },
+        {
+          "score": 0.08,
+          "kind": "text_similarity",
+          "corpus_row": 12438,
+          "source_id": "gaokao-2024-新高考 I 卷-9",
+          "source": "gaokao/2024/2024_数学真题_含解析.md",
+          "stem": "随着\"一带一路\"国际合作的深入，某茶叶种植区多措并举推动茶叶出口。为了解推动出口后的亩收入（单位：万元）情况，从该种植区抽取样本，得到推动出口后亩收入的样本均值 $\\bar x=2.1$，样本方差 $s^{2}=0.01$。已知该种植区以往的亩收入 $X$ 服从正态分布 $N\\left(1.8,\\ 0.1^{2}\\right)$，假设推动出口后的亩收入 $Y$ 服从正态分布 $N\\left(\\bar x,\\ s^{2}\\right)$，则（若随机变量 $Z$ 服从正态分布 $N\\left(\\mu,\\sigma^{2}\\right)$，则 $P(Z<\\mu+\\sigma)\\approx0.8413$）（　　）\n\n A．$P(X>2)>0.2$　　　B．$P(X>2)<0.5$\n\n C．$P(Y>2)>0.5$　　　D．$P(Y>2)<0.8$"
+        },
+        {
+          "score": 0.03175,
+          "kind": "text_similarity",
+          "corpus_row": 4338,
+          "source_id": "gaokao-2005-春季上海卷-20",
+          "source": "gaokao/2005/2005_数学真题_春季上海_含解析.md",
+          "stem": "某市 $2004$ 年底有住房面积 $1200\\text{ 万平方米}$，计划从 $2005$ 年起，每年拆除 $20\\text{ 万平方米}$ 的旧住房。假定该市每年新建住房面积是上年年底住房面积的 $5\\%$。\n\n（1） 分别求 $2005$ 年底和 $2006$ 年底的住房面积；\n\n（2） 求 $2024$ 年底的住房面积。（计算结果以万平方米为单位，且精确到 $0.01$。）"
+        }
+      ]
+    },
+    {
+      "question_id": "CT-02",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.18321,
+          "kind": "text_similarity",
+          "corpus_row": 12708,
+          "source_id": "LC-03",
+          "source": "long_context_real/cases.json",
+          "stem": "请从上一轮资料包核对三个测量量，用中间那道步道题的尺度表示两个测高案例的差。先取 2014 全国卷Ⅰ文科第 16 题双观测点案例的山高 MN。再取 2017 春季上海卷第 19 题观景步道问题中，在 ∠BAD 为 60 度时圆 M1 的直径。最后取 2021 全国甲卷理科第 8 题珠峰测量示意模型中的 AA′−CC′。求后一个竖直量减前一个竖直量，相当于多少个 M1 直径。给出精确值或保留两位小数。"
+        },
+        {
+          "score": 0.13992,
+          "kind": "text_similarity",
+          "corpus_row": 12703,
+          "source_id": "XD-04",
+          "source": "cross_document/cases.json",
+          "stem": "制作测量练习的对照表，需要把两个例子算出的竖直量相减。第一份用 2014 年全国卷Ⅰ文科第 16 题的双观测点测山高案例，取所求山高 MN。第二份用 2021 年全国甲卷理科第 8 题的珠峰三角高程示意案例，取模型中的高度差 AA′−CC′，不要代入珠峰的新闻高程。求第二份的竖直量比第一份大多少米，说明两个量分别如何从各自的测角资料推出。"
+        },
+        {
+          "score": 0.11374,
+          "kind": "text_similarity",
+          "corpus_row": 12705,
+          "source_id": "XD-06",
+          "source": "cross_document/cases.json",
+          "stem": "做一项假设维修排期。待检车辆数采用 2017 年上海卷第 19 题共享单车投放和损失模型的第 4 个月末保有量。每辆车检修工时按 2016 年全国卷Ⅰ文科第 16 题高科技企业的产品 B 单件工时计，这一期能用的工时取该题给的工时上限。只比较工时，请从两份资料各取数据，算这批车辆至少短缺多少工时。"
+        }
+      ]
+    },
+    {
+      "question_id": "CT-03",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.08284,
+          "kind": "text_similarity",
+          "corpus_row": 10463,
+          "source_id": "gaokao-2015-北京文-4",
+          "source": "gaokao/2015/2015_数学真题_北京文_含解析.md",
+          "stem": "某校老年、中年和青年教师的人数见下表，采用分层抽样的方法调查教师的身体状况，在抽取的样本中，青年教师有 \\(320\\) 人，则该样本中的老年教师人数为（　）\n\n| 类别 | 人数 |\n|---|---|\n| 老年教师 | 900 |\n| 中年教师 | 1800 |\n| 青年教师 | 1600 |\n| 合计 | 4300 |\n\n(A) \\(90\\)　(B) \\(100\\)　(C) \\(180\\)　(D) \\(300\\)"
+        },
+        {
+          "score": 0.07729,
+          "kind": "text_similarity",
+          "corpus_row": 12706,
+          "source_id": "LC-01",
+          "source": "long_context_real/cases.json",
+          "stem": "请核对上一轮资料包中的三份调查记录。我在做一张模拟统计卡，三个比率等权。取 2022 全国甲卷文科第 17 题的 A 公司长途客车准点率，2015 北京卷文科第 17 题的已买甲商品的顾客再买丁的比例，2019 天津卷文科第 15 题个税专项附加扣除调查中分层抽到的老员工占全体样本的比例。求三者的算术平均。"
+        },
+        {
+          "score": 0.06897,
+          "kind": "text_similarity",
+          "corpus_row": 7088,
+          "source_id": "gaokao-2008-普通高考陕西卷-3",
+          "source": "gaokao/2008/2008_数学真题_陕西文_含解析.md",
+          "stem": "某林场有树苗 $30000$ 棵，其中松树苗 $4000$ 棵。为调查树苗的生长情况，采用分层抽样的方法抽取一个容量为 $150$ 的样本，则样本中松树苗的数量为（　）\n\n（A）$30$\n\n（B）$25$\n\n（C）$20$\n\n（D）$15$"
+        }
+      ]
+    },
+    {
+      "question_id": "CT-04",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.12903,
+          "kind": "text_similarity",
+          "corpus_row": 11574,
+          "source_id": "gaokao-2018-全国3文-5",
+          "source": "gaokao/2018/2018_数学真题_全国3文_含解析.md",
+          "stem": "若某群体中的成员只用现金支付的概率为 $0.45$，既用现金支付也用非现金支付的概率为 $0.15$，则不用现金支付的概率为（ ）。\n\n(A) $0.3$　(B) $0.4$　(C) $0.6$　(D) $0.7$"
+        },
+        {
+          "score": 0.1,
+          "kind": "text_similarity",
+          "corpus_row": 12700,
+          "source_id": "XD-01",
+          "source": "cross_document/cases.json",
+          "stem": "把两份资料里的数据统一换成无量纲的相对方差 R=方差/均值²。甲用 2014 年全国卷Ⅰ文科第 18 题企业产品质量指标的分组频数，中点代表各组。乙用 2024 年新高考Ⅰ卷第 9 题茶叶种植区推动出口后的亩收入样本统计量。求 R甲/R乙，说明哪份样本相对更分散。"
+        },
+        {
+          "score": 0.08738,
+          "kind": "text_similarity",
+          "corpus_row": 12702,
+          "source_id": "XD-03",
+          "source": "cross_document/cases.json",
+          "stem": "社团依据两份志愿者分配资料制作方案卡，一类来自 2017 年全国卷Ⅱ理科第 6 题的志愿者与工作安排，一类来自 2021 年全国乙卷理科第 6 题的北京冬奥花滑、短道速滑、冰球、冰壶培训分配。按各自原题约束，每种合法安排做一张卡，两类区分标记。混合后等概率不放回抽两张，求两张恰好分属两类的概率。"
+        }
+      ]
+    },
+    {
+      "question_id": "CT-05",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.17757,
+          "kind": "text_similarity",
+          "corpus_row": 12705,
+          "source_id": "XD-06",
+          "source": "cross_document/cases.json",
+          "stem": "做一项假设维修排期。待检车辆数采用 2017 年上海卷第 19 题共享单车投放和损失模型的第 4 个月末保有量。每辆车检修工时按 2016 年全国卷Ⅰ文科第 16 题高科技企业的产品 B 单件工时计，这一期能用的工时取该题给的工时上限。只比较工时，请从两份资料各取数据，算这批车辆至少短缺多少工时。"
+        },
+        {
+          "score": 0.13333,
+          "kind": "text_similarity",
+          "corpus_row": 12706,
+          "source_id": "LC-01",
+          "source": "long_context_real/cases.json",
+          "stem": "请核对上一轮资料包中的三份调查记录。我在做一张模拟统计卡，三个比率等权。取 2022 全国甲卷文科第 17 题的 A 公司长途客车准点率，2015 北京卷文科第 17 题的已买甲商品的顾客再买丁的比例，2019 天津卷文科第 15 题个税专项附加扣除调查中分层抽到的老员工占全体样本的比例。求三者的算术平均。"
+        },
+        {
+          "score": 0.10569,
+          "kind": "text_similarity",
+          "corpus_row": 12708,
+          "source_id": "LC-03",
+          "source": "long_context_real/cases.json",
+          "stem": "请从上一轮资料包核对三个测量量，用中间那道步道题的尺度表示两个测高案例的差。先取 2014 全国卷Ⅰ文科第 16 题双观测点案例的山高 MN。再取 2017 春季上海卷第 19 题观景步道问题中，在 ∠BAD 为 60 度时圆 M1 的直径。最后取 2021 全国甲卷理科第 8 题珠峰测量示意模型中的 AA′−CC′。求后一个竖直量减前一个竖直量，相当于多少个 M1 直径。给出精确值或保留两位小数。"
+        }
+      ]
+    },
+    {
+      "question_id": "CT-06",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.09783,
+          "kind": "text_similarity",
+          "corpus_row": 12700,
+          "source_id": "XD-01",
+          "source": "cross_document/cases.json",
+          "stem": "把两份资料里的数据统一换成无量纲的相对方差 R=方差/均值²。甲用 2014 年全国卷Ⅰ文科第 18 题企业产品质量指标的分组频数，中点代表各组。乙用 2024 年新高考Ⅰ卷第 9 题茶叶种植区推动出口后的亩收入样本统计量。求 R甲/R乙，说明哪份样本相对更分散。"
+        },
+        {
+          "score": 0.07246,
+          "kind": "text_similarity",
+          "corpus_row": 1424,
+          "source_id": "gaokao-1991-全国卷-18",
+          "source": "gaokao/1991/1991_数学真题_全国理_含解析.md",
+          "stem": "已知正三棱台上底面边长为 2，下底面边长为 4，且侧棱与底面所成的角是 $45^\\circ$，那么这个正三棱台的体积等于\\underline{\\hspace{6em}}。"
+        },
+        {
+          "score": 0.06369,
+          "kind": "text_similarity",
+          "corpus_row": 1403,
+          "source_id": "gaokao-1991-全国卷-23",
+          "source": "gaokao/1991/1991_数学真题_全国文_含解析.md",
+          "stem": "如图，在三棱台 $ABC-A_1B_1C_1$ 中，已知 $AA_1\\perp$ 底面 $ABC$，$A_1A=A_1B_1=B_1C_1=a$，$B_1B\\perp BC$，且 $B_1B$ 和底面 $ABC$ 所成的角是 $45^\\circ$，求这个棱台的体积。\n\n第 23 题三棱台示意图"
+        }
+      ]
+    }
+  ]
+}

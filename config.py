@@ -31,6 +31,7 @@ COLLECTION_NAME = "math_docs"
 # Embedding
 EMBEDDING_MODEL = _clean(os.getenv("EMBEDDING_MODEL", "BAAI/bge-m3"))
 EMBEDDING_DEVICE = _clean(os.getenv("EMBEDDING_DEVICE", "cpu"))
+EMBEDDING_PRECISION = _clean(os.getenv("EMBEDDING_PRECISION", "float32"))
 
 # 分块
 CHUNK_SIZE = int(os.getenv("CHUNK_SIZE", "500"))
@@ -43,6 +44,7 @@ TOP_K = int(os.getenv("TOP_K", "5"))
 DEEPSEEK_API_KEY = _clean(os.getenv("DEEPSEEK_API_KEY", ""))
 DEEPSEEK_BASE_URL = _clean(os.getenv("DEEPSEEK_BASE_URL", "https://api.deepseek.com"))
 DEEPSEEK_MODEL = _clean(os.getenv("DEEPSEEK_MODEL", "deepseek-chat"))
+GENERATION_TIMEOUT = float(os.getenv("GENERATION_TIMEOUT", "120"))
 
 # 独立 Judge（智谱 GLM，OpenAI 兼容接口）
 GLM_API_KEY = _clean(os.getenv("GLM_API_KEY", ""))

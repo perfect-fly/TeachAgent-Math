@@ -1,0 +1,20 @@
+{
+  "id": "teachagent-telescoping-substitution-v1",
+  "fresh": [
+    {
+      "id": "SUB-01",
+      "problem": "等差数列的前 3 项和为 24，前 7 项和为 126。记第 n 项为 a_n，求 n 从 2 到 6 时 2/(a_n a_(n+3)) 的和。写出首尾哪些项留下、将哪些数代入。",
+      "reference": {"linear": [5, -2], "bounds": [2, 6], "shift": 3, "factor": [2, 15]}
+    },
+    {
+      "id": "SUB-02",
+      "problem": "一个合计量是 k=-1,0,1,2,3 里各项 1/(7k+30)−1/(7k+16) 的和再乘 3/2。把两种分母统一到同一通项后，求这个合计量的最简分数。",
+      "reference": {"linear": [7, 30], "bounds": [-1, 3], "shift": -2, "factor": [3, 2]}
+    },
+    {
+      "id": "SUB-03",
+      "problem": "令 i 依次取 0、1、2，把 3/[(4i−13)(4i+7)] 的三个值相加。分解成相减的倒数后，检查两组是否碰到相同的下标，再算出最后的和。",
+      "reference": {"linear": [4, -13], "bounds": [0, 2], "shift": 5, "factor": [3, 20]}
+    }
+  ]
+}

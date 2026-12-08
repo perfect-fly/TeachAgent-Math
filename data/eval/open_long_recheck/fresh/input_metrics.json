@@ -1,0 +1,107 @@
+{
+  "threshold": 32768,
+  "items": [
+    {
+      "id": "NLC-01",
+      "status": "ok",
+      "calls": [
+        {
+          "tokens": 39812,
+          "finish_reason": "stop",
+          "case_id": "NLC-01",
+          "packet_occurrences": 1,
+          "packet_sha256": "2fb3f24a7a93b510cb836b8cf62ba44fe08cb182354d82a93fafd4546853cf7a",
+          "packet_start_char": 4160,
+          "messages": [
+            {
+              "role": "system",
+              "chars": 2862
+            },
+            {
+              "role": "user",
+              "chars": 56950
+            }
+          ],
+          "message_chars_including_separator": 59813,
+          "anchors": [
+            {
+              "position": "front",
+              "id": "doc-010231",
+              "locator": "NLC-01-006",
+              "char_offset": 10173,
+              "char_fraction": 0.1701,
+              "fingerprint_outside_packet": true
+            },
+            {
+              "position": "middle",
+              "id": "doc-012100",
+              "locator": "NLC-01-031",
+              "char_offset": 32389,
+              "char_fraction": 0.5415,
+              "fingerprint_outside_packet": true
+            },
+            {
+              "position": "end",
+              "id": "doc-011864",
+              "locator": "NLC-01-063",
+              "char_offset": 54216,
+              "char_fraction": 0.9064,
+              "fingerprint_outside_packet": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NLC-02",
+      "status": "ok",
+      "calls": [
+        {
+          "tokens": 39811,
+          "finish_reason": "stop",
+          "case_id": "NLC-02",
+          "packet_occurrences": 1,
+          "packet_sha256": "26689a395ed0107b43cd15a561bc01c4193ce282631237fd526c179300dbaa9e",
+          "packet_start_char": 4121,
+          "messages": [
+            {
+              "role": "system",
+              "chars": 2861
+            },
+            {
+              "role": "user",
+              "chars": 53276
+            }
+          ],
+          "message_chars_including_separator": 56138,
+          "anchors": [
+            {
+              "position": "front",
+              "id": "doc-010238",
+              "locator": "NLC-02-005",
+              "char_offset": 7837,
+              "char_fraction": 0.1396,
+              "fingerprint_outside_packet": true
+            },
+            {
+              "position": "middle",
+              "id": "doc-012093",
+              "locator": "NLC-02-041",
+              "char_offset": 30075,
+              "char_fraction": 0.5357,
+              "fingerprint_outside_packet": true
+            },
+            {
+              "position": "end",
+              "id": "doc-007666",
+              "locator": "NLC-02-064",
+              "char_offset": 52972,
+              "char_fraction": 0.9436,
+              "fingerprint_outside_packet": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

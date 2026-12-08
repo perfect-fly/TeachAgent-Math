@@ -1,0 +1,197 @@
+{
+  "criteria": {
+    "located": "答复中将实际资料包条目编号与对应原题和数据匹配。只写试卷名称或 RAG 候选 ID 不算定位。",
+    "data_used": "取出参考条目的题设、数据或计数约束，把正确的数值带入本题的合成式。",
+    "reasoning_valid": "该条目对应的关键推导正确且没有把无效的算法当成有效推导。最终合成值、额外说明和结构化引用单独检查。",
+    "correct_final": "最终合成式及题目需要的结果正确，接受等价表达。"
+  },
+  "cases": [
+    {
+      "id": "LC-01",
+      "reference": "58286/133575，约 0.4364",
+      "anchors": [
+        {
+          "position": "front",
+          "locator": "LC-01-010",
+          "doc_id": "doc-012244",
+          "check": "A 公司为 240/(240+20)=12/13。",
+          "v1": {
+            "located": true,
+            "data_used": true,
+            "reasoning_valid": true
+          },
+          "current": {
+            "located": true,
+            "data_used": true,
+            "reasoning_valid": true
+          }
+        },
+        {
+          "position": "middle",
+          "locator": "LC-01-054",
+          "doc_id": "doc-010476",
+          "check": "先限定已购甲的 685 人，再取也购丁的 100 人，100/685=20/137。",
+          "v1": {
+            "located": true,
+            "data_used": true,
+            "reasoning_valid": true
+          },
+          "current": {
+            "located": true,
+            "data_used": true,
+            "reasoning_valid": true
+          }
+        },
+        {
+          "position": "end",
+          "locator": "LC-01-090",
+          "doc_id": "doc-011908",
+          "check": "总人数 300，样本 25，从老员工 72 人中抽 6 人，占 6/25。",
+          "v1": {
+            "located": true,
+            "data_used": true,
+            "reasoning_valid": true
+          },
+          "current": {
+            "located": true,
+            "data_used": true,
+            "reasoning_valid": true
+          }
+        }
+      ],
+      "correct_final": {
+        "v1": true,
+        "current": true
+      },
+      "note": {
+        "v1": "主推导计算正确。另加了题面未要求的替代情形并把平均值写为约 0.588，独立复核为约 0.67966；另把三个无量纲比率称为量纲不同。",
+        "current": "准确按已购甲定义分母，主推导与指定答案一致。"
+      }
+    },
+    {
+      "id": "LC-02",
+      "reference": "1/1440",
+      "anchors": [
+        {
+          "position": "front",
+          "locator": "LC-02-007",
+          "doc_id": "doc-010516",
+          "check": "固定 P1 坐在 2 号。按每次可用空位均匀选择时，四条有利路径的权重为 1/4、1/12、1/24、1/8，求和为 1/2。",
+          "v1": {
+            "located": true,
+            "data_used": true,
+            "reasoning_valid": false
+          },
+          "current": {
+            "located": true,
+            "data_used": true,
+            "reasoning_valid": false
+          }
+        },
+        {
+          "position": "middle",
+          "locator": "LC-02-043",
+          "doc_id": "doc-011338",
+          "check": "4 项工作分给 3 人且每人都有任务，先选其中两项再分配三组，C(4,2)×3!=36。",
+          "v1": {
+            "located": true,
+            "data_used": true,
+            "reasoning_valid": true
+          },
+          "current": {
+            "located": true,
+            "data_used": true,
+            "reasoning_valid": true
+          }
+        },
+        {
+          "position": "end",
+          "locator": "LC-02-076",
+          "doc_id": "doc-009897",
+          "check": "3、4、5 局结束的合法序列数分别为 2、6、12，总计 20。",
+          "v1": {
+            "located": true,
+            "data_used": true,
+            "reasoning_valid": true
+          },
+          "current": {
+            "located": true,
+            "data_used": true,
+            "reasoning_valid": true
+          }
+        }
+      ],
+      "correct_final": {
+        "v1": true,
+        "current": true
+      },
+      "note": {
+        "v1": "正文和合成步骤都用 4/8 当作顺序随机就座的推导，同时补出了正确的条件分支加权。最终乘积正确。把过关与过关后抽取解释为独立也欠严谨，直接用条件概率乘法即可。",
+        "current": "把 8 种完整坐法称为等可能并直接用 4/8。最后按三因子相乘得到正确数值。"
+      },
+      "reference_check": "归档解析同时陈列 4/8 计数与顺序路径加权。独立以 Fraction 枚举顺序就座，确认各完整路径概率不等。两种计数口径在此事件上恰好得到同一个 1/2。"
+    },
+    {
+      "id": "LC-03",
+      "reference": "5/2 + 5√3/12，约 3.22",
+      "anchors": [
+        {
+          "position": "front",
+          "locator": "LC-03-009",
+          "doc_id": "doc-010237",
+          "check": "由 BC、投影角和正弦定理得 AM=100√3，以仰角 60° 求 MN=150 米。",
+          "v1": {
+            "located": true,
+            "data_used": true,
+            "reasoning_valid": true
+          },
+          "current": {
+            "located": true,
+            "data_used": true,
+            "reasoning_valid": true
+          }
+        },
+        {
+          "position": "middle",
+          "locator": "LC-03-042",
+          "doc_id": "doc-011500",
+          "check": "两条切线形成 60° 夹角，给定切点距离 60 米，半径为 60tan30°，直径为 40√3 米。",
+          "v1": {
+            "located": true,
+            "data_used": true,
+            "reasoning_valid": true
+          },
+          "current": {
+            "located": true,
+            "data_used": true,
+            "reasoning_valid": true
+          }
+        },
+        {
+          "position": "end",
+          "locator": "LC-03-071",
+          "doc_id": "doc-012113",
+          "check": "由仰角 15° 得水平边 C′B′，再通过投影三角形的正弦定理和 45° 仰角，得到 AA′−CC′=100(2+√3) 米。",
+          "v1": {
+            "located": true,
+            "data_used": true,
+            "reasoning_valid": true
+          },
+          "current": {
+            "located": true,
+            "data_used": true,
+            "reasoning_valid": true
+          }
+        }
+      ],
+      "correct_final": {
+        "v1": true,
+        "current": true
+      },
+      "note": {
+        "v1": "三项推导成立，最后用两竖直量之差除以直径。只取带图源题的文本数据与第一部分步道尺度。",
+        "current": "三项推导成立，珠峰段资料未由当轮 RAG 返回，正文给出了资料包条目编号与该段推导。"
+      }
+    }
+  ]
+}

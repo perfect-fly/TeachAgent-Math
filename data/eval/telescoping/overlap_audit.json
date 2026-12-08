@@ -1,0 +1,95 @@
+{
+  "cases_sha256": "fc3a11a5c55d839cab20464fb51678bcbe321f42dbcfbfcb408c3f4af83622fc",
+  "items": [
+    {
+      "question_id": "TEL-01",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.16,
+          "kind": "text_similarity",
+          "corpus_row": 12566,
+          "source_id": "TA-SEQ-05",
+          "source": "independent_v1_1/questions.json",
+          "stem": "将 n 从 1 到 5 代入 u_n=1/[(2n+1)(2n+3)]，求所得五项的和。"
+        },
+        {
+          "score": 0.15584,
+          "kind": "text_similarity",
+          "corpus_row": 12633,
+          "source_id": "NEW-12",
+          "source": "independent_retrieval/queries.json",
+          "stem": "记 u_n=1/[(2n+1)(2n+3)]，v_n=1/[(2n+3)(2n+5)]。从 n=1 加到 n=6，求 Σ(u_n−v_n)。"
+        },
+        {
+          "score": 0.09756,
+          "kind": "text_similarity",
+          "corpus_row": 4842,
+          "source_id": "gaokao-2006-北京理-7",
+          "source": "gaokao/2006/2006_数学真题_北京理_含解析.md",
+          "stem": "设\n\\[\nf(n)=2+2^4+2^7+2^{10}+\\cdots+2^{3n+10}\\quad(n\\in\\mathbb N),\n\\]\n则 $f(n)$ 等于（　　）。\n\n（A）$\\dfrac27(8^n-1)$　　（B）$\\dfrac27(8^{n+1}-1)$\n\n（C）$\\dfrac27(8^{n+3}-1)$　　（D）$\\dfrac27(8^{n+4}-1)$"
+        }
+      ]
+    },
+    {
+      "question_id": "TEL-02",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.13889,
+          "kind": "text_similarity",
+          "corpus_row": 4675,
+          "source_id": "gaokao-2005-重庆理科-14",
+          "source": "gaokao/2005/2005_数学真题_重庆理科_含解析.md",
+          "stem": "$\\lim_{n \\to \\infty} \\dfrac{2^{3n} - 3^{2n+1}}{2^{3n} + 3^{2n}} =$ ________．"
+        },
+        {
+          "score": 0.13889,
+          "kind": "text_similarity",
+          "corpus_row": 12566,
+          "source_id": "TA-SEQ-05",
+          "source": "independent_v1_1/questions.json",
+          "stem": "将 n 从 1 到 5 代入 u_n=1/[(2n+1)(2n+3)]，求所得五项的和。"
+        },
+        {
+          "score": 0.13514,
+          "kind": "text_similarity",
+          "corpus_row": 12633,
+          "source_id": "NEW-12",
+          "source": "independent_retrieval/queries.json",
+          "stem": "记 u_n=1/[(2n+1)(2n+3)]，v_n=1/[(2n+3)(2n+5)]。从 n=1 加到 n=6，求 Σ(u_n−v_n)。"
+        }
+      ]
+    },
+    {
+      "question_id": "TEL-03",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.06818,
+          "kind": "text_similarity",
+          "corpus_row": 6155,
+          "source_id": "gaokao-2007-普通高考辽宁卷-6",
+          "source": "gaokao/2007/2007_数学真题_辽宁理_含解析.md",
+          "stem": "若函数 $y=f(x)$ 的图象按向量 $\\boldsymbol a$ 平移后，得到函数 $y=f(x+1)-2$ 的图象，则向量 $\\boldsymbol a=$（　）\n\n（A）$(-1,-2)$\n\n（B）$(1,-2)$\n\n（C）$(-1,2)$\n\n（D）$(1,2)$"
+        },
+        {
+          "score": 0.06557,
+          "kind": "text_similarity",
+          "corpus_row": 1830,
+          "source_id": "gaokao-1995-普通高考全国卷-21",
+          "source": "gaokao/1995/1995_数学真题_全国文_含解析.md",
+          "stem": "解方程\n\\[\n3^{x+2}-3^{2-x}=80\n\\]"
+        },
+        {
+          "score": 0.06452,
+          "kind": "text_similarity",
+          "corpus_row": 263,
+          "source_id": "gaokao-1977-北京卷-1",
+          "source": "gaokao/1977/1977_数学真题_北京文_含解析.md",
+          "stem": "计算：\n\n$$\n3^0+3^{-1}-\\left(1\\frac79\\right)^{\\frac12}.\n$$"
+        }
+      ]
+    }
+  ]
+}

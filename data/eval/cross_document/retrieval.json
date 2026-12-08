@@ -1,0 +1,130 @@
+{
+  "cases": [
+    {
+      "id": "XD-01",
+      "arms": {
+        "v1": {
+          "ranks": {
+            "doc-010239": null,
+            "doc-012438": null
+          },
+          "found": 0
+        },
+        "current": {
+          "ranks": {
+            "doc-010239": 5,
+            "doc-012438": 1
+          },
+          "found": 2
+        }
+      }
+    },
+    {
+      "id": "XD-02",
+      "arms": {
+        "v1": {
+          "ranks": {
+            "doc-010298": null,
+            "doc-010741": 4
+          },
+          "found": 1
+        },
+        "current": {
+          "ranks": {
+            "doc-010298": 6,
+            "doc-010741": 2
+          },
+          "found": 2
+        }
+      }
+    },
+    {
+      "id": "XD-03",
+      "arms": {
+        "v1": {
+          "ranks": {
+            "doc-011338": null,
+            "doc-012067": 4
+          },
+          "found": 1
+        },
+        "current": {
+          "ranks": {
+            "doc-011338": 3,
+            "doc-012067": 4
+          },
+          "found": 2
+        }
+      }
+    },
+    {
+      "id": "XD-04",
+      "arms": {
+        "v1": {
+          "ranks": {
+            "doc-010237": 7,
+            "doc-012113": 4
+          },
+          "found": 2
+        },
+        "current": {
+          "ranks": {
+            "doc-010237": 2,
+            "doc-012113": 6
+          },
+          "found": 2
+        }
+      }
+    },
+    {
+      "id": "XD-05",
+      "arms": {
+        "v1": {
+          "ranks": {
+            "doc-010142": 6,
+            "doc-009674": 4
+          },
+          "found": 2
+        },
+        "current": {
+          "ranks": {
+            "doc-010142": 2,
+            "doc-009674": 3
+          },
+          "found": 2
+        }
+      }
+    },
+    {
+      "id": "XD-06",
+      "arms": {
+        "v1": {
+          "ranks": {
+            "doc-011307": 4,
+            "doc-010897": null
+          },
+          "found": 1
+        },
+        "current": {
+          "ranks": {
+            "doc-011307": 2,
+            "doc-010897": 3
+          },
+          "found": 2
+        }
+      }
+    }
+  ],
+  "queries_by_number_of_documents_found": {
+    "v1": {
+      "0": 1,
+      "1": 3,
+      "2": 2
+    },
+    "current": {
+      "0": 0,
+      "1": 0,
+      "2": 6
+    }
+  }
+}

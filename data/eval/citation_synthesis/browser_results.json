@@ -1,0 +1,48 @@
+{
+  "mathjax": "3.2.2",
+  "results": [
+    {
+      "id": "CT-02-historical-fragment",
+      "formulas": 2,
+      "fractions": [],
+      "math_errors": 0,
+      "bare_command_visible": false,
+      "rendering_ok": true,
+      "missing_expected_fractions": [],
+      "missing_expected_text": [],
+      "expected_fractions_in_plain_text": [],
+      "existing_formulas_preserved": true,
+      "passed": true
+    },
+    {
+      "id": "CT-01",
+      "formulas": 16,
+      "fractions": [],
+      "math_errors": 0,
+      "bare_command_visible": false,
+      "rendering_ok": true,
+      "missing_expected_fractions": [],
+      "missing_expected_text": [],
+      "expected_fractions_in_plain_text": [],
+      "mismatched_citations": [],
+      "existing_formulas_preserved": true,
+      "passed": true
+    },
+    {
+      "id": "CT-02",
+      "formulas": 23,
+      "fractions": [
+        "5556/150"
+      ],
+      "math_errors": 0,
+      "bare_command_visible": false,
+      "rendering_ok": true,
+      "missing_expected_fractions": [],
+      "missing_expected_text": [],
+      "expected_fractions_in_plain_text": [],
+      "mismatched_citations": [],
+      "existing_formulas_preserved": true,
+      "passed": true
+    }
+  ]
+}

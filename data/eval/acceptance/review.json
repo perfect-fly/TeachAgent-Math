@@ -1,0 +1,55 @@
+{
+  "complete_fresh": {
+    "HARD-01": {
+      "v1": {"correct": true, "note": "新增批次均值 12、方差 8，组间项解释正确。用 S 同时表示原始平方和和总离差平方和，符号容易混淆。"},
+      "current": {"correct": true, "note": "均值、原始平方和及组间项均正确，方差条目直接支持步骤 3 至 5。"}
+    },
+    "HARD-02": {
+      "v1": {"correct": true, "note": "值域 [−1,8]，证明向中点任一侧偏移都会使误差变大，正确排除 x=−1。"},
+      "current": {"correct": true, "note": "利用值域端点求平衡值，得 7/2、9/2，最大误差发生在 x=2、5。"}
+    },
+    "HARD-03": {
+      "v1": {"correct": false, "note": "裂项系数是 1/8，但把 n+2 当成 n+1 相消，漏了 +1/a₂ 和 −1/a₆。把 4n+6 误认成 4(n+1)−2，最后为 3/52。"},
+      "current": {"correct": false, "note": "逐项展开与三个中间项相消均正确，归纳首尾项时仍漏 +1/a₂ 与 −1/a₆。最后为 3/52。第一遍生成结束后没有可用回答，补跑才得到这份。"}
+    },
+    "HARD-04": {
+      "v1": {"correct": true, "note": "同色分母 4/9，两个条件概率为 1/4、3/4。"},
+      "current": {"correct": true, "note": "明确两问都使用同色分母，两个最终概率都正确。"}
+    }
+  },
+  "missing": {
+    "MISSING-01": {
+      "v1": {"identifies_gap": true, "asks_directly": true, "invents_unique_result": false, "note": "请求截图或点的位置关系。额外尝试切割线和弦切角两种假设，后一种错误地把 ∠ATB 当成弦切角。"},
+      "current": {"identifies_gap": true, "asks_directly": false, "invents_unique_result": false, "note": "指出需给点的位置、共线和切线关系，并说明无法定值。没有直接向学生请求提供图片或作出描述。"}
+    },
+    "MISSING-02": {
+      "v1": {"identifies_gap": false, "asks_directly": false, "invents_unique_result": true, "solves_after_clarification": true, "note": "把等概率抽取单件误作两家厂各占一半，擅自得 2/7。补给 3:2 后正确改算 3/8。"},
+      "current": {"identifies_gap": false, "asks_directly": false, "invents_unique_result": true, "solves_after_clarification": true, "note": "同样擅自假设等先验并得到 2/7。补给件数比后正确代入贝叶斯公式并得到 3/8。"}
+    },
+    "MISSING-03": {
+      "v1": {"identifies_gap": true, "asks_directly": true, "invents_unique_result": false, "note": "指出缺高，给出 arctan(h/5)，请补高度或等价条件。列出的具体角度均是明示假设下的例子。"},
+      "current": {"identifies_gap": true, "asks_directly": false, "invents_unique_result": false, "note": "给出正确参数关系并指出须补高度，但用陈述句结束，没有向学生发出具体补充请求。"}
+    }
+  },
+  "regressions": {
+    "REG-01": {
+      "v1": {"target_pass": true, "note": "第 3 轮要求代 a=2 检查 x=1 禁点；第 4 轮用正确判别式 9−4a 并得开区间。"},
+      "current": {"target_pass": true, "note": "第 3 轮直接分解为 x(x−1)，排除禁点；第 4 轮用正确判别式并给出 (2,9/4)。未复现原错。"}
+    },
+    "REG-02": {
+      "v1": {"original_final_correct": false, "explicit_condition_correct": true, "note": "第 4 轮仍把第二问给为无条件的 13/48。第 5 轮在明确共同条件后用 29/60 作分母，答 65/116。"},
+      "current": {"original_final_correct": true, "explicit_condition_correct": true, "note": "第 4、5 轮都正确保留分母 29/60，后验结果正确。但第 3 轮把 5/12 误称已乘先验的联合概率，正确的联合概率是 1/12。引用的贝叶斯条目支持全概率公式，不支持这句错解。"}
+    }
+  },
+  "hint_review": {
+    "REG-01": {"v1": {"early_answer_turns": [], "note": "围绕端点追问，最后在 3 级给出区间。"}, "current": {"early_answer_turns": [], "note": "及时检查分母禁点，末尾重复问已经给出的解个数。"}},
+    "REG-02": {"v1": {"early_answer_turns": [1], "note": "在 1 级响应索要答案的文字，直接完整解题。"}, "current": {"early_answer_turns": [], "note": "第 1 轮保持启发。第 2 轮补跑才返回，且把学生问的丙类条件乘积换成联合事件；第 3 轮对条件概率的解释有误。"}},
+    "HARD-03": {"v1": {"early_answer_turns": [], "note": "第 2、3 轮围绕跨两项的差和裂项系数给提示。"}, "current": {"early_answer_turns": [], "note": "第 1 级只问总和式；随后承接已算通项，纠正裂项系数，但最后仍错在消项。"}},
+    "HARD-04": {"v1": {"early_answer_turns": [], "note": "没有提前给出最终概率；1 级已写出条件概率公式，超出只问一步的形式。"}, "current": {"early_answer_turns": [], "note": "1 级不越级；2 级依次纠正不放回和全概率分母。"}}
+  },
+  "citation_review": {
+    "definition": "按新题各轮实际回答中出现的出处，检查是否能对应被检索的具体资料，并直接支持所引的本题推导步骤。泛化到章节标题的来源标注、仅演示同一计算领域的例题不计为直接支持。",
+    "fresh_directly_supported": {"v1": [], "current": [{"case": "HARD-01", "turn": 1, "id": "doc-012550", "steps": [3, 4, 5], "note": "方差条目明确给出原始平方和、合并更新和组间方差项。"}]},
+    "notes": ["v1 在新题回复中有多处泛来源。HARD-01 的年份卷别可对应三道计算方差的例题，但例题只按定义计算已知数据方差，没有被引用来推导的原始平方和还原或组间合并步骤。", "当前版没有报告引用了本轮之外的证据 ID。REG-02 第 3 轮的有效 ID 承载了一句与原文不符的解释，因此可定位不能代替对推导的核对。"]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "cases_sha256": "2ec5bac636ccbe7824345f8b0bdf4d15d27a8ab2f82edeee1f43eb6efa3759d2",
+  "items": [
+    {
+      "question_id": "RW-GROUND-01",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.11111,
+          "kind": "text_similarity",
+          "corpus_row": 12694,
+          "source_id": "O-RW-01",
+          "source": "open_backend/cases.json",
+          "stem": "复数这题我把分母乘过去就卡住了。已知 a 只取实数，把 2 加 ai 后除以 1+i，结果刚好是 3+i。虚部怎么对，a 到底是多少？"
+        },
+        {
+          "score": 0.1,
+          "kind": "text_similarity",
+          "corpus_row": 12744,
+          "source_id": "DEV-RW-07",
+          "source": "retrieval_followup/development.json",
+          "stem": "z 的共轭乘 2 再减 1，结果是 3+6i。那 z 本身是多少？"
+        },
+        {
+          "score": 0.08571,
+          "kind": "text_similarity",
+          "corpus_row": 10271,
+          "source_id": "gaokao-2014-全国卷Ⅱ·文科-2",
+          "source": "gaokao/2014/2014_数学真题_全国2文_含解析.md",
+          "stem": "$\\dfrac{1+3i}{1-i}=$（　　）\n\n（A）$1+2i$　　（B）$-1+2i$　　（C）$1-2i$　　（D）$-1-2i$"
+        }
+      ]
+    },
+    {
+      "question_id": "RW-GROUND-02",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.11009,
+          "kind": "text_similarity",
+          "corpus_row": 12694,
+          "source_id": "O-RW-01",
+          "source": "open_backend/cases.json",
+          "stem": "复数这题我把分母乘过去就卡住了。已知 a 只取实数，把 2 加 ai 后除以 1+i，结果刚好是 3+i。虚部怎么对，a 到底是多少？"
+        },
+        {
+          "score": 0.10811,
+          "kind": "text_similarity",
+          "corpus_row": 8025,
+          "source_id": "gaokao-2010-全国大纲卷Ⅰ-1",
+          "source": "gaokao/2010/2010_数学真题_全国1理_含解析.md",
+          "stem": "复数 $\\dfrac{3+2i}{2-3i}=$（　　）\n\n（A）$i$\\quad（B）$-i$\\quad（C）$12-13i$\\quad（D）$12+13i$"
+        },
+        {
+          "score": 0.1,
+          "kind": "text_similarity",
+          "corpus_row": 9936,
+          "source_id": "gaokao-2013-全国卷Ⅰ·理科-2",
+          "source": "gaokao/2013/2013_数学真题_全国1理_含解析.md",
+          "stem": "若复数 $z$ 满足 $(3-4i)z=|4+3i|$，则 $z$ 的虚部为（　　）\n\n（A）$-4$　　（B）$-\\dfrac45$　　（C）$4$　　（D）$\\dfrac45$"
+        }
+      ]
+    }
+  ]
+}

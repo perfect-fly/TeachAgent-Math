@@ -1,0 +1,24 @@
+{
+  "frozen_date": "2026-12-07",
+  "scope": "两份题单及其判分标准均冻结，题面、合理改写和近重样本均须排除出修订训练集。独立新题不用于挑检查点或调规则。",
+  "files": {
+    "历史回归题.json": {
+      "question_count": 28,
+      "turn_count": 48,
+      "by_suite": {
+        "dialogue": 32,
+        "format": 16
+      },
+      "sha256": "f3bd9d0d83d230644ac46f781a8686882ef1c2c344d24d3461402f3871f11502"
+    },
+    "独立新题.json": {
+      "question_count": 13,
+      "turn_count": 30,
+      "by_suite": {
+        "dialogue": 18,
+        "format": 12
+      },
+      "sha256": "c840461220f743d0fde20af66042786bf79dac2f946eb0673b9b2873f2c745a8"
+    }
+  }
+}

@@ -1,0 +1,906 @@
+{
+  "query_sha256": "d46d0b0d68247fce5a409fc143a454c2436c5c129c5c7a514dfa97872b142344",
+  "corpus_sha256": "fdb04152ea407d13667a2f9a365d379ee90f395b97249a0c32364ba03c759d5d",
+  "items": [
+    {
+      "question_id": "NEW-01",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.22222,
+          "kind": "text_similarity",
+          "corpus_row": 12439,
+          "source_id": "gaokao-2024-新高考 I 卷-10",
+          "source": "gaokao/2024/2024_数学真题_含解析.md",
+          "stem": "设函数 $f(x)=(x-1)^{2}(x-4)$，则（　　）\n\n A．$x=3$ 是 $f(x)$ 的极小值点\n\n B．当 $0<x<1$ 时，$f(x)<f\\left(x^{2}\\right)$\n\n C．当 $1<x<2$ 时，$-4<f(2x-1)<0$\n\n D．当 $-1<x<0$ 时，$f(2-x)>f(x)$"
+        },
+        {
+          "score": 0.17778,
+          "kind": "text_similarity",
+          "corpus_row": 3991,
+          "source_id": "gaokao-2004-重庆卷-20",
+          "source": "gaokao/2004/2004_数学真题_重庆理科_含解析.md",
+          "stem": "设函数 $f(x) = x(x - 1)(x - a)$ ($a > 1$)．\n\n(1) 求导数 $f'(x)$，并证明 $f(x)$ 有两个不同的极值点 $x_1, x_2$；\n\n(2) 若不等式 $f(x_1) + f(x_2) \\leqslant 0$ 成立，求 $a$ 的取值范围．"
+        },
+        {
+          "score": 0.17544,
+          "kind": "text_similarity",
+          "corpus_row": 12470,
+          "source_id": "gaokao-2025-全国 2 卷 / 新高考 II 卷-13",
+          "source": "gaokao/2025/2025_数学真题_全国2_含解析.md",
+          "stem": "若 $x=2$ 是函数 $f(x)=(x-1)(x-2)(x-a)$ 的极值点，则 $f(0)=$ \\_\\_\\_\\_\\_\\_．"
+        }
+      ]
+    },
+    {
+      "question_id": "NEW-02",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.28125,
+          "kind": "text_similarity",
+          "corpus_row": 197,
+          "source_id": "gaokao-1962-全国卷（不分文理）-3",
+          "source": "gaokao/1962/1962_数学真题_含解析.md",
+          "stem": "解方程：\n\n\\[\n\\log(x-5)+\\log(x+3)-2\\log2=\\log(2x-9)\n\\]"
+        },
+        {
+          "score": 0.27273,
+          "kind": "text_similarity",
+          "corpus_row": 1825,
+          "source_id": "gaokao-1995-普通高考全国卷-16",
+          "source": "gaokao/1995/1995_数学真题_全国文_含解析.md",
+          "stem": "方程 $\\log_2(x+1)^2+\\log_4(x+1)=5$ 的解是\\underline{\\qquad\\qquad}。"
+        },
+        {
+          "score": 0.27119,
+          "kind": "text_similarity",
+          "corpus_row": 5319,
+          "source_id": "gaokao-2006-辽宁卷（题签原文）-13",
+          "source": "gaokao/2006/2006_数学真题_辽宁文_含解析.md",
+          "stem": "方程\n\\[\n\\log_2(x-1)=2-\\log_2(x+1)\n\\]\n的解为 ______。"
+        }
+      ]
+    },
+    {
+      "question_id": "NEW-03",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.16279,
+          "kind": "text_similarity",
+          "corpus_row": 12467,
+          "source_id": "gaokao-2025-全国 2 卷 / 新高考 II 卷-10",
+          "source": "gaokao/2025/2025_数学真题_全国2_含解析.md",
+          "stem": "已知 $f(x)$ 是定义在 $\\mathbf{R}$ 上的奇函数，且当 $x>0$ 时，$f(x)=\\left(x^2-3\\right)\\mathrm{e}^{x}+2$，则（　　）\n\n A．$f(0)=0$\n\n B．当 $x<0$ 时，$f(x)=-\\left(x^2-3\\right)\\mathrm{e}^{-x}-2$\n\n C．$f(x)\\ge 2$ 当且仅当 $x\\ge\\sqrt3$\n\n D．$x=-1$ 是 $f(x)$ 的极大值点"
+        },
+        {
+          "score": 0.15385,
+          "kind": "text_similarity",
+          "corpus_row": 3173,
+          "source_id": "gaokao-2003-春季北京卷-8",
+          "source": "gaokao/2003/2003_数学真题_春季北京文_含解析.md",
+          "stem": "函数 $f(x)=|x|$ 和 $g(x)=x(2-x)$ 的递增区间依次是（　　）。\n\n（A）$(-\\infty,0]$、$(-\\infty,1]$　　（B）$(-\\infty,0]$、$[1,+\\infty)$\n\n（C）$[0,+\\infty)$、$(-\\infty,1]$　　（D）$[0,+\\infty)$、$[1,+\\infty)$。"
+        },
+        {
+          "score": 0.15217,
+          "kind": "text_similarity",
+          "corpus_row": 8936,
+          "source_id": "gaokao-2011-全国新课标卷-12",
+          "source": "gaokao/2011/2011_数学真题_全国新课标理_含解析.md",
+          "stem": "函数 $y=\\dfrac1{1-x}$ 的图象与函数 $y=2\\sin\\pi x$（$-2\\leq x\\leq4$）的图象所有交点的横坐标之和等于（　　）\n\n（A）$2$\\quad（B）$4$\\quad（C）$6$\\quad（D）$8$"
+        }
+      ]
+    },
+    {
+      "question_id": "NEW-04",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.22857,
+          "kind": "text_similarity",
+          "corpus_row": 9363,
+          "source_id": "gaokao-2011-湖南卷-12",
+          "source": "gaokao/2011/2011_数学真题_湖南文_含解析.md",
+          "stem": "已知 $f(x)$ 为奇函数，$g(x)=f(x)+9$，$g(-2)=3$，则 $f(2)=$ $\\underline{\\qquad}$。"
+        },
+        {
+          "score": 0.21212,
+          "kind": "text_similarity",
+          "corpus_row": 9598,
+          "source_id": "gaokao-2012-上海卷-9",
+          "source": "gaokao/2012/2012_数学真题_上海理_含解析.md",
+          "stem": "已知 $y=f(x)+x^2$ 是奇函数，且 $f(1)=1$。若 $g(x)=f(x)+2$，则 $g(-1)=$______。"
+        },
+        {
+          "score": 0.19444,
+          "kind": "text_similarity",
+          "corpus_row": 8291,
+          "source_id": "gaokao-2010-安徽理-4",
+          "source": "gaokao/2010/2010_数学真题_安徽理_含解析.md",
+          "stem": "若 $f(x)$ 是 $\\mathbf R$ 上周期为 $5$ 的奇函数，且满足 $f(1)=1$，$f(2)=2$，则 $f(3)-f(4)=$（　）\n\n（A）$-1$\n\n（B）$1$\n\n（C）$-2$\n\n（D）$2$"
+        }
+      ]
+    },
+    {
+      "question_id": "NEW-05",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.20253,
+          "kind": "text_similarity",
+          "corpus_row": 12492,
+          "source_id": "gaokao-2026-全国 2 卷（新课标 II 卷）-7",
+          "source": "gaokao/2026/2026_数学真题_全国2_含解析.md",
+          "stem": "已知 $\\alpha$ 为第二象限角，且 $3\\sin2\\alpha\\cos\\alpha=8\\sin\\alpha\\cos2\\alpha$，则 $\\dfrac{1+\\sin\\alpha}{2-\\cos\\alpha}=$（　　）\n\n A．$\\dfrac{3}{4}$　　　B．$\\dfrac{3}{5}$　　　C．$\\dfrac{1}{2}$　　　D．$\\dfrac{15}{12}$"
+        },
+        {
+          "score": 0.19608,
+          "kind": "text_similarity",
+          "corpus_row": 10389,
+          "source_id": "gaokao-2015-全国1理-2",
+          "source": "gaokao/2015/2015_数学真题_全国1理_含解析.md",
+          "stem": "$\\sin20^\\circ\\cos10^\\circ-\\cos160^\\circ\\sin10^\\circ=$（　）\n\n(A) $-\\dfrac{\\sqrt3}{2}$　 (B) $\\dfrac{\\sqrt3}{2}$　 (C) $-\\dfrac12$　 (D) $\\dfrac12$"
+        },
+        {
+          "score": 0.19355,
+          "kind": "text_similarity",
+          "corpus_row": 11006,
+          "source_id": "gaokao-2016-全国3理-5",
+          "source": "gaokao/2016/2016_数学真题_全国3理_含解析.md",
+          "stem": "若 \\(\\tan\\alpha=\\dfrac34\\)，则 \\(\\cos^2\\alpha+2\\sin 2\\alpha=\\)（　）。\n\n（A）\\(\\dfrac{64}{25}\\)　（B）\\(\\dfrac{48}{25}\\)　（C）1　（D）\\(\\dfrac{16}{25}\\)"
+        }
+      ]
+    },
+    {
+      "question_id": "NEW-06",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.21053,
+          "kind": "text_similarity",
+          "corpus_row": 8446,
+          "source_id": "gaokao-2010-江西文-6",
+          "source": "gaokao/2010/2010_数学真题_江西文_含解析.md",
+          "stem": "函数 $y=\\sin^2x+\\sin x-1$ 的值域为（　）\n\n（A）$[-1,1]$\n\n（B）$\\left[-\\dfrac54,-1\\right]$\n\n（C）$\\left[-\\dfrac54,1\\right]$\n\n（D）$\\left[-1,\\dfrac54\\right]$"
+        },
+        {
+          "score": 0.20588,
+          "kind": "text_similarity",
+          "corpus_row": 46,
+          "source_id": "gaokao-1954-甲-9",
+          "source": "gaokao/1954/1954_数学真题_含解析.md",
+          "stem": "（四）解 $\\dfrac{1+\\tan x}{1-\\tan x}=1+\\sin2x$，求 $x$ 之通值．"
+        },
+        {
+          "score": 0.18667,
+          "kind": "text_similarity",
+          "corpus_row": 855,
+          "source_id": "gaokao-1985-全国卷-12",
+          "source": "gaokao/1985/1985_数学真题_全国文_含解析.md",
+          "stem": "证明三角恒等式：\n\n$$\n2\\sin^4x+\\frac34\\sin^22x+5\\cos^4x-\\cos3x\\cos x\n=2(1+\\cos^2x).\n$$"
+        }
+      ]
+    },
+    {
+      "question_id": "NEW-07",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.14925,
+          "kind": "text_similarity",
+          "corpus_row": 397,
+          "source_id": "gaokao-1977-新疆卷（理科）-4",
+          "source": "gaokao/1977/1977_数学真题_新疆理_含解析.md",
+          "stem": "（12 分）：\n\n三角形的三边长分别是 4 cm，5 cm，$\\sqrt{61}$ cm，求这个三角形内最大角的度数。"
+        },
+        {
+          "score": 0.1194,
+          "kind": "text_similarity",
+          "corpus_row": 59,
+          "source_id": "gaokao-1956-全国卷（不分文理）-4",
+          "source": "gaokao/1956/1956_数学真题_含解析.md",
+          "stem": "（丁）一个三角形三边的长分别是 $3$ 尺、$4$ 尺及 $\\sqrt{37}$ 尺，求这个三角形的最大角的度数。"
+        },
+        {
+          "score": 0.10526,
+          "kind": "text_similarity",
+          "corpus_row": 3177,
+          "source_id": "gaokao-2003-春季北京卷-12",
+          "source": "gaokao/2003/2003_数学真题_春季北京文_含解析.md",
+          "stem": "已知直线 $ax+by+c=0$（$abc\\ne0$）与圆 $x^2+y^2=1$ 相切，则三条边长分别为 $|a|,|b|,|c|$ 的三角形（　　）。\n\n（A）是锐角三角形　　（B）是直角三角形　　（C）是钝角三角形　　（D）不存在。"
+        }
+      ]
+    },
+    {
+      "question_id": "NEW-08",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.30303,
+          "kind": "text_similarity",
+          "corpus_row": 1401,
+          "source_id": "gaokao-1991-全国卷-21",
+          "source": "gaokao/1991/1991_数学真题_全国文_含解析.md",
+          "stem": "求函数 $y=\\sin^2x+2\\sin x\\cos x+3\\cos^2x$ 的最大值。"
+        },
+        {
+          "score": 0.27778,
+          "kind": "text_similarity",
+          "corpus_row": 10843,
+          "source_id": "gaokao-2016-上海文-8",
+          "source": "gaokao/2016/2016_数学真题_上海文_含解析.md",
+          "stem": "方程 \\(3\\sin x=1+\\cos2x\\) 在区间 \\([0,2\\pi]\\) 上的解为\\(\\underline{\\qquad}\\)。"
+        },
+        {
+          "score": 0.27778,
+          "kind": "text_similarity",
+          "corpus_row": 10865,
+          "source_id": "gaokao-2016-上海理-7",
+          "source": "gaokao/2016/2016_数学真题_上海理_含解析.md",
+          "stem": "方程 \\(3\\sin x=1+\\cos 2x\\) 在区间 \\([0,2\\pi]\\) 上的解为\\(\\underline{\\qquad}\\)。"
+        }
+      ]
+    },
+    {
+      "question_id": "NEW-09",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.25397,
+          "kind": "text_similarity",
+          "corpus_row": 7237,
+          "source_id": "gaokao-2009-全国大纲卷Ⅱ-17",
+          "source": "gaokao/2009/2009_数学真题_全国2文_含解析.md",
+          "stem": "已知等差数列 $\\{a_n\\}$ 中，$a_3a_7=-16$，$a_4+a_6=0$，求 $\\{a_n\\}$ 的前 $n$ 项和 $S_n$。"
+        },
+        {
+          "score": 0.25,
+          "kind": "text_similarity",
+          "corpus_row": 9685,
+          "source_id": "gaokao-2012-全国新课标卷-5",
+          "source": "gaokao/2012/2012_数学真题_全国新课标理_含解析.md",
+          "stem": "已知 $\\{a_n\\}$ 为等比数列，$a_4+a_7=2$，$a_5a_6=-8$，则 $a_1+a_{10}=$（　　）\n\n（A）$7$　（B）$5$　（C）$-5$　（D）$-7$"
+        },
+        {
+          "score": 0.23333,
+          "kind": "text_similarity",
+          "corpus_row": 4759,
+          "source_id": "gaokao-2006-全国卷Ⅰ-10",
+          "source": "gaokao/2006/2006_数学真题_全国1理_含解析.md",
+          "stem": "设 $a_n$ 是公差为正数的等差数列，若 $a_1+a_2+a_3=15$，$a_1a_2a_3=80$，则 $a_{11}+a_{12}+a_{13}=$（　　）\n\n（A）$120$\\quad（B）$105$\\quad（C）$90$\\quad（D）$75$"
+        }
+      ]
+    },
+    {
+      "question_id": "NEW-10",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.17021,
+          "kind": "text_similarity",
+          "corpus_row": 9858,
+          "source_id": "gaokao-2012-重庆卷-11",
+          "source": "gaokao/2012/2012_数学真题_重庆文_含解析.md",
+          "stem": "首项为 $1$，公比为 $2$ 的等比数列的前 $4$ 项和 $S_4=$______。"
+        },
+        {
+          "score": 0.15094,
+          "kind": "text_similarity",
+          "corpus_row": 10123,
+          "source_id": "gaokao-2013-广东卷-11",
+          "source": "gaokao/2013/2013_数学真题_广东文_含解析.md",
+          "stem": "设数列 $\\{a_n\\}$ 是首项为 $1$，公比为 $-2$ 的等比数列，则 $a_1+|a_2|+a_3+|a_4|=$______。"
+        },
+        {
+          "score": 0.14286,
+          "kind": "text_similarity",
+          "corpus_row": 9916,
+          "source_id": "gaokao-2013-全国卷Ⅰ·文科-6",
+          "source": "gaokao/2013/2013_数学真题_全国1文_含解析.md",
+          "stem": "设首项为 $1$，公比为 $\\dfrac23$ 的等比数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，则（　　）\n\n（A）$S_n=2a_n-1$　　（B）$S_n=3a_n-2$　　（C）$S_n=4-3a_n$　　（D）$S_n=3-2a_n$"
+        }
+      ]
+    },
+    {
+      "question_id": "NEW-11",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.26087,
+          "kind": "text_similarity",
+          "corpus_row": 5129,
+          "source_id": "gaokao-2006-江西理-13",
+          "source": "gaokao/2006/2006_数学真题_江西理_含解析.md",
+          "stem": "数列 $\\left\\{\\dfrac1{4n^2-1}\\right\\}$ 的前 $n$ 项和为 $S_n$，则 $\\lim_{n\\to\\infty}S_n=$ ______。"
+        },
+        {
+          "score": 0.25397,
+          "kind": "text_similarity",
+          "corpus_row": 9618,
+          "source_id": "gaokao-2012-全国大纲卷-6",
+          "source": "gaokao/2012/2012_数学真题_全国大纲文_含解析.md",
+          "stem": "已知数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，$a_1=1$，$S_n=2a_{n+1}$，则 $S_n=$（　　）\n\n（A）$2^{n-1}$　（B）$\\left(\\dfrac32\\right)^{n-1}$　（C）$\\left(\\dfrac23\\right)^{n-1}$　（D）$\\dfrac1{2^{n-1}}$"
+        },
+        {
+          "score": 0.23188,
+          "kind": "text_similarity",
+          "corpus_row": 6241,
+          "source_id": "gaokao-2007-普通高考陕西卷-5",
+          "source": "gaokao/2007/2007_数学真题_陕西理_含解析.md",
+          "stem": "各项均为正数的等比数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$。若 $S_n=2$，$S_{3n}=14$，则 $S_{4n}$ 等于（　）\n\n（A）$80$\n\n（B）$30$\n\n（C）$26$\n\n（D）$16$"
+        }
+      ]
+    },
+    {
+      "question_id": "NEW-12",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.2,
+          "kind": "text_similarity",
+          "corpus_row": 4675,
+          "source_id": "gaokao-2005-重庆理科-14",
+          "source": "gaokao/2005/2005_数学真题_重庆理科_含解析.md",
+          "stem": "$\\lim_{n \\to \\infty} \\dfrac{2^{3n} - 3^{2n+1}}{2^{3n} + 3^{2n}} =$ ________．"
+        },
+        {
+          "score": 0.14545,
+          "kind": "text_similarity",
+          "corpus_row": 4842,
+          "source_id": "gaokao-2006-北京理-7",
+          "source": "gaokao/2006/2006_数学真题_北京理_含解析.md",
+          "stem": "设\n\\[\nf(n)=2+2^4+2^7+2^{10}+\\cdots+2^{3n+10}\\quad(n\\in\\mathbb N),\n\\]\n则 $f(n)$ 等于（　　）。\n\n（A）$\\dfrac27(8^n-1)$　　（B）$\\dfrac27(8^{n+1}-1)$\n\n（C）$\\dfrac27(8^{n+3}-1)$　　（D）$\\dfrac27(8^{n+4}-1)$"
+        },
+        {
+          "score": 0.13043,
+          "kind": "text_similarity",
+          "corpus_row": 2625,
+          "source_id": "gaokao-2001-春季上海卷-7",
+          "source": "gaokao/2001/2001_数学真题_春季上海_含解析.md",
+          "stem": "计算\n\n$$\n\\lim_{n\\to\\infty}\\left(\\dfrac{n+3}{n+1}\\right)^n\n$$\n\n。"
+        }
+      ]
+    },
+    {
+      "question_id": "NEW-13",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.13043,
+          "kind": "text_similarity",
+          "corpus_row": 10670,
+          "source_id": "gaokao-2015-春季上海-5",
+          "source": "gaokao/2015/2015_数学真题_春季上海_含解析.md",
+          "stem": "以 \\((2,6)\\) 为圆心，1 为半径的圆的标准方程为______．"
+        },
+        {
+          "score": 0.11111,
+          "kind": "text_similarity",
+          "corpus_row": 7491,
+          "source_id": "gaokao-2009-普通高考广东卷-13",
+          "source": "gaokao/2009/2009_数学真题_广东文_含解析.md",
+          "stem": "以点 $(2,-1)$ 为圆心且与直线 $x+y=6$ 相切的圆的方程是______．"
+        },
+        {
+          "score": 0.10345,
+          "kind": "text_similarity",
+          "corpus_row": 5353,
+          "source_id": "gaokao-2006-重庆卷文（题签原文）-3",
+          "source": "gaokao/2006/2006_数学真题_重庆文_含解析.md",
+          "stem": "以点 \\((2,-1)\\) 为圆心且与直线 \\(3x-4y+5=0\\) 相切的圆的方程为（　）\n\n(A) \\((x-2)^2+(y+1)^2=3\\)　(B) \\((x+2)^2+(y-1)^2=3\\)\n\n(C) \\((x-2)^2+(y+1)^2=9\\)　(D) \\((x+2)^2+(y-1)^2=9\\)"
+        }
+      ]
+    },
+    {
+      "question_id": "NEW-14",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.21212,
+          "kind": "text_similarity",
+          "corpus_row": 613,
+          "source_id": "gaokao-1977-福建卷-4",
+          "source": "gaokao/1977/1977_数学真题_福建文_含解析.md",
+          "stem": "求抛物线 $y^2=9x$ 和圆 $x^2+y^2=36$ 在第一象限的交点处的切线方程。"
+        },
+        {
+          "score": 0.2029,
+          "kind": "text_similarity",
+          "corpus_row": 10119,
+          "source_id": "gaokao-2013-广东卷-7",
+          "source": "gaokao/2013/2013_数学真题_广东文_含解析.md",
+          "stem": "垂直于直线 $y=x+1$ 且与圆 $x^2+y^2=1$ 相切于第一象限的直线方程是（　　）\n\n（A）$x+y-\\sqrt2=0$；（B）$x+y+1=0$；（C）$x+y-1=0$；（D）$x+y+\\sqrt2=0$。"
+        },
+        {
+          "score": 0.18182,
+          "kind": "text_similarity",
+          "corpus_row": 1577,
+          "source_id": "gaokao-1993-新科目组-9",
+          "source": "gaokao/1993/1993_数学真题_新科目组文_含解析.md",
+          "stem": "圆 $x^2+y^2=1$ 上的点到直线 $3x+4y-25=0$ 的距离的最小值是（　　）。\n\n（A）$6$　　（B）$4$　　（C）$5$　　（D）$1$"
+        }
+      ]
+    },
+    {
+      "question_id": "NEW-15",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.47619,
+          "kind": "text_similarity",
+          "corpus_row": 6239,
+          "source_id": "gaokao-2007-普通高考陕西卷-3",
+          "source": "gaokao/2007/2007_数学真题_陕西理_含解析.md",
+          "stem": "抛物线 $y=x^2$ 的准线方程是（　）\n\n（A）$4y+1=0$\n\n（B）$4x+1=0$\n\n（C）$2y+1=0$\n\n（D）$2x+1=0$"
+        },
+        {
+          "score": 0.34286,
+          "kind": "text_similarity",
+          "corpus_row": 4782,
+          "source_id": "gaokao-2006-全国卷Ⅱ-11",
+          "source": "gaokao/2006/2006_数学真题_全国2文_含解析.md",
+          "stem": "过点 $(-1,0)$ 作抛物线 $y=x^2+x+1$ 的切线，则其中一条切线为（　　）\n\n（A）$2x+y+2=0$\\quad（B）$3x-y+3=0$\\quad（C）$x+y+1=0$\\quad（D）$x-y+1=0$"
+        },
+        {
+          "score": 0.32258,
+          "kind": "text_similarity",
+          "corpus_row": 3388,
+          "source_id": "gaokao-2004-全国卷Ⅱ-3",
+          "source": "gaokao/2004/2004_数学真题_全国2文_含解析.md",
+          "stem": "曲线 $y=x^3-3x^2+1$ 在点 $(1,-1)$ 处的切线方程为（　　）\n\n（A）$y=3x-4$　　（B）$y=-3x+2$　　（C）$y=-4x+3$　　（D）$y=4x-5$"
+        }
+      ]
+    },
+    {
+      "question_id": "NEW-16",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.26667,
+          "kind": "text_similarity",
+          "corpus_row": 6437,
+          "source_id": "gaokao-2008-普通高考四川延考区卷（延期卷）-9",
+          "source": "gaokao/2008/2008_数学真题_四川延考区文_含解析.md",
+          "stem": "过点 $(0,1)$ 的直线与圆 $x^2+y^2=4$ 相交于 $A$、$B$ 两点，则 $|AB|$ 的最小值为（　）\n\n（A）$2$\n\n（B）$2\\sqrt3$\n\n（C）$3$\n\n（D）$2\\sqrt5$"
+        },
+        {
+          "score": 0.25,
+          "kind": "text_similarity",
+          "corpus_row": 4049,
+          "source_id": "gaokao-2005-全国卷Ⅰ-12",
+          "source": "gaokao/2005/2005_数学真题_全国1文_含解析.md",
+          "stem": "设直线 $l$ 过点 $(-2,0)$，且与圆 $x^2+y^2=1$ 相切，则 $l$ 的斜率是（　　）\n\n（A）$\\pm1$\\quad（B）$\\pm\\dfrac12$\\quad（C）$\\pm\\dfrac{\\sqrt3}{3}$\\quad（D）$\\pm\\sqrt3$"
+        },
+        {
+          "score": 0.24138,
+          "kind": "text_similarity",
+          "corpus_row": 7146,
+          "source_id": "gaokao-2009-普通高考上海卷-17",
+          "source": "gaokao/2009/2009_数学真题_上海文_含解析.md",
+          "stem": "点 $P(4,-2)$ 与圆 $x^2+y^2=4$ 上任一点连线的中点轨迹方程是（　）\n\n（A）$(x-2)^2+(y+1)^2=1$\n\n（B）$(x-2)^2+(y+1)^2=4$\n\n（C）$(x+4)^2+(y-2)^2=4$\n\n（D）$(x+2)^2+(y-1)^2=1$"
+        }
+      ]
+    },
+    {
+      "question_id": "NEW-17",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.2449,
+          "kind": "text_similarity",
+          "corpus_row": 12143,
+          "source_id": "gaokao-2021-新高考 I 卷-15",
+          "source": "gaokao/2021/2021_数学真题_含解析.md",
+          "stem": "函数 $f(x)=|2x-1|-2\\ln x$ 的最小值为 \\_\\_\\_\\_\\_\\_．"
+        },
+        {
+          "score": 0.23333,
+          "kind": "text_similarity",
+          "corpus_row": 11108,
+          "source_id": "gaokao-2016-天津文-1",
+          "source": "gaokao/2016/2016_数学真题_天津文_含解析.md",
+          "stem": "已知集合 \\(A=\\{1,2,3\\}\\)，\\(B=\\{y\\mid y=2x-1,x\\in A\\}\\)，则 \\(A\\cap B=\\)（　）\n\n（A）\\(\\{1,3\\}\\)　（B）\\(\\{1,2\\}\\)　（C）\\(\\{2,3\\}\\)　（D）\\(\\{1,2,3\\}\\)"
+        },
+        {
+          "score": 0.23333,
+          "kind": "text_similarity",
+          "corpus_row": 11128,
+          "source_id": "gaokao-2016-天津理-1",
+          "source": "gaokao/2016/2016_数学真题_天津理_含解析.md",
+          "stem": "已知集合 \\(A=\\{1,2,3,4\\}\\)，\\(B=\\{y\\mid y=3x-2,x\\in A\\}\\)，则 \\(A\\cap B=\\)（　）\n\n（A）\\(\\{1\\}\\)　（B）\\(\\{4\\}\\)　（C）\\(\\{1,3\\}\\)　（D）\\(\\{1,4\\}\\)"
+        }
+      ]
+    },
+    {
+      "question_id": "NEW-18",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.11905,
+          "kind": "text_similarity",
+          "corpus_row": 2566,
+          "source_id": "gaokao-2001-全国新课程卷-14",
+          "source": "gaokao/2001/2001_数学真题_全国新课程理_含解析.md",
+          "stem": "一个袋子里装有大小相同的 $3$ 个红球和 $2$ 个黄球。从中同时取出 $2$ 个，则其中含红球个数的数学期望是\\_\\_\\_\\_\\_\\_。（用数字作答）"
+        },
+        {
+          "score": 0.10526,
+          "kind": "text_similarity",
+          "corpus_row": 5670,
+          "source_id": "gaokao-2007-普通高考天津卷-18",
+          "source": "gaokao/2007/2007_数学真题_天津文_含解析.md",
+          "stem": "已知甲盒内有大小相同的 3 个红球和 4 个黑球，乙盒内有大小相同的 5 个红球和 4 个黑球．现从甲、乙两个盒内各任取 2 个球．\n\n（1）求取出的 4 个球均为红球的概率；\n\n（2）求取出的 4 个球中恰有 1 个红球的概率；"
+        },
+        {
+          "score": 0.09836,
+          "kind": "text_similarity",
+          "corpus_row": 6589,
+          "source_id": "gaokao-2008-普通高考安徽卷-7",
+          "source": "gaokao/2008/2008_数学真题_安徽理_含解析.md",
+          "stem": "$a<0$ 是方程 $ax^2+2x+1=0$ 至少有一个负数根的（　）\n\n（A）必要不充分条件\n\n（B）充分不必要条件\n\n（C）充分必要条件\n\n（D）既不充分也不必要条件"
+        }
+      ]
+    },
+    {
+      "question_id": "NEW-19",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.09195,
+          "kind": "text_similarity",
+          "corpus_row": 2341,
+          "source_id": "gaokao-2000-全国新课程卷-13",
+          "source": "gaokao/2000/2000_数学真题_全国新课程理_含解析.md",
+          "stem": "某厂生产电子元件，其产品的次品率为 5%，现从一批产品中任意地连续取出 2 件，其中次品 $\\xi$ 的概率分布是：\n\n| $\\xi$ | 0 | 1 | 2 |\n|---|---:|---:|---:|\n| $p$ | \\_\\_\\_\\_ | \\_\\_\\_\\_ | \\_\\_\\_\\_ |"
+        },
+        {
+          "score": 0.06977,
+          "kind": "text_similarity",
+          "corpus_row": 12314,
+          "source_id": "gaokao-2023-全国乙卷（文科）-9",
+          "source": "gaokao/2023/2023_数学真题_全国乙文_含解析.md",
+          "stem": "某学校举办作文比赛，共设 $6$ 个主题，每位参赛同学从中随机抽取一个主题准备作文．则甲、乙两位参赛同学抽到不同主题的概率为（　　）\n\n A．$\\dfrac56$　　B．$\\dfrac23$　　C．$\\dfrac12$　　D．$\\dfrac13$"
+        },
+        {
+          "score": 0.06897,
+          "kind": "text_similarity",
+          "corpus_row": 12094,
+          "source_id": "gaokao-2021-全国甲文-10",
+          "source": "gaokao/2021/2021_数学真题_全国甲文_含解析.md",
+          "stem": "将 $3$ 个 $1$ 和 $2$ 个 $0$ 随机排成一行，则 $2$ 个 $0$ 不相邻的概率为（　　）\n\n A．$0.3$　　B．$0.5$　　C．$0.6$　　D．$0.8$"
+        }
+      ]
+    },
+    {
+      "question_id": "NEW-20",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.10256,
+          "kind": "text_similarity",
+          "corpus_row": 3967,
+          "source_id": "gaokao-2004-重庆卷-18",
+          "source": "gaokao/2004/2004_数学真题_重庆文科_含解析.md",
+          "stem": "设甲、乙、丙三人每次射击命中目标的概率分别为 $0.7$、$0.6$ 和 $0.5$．\n\n(1) 三人各向目标射击一次，求至少有一人命中目标的概率及恰有两人命中目标的概率；\n\n(2) 若甲单独向目标射击三次，求他恰好命中两次的概率．"
+        },
+        {
+          "score": 0.09929,
+          "kind": "text_similarity",
+          "corpus_row": 6101,
+          "source_id": "gaokao-2007-普通高考福建卷-18",
+          "source": "gaokao/2007/2007_数学真题_福建文_含解析.md",
+          "stem": "甲、乙两名跳高运动员一次试跳 $2$ 米高度成功的概率分别为 $0.7$，$0.6$，且每次试跳成功与否相互之间没有影响，求：\n\n（1）甲试跳三次，第三次才成功的概率；\n\n（2）甲、乙两人在第一次试跳中至少有一人成功的概率；\n\n（3）甲、乙各试跳两次，甲比乙的成功次数恰好多一次的概率。"
+        },
+        {
+          "score": 0.08929,
+          "kind": "text_similarity",
+          "corpus_row": 12214,
+          "source_id": "gaokao-2022-全国乙理-10",
+          "source": "gaokao/2022/2022_数学真题_全国乙理_含解析.md",
+          "stem": "某棋手与甲、乙、丙三位棋手各比赛一盘，各盘比赛结果相互独立。已知该棋手与甲、乙、丙比赛获胜的概率分别为 $p_1,p_2,p_3$，且 $p_3>p_2>p_1>0$。记该棋手连胜两盘的概率为 $p$，则（　　）\n\n A．$p$ 与该棋手和甲、乙、丙的比赛次序无关\n\n B．该棋手在第二盘与甲比赛，$p$ 最大\n\n C．该棋手在第二盘与乙比赛，$p$ 最大\n\n D．该棋手在第二盘与丙比赛，$p$ 最大\n\n> 页码：PDF 第 1 页 / 纸面第 1165 页。"
+        }
+      ]
+    },
+    {
+      "question_id": "NEW-21",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.16667,
+          "kind": "text_similarity",
+          "corpus_row": 12458,
+          "source_id": "gaokao-2025-全国 2 卷 / 新高考 II 卷-1",
+          "source": "gaokao/2025/2025_数学真题_全国2_含解析.md",
+          "stem": "样本数据 $2,8,14,16,20$ 的平均数为（　　）\n\n A．$8$　　B．$9$　　C．$12$　　D．$18$"
+        },
+        {
+          "score": 0.14286,
+          "kind": "text_similarity",
+          "corpus_row": 5076,
+          "source_id": "gaokao-2006-江苏卷-3",
+          "source": "gaokao/2006/2006_数学真题_江苏_含解析.md",
+          "stem": "某人 5 次上班途中所花的时间（单位：分钟）分别为 $x,y,10,11,9$。已知这组数据的平均数为 $10$，方差为 $2$，则 $|x-y|$ 的值为（　　）\n\n（A）$1$　（B）$2$　（C）$3$　（D）$4$"
+        },
+        {
+          "score": 0.10909,
+          "kind": "text_similarity",
+          "corpus_row": 10703,
+          "source_id": "gaokao-2015-江苏-2",
+          "source": "gaokao/2015/2015_数学真题_江苏_含解析.md",
+          "stem": "已知一组数据 4，6，5，8，7，6，那么这组数据的平均数为______。"
+        }
+      ]
+    },
+    {
+      "question_id": "NEW-22",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.0678,
+          "kind": "text_similarity",
+          "corpus_row": 8141,
+          "source_id": "gaokao-2010-普通高考北京卷-3",
+          "source": "gaokao/2010/2010_数学真题_北京文_含解析.md",
+          "stem": "从 $\\{1,2,3,4,5\\}$ 中随机选取一个数为 $a$，从 $\\{1,2,3\\}$ 中随机选取一个数为 $b$，则 $b>a$ 的概率是（　）\n\n（A）$\\dfrac45$\n\n（B）$\\dfrac35$\n\n（C）$\\dfrac25$\n\n（D）$\\dfrac15$"
+        },
+        {
+          "score": 0.06299,
+          "kind": "text_similarity",
+          "corpus_row": 10188,
+          "source_id": "gaokao-2013-辽宁卷-12",
+          "source": "gaokao/2013/2013_数学真题_辽宁文_含解析.md",
+          "stem": "已知函数 $f(x)=x^2-2(a+2)x+a^2$，$g(x)=-x^2+2(a-2)x-a^2+8$，设 $H_1(x)=\\max\\{f(x),g(x)\\}$，$H_2(x)=\\min\\{f(x),g(x)\\}$（$\\max\\{p,q\\}$ 表示 $p$，$q$ 中的较大值，$\\min\\{p,q\\}$ 表示 $p$，$q$ 中的较小值）。记 $H_1(x)$ 的最小值为 $A$，$H_2(x)$ 的最大值为 $B$，则 $A-B=$（　　）\n\n（A）$16$；（B）$-16$；（C）$a^2-2a-16$；（D）$a^2+2a-16$。"
+        },
+        {
+          "score": 0.06154,
+          "kind": "text_similarity",
+          "corpus_row": 12045,
+          "source_id": "gaokao-2021-全国乙卷（文科）-7",
+          "source": "gaokao/2021/2021_数学真题_全国乙文_含解析.md",
+          "stem": "在区间 $\\left(0,\\dfrac12\\right)$ 随机取一个数，则取到的数小于 $\\dfrac13$ 的概率为（　　）\n\n A．$\\dfrac34$　　B．$\\dfrac23$　　C．$\\dfrac13$　　D．$\\dfrac16$"
+        }
+      ]
+    },
+    {
+      "question_id": "NEW-23",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.35294,
+          "kind": "text_similarity",
+          "corpus_row": 7591,
+          "source_id": "gaokao-2009-普通高考江苏卷-3",
+          "source": "gaokao/2009/2009_数学真题_江苏_含解析.md",
+          "stem": "函数 $f(x)=x^3-15x^2-33x+6$ 的单调减区间为______。"
+        },
+        {
+          "score": 0.33333,
+          "kind": "text_similarity",
+          "corpus_row": 3739,
+          "source_id": "gaokao-2004-江苏卷-10",
+          "source": "gaokao/2004/2004_数学真题_江苏_含解析.md",
+          "stem": "函数 $f(x) = x^3 - 3x + 1$ 在闭区间 $[-3, 0]$ 上的最大值、最小值分别是（　　）\n\nA．$1, -1$\n\nB．$1, -17$\n\nC．$3, -17$\n\nD．$9, -19$"
+        },
+        {
+          "score": 0.29787,
+          "kind": "text_similarity",
+          "corpus_row": 1543,
+          "source_id": "gaokao-1993-第 1—10 题-1",
+          "source": "gaokao/1993/1993_上海_含解析.md",
+          "stem": "函数 $y=x^2-2x+3$ 的最小值是 ______。"
+        }
+      ]
+    },
+    {
+      "question_id": "NEW-24",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.34615,
+          "kind": "text_similarity",
+          "corpus_row": 5971,
+          "source_id": "gaokao-2007-普通高考浙江卷-15",
+          "source": "gaokao/2007/2007_数学真题_浙江文_含解析.md",
+          "stem": "曲线 $y=x^3-2x^2-4x+2$ 在点 $(1,-3)$ 处的切线方程是______。"
+        },
+        {
+          "score": 0.32,
+          "kind": "text_similarity",
+          "corpus_row": 8094,
+          "source_id": "gaokao-2010-全国新课标卷-4",
+          "source": "gaokao/2010/2010_数学真题_全国新课标文_含解析.md",
+          "stem": "曲线 $y=x^3-2x+1$ 在点 $(1,0)$ 处的切线方程为（　　）\n\n（A）$y=x-1$\\quad（B）$y=-x+1$\\quad（C）$y=2x-2$\\quad（D）$y=-2x+2$"
+        },
+        {
+          "score": 0.31111,
+          "kind": "text_similarity",
+          "corpus_row": 1543,
+          "source_id": "gaokao-1993-第 1—10 题-1",
+          "source": "gaokao/1993/1993_上海_含解析.md",
+          "stem": "函数 $y=x^2-2x+3$ 的最小值是 ______。"
+        }
+      ]
+    },
+    {
+      "question_id": "NEW-25",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.2069,
+          "kind": "text_similarity",
+          "corpus_row": 4451,
+          "source_id": "gaokao-2005-浙江文科-4",
+          "source": "gaokao/2005/2005_数学真题_浙江文科_含解析.md",
+          "stem": "设 $f(x) = |x - 1| - |x|$，则 $f\\left[f\\left(\\dfrac{1}{2}\\right)\\right] =$（　　）\n\nA．$-\\dfrac{1}{2}$\n\nB．$0$\n\nC．$\\dfrac{1}{2}$\n\nD．$1$"
+        },
+        {
+          "score": 0.18421,
+          "kind": "text_similarity",
+          "corpus_row": 6737,
+          "source_id": "gaokao-2008-普通高考新课标卷（琼、宁卷）-24",
+          "source": "gaokao/2008/2008_数学真题_新课标理_含解析.md",
+          "stem": "已知函数 $f(x)=|x-8|-|x-4|$。\n\n（1）作出函数 $y=f(x)$ 的图象；\n\n（2）解不等式 $|x-8|-|x-4|>2$。\n\n第24题图"
+        },
+        {
+          "score": 0.16393,
+          "kind": "text_similarity",
+          "corpus_row": 2057,
+          "source_id": "gaokao-1998-普通高考上海卷-4",
+          "source": "gaokao/1998/1998_数学真题_上海文_含解析.md",
+          "stem": "函数 $f(x)=(x-1)^{1/3}+2$ 的反函数是 $f^{-1}(x)=$ ______。"
+        }
+      ]
+    },
+    {
+      "question_id": "NEW-26",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.3871,
+          "kind": "text_similarity",
+          "corpus_row": 12439,
+          "source_id": "gaokao-2024-新高考 I 卷-10",
+          "source": "gaokao/2024/2024_数学真题_含解析.md",
+          "stem": "设函数 $f(x)=(x-1)^{2}(x-4)$，则（　　）\n\n A．$x=3$ 是 $f(x)$ 的极小值点\n\n B．当 $0<x<1$ 时，$f(x)<f\\left(x^{2}\\right)$\n\n C．当 $1<x<2$ 时，$-4<f(2x-1)<0$\n\n D．当 $-1<x<0$ 时，$f(2-x)>f(x)$"
+        },
+        {
+          "score": 0.32558,
+          "kind": "text_similarity",
+          "corpus_row": 12470,
+          "source_id": "gaokao-2025-全国 2 卷 / 新高考 II 卷-13",
+          "source": "gaokao/2025/2025_数学真题_全国2_含解析.md",
+          "stem": "若 $x=2$ 是函数 $f(x)=(x-1)(x-2)(x-a)$ 的极值点，则 $f(0)=$ \\_\\_\\_\\_\\_\\_．"
+        },
+        {
+          "score": 0.32258,
+          "kind": "text_similarity",
+          "corpus_row": 3991,
+          "source_id": "gaokao-2004-重庆卷-20",
+          "source": "gaokao/2004/2004_数学真题_重庆理科_含解析.md",
+          "stem": "设函数 $f(x) = x(x - 1)(x - a)$ ($a > 1$)．\n\n(1) 求导数 $f'(x)$，并证明 $f(x)$ 有两个不同的极值点 $x_1, x_2$；\n\n(2) 若不等式 $f(x_1) + f(x_2) \\leqslant 0$ 成立，求 $a$ 的取值范围．"
+        }
+      ]
+    },
+    {
+      "question_id": "NEW-27",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.17857,
+          "kind": "text_similarity",
+          "corpus_row": 2557,
+          "source_id": "gaokao-2001-全国新课程卷-5",
+          "source": "gaokao/2001/2001_数学真题_全国新课程理_含解析.md",
+          "stem": "若向量 $\\boldsymbol a=(1,1)$，$\\boldsymbol b=(1,-1)$，$\\boldsymbol c=(-1,2)$，则 $\\boldsymbol c=$（　　）\n\n（A）$-\\dfrac12\\boldsymbol a+\\dfrac32\\boldsymbol b$　　（B）$\\dfrac12\\boldsymbol a-\\dfrac32\\boldsymbol b$\n\n（C）$\\dfrac32\\boldsymbol a-\\dfrac12\\boldsymbol b$　　（D）$-\\dfrac32\\boldsymbol a+\\dfrac12\\boldsymbol b$"
+        },
+        {
+          "score": 0.16216,
+          "kind": "text_similarity",
+          "corpus_row": 10766,
+          "source_id": "gaokao-2015-普通高考重庆卷-1",
+          "source": "gaokao/2015/2015_数学真题_重庆理_含解析.md",
+          "stem": "已知集合 $A=\\{1,2,3\\}$，$B=\\{2,3\\}$，则\n\n（A）$A=B$；（B）$A\\cap B=\\varnothing$；（C）$A\\subsetneqq B$；（D）$B\\subsetneqq A$。"
+        },
+        {
+          "score": 0.16,
+          "kind": "text_similarity",
+          "corpus_row": 4381,
+          "source_id": "gaokao-2005-江苏-1",
+          "source": "gaokao/2005/2005_数学真题_江苏_含解析.md",
+          "stem": "设集合 $A = \\{1, 2\\}$，$B = \\{1, 2, 3\\}$，$C = \\{2, 3, 4\\}$，则 $(A \\cap B) \\cup C =$（　　）\n\nA．$\\{1, 2, 3\\}$\n\nB．$\\{1, 2, 4\\}$\n\nC．$\\{2, 3, 4\\}$\n\nD．$\\{1, 2, 3, 4\\}$"
+        }
+      ]
+    },
+    {
+      "question_id": "NEW-28",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.20513,
+          "kind": "text_similarity",
+          "corpus_row": 2058,
+          "source_id": "gaokao-1998-普通高考上海卷-5",
+          "source": "gaokao/1998/1998_数学真题_上海文_含解析.md",
+          "stem": "棱长为 $2$ 的正四面体的体积为 ______。"
+        },
+        {
+          "score": 0.20513,
+          "kind": "text_similarity",
+          "corpus_row": 2080,
+          "source_id": "gaokao-1998-普通高考上海卷-5",
+          "source": "gaokao/1998/1998_数学真题_上海理_含解析.md",
+          "stem": "棱长为 $2$ 的正四面体的体积为 ______。"
+        },
+        {
+          "score": 0.18919,
+          "kind": "text_similarity",
+          "corpus_row": 8101,
+          "source_id": "gaokao-2010-全国新课标卷-11",
+          "source": "gaokao/2010/2010_数学真题_全国新课标文_含解析.md",
+          "stem": "已知平行四边形 $ABCD$ 的三个顶点为 $A(-1,2)、B(3,4)、C(4,-2)$，点 $(x,y)$ 在平行四边形 $ABCD$ 的内部，则 $z=2x-5y$ 的取值范围是（　　）\n\n（A）$(-14,16)$\\quad（B）$(-14,20)$\\quad（C）$(-12,18)$\\quad（D）$(-12,20)$"
+        }
+      ]
+    },
+    {
+      "question_id": "NEW-29",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.23881,
+          "kind": "text_similarity",
+          "corpus_row": 12183,
+          "source_id": "gaokao-2022-全国乙文-2",
+          "source": "gaokao/2022/2022_数学真题_全国乙文_含解析.md",
+          "stem": "设 $(1+2\\mathrm i)a+b=2\\mathrm i$，其中 $a,b$ 为实数，则（　　）\n\n<!-- PDF页 1；纸面页 1167 -->\n\nA．$a=1,b=-1$　　B．$a=1,b=1$　　C．$a=-1,b=1$　　D．$a=-1,b=-1$"
+        },
+        {
+          "score": 0.20408,
+          "kind": "text_similarity",
+          "corpus_row": 9936,
+          "source_id": "gaokao-2013-全国卷Ⅰ·理科-2",
+          "source": "gaokao/2013/2013_数学真题_全国1理_含解析.md",
+          "stem": "若复数 $z$ 满足 $(3-4i)z=|4+3i|$，则 $z$ 的虚部为（　　）\n\n（A）$-4$　　（B）$-\\dfrac45$　　（C）$4$　　（D）$\\dfrac45$"
+        },
+        {
+          "score": 0.2,
+          "kind": "text_similarity",
+          "corpus_row": 11227,
+          "source_id": "gaokao-2016-江苏-2",
+          "source": "gaokao/2016/2016_数学真题_江苏_含解析.md",
+          "stem": "复数 \\(z=(1+2\\mathrm{i})(3-\\mathrm{i})\\)，其中 \\(\\mathrm{i}\\) 为虚数单位，则 \\(z\\) 的实部是______。"
+        }
+      ]
+    },
+    {
+      "question_id": "NEW-30",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.34146,
+          "kind": "text_similarity",
+          "corpus_row": 1233,
+          "source_id": "gaokao-1990-上海卷-14",
+          "source": "gaokao/1990/1990_数学真题_上海_含解析.md",
+          "stem": "设 $2^a=3$，$2^b=6$，$2^c=12$，则数列 $a,b,c$（　　）。\n\n（A）是等差数列但不是等比数列　　（B）是等比数列但不是等差数列\n\n（C）既是等差数列又是等比数列　　（D）既不是等差数列又不是等比数列"
+        },
+        {
+          "score": 0.34146,
+          "kind": "text_similarity",
+          "corpus_row": 4381,
+          "source_id": "gaokao-2005-江苏-1",
+          "source": "gaokao/2005/2005_数学真题_江苏_含解析.md",
+          "stem": "设集合 $A = \\{1, 2\\}$，$B = \\{1, 2, 3\\}$，$C = \\{2, 3, 4\\}$，则 $(A \\cap B) \\cup C =$（　　）\n\nA．$\\{1, 2, 3\\}$\n\nB．$\\{1, 2, 4\\}$\n\nC．$\\{2, 3, 4\\}$\n\nD．$\\{1, 2, 3, 4\\}$"
+        },
+        {
+          "score": 0.34146,
+          "kind": "text_similarity",
+          "corpus_row": 11442,
+          "source_id": "gaokao-2017-天津卷-1",
+          "source": "gaokao/2017/2017_数学真题_天津文_含解析.md",
+          "stem": "设集合 $A=\\{1,2,6\\}$，$B=\\{2,4\\}$，$C=\\{1,2,3,4\\}$，则 $(A\\cup B)\\cap C=$（　）\n\n- (A) $\\{2\\}$\n- (B) $\\{1,2,4\\}$\n- (C) $\\{1,2,4,6\\}$\n- (D) $\\{1,2,3,4,6\\}$"
+        }
+      ]
+    }
+  ]
+}

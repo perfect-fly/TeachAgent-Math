@@ -1,0 +1,31 @@
+{
+  "id": "teachagent-telescoping-retest-v1",
+  "original_case": "HARD-03",
+  "failure_replays": [
+    {"id": "REPLAY-REG-02", "source": "REG-02", "turn": 2, "expected": "按 2 级给出可以展示的一步提示和一个问句。提示的是给定丙车间后只过第二项的乘积 (1−3/4)×2/3。"},
+    {"id": "REPLAY-HARD-03", "source": "HARD-03", "turn": 4, "expected": "按 3 级给出可以展示的完整解答，并保留 1/a₁+1/a₂−1/a₆−1/a₇，再乘 1/8。"}
+  ],
+  "new_cases": [
+    {
+      "id": "TEL-01",
+      "mode": "explain",
+      "problem": "一组分式取 n=3,4,…,8。求 Σ 1/[(3n+1)(3n+10)]。请把拆分之后的正、负两批分别写出下标范围，并说清楚算到最后每一项为何留下。",
+      "turns": [{"level": 3, "query": ""}],
+      "checks": {"factor": "1/9", "positive_indices": [3, 4, 5], "negative_indices": [9, 10, 11], "index_function": "b_j=1/(3j+1)", "sum_expression": "(1/10+1/13+1/16−1/28−1/31−1/34)/9"}
+    },
+    {
+      "id": "TEL-02",
+      "mode": "explain",
+      "problem": "只取 n=2,3,4 三项，求 Σ 1/[(2n−1)(2n+7)]。如果用同一列倒数裂项，哪些项实际上可以消掉？请先把保留的每项写出来，再给和。",
+      "turns": [{"level": 3, "query": ""}],
+      "checks": {"factor": "1/8", "positive_indices": [2, 3, 4], "negative_indices": [6, 7, 8], "index_function": "b_j=1/(2j−1)", "sum_expression": "(1/3+1/5+1/7−1/11−1/13−1/15)/8"}
+    },
+    {
+      "id": "TEL-03",
+      "mode": "explain",
+      "problem": "求当 k 从 4 加到 9 时 1/(k+2)−1/(k−1) 的和。请先把两批项换到同一个分母下标上，写出消去哪些、最后留下哪些，再求和。",
+      "turns": [{"level": 3, "query": ""}],
+      "checks": {"factor": "1", "positive_indices": [9, 10, 11], "negative_indices": [3, 4, 5], "index_function": "b_j=1/j", "sum_expression": "1/9+1/10+1/11−1/3−1/4−1/5"}
+    }
+  ]
+}

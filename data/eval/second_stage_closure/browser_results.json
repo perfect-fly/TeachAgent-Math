@@ -1,0 +1,206 @@
+{
+  "mathjax": "3.2.2",
+  "results": [
+    {
+      "id": "O-LC-01",
+      "formulas": 38,
+      "fractions": [
+        "1/5",
+        "3/2",
+        "1/2",
+        "12/9",
+        "4/3",
+        "60/3",
+        "64/3"
+      ],
+      "math_errors": 0,
+      "bare_command_visible": false,
+      "rendering_ok": true,
+      "missing_expected_fractions": [],
+      "missing_expected_text": [],
+      "expected_fractions_in_plain_text": [],
+      "missing_step_text": [],
+      "mismatched_citations": [],
+      "missing_expected_math": [],
+      "unexpected_sidebar_text": [],
+      "passed": true
+    },
+    {
+      "id": "O-LC-02",
+      "formulas": 19,
+      "fractions": [
+        "1/2"
+      ],
+      "math_errors": 0,
+      "bare_command_visible": false,
+      "rendering_ok": true,
+      "missing_expected_fractions": [],
+      "missing_expected_text": [],
+      "expected_fractions_in_plain_text": [],
+      "missing_step_text": [],
+      "mismatched_citations": [],
+      "missing_expected_math": [],
+      "unexpected_sidebar_text": [],
+      "passed": true
+    },
+    {
+      "id": "O-XD-01",
+      "formulas": 20,
+      "fractions": [
+        "4/6",
+        "2/3",
+        "10/3"
+      ],
+      "math_errors": 0,
+      "bare_command_visible": false,
+      "rendering_ok": true,
+      "missing_expected_fractions": [],
+      "missing_expected_text": [],
+      "expected_fractions_in_plain_text": [],
+      "mismatched_citations": [],
+      "missing_expected_math": [],
+      "passed": true
+    },
+    {
+      "id": "O-XD-03",
+      "formulas": 17,
+      "fractions": [],
+      "math_errors": 0,
+      "bare_command_visible": false,
+      "rendering_ok": true,
+      "missing_expected_fractions": [],
+      "missing_expected_text": [],
+      "expected_fractions_in_plain_text": [],
+      "mismatched_citations": [],
+      "missing_expected_math": [],
+      "passed": true
+    },
+    {
+      "id": "O-RH-03",
+      "formulas": 8,
+      "fractions": [],
+      "math_errors": 0,
+      "bare_command_visible": false,
+      "rendering_ok": true,
+      "missing_expected_fractions": [],
+      "missing_expected_text": [],
+      "expected_fractions_in_plain_text": [],
+      "mismatched_citations": [],
+      "missing_expected_math": [],
+      "passed": true
+    },
+    {
+      "id": "O-LC-01-bare-steps",
+      "formulas": 11,
+      "fractions": [
+        "12/9",
+        "4/3",
+        "64/3"
+      ],
+      "math_errors": 0,
+      "bare_command_visible": false,
+      "rendering_ok": true,
+      "missing_expected_fractions": [],
+      "missing_expected_text": [],
+      "expected_fractions_in_plain_text": [],
+      "missing_step_text": [],
+      "unexpected_sidebar_text": [],
+      "passed": true
+    },
+    {
+      "id": "O-LC-02-bare-steps",
+      "formulas": 40,
+      "fractions": [
+        "1/2"
+      ],
+      "math_errors": 0,
+      "bare_command_visible": false,
+      "rendering_ok": true,
+      "missing_expected_fractions": [],
+      "missing_expected_text": [],
+      "expected_fractions_in_plain_text": [],
+      "missing_step_text": [],
+      "missing_expected_math": [],
+      "unexpected_sidebar_text": [],
+      "passed": true
+    },
+    {
+      "id": "O-LC-01-actual",
+      "formulas": 38,
+      "fractions": [
+        "1/5",
+        "3/2",
+        "1/2",
+        "12/9",
+        "4/3",
+        "60/3",
+        "64/3"
+      ],
+      "math_errors": 0,
+      "bare_command_visible": false,
+      "rendering_ok": true,
+      "missing_expected_fractions": [],
+      "missing_expected_text": [],
+      "expected_fractions_in_plain_text": [],
+      "missing_step_text": [],
+      "unexpected_sidebar_text": [],
+      "passed": true
+    },
+    {
+      "id": "O-LC-02-actual",
+      "formulas": 54,
+      "fractions": [
+        "17/2",
+        "1/2",
+        "2/2",
+        "8/2",
+        "27/2"
+      ],
+      "math_errors": 0,
+      "bare_command_visible": false,
+      "rendering_ok": true,
+      "missing_expected_fractions": [],
+      "missing_expected_text": [],
+      "expected_fractions_in_plain_text": [],
+      "missing_step_text": [],
+      "missing_expected_math": [],
+      "unexpected_sidebar_text": [],
+      "passed": true
+    },
+    {
+      "id": "O-XD-02-actual",
+      "formulas": 16,
+      "fractions": [
+        "21/9",
+        "7/3",
+        "7/24"
+      ],
+      "math_errors": 0,
+      "bare_command_visible": false,
+      "rendering_ok": true,
+      "missing_expected_fractions": [],
+      "missing_expected_text": [],
+      "expected_fractions_in_plain_text": [],
+      "mismatched_citations": [],
+      "missing_expected_math": [],
+      "passed": true
+    },
+    {
+      "id": "O-RW-03-actual",
+      "formulas": 48,
+      "fractions": [
+        "1/2",
+        "1/4"
+      ],
+      "math_errors": 0,
+      "bare_command_visible": false,
+      "rendering_ok": true,
+      "missing_expected_fractions": [],
+      "missing_expected_text": [],
+      "expected_fractions_in_plain_text": [],
+      "mismatched_citations": [],
+      "missing_expected_math": [],
+      "passed": true
+    }
+  ]
+}

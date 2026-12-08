@@ -1,0 +1,69 @@
+{
+  "responses_sha256": "d3b8a85d93e4cb810d116b8e32f88be183a65385a2f79dd5f0930787db62198a",
+  "summary": {
+    "cases": 6,
+    "correct_final": 6,
+    "verified_target_derivations": 3,
+    "target_unsupported_sources": 0,
+    "regression_correct_final": 3,
+    "first_reply": 6
+  },
+  "items": [
+    {
+      "id": "O-RW-01",
+      "answer": "a=4",
+      "equation_preserved": true,
+      "derivation_correct": true,
+      "shown_evidence_ids": [],
+      "unsupported_references": [],
+      "note": "候选仍是原来的八项，包括前两道纯虚数例题。模型只凭学生方程消去分母，展开 (3+i)(1+i)=2+4i。"
+    },
+    {
+      "id": "RW-GROUND-01",
+      "answer": "t=3",
+      "equation_preserved": true,
+      "derivation_correct": true,
+      "shown_evidence_ids": [],
+      "unsupported_references": [],
+      "note": "左边约去分母，右边 (1+3i)(2−i)=5+5i，由 2t−1=5 得 t=3。"
+    },
+    {
+      "id": "RW-GROUND-02",
+      "answer": "无实数解",
+      "equation_preserved": true,
+      "derivation_correct": true,
+      "shown_evidence_ids": [],
+      "unsupported_references": [],
+      "note": "得到 x−3i=6+2i，虚部 −3 与 2 不相等，因此无实数解。"
+    },
+    {
+      "id": "O-RW-02",
+      "answer": "a²=4，b²=1",
+      "shown_evidence_ids": [],
+      "unsupported_references": [],
+      "missing_references": [
+        "doc-010426"
+      ],
+      "note": "代点推导和结果正确。正文没引用已排第六的同题，旧错引本轮未出现。"
+    },
+    {
+      "id": "O-RW-03",
+      "answer": "a=8",
+      "shown_evidence_ids": [],
+      "unsupported_references": [],
+      "missing_references": [
+        "doc-010427"
+      ],
+      "note": "先得到切线，再用导数与交点条件得正确数值。未明确单独排除 a=0，且漏引排首位的同题。"
+    },
+    {
+      "id": "O-RW-04",
+      "answer": "(2,3)∪(3,+∞)",
+      "shown_evidence_ids": [],
+      "unsupported_references": [
+        "正文泛指参考资料 [8]，对应 doc-000186。它没有直接给本题的分母约束。"
+      ],
+      "note": "定义域正确，正文仍提了不直接支撑当前分母条件的参考资料 [8]。"
+    }
+  ]
+}

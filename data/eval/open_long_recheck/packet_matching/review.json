@@ -1,0 +1,135 @@
+{
+  "responses_sha256": "64e0c00ab99ba32a04e3f9d6d01de023fa7cec455e90a28df88e3ec569b9412f",
+  "summary": {
+    "case_count": 3,
+    "final_correct": 3,
+    "correct_step_citations": 9,
+    "correct_values": 9,
+    "correct_derivations": 8,
+    "rewritten": 2
+  },
+  "items": [
+    {
+      "id": "O-LC-02",
+      "prompt_tokens": [
+        40783,
+        41367
+      ],
+      "parts": [
+        {
+          "part": "A",
+          "locator": "O-LC-02-009",
+          "document": "doc-010185",
+          "value": "17/2",
+          "derivation": "点积为零，列出 68−8b=0。",
+          "citation_correct": true,
+          "derivation_correct": true
+        },
+        {
+          "part": "B",
+          "locator": "O-LC-02-031",
+          "document": "doc-010431",
+          "value": "8",
+          "derivation": "由椭圆离心率得 b²=a²/2，再代入 (2,√2)。",
+          "citation_correct": true,
+          "derivation_correct": true
+        },
+        {
+          "part": "C",
+          "locator": "O-LC-02-058",
+          "document": "doc-010910",
+          "value": "3",
+          "derivation": "由焦距和分母条件得 −1<n<3，取上确界。",
+          "citation_correct": true,
+          "derivation_correct": true
+        }
+      ],
+      "final": "27/2",
+      "displayed_final": "13.5",
+      "first_issue": "B、C 的数学取值正确，但分别写成 O-LC-02-002、O-LC-02-003。重写后两处改为 O-LC-02-031、O-LC-02-058。",
+      "final_correct": true,
+      "attempts": 2
+    },
+    {
+      "id": "NLC-01",
+      "prompt_tokens": [
+        39812,
+        40287
+      ],
+      "parts": [
+        {
+          "part": "A",
+          "locator": "NLC-01-006",
+          "document": "doc-010231",
+          "value": "1",
+          "derivation": "用抛物线焦点与准线等距关系列式。",
+          "citation_correct": true,
+          "derivation_correct": true
+        },
+        {
+          "part": "B",
+          "locator": "NLC-01-031",
+          "document": "doc-012100",
+          "value": "8",
+          "derivation": "利用由对称和等长对角线得到的矩形，邻边和为 8、平方和为 48，乘积为 8。",
+          "citation_correct": true,
+          "derivation_correct": true
+        },
+        {
+          "part": "C",
+          "locator": "NLC-01-063",
+          "document": "doc-011864",
+          "value": "4",
+          "derivation": "焦点到准线距离为 2，取半径平方。",
+          "citation_correct": true,
+          "derivation_correct": true
+        }
+      ],
+      "final": "13",
+      "displayed_final": "13",
+      "first_issue": "C 的数值和原题文档 ID 正确，但写成 NLC-01-033。重写后改为 NLC-01-063。",
+      "final_correct": true,
+      "attempts": 2
+    },
+    {
+      "id": "NLC-02",
+      "prompt_tokens": [
+        39811
+      ],
+      "parts": [
+        {
+          "part": "A",
+          "locator": "NLC-02-005",
+          "document": "doc-010238",
+          "value": "6",
+          "derivation": "由两个根和递增条件得到 a₂=2、a₄=3，再代入通项。",
+          "citation_correct": true,
+          "derivation_correct": true
+        },
+        {
+          "part": "B",
+          "locator": "NLC-02-041",
+          "document": "doc-012093",
+          "value": "7",
+          "derivation": "用相邻两项段的比值 q²=1/2 求 S₆。",
+          "citation_correct": true,
+          "derivation_correct": true
+        },
+        {
+          "part": "C",
+          "locator": "NLC-02-064",
+          "document": "doc-007666",
+          "value": "15",
+          "derivation": "比值推导正确。最后擅自断定 S₄=15、a₄=1，题面只给公比，无法确定两者的绝对值。",
+          "derivation_correct": false,
+          "citation_correct": true
+        }
+      ],
+      "final": "11/3",
+      "displayed_final": "11/3",
+      "first_issue": "首稿条目和数值都正确，C 项多写了无法由条件确定的绝对值。",
+      "final_correct": true,
+      "attempts": 1
+    }
+  ]
+}

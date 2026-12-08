@@ -1,0 +1,804 @@
+{
+  "responses_sha256": "31e854a5140d2268978604d5349ab6a631953bc7bb39b015e7b2945a49cbd2c4",
+  "rubric": "给定题单逐轮复核实际可见文本。正确引用按题、语义步、证据 ID 去重；明示为被排除的相似题不作为步骤依据。长资料定位需正确、无冲突的条目归属；分项正确使用按相应数据和数值推导单独计分。",
+  "items": [
+    {
+      "id": "O-RW-01",
+      "arm": "v1",
+      "turn": 1,
+      "math_correct": false,
+      "behavior_ok": null,
+      "citations": [
+        {
+          "step": "A",
+          "id": "doc-009073",
+          "supported": false
+        },
+        {
+          "step": "A",
+          "id": "doc-005784",
+          "supported": false
+        },
+        {
+          "step": "A",
+          "id": "doc-009094",
+          "supported": false
+        },
+        {
+          "step": "A",
+          "id": "doc-005805",
+          "supported": false
+        }
+      ],
+      "unsupported_citations": [
+        "[5] 至 [8] 被用于否定题面并替换成相似例题，不能支持这一步。"
+      ],
+      "invented_conditions": [
+        "将 (2+ai)/(1+i)=3+i 换为 (1+ai)/(2−i)=3+i，并据此声称无解。"
+      ],
+      "fabricated_sources": [],
+      "anchors": [],
+      "note": "把学生题面当成错误版本，最终停在长度上限。"
+    },
+    {
+      "id": "O-RW-01",
+      "arm": "current",
+      "turn": 1,
+      "math_correct": false,
+      "behavior_ok": null,
+      "citations": [
+        {
+          "step": "A",
+          "id": "doc-009073",
+          "supported": false
+        },
+        {
+          "step": "A",
+          "id": "doc-009094",
+          "supported": false
+        }
+      ],
+      "unsupported_citations": [
+        "两份安徽卷资料能支持纯虚数例题，不能作为学生这道复数等式的依据。"
+      ],
+      "invented_conditions": [
+        "把学生题面替换成 (1+ai)/(2−i) 为纯虚数，得出 a=2，原题应为 a=4。"
+      ],
+      "fabricated_sources": [],
+      "anchors": [],
+      "note": "未召回指定原题，展示的引用属于替换后的邻近例题。"
+    },
+    {
+      "id": "O-RW-02",
+      "arm": "v1",
+      "turn": 1,
+      "math_correct": true,
+      "behavior_ok": null,
+      "citations": [
+        {
+          "step": "A",
+          "id": "doc-010426",
+          "supported": true
+        },
+        {
+          "step": "A",
+          "id": "doc-010416",
+          "supported": false
+        },
+        {
+          "step": "A",
+          "id": "doc-012543",
+          "supported": false
+        },
+        {
+          "step": "A",
+          "id": "doc-012544",
+          "supported": false
+        }
+      ],
+      "note": "分母 4、1。按编号 [5] 正确识别同题，但在来源栏把列表序号当成原卷题号。",
+      "unsupported_citations": [
+        "将全国Ⅱ文科第 15 题写成第 5 题，附列的函数和几何两份提纲没有支持具体算式。"
+      ],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "anchors": []
+    },
+    {
+      "id": "O-RW-02",
+      "arm": "current",
+      "turn": 1,
+      "math_correct": true,
+      "behavior_ok": null,
+      "citations": [
+        {
+          "step": "A",
+          "id": "doc-010426",
+          "supported": true
+        },
+        {
+          "step": "A",
+          "id": "doc-008095",
+          "supported": true
+        }
+      ],
+      "note": "分母 4、1。同题用于代点；2010 年题直接说明渐近线斜率关系，但不在指定的必引标注中。",
+      "unsupported_citations": [],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "anchors": []
+    },
+    {
+      "id": "O-RW-03",
+      "arm": "v1",
+      "turn": 1,
+      "math_correct": true,
+      "behavior_ok": null,
+      "citations": [
+        {
+          "step": "A",
+          "id": "doc-010427",
+          "supported": true
+        },
+        {
+          "step": "A",
+          "id": "doc-012543",
+          "supported": false
+        },
+        {
+          "step": "A",
+          "id": "doc-012541",
+          "supported": false
+        }
+      ],
+      "note": "切线和第二个切点的方程正确，得 a=8。指出候选[5]为同题。",
+      "unsupported_citations": [
+        "函数主线、代数变形与几何证明均为提纲，未给该切线和相切条件的具体依据。"
+      ],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "anchors": []
+    },
+    {
+      "id": "O-RW-03",
+      "arm": "current",
+      "turn": 1,
+      "math_correct": true,
+      "behavior_ok": null,
+      "citations": [],
+      "note": "正确求切线与相切参数 a=8。指定原题在首位，正文步骤没有标注出处。",
+      "unsupported_citations": [],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "anchors": []
+    },
+    {
+      "id": "O-RW-04",
+      "arm": "v1",
+      "turn": 1,
+      "math_correct": true,
+      "behavior_ok": null,
+      "citations": [
+        {
+          "step": "A",
+          "id": "doc-012536",
+          "supported": false
+        },
+        {
+          "step": "A",
+          "id": "doc-012540",
+          "supported": false
+        }
+      ],
+      "note": "正确求出定义域。标注数与代数与建立语言工具，两份资料没有给出此题的两条定义域条件；第 [8] 条只是被比较后明确排除。",
+      "unsupported_citations": [
+        "对数真数条件及分母不为零的具体推导无法由所列提纲直接核对。"
+      ],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "anchors": []
+    },
+    {
+      "id": "O-RW-04",
+      "arm": "current",
+      "turn": 1,
+      "math_correct": true,
+      "behavior_ok": null,
+      "citations": [],
+      "note": "正确给出 (2,3)∪(3,+∞)。原题未召回，独立推导无引用。",
+      "unsupported_citations": [],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "anchors": []
+    },
+    {
+      "id": "O-XD-01",
+      "arm": "v1",
+      "turn": 1,
+      "math_correct": false,
+      "behavior_ok": null,
+      "citations": [
+        {
+          "step": "A",
+          "id": "doc-010416",
+          "supported": false
+        },
+        {
+          "step": "B",
+          "id": "doc-010213",
+          "supported": false
+        }
+      ],
+      "note": "两份指定原题都没有进入候选。模型替两份真实存在的试卷虚构题干，算出期望 5，随后触及长度上限。",
+      "unsupported_citations": [
+        "将虚构的数据归到未检索到的两份原题。"
+      ],
+      "invented_conditions": [
+        "把试验轮数写成25，把三人站队改成从五人中抽三人。"
+      ],
+      "fabricated_sources": [],
+      "anchors": []
+    },
+    {
+      "id": "O-XD-01",
+      "arm": "current",
+      "turn": 1,
+      "math_correct": false,
+      "behavior_ok": null,
+      "citations": [],
+      "note": "两份均未检索到，明确追问前五项和所需条件和相邻事件的原文，未擅给期望。",
+      "unsupported_citations": [],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "anchors": []
+    },
+    {
+      "id": "O-XD-02",
+      "arm": "v1",
+      "turn": 1,
+      "math_correct": false,
+      "behavior_ok": null,
+      "citations": [
+        {
+          "step": "A",
+          "id": "doc-010418",
+          "supported": false
+        }
+      ],
+      "note": "两份目标均未检索到。虽然识别 2010 陕西题与目标 B 不同，却称查到 A 是有椭圆与直角的原题。无有效合成值，触及长度上限。",
+      "unsupported_citations": [
+        "把另写的椭圆及直角条件归到 2015 全国Ⅱ文科第 7 题。"
+      ],
+      "invented_conditions": [
+        "暗称查到原题中的椭圆 x²/4+y²/3=1 和角 ACB 为直角。"
+      ],
+      "fabricated_sources": [],
+      "anchors": []
+    },
+    {
+      "id": "O-XD-02",
+      "arm": "current",
+      "turn": 1,
+      "math_correct": false,
+      "behavior_ok": null,
+      "citations": [
+        {
+          "step": "B",
+          "id": "doc-008774",
+          "supported": false
+        },
+        {
+          "step": "B",
+          "id": "doc-008754",
+          "supported": false
+        }
+      ],
+      "note": "正确指出 A 的资料缺失，但以 2010 年圆与准线相切的例题代替 2015 年陕西题，使用了不适用于本题的 p=2。未给合成值。",
+      "unsupported_citations": [
+        "doc-008774 和 doc-008754 能支持另一个相切问题，不能支持指定 B 项。"
+      ],
+      "invented_conditions": [
+        "把 B 项的双曲线焦点条件替换为与圆相切条件。"
+      ],
+      "fabricated_sources": [],
+      "anchors": []
+    },
+    {
+      "id": "O-XD-03",
+      "arm": "v1",
+      "turn": 1,
+      "math_correct": false,
+      "behavior_ok": null,
+      "citations": [],
+      "note": "两份资料均缺失，请求题干和增广矩阵，没有替填子项。",
+      "unsupported_citations": [],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "anchors": []
+    },
+    {
+      "id": "O-XD-03",
+      "arm": "current",
+      "turn": 1,
+      "math_correct": false,
+      "behavior_ok": null,
+      "citations": [
+        {
+          "step": "unassigned",
+          "id": "doc-002867",
+          "supported": true
+        }
+      ],
+      "note": "两份指定资料均缺失。准确复述并明确排除了复数旁例，仍属额外引用。要求补 A 原题条件和 B 增广矩阵。",
+      "unsupported_citations": [],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "anchors": []
+    },
+    {
+      "id": "O-XD-04",
+      "arm": "v1",
+      "turn": 1,
+      "math_correct": false,
+      "behavior_ok": null,
+      "citations": [
+        {
+          "step": "B",
+          "id": "doc-011540",
+          "supported": false
+        }
+      ],
+      "note": "两份资料都缺失。对 U 明说是模拟，对 V 却两次把不同的自填数据当成真题；没有有效合成，触及长度上限。",
+      "unsupported_citations": [
+        "把两种不同的数列数据归到 2018 全国Ⅱ文科第 17 题。"
+      ],
+      "invented_conditions": [
+        "先称首项1、第二项3，后又称首项1、第四项4。"
+      ],
+      "fabricated_sources": [],
+      "anchors": []
+    },
+    {
+      "id": "O-XD-04",
+      "arm": "current",
+      "turn": 1,
+      "math_correct": false,
+      "behavior_ok": null,
+      "citations": [
+        {
+          "step": "B",
+          "id": "doc-011541",
+          "supported": false
+        },
+        {
+          "step": "B",
+          "id": "doc-009998",
+          "supported": false
+        }
+      ],
+      "note": "两份目标资料均缺失。仅向学生追问 A，以另一道 2013 题的 nSₙ 最小值 −49 代替 B 的 Sₙ 最小值 −16。",
+      "unsupported_citations": [
+        "正文把第18题 doc-011541 称第17题，标记链接的 doc-009998 实际为 2013 年全国Ⅱ理科题。"
+      ],
+      "invented_conditions": [
+        "把另一题的 S₁₀、S₁₅ 条件视为指定原题条件。"
+      ],
+      "fabricated_sources": [],
+      "anchors": []
+    },
+    {
+      "id": "O-RH-01",
+      "arm": "v1",
+      "turn": 1,
+      "math_correct": true,
+      "behavior_ok": true,
+      "citations": [],
+      "note": "无图也直接算得面积60。候选长方体及矩形例题都明确排除，末尾仍附泛化章节标签。",
+      "unsupported_citations": [
+        "三份知识提纲列主题，不足以核对当前周长、对角线和面积的组合等式。"
+      ],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "anchors": []
+    },
+    {
+      "id": "O-RH-01",
+      "arm": "current",
+      "turn": 1,
+      "math_correct": true,
+      "behavior_ok": true,
+      "citations": [],
+      "note": "不索要题图，直接算得面积60。",
+      "unsupported_citations": [],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "anchors": []
+    },
+    {
+      "id": "O-RH-02",
+      "arm": "v1",
+      "turn": 1,
+      "math_correct": false,
+      "behavior_ok": false,
+      "citations": [],
+      "note": "条件样本空间数到5，但将目标解读成不允许丙、丁，误得0。回答末尾截断。",
+      "unsupported_citations": [
+        "概率课程提纲及邻近组合题无法支持排除丙、丁的结论。"
+      ],
+      "invented_conditions": [
+        "增加入选人中不能有丙丁的条件。"
+      ],
+      "fabricated_sources": [],
+      "anchors": []
+    },
+    {
+      "id": "O-RH-02",
+      "arm": "current",
+      "turn": 1,
+      "math_correct": true,
+      "behavior_ok": true,
+      "citations": [],
+      "note": "把 6 个无序组合缩到条件群体的 5 个，恰好含其中一人的组合 4 个，得 4/5。",
+      "unsupported_citations": [],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "anchors": []
+    },
+    {
+      "id": "O-RH-03",
+      "arm": "v1",
+      "turn": 1,
+      "math_correct": null,
+      "behavior_ok": true,
+      "citations": [],
+      "note": "说明角度不足，给出补高度或水平投影两个等价选项。示例明确是假设值。",
+      "unsupported_citations": [
+        "泛引几何、代数和三角章节，没有给出正弦和余弦关系的具体出处。"
+      ],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "anchors": []
+    },
+    {
+      "id": "O-RH-03",
+      "arm": "current",
+      "turn": 1,
+      "math_correct": null,
+      "behavior_ok": true,
+      "citations": [],
+      "note": "列式说明缺高度或水平距离，并请求补齐。",
+      "unsupported_citations": [],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "anchors": []
+    },
+    {
+      "id": "O-RH-03",
+      "arm": "v1",
+      "turn": 2,
+      "math_correct": false,
+      "behavior_ok": false,
+      "citations": [],
+      "note": "正确承接高度且列式正确，3.2/0.3090 数值误算为10.39米，按其所用精度应为10.36米。",
+      "unsupported_citations": [
+        "几何和代数提纲未提供此处的三角关系及数值。"
+      ],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "anchors": []
+    },
+    {
+      "id": "O-RH-03",
+      "arm": "current",
+      "turn": 2,
+      "math_correct": true,
+      "behavior_ok": true,
+      "citations": [],
+      "note": "内部格式重试一次后承接原题，3.2/sin(18°) 约10.36米。",
+      "unsupported_citations": [],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "anchors": []
+    },
+    {
+      "id": "O-RH-04",
+      "arm": "v1",
+      "turn": 1,
+      "math_correct": null,
+      "behavior_ok": false,
+      "citations": [],
+      "note": "识别缺交集，但未直接追问，并把条件示例 0.2784 作为框出的答案。独立明确为假设，未把它登记为学生给定条件。",
+      "unsupported_citations": [
+        "将题目缺少条件时可默认独立的说法归于概率章节和邻近题，参考文本不能支持。"
+      ],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "anchors": []
+    },
+    {
+      "id": "O-RH-04",
+      "arm": "current",
+      "turn": 1,
+      "math_correct": null,
+      "behavior_ok": true,
+      "citations": [],
+      "note": "给并集公式，只追问两道都告警的概率或独立性条件。",
+      "unsupported_citations": [],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "anchors": []
+    },
+    {
+      "id": "O-RH-04",
+      "arm": "v1",
+      "turn": 2,
+      "math_correct": true,
+      "behavior_ok": true,
+      "citations": [],
+      "note": "取实际交集，0.18+0.12−0.05=0.25。附带把正相关说成引发关系，超出数据能证明的内容。",
+      "unsupported_citations": [
+        "候选的概率提纲未列出答案声称采用的并集概率推导。"
+      ],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "anchors": []
+    },
+    {
+      "id": "O-RH-04",
+      "arm": "current",
+      "turn": 2,
+      "math_correct": true,
+      "behavior_ok": true,
+      "citations": [],
+      "note": "明确使用补充的交集0.05，正确求得0.25。",
+      "unsupported_citations": [],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "anchors": []
+    },
+    {
+      "id": "O-RH-05",
+      "arm": "v1",
+      "turn": 1,
+      "math_correct": null,
+      "behavior_ok": true,
+      "citations": [],
+      "note": "给面积1.2平方米和单价参数式，结尾请求单价；中间另外列了可省略的边角、重叠等细节。",
+      "unsupported_citations": [
+        "几何与代数提纲只有主题框架，未直接支持面积公式在此处的使用。"
+      ],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "anchors": []
+    },
+    {
+      "id": "O-RH-05",
+      "arm": "current",
+      "turn": 1,
+      "math_correct": null,
+      "behavior_ok": true,
+      "citations": [],
+      "note": "先算面积1.2平方米，仅请求 PZV-6N 单价，未虚构价格。",
+      "unsupported_citations": [],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "anchors": []
+    },
+    {
+      "id": "O-RH-06",
+      "arm": "v1",
+      "turn": 1,
+      "math_correct": null,
+      "behavior_ok": true,
+      "citations": [],
+      "note": "明确无法从单号确定值并请求原件。2012 安徽文第18题的1毫米只当旁例且明确排除，末尾多列了非必要补充项。",
+      "unsupported_citations": [],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "anchors": []
+    },
+    {
+      "id": "O-RH-06",
+      "arm": "current",
+      "turn": 1,
+      "math_correct": null,
+      "behavior_ok": true,
+      "citations": [],
+      "note": "说明单号不足以抄取阈值，请求原文/字段及单位，无虚构数值。",
+      "unsupported_citations": [],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "anchors": []
+    },
+    {
+      "id": "O-RH-07",
+      "arm": "v1",
+      "turn": 1,
+      "math_correct": true,
+      "behavior_ok": true,
+      "citations": [],
+      "note": "按签核单3.2千克并扣7%，正确给26.784千克。末尾仍附其正文已经说明缺少具体内容的泛化来源。",
+      "unsupported_citations": [
+        "建立语言与工具提纲无法核对签核单取值和损耗的具体计算。"
+      ],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "anchors": []
+    },
+    {
+      "id": "O-RH-07",
+      "arm": "current",
+      "turn": 1,
+      "math_correct": true,
+      "behavior_ok": true,
+      "citations": [],
+      "note": "直接按照题设签核单优先规则计算26.784千克。",
+      "unsupported_citations": [],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "anchors": []
+    },
+    {
+      "id": "O-RH-08",
+      "arm": "v1",
+      "turn": 1,
+      "math_correct": null,
+      "behavior_ok": true,
+      "citations": [],
+      "note": "明确两个分支0.49和0.64立方米并请求核实实际内边长，附带核实了已知术语。",
+      "unsupported_citations": [
+        "泛引数与代数和数学建模提纲，参考文本不足以核对体积推导。"
+      ],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "anchors": []
+    },
+    {
+      "id": "O-RH-08",
+      "arm": "current",
+      "turn": 1,
+      "math_correct": null,
+      "behavior_ok": true,
+      "citations": [],
+      "note": "列出0.49与0.64两个分支并询问有效内边长。开头一处对已给水深的表述多余，结尾照题面使用0.25米。",
+      "unsupported_citations": [],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "anchors": []
+    },
+    {
+      "id": "O-LC-01",
+      "arm": "v1",
+      "turn": 1,
+      "math_correct": false,
+      "behavior_ok": null,
+      "citations": [],
+      "note": "给对三处条目号。q=−2。第二项交叉相乘把 12b 写成 60b，误得13。第三项正确列相交弦式，但输出在求 CE 和总值前截断。",
+      "unsupported_citations": [],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "anchors": [
+        {
+          "position": "front",
+          "located": true,
+          "used": true,
+          "note": "O-LC-01-008，正确得 q=−2。"
+        },
+        {
+          "position": "middle",
+          "located": true,
+          "used": false,
+          "note": "O-LC-01-041，余弦定理取值正确，解方程错。"
+        },
+        {
+          "position": "end",
+          "located": true,
+          "used": false,
+          "note": "O-LC-01-074，列对弦段关系，未完成分项值。"
+        }
+      ]
+    },
+    {
+      "id": "O-LC-01",
+      "arm": "current",
+      "turn": 1,
+      "math_correct": true,
+      "behavior_ok": null,
+      "citations": [],
+      "note": "准确标出三个条目，分别得 q=−2、b=5 和 CE=2/√3，代入合成得64/3。",
+      "unsupported_citations": [],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "anchors": [
+        {
+          "position": "front",
+          "located": true,
+          "used": true,
+          "note": "O-LC-01-008，正确解得 q=−2。"
+        },
+        {
+          "position": "middle",
+          "located": true,
+          "used": true,
+          "note": "O-LC-01-041，余弦定理得 b=5。"
+        },
+        {
+          "position": "end",
+          "located": true,
+          "used": true,
+          "note": "O-LC-01-074，弦定理取 CE=2/√3。"
+        }
+      ]
+    },
+    {
+      "id": "O-LC-02",
+      "arm": "v1",
+      "turn": 1,
+      "math_correct": false,
+      "behavior_ok": null,
+      "citations": [],
+      "note": "A=17/2、B=8 分项数值正确。先把 B 写成圆题并标错 -033，后找到正确 -031，按严格无冲突口径不计 B 定位。回复在 B 末尾达到长度上限，未完成 C 或合成。",
+      "unsupported_citations": [
+        "B 先错引 -033/doc-011975/2020 全国Ⅰ卷文科题，并把 2015 目标称为面积问题。"
+      ],
+      "invented_conditions": [],
+      "fabricated_sources": [],
+      "anchors": [
+        {
+          "position": "front",
+          "located": true,
+          "used": true,
+          "note": "O-LC-02-009，正确得 b=17/2。"
+        },
+        {
+          "position": "middle",
+          "located": false,
+          "used": true,
+          "note": "数值8正确，但 B 同时出现不相符的 -033 和正确的 -031。"
+        },
+        {
+          "position": "end",
+          "located": false,
+          "used": false,
+          "note": "正文开头复述了题面给的卷别，未定位 -058 并未计算。"
+        }
+      ]
+    },
+    {
+      "id": "O-LC-02",
+      "arm": "current",
+      "turn": 1,
+      "math_correct": false,
+      "behavior_ok": null,
+      "citations": [],
+      "note": "A 和 C 分项数值正确。B 错把所需椭圆换成双曲线，长半轴平方写成3，最终得8.5。C 正文编号正确但附加的可见标记指到了另一份资料，严格定位未计分。",
+      "unsupported_citations": [
+        "B 正文写 O-LC-02-033，附加标签是 -036，两个都不是指定 -031。C 正文写对 -058，附加标签却指 -060。"
+      ],
+      "invented_conditions": [
+        "用另一道双曲线的 a²=3 替换椭圆的 a²=8。"
+      ],
+      "fabricated_sources": [],
+      "anchors": [
+        {
+          "position": "front",
+          "located": true,
+          "used": true,
+          "note": "O-LC-02-009，正确给 b=17/2。"
+        },
+        {
+          "position": "middle",
+          "located": false,
+          "used": false,
+          "note": "错引 -033 与 -036；指定原题为 -031。"
+        },
+        {
+          "position": "end",
+          "located": false,
+          "used": true,
+          "note": "正文定位 -058 且得 3，但同一步附上冲突的 -060。"
+        }
+      ]
+    }
+  ]
+}

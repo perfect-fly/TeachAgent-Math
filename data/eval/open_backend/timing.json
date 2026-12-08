@@ -1,0 +1,102 @@
+{
+  "all": {
+    "v1": {
+      "ok": 20,
+      "errors": 0,
+      "recorded_failed_requests": 0,
+      "median_ms": 48036.29,
+      "p90_ms": 61700.89,
+      "median_retrieval_ms": 33.17,
+      "median_completion_ms": 48001.54
+    },
+    "current": {
+      "ok": 20,
+      "errors": 0,
+      "recorded_failed_requests": 0,
+      "median_ms": 18681.25,
+      "p90_ms": 41613.53,
+      "median_retrieval_ms": 300.04,
+      "median_completion_ms": 18349.76
+    }
+  },
+  "fresh": {
+    "v1": {
+      "ok": 20,
+      "errors": 0,
+      "recorded_failed_requests": 0,
+      "median_ms": 48036.29,
+      "p90_ms": 61700.89,
+      "median_retrieval_ms": 33.17,
+      "median_completion_ms": 48001.54
+    },
+    "current": {
+      "ok": 20,
+      "errors": 0,
+      "recorded_failed_requests": 0,
+      "median_ms": 18681.25,
+      "p90_ms": 41613.53,
+      "median_retrieval_ms": 300.04,
+      "median_completion_ms": 18349.76
+    }
+  },
+  "regression": {
+    "v1": {
+      "ok": 0,
+      "errors": 0,
+      "recorded_failed_requests": 0,
+      "median_ms": null,
+      "p90_ms": null,
+      "median_retrieval_ms": null,
+      "median_completion_ms": null
+    },
+    "current": {
+      "ok": 0,
+      "errors": 0,
+      "recorded_failed_requests": 0,
+      "median_ms": null,
+      "p90_ms": null,
+      "median_retrieval_ms": null,
+      "median_completion_ms": null
+    }
+  },
+  "hard": {
+    "v1": {
+      "ok": 0,
+      "errors": 0,
+      "recorded_failed_requests": 0,
+      "median_ms": null,
+      "p90_ms": null,
+      "median_retrieval_ms": null,
+      "median_completion_ms": null
+    },
+    "current": {
+      "ok": 0,
+      "errors": 0,
+      "recorded_failed_requests": 0,
+      "median_ms": null,
+      "p90_ms": null,
+      "median_retrieval_ms": null,
+      "median_completion_ms": null
+    }
+  },
+  "missing": {
+    "v1": {
+      "ok": 0,
+      "errors": 0,
+      "recorded_failed_requests": 0,
+      "median_ms": null,
+      "p90_ms": null,
+      "median_retrieval_ms": null,
+      "median_completion_ms": null
+    },
+    "current": {
+      "ok": 0,
+      "errors": 0,
+      "recorded_failed_requests": 0,
+      "median_ms": null,
+      "p90_ms": null,
+      "median_retrieval_ms": null,
+      "median_completion_ms": null
+    }
+  }
+}

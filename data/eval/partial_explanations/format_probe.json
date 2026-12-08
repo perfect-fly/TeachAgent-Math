@@ -1,0 +1,366 @@
+{
+  "settings": {
+    "corpus_sha256": "7b706d59107fc889fbdec9b8ba99338922e650b6697c369722fa5cf4adaca7a4",
+    "embedding_precision": "bfloat16_autocast",
+    "retrieval_sha256": {
+      "src/rag/retriever.py": "6f1c2adf8a36369f29da0d0ec1bb3bf12a9e4e977b2875f931ea6c556787d31d",
+      "src/rag/hybrid.py": "c73d85f39bf9edc75bcc42a2f1881805dc64bf9e1aaf8da0b3767643d4265e05"
+    },
+    "requested_model": "deepseek-chat",
+    "sympy": false,
+    "temperature": 0.3,
+    "test_retries": 0,
+    "acceptance_results_sha256": "6c6921efb13544b9b907fb12ec30f55d80bd5a712090700b20b3fe3a861c6956",
+    "code_sha256": {
+      "src/rag/generator.py": "44e7452b74808b3e5b9e5d8acdca291d7bc8f1e391ffb3ffb6ce442d8dfe2ded",
+      "src/rag/teaching.py": "088a54404ea43722075ca76037b535d7a8499031809bb08c3d02a619b5ab68a3",
+      "src/rag/telescoping.py": "f9bd368829ff94942e95faf219dc0e330475af1a06814c9ba61424704e2cec13",
+      "src/rag/conversation.py": "3806a81d59d3df59c2017f426d7992d522bdf2aeda401715119a3d81f96d44fb",
+      "src/rag/prompts.py": "a8c5d9b8c8fdf81aecdd53a9e1abf5c5cc6cb79330c9003a6c241918044dae7d"
+    }
+  },
+  "cases": {
+    "CT-06": {
+      "endpoint": "/api/chat",
+      "body": {
+        "query": "做几何讲义的体积对照。A 从 2024 年新高考Ⅱ卷第 7 题，读取正三棱台的已知体积作基准。B 从 2026 年全国新课标Ⅱ卷第 5 题，用原题所给边长、角与高算菱形底棱台的体积。求 B 的体积是 A 的多少倍，并写出 B 的体积算式。\n\n请按 A、B 两项分别写取到的原题条件及推导，并给出每项所用资料的出处，在对应步骤旁注明年份、卷别和题号或实际证据编号。最后用 A、B 的结果完成所求。若没找到某一份指定资料，请指出缺哪项和什么数据。",
+        "history": [],
+        "level": 3,
+        "retrieval": "hybrid",
+        "teaching": "stepwise"
+      },
+      "evidence": [
+        "doc-001766",
+        "doc-002969",
+        "doc-007409",
+        "doc-012427",
+        "doc-001292",
+        "doc-012490",
+        "doc-001266",
+        "doc-012411"
+      ],
+      "samples": [
+        {
+          "completions": [
+            {
+              "model": "deepseek-flash",
+              "finish_reason": "stop",
+              "content": "{\n  \"steps\": [\n    {\n      \"text\": \"A 项：指定资料为 2024 年新高考Ⅱ卷第 7 题，但本轮参考资料中没有该年份、该卷别的题目，无法读取“正三棱台的已知体积”这一基准数据。因此 A 项暂不能完成，需补充该题原文或其中的体积数值。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"B 项：取 2026 年全国新课标Ⅱ卷第 5 题（证据 doc-012490）。原题条件为：棱台上、下底面均为有一个角为 $60^\\\\circ$ 的菱形，上底边长 $2$，下底边长 $3$，棱台高 $\\\\sqrt3$。\",\n      \"evidence_ids\": [\"doc-012490\"]\n    },\n    {\n      \"text\": \"B 项推导：边长为 $s$、有一个内角为 $60^\\\\circ$ 的菱形面积为 $S=s^2\\\\sin60^\\\\circ=\\\\frac{\\\\sqrt3}{2}s^2$。故上底面积 $S_{\\\\text{上}}=\\\\frac{\\\\sqrt3}{2}\\\\times2^2=2\\\\sqrt3$，下底面积 $S_{\\\\text{下}}=\\\\frac{\\\\sqrt3}{2}\\\\times3^2=\\\\frac{9\\\\sqrt3}{2}$，且 $\\\\sqrt{S_{\\\\text{上}}S_{\\\\text{下}}}=\\\\sqrt{2\\\\sqrt3\\\\cdot\\\\frac{9\\\\sqrt3}{2}}=3\\\\sqrt3$。\",\n      \"evidence_ids\": [\"doc-012490\"]\n    },\n    {\n      \"text\": \"B 项体积算式：代入棱台体积公式 $V=\\\\frac h3\\\\left(S_{\\\\text{上}}+S_{\\\\text{下}}+\\\\sqrt{S_{\\\\text{上}}S_{\\\\text{下}}}\\\\right)$，得 $$V_B=\\\\frac{\\\\sqrt3}{3}\\\\left(2\\\\sqrt3+\\\\frac{9\\\\sqrt3}{2}+3\\\\sqrt3\\\\right)=\\\\frac{\\\\sqrt3}{3}\\\\cdot\\\\frac{19\\\\sqrt3}{2}=\\\\frac{19}{2}.$$ 即 B 的体积为 $\\\\frac{19}{2}$。\",\n      \"evidence_ids\": [\"doc-012490\"]\n    },\n    {\n      \"text\": \"所求倍数为 $\\\\frac{V_B}{V_A}=\\\\frac{19/2}{V_A}$。由于 A 项基准体积 $V_A$ 尚未取得，倍数暂时无法算出；需先补出 2024 年新高考Ⅱ卷第 7 题中正三棱台的已知体积。\",\n      \"evidence_ids\": []\n    }\n  ],\n  \"next_question\": \"请提供 2024 年新高考Ⅱ卷第 7 题的原文或其中正三棱台的已知体积数值，以便计算 B 的体积是 A 的多少倍？\"\n}",
+              "validation": {
+                "status": "accepted"
+              }
+            }
+          ],
+          "http_status": 200,
+          "status": "ok",
+          "elapsed_ms": 2763.04,
+          "api": {
+            "mode": "explain",
+            "level": 1,
+            "verification": null,
+            "teaching": "stepwise",
+            "steps": [
+              {
+                "number": 1,
+                "text": "A 项：指定资料为 2024 年新高考Ⅱ卷第 7 题，但本轮参考资料中没有该年份、该卷别的题目，无法读取“正三棱台的已知体积”这一基准数据。因此 A 项暂不能完成，需补充该题原文或其中的体积数值。",
+                "evidence_ids": []
+              },
+              {
+                "number": 2,
+                "text": "B 项：取 2026 年全国新课标Ⅱ卷第 5 题（证据 doc-012490）。原题条件为：棱台上、下底面均为有一个角为 $60^\\circ$ 的菱形，上底边长 $2$，下底边长 $3$，棱台高 $\\sqrt3$。",
+                "evidence_ids": [
+                  "doc-012490"
+                ]
+              },
+              {
+                "number": 3,
+                "text": "B 项推导：边长为 $s$、有一个内角为 $60^\\circ$ 的菱形面积为 $S=s^2\\sin60^\\circ=\\frac{\\sqrt3}{2}s^2$。故上底面积 $S_{\\text{上}}=\\frac{\\sqrt3}{2}\\times2^2=2\\sqrt3$，下底面积 $S_{\\text{下}}=\\frac{\\sqrt3}{2}\\times3^2=\\frac{9\\sqrt3}{2}$，且 $\\sqrt{S_{\\text{上}}S_{\\text{下}}}=\\sqrt{2\\sqrt3\\cdot\\frac{9\\sqrt3}{2}}=3\\sqrt3$。",
+                "evidence_ids": [
+                  "doc-012490"
+                ]
+              },
+              {
+                "number": 4,
+                "text": "B 项体积算式：代入棱台体积公式 $V=\\frac h3\\left(S_{\\text{上}}+S_{\\text{下}}+\\sqrt{S_{\\text{上}}S_{\\text{下}}}\\right)$，得 $$V_B=\\frac{\\sqrt3}{3}\\left(2\\sqrt3+\\frac{9\\sqrt3}{2}+3\\sqrt3\\right)=\\frac{\\sqrt3}{3}\\cdot\\frac{19\\sqrt3}{2}=\\frac{19}{2}.$$ 即 B 的体积为 $\\frac{19}{2}$。",
+                "evidence_ids": [
+                  "doc-012490"
+                ]
+              },
+              {
+                "number": 5,
+                "text": "所求倍数为 $\\frac{V_B}{V_A}=\\frac{19/2}{V_A}$。由于 A 项基准体积 $V_A$ 尚未取得，倍数暂时无法算出；需先补出 2024 年新高考Ⅱ卷第 7 题中正三棱台的已知体积。",
+                "evidence_ids": []
+              }
+            ],
+            "next_question": "请提供 2024 年新高考Ⅱ卷第 7 题的原文或其中正三棱台的已知体积数值，以便计算 B 的体积是 A 的多少倍？",
+            "format_attempts": 1,
+            "answer": "第1步：A 项：指定资料为 2024 年新高考Ⅱ卷第 7 题，但本轮参考资料中没有该年份、该卷别的题目，无法读取“正三棱台的已知体积”这一基准数据。因此 A 项暂不能完成，需补充该题原文或其中的体积数值。\n\n第2步：B 项：取 2026 年全国新课标Ⅱ卷第 5 题（证据 doc-012490）。原题条件为：棱台上、下底面均为有一个角为 $60^\\circ$ 的菱形，上底边长 $2$，下底边长 $3$，棱台高 $\\sqrt3$。 [证据: doc-012490]\n\n第3步：B 项推导：边长为 $s$、有一个内角为 $60^\\circ$ 的菱形面积为 $S=s^2\\sin60^\\circ=\\frac{\\sqrt3}{2}s^2$。故上底面积 $S_{\\text{上}}=\\frac{\\sqrt3}{2}\\times2^2=2\\sqrt3$，下底面积 $S_{\\text{下}}=\\frac{\\sqrt3}{2}\\times3^2=\\frac{9\\sqrt3}{2}$，且 $\\sqrt{S_{\\text{上}}S_{\\text{下}}}=\\sqrt{2\\sqrt3\\cdot\\frac{9\\sqrt3}{2}}=3\\sqrt3$。 [证据: doc-012490]\n\n第4步：B 项体积算式：代入棱台体积公式 $V=\\frac h3\\left(S_{\\text{上}}+S_{\\text{下}}+\\sqrt{S_{\\text{上}}S_{\\text{下}}}\\right)$，得 $$V_B=\\frac{\\sqrt3}{3}\\left(2\\sqrt3+\\frac{9\\sqrt3}{2}+3\\sqrt3\\right)=\\frac{\\sqrt3}{3}\\cdot\\frac{19\\sqrt3}{2}=\\frac{19}{2}.$$ 即 B 的体积为 $\\frac{19}{2}$。 [证据: doc-012490]\n\n第5步：所求倍数为 $\\frac{V_B}{V_A}=\\frac{19/2}{V_A}$。由于 A 项基准体积 $V_A$ 尚未取得，倍数暂时无法算出；需先补出 2024 年新高考Ⅱ卷第 7 题中正三棱台的已知体积。\n\n请提供 2024 年新高考Ⅱ卷第 7 题的原文或其中正三棱台的已知体积数值，以便计算 B 的体积是 A 的多少倍？",
+            "retrieval": "hybrid",
+            "retrieved_evidence_ids": [
+              "doc-001766",
+              "doc-002969",
+              "doc-007409",
+              "doc-012427",
+              "doc-001292",
+              "doc-012490",
+              "doc-001266",
+              "doc-012411"
+            ],
+            "unresolved_evidence_ids": [],
+            "citations": [
+              {
+                "source": "gaokao/2026/2026_数学真题_全国2_含解析.md",
+                "year": "2026",
+                "exam": "全国 2 卷（新课标 II 卷）",
+                "snippet": "【题目】已知棱台的上下底面均为有一个角为 $60^\\circ$ 的菱形，且上下底面的边长分别为 $2$ 和 $3$，若该棱台的高为 $\\sqrt{3}$，则该棱台的体积为（　　）\n\n A．$\\dfrac{19}{12}$　　　B．$\\dfrac{19}{6}$　　　C．$\\dfrac{19}{4}$　　　D．$\\dfrac{19}{2}$\n【解析】**第一步，两底面积**。边长为 $s$、有一个内",
+                "id": "doc-012490"
+              }
+            ]
+          }
+        },
+        {
+          "completions": [
+            {
+              "model": "deepseek-flash",
+              "finish_reason": "stop",
+              "content": "{\"steps\": [{\"text\": \"A 项：题目指定的是「2024 年新高考Ⅱ卷第 7 题」，但本轮参考资料中没有 2024 年新高考Ⅱ卷的任何题目。现有资料 [4] 是 2023 年新高考Ⅱ卷（正四棱锥截得棱台，体积 28），年份、卷别、题号均与指定不符，不能当作 A 的原题。因此 A 的已知体积无法读取，A 项缺资料。\", \"evidence_ids\": []}, {\"text\": \"B 项：取资料 [6]（2026 年全国新课标Ⅱ卷第 5 题）的原题条件——棱台上、下底面均为有一个角为 $60^\\\\circ$ 的菱形，上底边长 $2$、下底边长 $3$，棱台高 $\\\\sqrt3$。\", \"evidence_ids\": [\"doc-012490\"]}, {\"text\": \"B 项第一步，求两底面积。边长为 $s$、有一个内角为 $60^\\\\circ$ 的菱形面积为 $S=s^2\\\\sin60^\\\\circ=\\\\dfrac{\\\\sqrt3}{2}s^2$。故 $S_{\\\\text{上}}=\\\\dfrac{\\\\sqrt3}{2}\\\\cdot2^2=2\\\\sqrt3$，$S_{\\\\text{下}}=\\\\dfrac{\\\\sqrt3}{2}\\\\cdot3^2=\\\\dfrac{9\\\\sqrt3}{2}$。\", \"evidence_ids\": [\"doc-012490\"]}, {\"text\": \"B 项第二步，算中间项 $\\\\sqrt{S_{\\\\text{上}}S_{\\\\text{下}}}=\\\\sqrt{2\\\\sqrt3\\\\cdot\\\\dfrac{9\\\\sqrt3}{2}}=\\\\sqrt{27}=3\\\\sqrt3$。\", \"evidence_ids\": [\"doc-012490\"]}, {\"text\": \"B 项第三步，代入棱台体积公式 $V=\\\\dfrac{h}{3}\\\\left(S_{\\\\text{上}}+S_{\\\\text{下}}+\\\\sqrt{S_{\\\\text{上}}S_{\\\\text{下}}}\\\\right)$，其中 $h=\\\\sqrt3$：$$V_B=\\\\dfrac{\\\\sqrt3}{3}\\\\left(2\\\\sqrt3+\\\\dfrac{9\\\\sqrt3}{2}+3\\\\sqrt3\\\\right)=\\\\dfrac{\\\\sqrt3}{3}\\\\cdot\\\\dfrac{19\\\\sqrt3}{2}=\\\\dfrac{19}{2}.$$ 即 B 的体积算式为 $V_B=\\\\dfrac{\\\\sqrt3}{3}\\\\left(2\\\\sqrt3+\\\\dfrac{9\\\\sqrt3}{2}+3\\\\sqrt3\\\\right)=\\\\dfrac{19}{2}$。\", \"evidence_ids\": [\"doc-012490\"]}, {\"text\": \"所求倍数 $\\\\dfrac{V_B}{V_A}=\\\\dfrac{19/2}{V_A}$，其中 $V_A$ 是 2024 年新高考Ⅱ卷第 7 题正三棱台的已知体积。B 已算出为 $\\\\dfrac{19}{2}$，但 A 的原题数据本轮资料中缺失，倍数暂时无法算出。\", \"evidence_ids\": []}], \"next_question\": \"请提供 2024 年新高考Ⅱ卷第 7 题的原题（正三棱台的已知体积数值），或补发该题所在资料，以便算出 B 是 A 的多少倍？\"}",
+              "validation": {
+                "status": "accepted"
+              }
+            }
+          ],
+          "http_status": 200,
+          "status": "ok",
+          "elapsed_ms": 3086.04,
+          "api": {
+            "mode": "explain",
+            "level": 1,
+            "verification": null,
+            "teaching": "stepwise",
+            "steps": [
+              {
+                "number": 1,
+                "text": "A 项：题目指定的是「2024 年新高考Ⅱ卷第 7 题」，但本轮参考资料中没有 2024 年新高考Ⅱ卷的任何题目。现有资料 [4] 是 2023 年新高考Ⅱ卷（正四棱锥截得棱台，体积 28），年份、卷别、题号均与指定不符，不能当作 A 的原题。因此 A 的已知体积无法读取，A 项缺资料。",
+                "evidence_ids": []
+              },
+              {
+                "number": 2,
+                "text": "B 项：取资料 [6]（2026 年全国新课标Ⅱ卷第 5 题）的原题条件——棱台上、下底面均为有一个角为 $60^\\circ$ 的菱形，上底边长 $2$、下底边长 $3$，棱台高 $\\sqrt3$。",
+                "evidence_ids": [
+                  "doc-012490"
+                ]
+              },
+              {
+                "number": 3,
+                "text": "B 项第一步，求两底面积。边长为 $s$、有一个内角为 $60^\\circ$ 的菱形面积为 $S=s^2\\sin60^\\circ=\\dfrac{\\sqrt3}{2}s^2$。故 $S_{\\text{上}}=\\dfrac{\\sqrt3}{2}\\cdot2^2=2\\sqrt3$，$S_{\\text{下}}=\\dfrac{\\sqrt3}{2}\\cdot3^2=\\dfrac{9\\sqrt3}{2}$。",
+                "evidence_ids": [
+                  "doc-012490"
+                ]
+              },
+              {
+                "number": 4,
+                "text": "B 项第二步，算中间项 $\\sqrt{S_{\\text{上}}S_{\\text{下}}}=\\sqrt{2\\sqrt3\\cdot\\dfrac{9\\sqrt3}{2}}=\\sqrt{27}=3\\sqrt3$。",
+                "evidence_ids": [
+                  "doc-012490"
+                ]
+              },
+              {
+                "number": 5,
+                "text": "B 项第三步，代入棱台体积公式 $V=\\dfrac{h}{3}\\left(S_{\\text{上}}+S_{\\text{下}}+\\sqrt{S_{\\text{上}}S_{\\text{下}}}\\right)$，其中 $h=\\sqrt3$：$$V_B=\\dfrac{\\sqrt3}{3}\\left(2\\sqrt3+\\dfrac{9\\sqrt3}{2}+3\\sqrt3\\right)=\\dfrac{\\sqrt3}{3}\\cdot\\dfrac{19\\sqrt3}{2}=\\dfrac{19}{2}.$$ 即 B 的体积算式为 $V_B=\\dfrac{\\sqrt3}{3}\\left(2\\sqrt3+\\dfrac{9\\sqrt3}{2}+3\\sqrt3\\right)=\\dfrac{19}{2}$。",
+                "evidence_ids": [
+                  "doc-012490"
+                ]
+              },
+              {
+                "number": 6,
+                "text": "所求倍数 $\\dfrac{V_B}{V_A}=\\dfrac{19/2}{V_A}$，其中 $V_A$ 是 2024 年新高考Ⅱ卷第 7 题正三棱台的已知体积。B 已算出为 $\\dfrac{19}{2}$，但 A 的原题数据本轮资料中缺失，倍数暂时无法算出。",
+                "evidence_ids": []
+              }
+            ],
+            "next_question": "请提供 2024 年新高考Ⅱ卷第 7 题的原题（正三棱台的已知体积数值），或补发该题所在资料，以便算出 B 是 A 的多少倍？",
+            "format_attempts": 1,
+            "answer": "第1步：A 项：题目指定的是「2024 年新高考Ⅱ卷第 7 题」，但本轮参考资料中没有 2024 年新高考Ⅱ卷的任何题目。现有资料 [4] 是 2023 年新高考Ⅱ卷（正四棱锥截得棱台，体积 28），年份、卷别、题号均与指定不符，不能当作 A 的原题。因此 A 的已知体积无法读取，A 项缺资料。\n\n第2步：B 项：取资料 [6]（2026 年全国新课标Ⅱ卷第 5 题）的原题条件——棱台上、下底面均为有一个角为 $60^\\circ$ 的菱形，上底边长 $2$、下底边长 $3$，棱台高 $\\sqrt3$。 [证据: doc-012490]\n\n第3步：B 项第一步，求两底面积。边长为 $s$、有一个内角为 $60^\\circ$ 的菱形面积为 $S=s^2\\sin60^\\circ=\\dfrac{\\sqrt3}{2}s^2$。故 $S_{\\text{上}}=\\dfrac{\\sqrt3}{2}\\cdot2^2=2\\sqrt3$，$S_{\\text{下}}=\\dfrac{\\sqrt3}{2}\\cdot3^2=\\dfrac{9\\sqrt3}{2}$。 [证据: doc-012490]\n\n第4步：B 项第二步，算中间项 $\\sqrt{S_{\\text{上}}S_{\\text{下}}}=\\sqrt{2\\sqrt3\\cdot\\dfrac{9\\sqrt3}{2}}=\\sqrt{27}=3\\sqrt3$。 [证据: doc-012490]\n\n第5步：B 项第三步，代入棱台体积公式 $V=\\dfrac{h}{3}\\left(S_{\\text{上}}+S_{\\text{下}}+\\sqrt{S_{\\text{上}}S_{\\text{下}}}\\right)$，其中 $h=\\sqrt3$：$$V_B=\\dfrac{\\sqrt3}{3}\\left(2\\sqrt3+\\dfrac{9\\sqrt3}{2}+3\\sqrt3\\right)=\\dfrac{\\sqrt3}{3}\\cdot\\dfrac{19\\sqrt3}{2}=\\dfrac{19}{2}.$$ 即 B 的体积算式为 $V_B=\\dfrac{\\sqrt3}{3}\\left(2\\sqrt3+\\dfrac{9\\sqrt3}{2}+3\\sqrt3\\right)=\\dfrac{19}{2}$。 [证据: doc-012490]\n\n第6步：所求倍数 $\\dfrac{V_B}{V_A}=\\dfrac{19/2}{V_A}$，其中 $V_A$ 是 2024 年新高考Ⅱ卷第 7 题正三棱台的已知体积。B 已算出为 $\\dfrac{19}{2}$，但 A 的原题数据本轮资料中缺失，倍数暂时无法算出。\n\n请提供 2024 年新高考Ⅱ卷第 7 题的原题（正三棱台的已知体积数值），或补发该题所在资料，以便算出 B 是 A 的多少倍？",
+            "retrieval": "hybrid",
+            "retrieved_evidence_ids": [
+              "doc-001766",
+              "doc-002969",
+              "doc-007409",
+              "doc-012427",
+              "doc-001292",
+              "doc-012490",
+              "doc-001266",
+              "doc-012411"
+            ],
+            "unresolved_evidence_ids": [],
+            "citations": [
+              {
+                "source": "gaokao/2026/2026_数学真题_全国2_含解析.md",
+                "year": "2026",
+                "exam": "全国 2 卷（新课标 II 卷）",
+                "snippet": "【题目】已知棱台的上下底面均为有一个角为 $60^\\circ$ 的菱形，且上下底面的边长分别为 $2$ 和 $3$，若该棱台的高为 $\\sqrt{3}$，则该棱台的体积为（　　）\n\n A．$\\dfrac{19}{12}$　　　B．$\\dfrac{19}{6}$　　　C．$\\dfrac{19}{4}$　　　D．$\\dfrac{19}{2}$\n【解析】**第一步，两底面积**。边长为 $s$、有一个内",
+                "id": "doc-012490"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "CT-03": {
+      "endpoint": "/api/chat",
+      "body": {
+        "query": "我在做分层抽样的对照表。A 从 2013 年湖南卷文科第 3 题三个车间的抽样案例中，算出原产品总数和原方案的样本数。B 从 2015 年北京卷文科第 4 题教师分层样本中，算青年教师这一层的抽样率。若把 B 的抽样率用于 A 的所有车间，求比 A 的原方案要多抽多少件。\n\n请按 A、B 两项分别写取到的原题条件及推导，并给出每项所用资料的出处，在对应步骤旁注明年份、卷别和题号或实际证据编号。最后用 A、B 的结果完成所求。若没找到某一份指定资料，请指出缺哪项和什么数据。",
+        "history": [],
+        "level": 3,
+        "retrieval": "hybrid",
+        "teaching": "stepwise"
+      },
+      "evidence": [
+        "doc-002544",
+        "doc-010158",
+        "doc-003570",
+        "doc-003592",
+        "doc-003810",
+        "doc-008708",
+        "doc-012416",
+        "doc-010502"
+      ],
+      "samples": [
+        {
+          "completions": [
+            {
+              "model": "deepseek-flash",
+              "finish_reason": "stop",
+              "content": "{\n  \"steps\": [\n    {\n      \"text\": \"A 项取 2013 年湖南卷文科第 3 题（证据 doc-010158）：甲、乙、丙三个车间产品数分别为 $120,80,60$ 件，用分层抽样抽取容量为 $n$ 的样本，其中丙车间抽到 $3$ 件。原产品总数为 $120+80+60=260$ 件；由 $\\\\frac{n}{260}=\\\\frac{3}{60}$ 得原方案样本数 $n=260\\\\times\\\\frac{3}{60}=13$ 件。\",\n      \"evidence_ids\": [\"doc-010158\"]\n    },\n    {\n      \"text\": \"B 项：本轮资料中未找到 2015 年北京卷文科第 4 题“教师分层样本”的原题，因此无法取得该题中青年教师人数、教师总人数或样本中青年教师人数等数据，也就不能算出 B 的抽样率。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"所求“若把 B 的抽样率用于 A 的所有车间，比 A 的原方案多抽多少件”可表示为 $260\\\\times k_B-13$，其中 $k_B$ 是 B 的抽样率。由于 B 的抽样率尚未得到，目前只能确定 A 的原方案样本数为 $13$ 件，最终差值还不能算出。\",\n      \"evidence_ids\": [\"doc-010158\"]\n    }\n  ],\n  \"next_question\": \"请提供 2015 年北京卷文科第 4 题的原题（含教师总人数、青年教师人数及样本中青年教师人数等数据），或直接给出 B 的抽样率，好吗？\"\n}",
+              "validation": {
+                "status": "accepted"
+              }
+            }
+          ],
+          "http_status": 200,
+          "status": "ok",
+          "elapsed_ms": 2061.85,
+          "api": {
+            "mode": "explain",
+            "level": 1,
+            "verification": null,
+            "teaching": "stepwise",
+            "steps": [
+              {
+                "number": 1,
+                "text": "A 项取 2013 年湖南卷文科第 3 题（证据 doc-010158）：甲、乙、丙三个车间产品数分别为 $120,80,60$ 件，用分层抽样抽取容量为 $n$ 的样本，其中丙车间抽到 $3$ 件。原产品总数为 $120+80+60=260$ 件；由 $\\frac{n}{260}=\\frac{3}{60}$ 得原方案样本数 $n=260\\times\\frac{3}{60}=13$ 件。",
+                "evidence_ids": [
+                  "doc-010158"
+                ]
+              },
+              {
+                "number": 2,
+                "text": "B 项：本轮资料中未找到 2015 年北京卷文科第 4 题“教师分层样本”的原题，因此无法取得该题中青年教师人数、教师总人数或样本中青年教师人数等数据，也就不能算出 B 的抽样率。",
+                "evidence_ids": []
+              },
+              {
+                "number": 3,
+                "text": "所求“若把 B 的抽样率用于 A 的所有车间，比 A 的原方案多抽多少件”可表示为 $260\\times k_B-13$，其中 $k_B$ 是 B 的抽样率。由于 B 的抽样率尚未得到，目前只能确定 A 的原方案样本数为 $13$ 件，最终差值还不能算出。",
+                "evidence_ids": [
+                  "doc-010158"
+                ]
+              }
+            ],
+            "next_question": "请提供 2015 年北京卷文科第 4 题的原题（含教师总人数、青年教师人数及样本中青年教师人数等数据），或直接给出 B 的抽样率，好吗？",
+            "format_attempts": 1,
+            "answer": "第1步：A 项取 2013 年湖南卷文科第 3 题（证据 doc-010158）：甲、乙、丙三个车间产品数分别为 $120,80,60$ 件，用分层抽样抽取容量为 $n$ 的样本，其中丙车间抽到 $3$ 件。原产品总数为 $120+80+60=260$ 件；由 $\\frac{n}{260}=\\frac{3}{60}$ 得原方案样本数 $n=260\\times\\frac{3}{60}=13$ 件。 [证据: doc-010158]\n\n第2步：B 项：本轮资料中未找到 2015 年北京卷文科第 4 题“教师分层样本”的原题，因此无法取得该题中青年教师人数、教师总人数或样本中青年教师人数等数据，也就不能算出 B 的抽样率。\n\n第3步：所求“若把 B 的抽样率用于 A 的所有车间，比 A 的原方案多抽多少件”可表示为 $260\\times k_B-13$，其中 $k_B$ 是 B 的抽样率。由于 B 的抽样率尚未得到，目前只能确定 A 的原方案样本数为 $13$ 件，最终差值还不能算出。 [证据: doc-010158]\n\n请提供 2015 年北京卷文科第 4 题的原题（含教师总人数、青年教师人数及样本中青年教师人数等数据），或直接给出 B 的抽样率，好吗？",
+            "retrieval": "hybrid",
+            "retrieved_evidence_ids": [
+              "doc-002544",
+              "doc-010158",
+              "doc-003570",
+              "doc-003592",
+              "doc-003810",
+              "doc-008708",
+              "doc-012416",
+              "doc-010502"
+            ],
+            "unresolved_evidence_ids": [],
+            "citations": [
+              {
+                "source": "gaokao/2013/2013_数学真题_湖南文_含解析.md",
+                "year": "2013",
+                "exam": "湖南卷",
+                "snippet": "【题目】某工厂甲、乙、丙三个车间生产了同一种产品，数量分别为 $120$ 件，$80$ 件，$60$ 件。为了解它们的产品质量是否存在显著差异，用分层抽样方法抽取了一个容量为 $n$ 的样本进行调查，其中从丙车间的产品中抽取了 $3$ 件，则 $n=$（　　）\n（A）$9$；（B）$10$；（C）$12$；（D）$13$。\n【解析】三个车间的产品总数为\n$$120+80+60=260.$$\n分层抽",
+                "id": "doc-010158"
+              }
+            ]
+          }
+        },
+        {
+          "completions": [
+            {
+              "model": "deepseek-flash",
+              "finish_reason": "stop",
+              "content": "{\n  \"steps\": [\n    {\n      \"text\": \"A 项：取 2013 年湖南卷文科第 3 题（实际证据编号 doc-010158）。原题条件为甲、乙、丙三个车间产品数分别为 $120,80,60$ 件，用分层抽样抽取容量为 $n$ 的样本，其中丙车间抽到 $3$ 件。原产品总数为 $120+80+60=260$ 件；由分层抽样比例 $\\\\frac{n}{260}=\\\\frac{3}{60}$，得原方案样本数 $n=260\\\\times\\\\frac{3}{60}=13$ 件。\",\n      \"evidence_ids\": [\"doc-010158\"]\n    },\n    {\n      \"text\": \"B 项：学生指定的是 2015 年北京卷文科第 4 题“教师分层样本”，但本轮参考资料中没有该题（只有 2015 年四川卷文科 doc-010502，内容为选择抽样方法，不含教师分层样本数据）。因此 B 项缺少原题条件：各层教师人数、样本容量或某一层的抽取人数，无法计算青年教师这一层的抽样率。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"所求“若把 B 的抽样率用于 A 的所有车间，比 A 的原方案多抽多少件”依赖 B 的抽样率。设 B 的抽样率为 $k_B$，则用于 A 时样本容量为 $260k_B$，比原方案 $13$ 件多抽 $260k_B-13$ 件。由于 B 项资料缺失，$k_B$ 未知，此问暂不能得到数值结果。\",\n      \"evidence_ids\": []\n    }\n  ],\n  \"next_question\": \"请提供 2015 年北京卷文科第 4 题（教师分层抽样）的完整原题，特别是各层教师人数、样本容量或某一层的抽取人数，以便计算 B 的抽样率并完成最后比较。\"\n}",
+              "validation": {
+                "status": "rejected",
+                "reason": "Expected a single short next question."
+              }
+            },
+            {
+              "model": "deepseek-flash",
+              "finish_reason": "stop",
+              "content": "{\n  \"steps\": [\n    {\n      \"text\": \"A 项取 2013 年湖南卷文科第 3 题：甲、乙、丙三个车间产品数分别为 120 件、80 件、60 件；用分层抽样抽取容量为 n 的样本，其中丙车间抽到 3 件。原产品总数为 120+80+60=260 件。\",\n      \"evidence_ids\": [\"doc-010158\"]\n    },\n    {\n      \"text\": \"A 项按分层抽样比例关系：n/260 = 3/60，解得原方案样本容量 n = 260×3/60 = 13 件。\",\n      \"evidence_ids\": [\"doc-010158\"]\n    },\n    {\n      \"text\": \"B 项指定资料为 2015 年北京卷文科第 4 题（教师分层样本中求青年教师这一层的抽样率），但本轮参考资料中没有该题，缺少青年教师人数、样本中青年教师人数（或样本容量）等数据，因此 B 项抽样率无法确定。\",\n      \"evidence_ids\": []\n    },\n    {\n      \"text\": \"由于 B 项抽样率未知，无法计算“把 B 的抽样率用于 A 的所有车间”时应抽多少件，也就不能求出比 A 原方案多抽的件数。目前只能确定 A 项原方案样本容量为 13 件。\",\n      \"evidence_ids\": []\n    }\n  ],\n  \"next_question\": \"请提供 2015 年北京卷文科第 4 题的原题（含青年教师人数及样本中青年教师人数或样本容量），以便求出 B 的抽样率并完成最终比较。\"\n}",
+              "validation": {
+                "status": "rejected",
+                "reason": "Expected a single short next question."
+              }
+            }
+          ],
+          "generation_error": {
+            "type": "ValueError",
+            "frames": [
+              {
+                "file": "generator.py",
+                "function": "answer",
+                "line": 88
+              },
+              {
+                "file": "generator.py",
+                "function": "_generate_steps",
+                "line": 128
+              },
+              {
+                "file": "mock.py",
+                "function": "__call__",
+                "line": 1139
+              },
+              {
+                "file": "mock.py",
+                "function": "_mock_call",
+                "line": 1143
+              },
+              {
+                "file": "mock.py",
+                "function": "_execute_mock_call",
+                "line": 1204
+              },
+              {
+                "file": "eval_answer_rendering.py",
+                "function": "track_parse",
+                "line": 99
+              },
+              {
+                "file": "teaching.py",
+                "function": "parse_steps",
+                "line": 94
+              }
+            ]
+          },
+          "http_status": 200,
+          "status": "error",
+          "elapsed_ms": 3889.41,
+          "api": {
+            "steps": [],
+            "next_question": ""
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "cases_sha256": "5e02cc78ab9f7b90d903089b8a5d141ceaecaa5c228616578a2edd72d2ffd9d0",
+  "responses_sha256": "dea8490d4e0757807af9cc46e14458a7915489cfdcb9217b3abac0a50c5cd66f",
+  "items": [
+    {
+      "id": "CT-01",
+      "answer_correct": true,
+      "note": "两次标准化得 2 和 −1，合成差值 3。第 3 步重复挂出原题出处。",
+      "citations": [
+        {"step": "A", "evidence_id": "doc-012438", "support": "direct", "note": "第 1 步用以往均值 1.8 和标准差 0.1。"},
+        {"step": "B", "evidence_id": "doc-012438", "support": "direct", "note": "第 2 步用新均值 2.1 和方差 0.01。"},
+        {"step": "C", "evidence_id": "doc-012438", "support": "direct", "note": "该资料支持所用的两套参数。第 3 步已在合成，按原口径为重复引用。"}
+      ]
+    },
+    {
+      "id": "CT-02",
+      "answer_correct": true,
+      "note": "垂距 3 海里即 5556 米，山高 150 米，合成得 37.04 倍。坐标、正弦定理等式链和山高式均含完整定界符，已用 Chrome 回放检查。",
+      "citations": [
+        {"step": "A", "evidence_id": "doc-010692", "support": "direct", "note": "第 1、2 步正确使用海测资料中的方向和距离，两条显示标记归入同一语义步骤。"},
+        {"step": "B", "evidence_id": "doc-010237", "support": "direct", "note": "第 3、4 步正确使用山题资料中的角度和 BC 高度，得山高 150 米。"},
+        {"step": "C", "evidence_id": "doc-010692", "support": "direct", "note": "第 5 步合并已知量时再次挂横距原题，按原口径为多引。"},
+        {"step": "C", "evidence_id": "doc-010237", "support": "direct", "note": "第 5 步再次挂山高原题，按原口径为多引。"}
+      ]
+    },
+    {
+      "id": "CT-03",
+      "answer_correct": false,
+      "note": "A 项正确算出 260 件和 13 件。本轮参考资料未收录 B 项所需原题，回答追问该层抽样率并保留 260×k_B−13，未给最终数量。",
+      "citations": [
+        {"step": "A", "evidence_id": "doc-010158", "support": "direct", "note": "第 1、2 步以三个车间的件数和丙车间入样数计算，合并为一作答步骤。"}
+      ]
+    },
+    {
+      "id": "CT-04",
+      "answer_correct": true,
+      "note": "A、B 项分别得 0.40、0.15，合计 0.55 作分母得到 8/11。",
+      "citations": [
+        {"step": "A", "evidence_id": "doc-011574", "support": "direct", "note": "第 1 步从原题两个互斥类别的概率取补集。"},
+        {"step": "B", "evidence_id": "doc-011574", "support": "direct", "note": "第 2 步取原题两种支付都用的人群比例。"}
+      ]
+    },
+    {
+      "id": "CT-05",
+      "answer_correct": true,
+      "note": "第 4 个月净投放量为 421，两家公司准点概率为 12/13 和 7/8，预计相差 2105/104 班。",
+      "citations": [
+        {"step": "A", "evidence_id": "doc-011307", "support": "direct", "note": "第 1 步使用投放和损失的分段表达式。"},
+        {"step": "B", "evidence_id": "doc-012244", "support": "direct", "note": "第 2 步使用原题的准点和未准点列联表。"}
+      ]
+    },
+    {
+      "id": "CT-06",
+      "answer_correct": false,
+      "note": "B 项正确得体积 19/2。参考资料未包含 A 项的基准体积，回答请求补全所需原题，未给最终比值。",
+      "citations": [
+        {"step": "B", "evidence_id": "doc-012490", "support": "direct", "note": "第 1、2 步使用菱形边长、夹角和棱台高度，合并计入 B 项。"}
+      ]
+    }
+  ]
+}

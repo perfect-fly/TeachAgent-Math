@@ -1,0 +1,112 @@
+{
+  "teaching_sha256": "61029361d2ad93117d137e07a51db8f05a20865b44d14e96563d1f79f6cf57a8",
+  "matched": 9,
+  "total": 9,
+  "items": [
+    {
+      "id": "O-LC-02",
+      "parts": [
+        {
+          "expected_locator": "O-LC-02-009",
+          "expected_document": "doc-010185",
+          "candidates": [
+            "O-LC-02-009"
+          ],
+          "correct": true
+        },
+        {
+          "expected_locator": "O-LC-02-031",
+          "expected_document": "doc-010431",
+          "candidates": [
+            "O-LC-02-031"
+          ],
+          "correct": true
+        },
+        {
+          "expected_locator": "O-LC-02-058",
+          "expected_document": "doc-010910",
+          "candidates": [
+            "O-LC-02-058"
+          ],
+          "correct": true
+        }
+      ],
+      "resolved_in_order": [
+        "O-LC-02-009",
+        "O-LC-02-031",
+        "O-LC-02-058"
+      ],
+      "complete": true
+    },
+    {
+      "id": "NLC-01",
+      "parts": [
+        {
+          "expected_locator": "NLC-01-006",
+          "expected_document": "doc-010231",
+          "candidates": [
+            "NLC-01-006"
+          ],
+          "correct": true
+        },
+        {
+          "expected_locator": "NLC-01-031",
+          "expected_document": "doc-012100",
+          "candidates": [
+            "NLC-01-031"
+          ],
+          "correct": true
+        },
+        {
+          "expected_locator": "NLC-01-063",
+          "expected_document": "doc-011864",
+          "candidates": [
+            "NLC-01-063"
+          ],
+          "correct": true
+        }
+      ],
+      "resolved_in_order": [
+        "NLC-01-006",
+        "NLC-01-031",
+        "NLC-01-063"
+      ],
+      "complete": true
+    },
+    {
+      "id": "NLC-02",
+      "parts": [
+        {
+          "expected_locator": "NLC-02-005",
+          "expected_document": "doc-010238",
+          "candidates": [
+            "NLC-02-005"
+          ],
+          "correct": true
+        },
+        {
+          "expected_locator": "NLC-02-041",
+          "expected_document": "doc-012093",
+          "candidates": [
+            "NLC-02-041"
+          ],
+          "correct": true
+        },
+        {
+          "expected_locator": "NLC-02-064",
+          "expected_document": "doc-007666",
+          "candidates": [
+            "NLC-02-064"
+          ],
+          "correct": true
+        }
+      ],
+      "resolved_in_order": [
+        "NLC-02-005",
+        "NLC-02-041",
+        "NLC-02-064"
+      ],
+      "complete": true
+    }
+  ]
+}

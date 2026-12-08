@@ -1,0 +1,722 @@
+{
+  "cases_sha256": "465f3e4446b2618a3c7d1bfa7f90773c9f09b8cddf2ee2dc49eb48d6cc1c8c60",
+  "earlier_utterances_compared": 214,
+  "new_tasks": [
+    {
+      "question_id": "O-XD-01",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.13953,
+          "kind": "text_similarity",
+          "corpus_row": 12730,
+          "source_id": "CT-04",
+          "source": "data/eval/step_citations/cases.json",
+          "stem": "请用 2018 年全国卷Ⅲ文科第 5 题现金和非现金支付的资料，做一个新的条件概率练习。A 先求原群体里不用现金的比例。B 取出同一资料里两种方式都用的比例。只在这两类人合起来的群体中随机等概率抽一人，求抽到不用现金者的概率。"
+        },
+        {
+          "score": 0.10989,
+          "kind": "text_similarity",
+          "corpus_row": 12579,
+          "source_id": "XD-01",
+          "source": "data/eval/cross_document/cases.json",
+          "stem": "把两份资料里的数据统一换成无量纲的相对方差 R=方差/均值²。甲用 2014 年全国卷Ⅰ文科第 18 题企业产品质量指标的分组频数，中点代表各组。乙用 2024 年新高考Ⅰ卷第 9 题茶叶种植区推动出口后的亩收入样本统计量。求 R甲/R乙，说明哪份样本相对更分散。"
+        },
+        {
+          "score": 0.10588,
+          "kind": "text_similarity",
+          "corpus_row": 12728,
+          "source_id": "CT-02",
+          "source": "data/eval/step_citations/cases.json",
+          "stem": "我想把两道测量题的尺度放在一起。A 取 2015 年春季上海卷第 27 题船从 A 向正北到 C 的案例，算灯塔 B 到航线所在直线的垂直距离。B 取 2014 年全国卷Ⅰ文科第 16 题双观测点的山高 MN。以 1 海里=1852 米换算，求 A 的垂直距离是 B 山高的多少倍。"
+        }
+      ]
+    },
+    {
+      "question_id": "O-XD-02",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.15,
+          "kind": "text_similarity",
+          "corpus_row": 12728,
+          "source_id": "CT-02",
+          "source": "data/eval/step_citations/cases.json",
+          "stem": "我想把两道测量题的尺度放在一起。A 取 2015 年春季上海卷第 27 题船从 A 向正北到 C 的案例，算灯塔 B 到航线所在直线的垂直距离。B 取 2014 年全国卷Ⅰ文科第 16 题双观测点的山高 MN。以 1 海里=1852 米换算，求 A 的垂直距离是 B 山高的多少倍。"
+        },
+        {
+          "score": 0.12346,
+          "kind": "text_similarity",
+          "corpus_row": 12730,
+          "source_id": "CT-04",
+          "source": "data/eval/step_citations/cases.json",
+          "stem": "请用 2018 年全国卷Ⅲ文科第 5 题现金和非现金支付的资料，做一个新的条件概率练习。A 先求原群体里不用现金的比例。B 取出同一资料里两种方式都用的比例。只在这两类人合起来的群体中随机等概率抽一人，求抽到不用现金者的概率。"
+        },
+        {
+          "score": 0.12329,
+          "kind": "text_similarity",
+          "corpus_row": 12731,
+          "source_id": "CT-05",
+          "source": "data/eval/step_citations/cases.json",
+          "stem": "我想用两份交通题资料设置模拟。A 取 2017 年上海卷第 19 题共享单车模型里第 4 个月单月投放量减当月损失量，作为每家公司模拟发车的次数。B 取 2022 年全国甲卷文科第 17 题长途客车列联表，分别估计 A、B 公司每班准点的概率。用这些值算 A 公司比 B 公司预计多准点多少班。两家公司都用 A 项算出的相同班次数。"
+        }
+      ]
+    },
+    {
+      "question_id": "O-XD-03",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.13018,
+          "kind": "text_similarity",
+          "corpus_row": 12730,
+          "source_id": "CT-04",
+          "source": "data/eval/step_citations/cases.json",
+          "stem": "请用 2018 年全国卷Ⅲ文科第 5 题现金和非现金支付的资料，做一个新的条件概率练习。A 先求原群体里不用现金的比例。B 取出同一资料里两种方式都用的比例。只在这两类人合起来的群体中随机等概率抽一人，求抽到不用现金者的概率。"
+        },
+        {
+          "score": 0.11976,
+          "kind": "text_similarity",
+          "corpus_row": 12728,
+          "source_id": "CT-02",
+          "source": "data/eval/step_citations/cases.json",
+          "stem": "我想把两道测量题的尺度放在一起。A 取 2015 年春季上海卷第 27 题船从 A 向正北到 C 的案例，算灯塔 B 到航线所在直线的垂直距离。B 取 2014 年全国卷Ⅰ文科第 16 题双观测点的山高 MN。以 1 海里=1852 米换算，求 A 的垂直距离是 B 山高的多少倍。"
+        },
+        {
+          "score": 0.11765,
+          "kind": "text_similarity",
+          "corpus_row": 12731,
+          "source_id": "CT-05",
+          "source": "data/eval/step_citations/cases.json",
+          "stem": "我想用两份交通题资料设置模拟。A 取 2017 年上海卷第 19 题共享单车模型里第 4 个月单月投放量减当月损失量，作为每家公司模拟发车的次数。B 取 2022 年全国甲卷文科第 17 题长途客车列联表，分别估计 A、B 公司每班准点的概率。用这些值算 A 公司比 B 公司预计多准点多少班。两家公司都用 A 项算出的相同班次数。"
+        }
+      ]
+    },
+    {
+      "question_id": "O-XD-04",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.14458,
+          "kind": "text_similarity",
+          "corpus_row": 12728,
+          "source_id": "CT-02",
+          "source": "data/eval/step_citations/cases.json",
+          "stem": "我想把两道测量题的尺度放在一起。A 取 2015 年春季上海卷第 27 题船从 A 向正北到 C 的案例，算灯塔 B 到航线所在直线的垂直距离。B 取 2014 年全国卷Ⅰ文科第 16 题双观测点的山高 MN。以 1 海里=1852 米换算，求 A 的垂直距离是 B 山高的多少倍。"
+        },
+        {
+          "score": 0.13095,
+          "kind": "text_similarity",
+          "corpus_row": 12731,
+          "source_id": "CT-05",
+          "source": "data/eval/step_citations/cases.json",
+          "stem": "我想用两份交通题资料设置模拟。A 取 2017 年上海卷第 19 题共享单车模型里第 4 个月单月投放量减当月损失量，作为每家公司模拟发车的次数。B 取 2022 年全国甲卷文科第 17 题长途客车列联表，分别估计 A、B 公司每班准点的概率。用这些值算 A 公司比 B 公司预计多准点多少班。两家公司都用 A 项算出的相同班次数。"
+        },
+        {
+          "score": 0.1236,
+          "kind": "text_similarity",
+          "corpus_row": 12730,
+          "source_id": "CT-04",
+          "source": "data/eval/step_citations/cases.json",
+          "stem": "请用 2018 年全国卷Ⅲ文科第 5 题现金和非现金支付的资料，做一个新的条件概率练习。A 先求原群体里不用现金的比例。B 取出同一资料里两种方式都用的比例。只在这两类人合起来的群体中随机等概率抽一人，求抽到不用现金者的概率。"
+        }
+      ]
+    },
+    {
+      "question_id": "O-RH-01",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.09091,
+          "kind": "text_similarity",
+          "corpus_row": 1235,
+          "source_id": "gaokao-1990-上海卷-16",
+          "source": "gaokao/1990/1990_数学真题_上海_含解析.md",
+          "stem": "设过长方体同一个顶点的三个面的对角线长分别是 $a,b,c$，那么这个长方体的对角线长是（　　）。\n\n（A）$\\sqrt{a^2+b^2+c^2}$　　（B）$\\sqrt{\\dfrac{a^2+b^2+c^2}{2}}$\n\n（C）$\\sqrt{\\dfrac{a^2+b^2+c^2}{3}}$　　（D）$\\dfrac{\\sqrt{a^2+b^2+c^2}}{2}$"
+        },
+        {
+          "score": 0.07273,
+          "kind": "text_similarity",
+          "corpus_row": 899,
+          "source_id": "gaokao-1986-全国卷-7",
+          "source": "gaokao/1986/1986_数学真题_全国文_含解析.md",
+          "stem": "已知某正方体对角线长为 $a$，那么这个正方体的全面积是（　　）\n\n（A）$2\\sqrt2a^2$　　（B）$2a^2$　　（C）$2\\sqrt3a^2$　　（D）$3\\sqrt2a^2$"
+        },
+        {
+          "score": 0.06667,
+          "kind": "text_similarity",
+          "corpus_row": 6716,
+          "source_id": "gaokao-2008-普通高考新课标卷（琼、宁卷）-3",
+          "source": "gaokao/2008/2008_数学真题_新课标理_含解析.md",
+          "stem": "如果等腰三角形的周长是底边长的 $5$ 倍，那么它的顶角的余弦值为（　）\n\n（A）$\\dfrac5{18}$\n\n（B）$\\dfrac34$\n\n（C）$\\dfrac{\\sqrt3}2$\n\n（D）$\\dfrac78$"
+        }
+      ]
+    },
+    {
+      "question_id": "O-RH-02",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.08889,
+          "kind": "text_similarity",
+          "corpus_row": 10096,
+          "source_id": "gaokao-2013-安徽卷-5",
+          "source": "gaokao/2013/2013_数学真题_安徽文_含解析.md",
+          "stem": "若某公司从五位大学毕业生甲、乙、丙、丁、戊中录用三人，这五人被录用的机会均等，则甲或乙被录用的概率为（　　）\n\n（A）$\\dfrac23$；（B）$\\dfrac25$；（C）$\\dfrac35$；（D）$\\dfrac9{10}$。"
+        },
+        {
+          "score": 0.06977,
+          "kind": "text_similarity",
+          "corpus_row": 912,
+          "source_id": "gaokao-1986-全国卷-20",
+          "source": "gaokao/1986/1986_数学真题_全国文_含解析.md",
+          "stem": "甲、乙、丙、丁四个公司承包 8 项工程，甲公司承包 3 项，乙公司承包 1 项，丙、丁两个公司各承包 2 项，问共有多少种承包方式。"
+        },
+        {
+          "score": 0.06593,
+          "kind": "text_similarity",
+          "corpus_row": 7711,
+          "source_id": "gaokao-2009-普通高考湖北卷-12",
+          "source": "gaokao/2009/2009_数学真题_湖北文_含解析.md",
+          "stem": "甲、乙、丙三人将参加某项测试，他们能达标的概率分别是 $0.8$、$0.6$、$0.5$，则三人都达标的概率是______，三人中至少有一人达标的概率是______．"
+        }
+      ]
+    },
+    {
+      "question_id": "O-RH-03",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.03659,
+          "kind": "text_similarity",
+          "corpus_row": 392,
+          "source_id": "gaokao-1977-新疆卷（文科）-6",
+          "source": "gaokao/1977/1977_数学真题_新疆文_含解析.md",
+          "stem": "（14 分）：\n\n红升人民公社小水库拦水坝的横断面为梯形，坝顶宽 2.5 米，坝高 4 米，迎水坡、背水坡与水平面的夹角分别是 $30^\\circ$ 和 $45^\\circ$，求坝底的宽。（精确到 $0.1$ 米）\n\n> 原源 PDF 第 4 页附有拦水坝横断面示意图，坝顶标有 2.5 的尺寸标注，左侧绘有水面示意短线；LaTeX 版按源图重绘。"
+        },
+        {
+          "score": 0.0339,
+          "kind": "text_similarity",
+          "corpus_row": 2541,
+          "source_id": "gaokao-2001-全国新课程卷-11",
+          "source": "gaokao/2001/2001_数学真题_全国新课程文_含解析.md",
+          "stem": "一间民房的屋顶有如图三种不同的盖法：①单向倾斜；②双向倾斜；③四向倾斜。记三种盖法屋顶面积分别为 $P_1$、$P_2$、$P_3$。若屋顶斜面与水平面所成的角都是 $\\alpha$，则（　　）\n\n（A）$P_3>P_2>P_1$　　（B）$P_3>P_2=P_1$　　（C）$P_3=P_2>P_1$　　（D）$P_3=P_2=P_1$"
+        },
+        {
+          "score": 0.0339,
+          "kind": "text_similarity",
+          "corpus_row": 2563,
+          "source_id": "gaokao-2001-全国新课程卷-11",
+          "source": "gaokao/2001/2001_数学真题_全国新课程理_含解析.md",
+          "stem": "一间民房的屋顶有如图三种不同的盖法：① 单向倾斜；② 双向倾斜；③ 四向倾斜。记三种盖法屋顶面积分别为 $P_1$、$P_2$、$P_3$。若屋顶斜面与水平面所成的角都是 $\\alpha$，则（　　）\n\n（A）$P_3>P_2>P_1$　　（B）$P_3>P_2=P_1$　　（C）$P_3=P_2>P_1$　　（D）$P_3=P_2=P_1$"
+        }
+      ]
+    },
+    {
+      "question_id": "O-RH-04",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.08889,
+          "kind": "text_similarity",
+          "corpus_row": 12621,
+          "source_id": "NEW-07",
+          "source": "data/eval/independent_retrieval/queries.json",
+          "stem": "三角形两条边长分别是 5 和 7，夹角余弦是 3/5。以夹角所对的第三边为底，求对应高。"
+        },
+        {
+          "score": 0.08889,
+          "kind": "text_similarity",
+          "corpus_row": 12653,
+          "source_id": "TA-TRIG-03",
+          "source": "data/eval/independent_v1_1/questions.json",
+          "stem": "三角形两条边长分别是 5 和 7，夹角余弦是 3/5。以夹角所对的第三边为底，求对应高。"
+        },
+        {
+          "score": 0.07792,
+          "kind": "text_similarity",
+          "corpus_row": 12094,
+          "source_id": "gaokao-2021-全国甲文-10",
+          "source": "gaokao/2021/2021_数学真题_全国甲文_含解析.md",
+          "stem": "将 $3$ 个 $1$ 和 $2$ 个 $0$ 随机排成一行，则 $2$ 个 $0$ 不相邻的概率为（　　）\n\n A．$0.3$　　B．$0.5$　　C．$0.6$　　D．$0.8$"
+        }
+      ]
+    },
+    {
+      "question_id": "O-RH-05",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.0381,
+          "kind": "text_similarity",
+          "corpus_row": 10298,
+          "source_id": "gaokao-2014-全国卷Ⅱ·理科-5",
+          "source": "gaokao/2014/2014_数学真题_全国2理_含解析.md",
+          "stem": "某地区空气质量监测资料表明，一天的空气质量为优良的概率是 $0.75$，连续两天为优良的概率是 $0.6$，已知某天的空气质量为优良，则随后一天的空气质量为优良的概率是（　　）\n\n（A）$0.8$　　（B）$0.75$　　（C）$0.6$　　（D）$0.45$"
+        },
+        {
+          "score": 0.03738,
+          "kind": "text_similarity",
+          "corpus_row": 12608,
+          "source_id": "RW-24",
+          "source": "data/eval/independent_retrieval/queries.json",
+          "stem": "当地空气质量一天合格的机会是 0.75，两天接连都合格是 0.6。如果已经知道第一天合格，第二天也合格的概率是多少？"
+        },
+        {
+          "score": 0.03571,
+          "kind": "text_similarity",
+          "corpus_row": 395,
+          "source_id": "gaokao-1977-新疆卷（理科）-2",
+          "source": "gaokao/1977/1977_数学真题_新疆理_含解析.md",
+          "stem": "（16 分）：\n\n在底边为 2 尺，高为 1.6 尺的三角形内截一个最大面积的矩形，并使其一边在三角形的底边上，求矩形的长和宽各是多少？"
+        }
+      ]
+    },
+    {
+      "question_id": "O-RH-06",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.02941,
+          "kind": "text_similarity",
+          "corpus_row": 3647,
+          "source_id": "gaokao-2004-春季北京文科卷-2",
+          "source": "gaokao/2004/2004_数学真题_春季北京文_含解析.md",
+          "stem": "当 $m<1$ 时，复数 $z=2+(m-1)i$ 在复平面上对应的点位于（　　）。\n\n（A）第一象限　　（B）第二象限　　（C）第三象限　　（D）第四象限"
+        },
+        {
+          "score": 0.02899,
+          "kind": "text_similarity",
+          "corpus_row": 102,
+          "source_id": "gaokao-1958-华东卷（上海、福建）（不分文理）-1",
+          "source": "gaokao/1958/1958_华东(上海,福建)_数学真题_含解析.md",
+          "stem": "设方程 $x^{2}-(m-2)x-(m-6)=0$ 有二个不相等实根，决定 $m$ 范围。"
+        },
+        {
+          "score": 0.02857,
+          "kind": "text_similarity",
+          "corpus_row": 4050,
+          "source_id": "gaokao-2005-全国卷Ⅰ-13",
+          "source": "gaokao/2005/2005_数学真题_全国1文_含解析.md",
+          "stem": "若正整数 $m$ 满足 $10^{m-1}<2^{512}<10^m$，则 $m=$\\_\\_\\_\\_\\_\\_。（$\\lg2\\approx0.3010$）"
+        }
+      ]
+    },
+    {
+      "question_id": "O-RH-07",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.02765,
+          "kind": "text_similarity",
+          "corpus_row": 4885,
+          "source_id": "gaokao-2006-四川理-8",
+          "source": "gaokao/2006/2006_数学真题_四川理_含解析.md",
+          "stem": "某厂生产甲产品每千克需用原料 $A$ 和原料 $B$ 分别为 $a_1、b_1$ 千克，生产乙产品每千克需用原料 $A$ 和原料 $B$ 分别为 $a_2、b_2$ 千克。甲、乙产品每千克可获利润分别为 $d_1、d_2$ 元。月初一次性购进本月用原料 $A、B$ 各 $c_1、c_2$ 千克。要计划本月生产甲产品和乙产品各多少千克才能使月利润总额达到最大。在这个问题中，设全月生产甲、乙两种产品分别为 $x$ 千克、$y$ 千克，月利润总额为 $z$ 元，那么，用于求使总利润 $z=d_1x+d_2y$ 最大的数学模型中，约束条件为（　　）。\n\n（A）$\\begin{cases}a_1x+a_2y\\geqslant c_1,\\\\b_1x+b_2y\\geqslant c_2,\\\\x\\geqslant0,\\\\y\\geqslant0\\end{cases}$　　（B）$\\begin{cases}a_1x+b_1y\\leqslant c_1,\\\\a_2x+b_2y\\leqslant c_2,\\\\x\\geqslant0,\\\\y\\geqslant0\\end{cases}$\n\n（C）$\\begin{c"
+        },
+        {
+          "score": 0.02381,
+          "kind": "text_similarity",
+          "corpus_row": 1730,
+          "source_id": "gaokao-1994-上海试点教材-22",
+          "source": "gaokao/1994/1994_数学真题_上海试点理_含解析.md",
+          "stem": "**（12 分；第（1）小题 7 分，第（2）小题 5 分）**\n\n已知空间三点 \\(P(-2,0,2),Q(-1,1,2),R(-3,0,4)\\)，设 \\(\\vec a=\\overrightarrow{PQ}\\)，\\(\\vec b=\\overrightarrow{PR}\\)。\n\n（1） 求 \\(\\vec a\\) 与 \\(\\vec b\\) 的夹角 \\(\\theta\\)（用反三角函数表示）；\n\n（2） 确定实数 \\(k\\)，使 \\(k\\vec a+\\vec b\\) 与 \\(k\\vec a-2\\vec b\\) 互相垂直。"
+        },
+        {
+          "score": 0.02174,
+          "kind": "text_similarity",
+          "corpus_row": 587,
+          "source_id": "gaokao-1977-湖南株洲卷-1",
+          "source": "gaokao/1977/1977_数学真题_湖南株洲_含解析.md",
+          "stem": "（4 分）：\n\n$y=2\\sqrt{x^2}$ 和 $y=2x$ 是不是同一个函数？为什么？"
+        }
+      ]
+    },
+    {
+      "question_id": "O-RH-08",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.06593,
+          "kind": "text_similarity",
+          "corpus_row": 2315,
+          "source_id": "gaokao-2000-全国新课程卷-9",
+          "source": "gaokao/2000/2000_数学真题_全国新课程文_含解析.md",
+          "stem": "一个圆柱的侧面展开图是一个正方形，这个圆柱的全面积与侧面积的比是（　　）\n\n（A）$\\dfrac{1+2\\pi}{2\\pi}$　　（B）$\\dfrac{1+4\\pi}{4\\pi}$　　（C）$\\dfrac{1+2\\pi}{\\pi}$　　（D）$\\dfrac{1+4\\pi}{2\\pi}$"
+        },
+        {
+          "score": 0.06593,
+          "kind": "text_similarity",
+          "corpus_row": 2337,
+          "source_id": "gaokao-2000-全国新课程卷-9",
+          "source": "gaokao/2000/2000_数学真题_全国新课程理_含解析.md",
+          "stem": "一个圆柱的侧面展开图是一个正方形，这个圆柱的全面积与侧面积的比是（　　）\n\n（A）$\\dfrac{1+2\\pi}{2\\pi}$　　（B）$\\dfrac{1+4\\pi}{4\\pi}$　　（C）$\\dfrac{1+2\\pi}{\\pi}$　　（D）$\\dfrac{1+4\\pi}{2\\pi}$"
+        },
+        {
+          "score": 0.06593,
+          "kind": "text_similarity",
+          "corpus_row": 2359,
+          "source_id": "gaokao-2000-全国旧课程卷-9",
+          "source": "gaokao/2000/2000_数学真题_全国旧课程文_含解析.md",
+          "stem": "一个圆柱的侧面展开图是一个正方形，这个圆柱的全面积与侧面积的比是（　　）\n\n（A）$\\dfrac{1+2\\pi}{2\\pi}$　　（B）$\\dfrac{1+4\\pi}{4\\pi}$　　（C）$\\dfrac{1+2\\pi}{\\pi}$　　（D）$\\dfrac{1+4\\pi}{2\\pi}$"
+        }
+      ]
+    },
+    {
+      "question_id": "O-LC-01",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.14689,
+          "kind": "text_similarity",
+          "corpus_row": 12728,
+          "source_id": "CT-02",
+          "source": "data/eval/step_citations/cases.json",
+          "stem": "我想把两道测量题的尺度放在一起。A 取 2015 年春季上海卷第 27 题船从 A 向正北到 C 的案例，算灯塔 B 到航线所在直线的垂直距离。B 取 2014 年全国卷Ⅰ文科第 16 题双观测点的山高 MN。以 1 海里=1852 米换算，求 A 的垂直距离是 B 山高的多少倍。"
+        },
+        {
+          "score": 0.12552,
+          "kind": "text_similarity",
+          "corpus_row": 12688,
+          "source_id": "LC-02",
+          "source": "data/eval/long_context_real/cases.json",
+          "stem": "请核对上一轮资料包里的三个计数与抽样案例。模拟闯关先按 2015 四川卷文科第 17 题的小客车就座规则，固定 P1 坐到 2 号座，P5 坐回 5 号座才过关。过关后，从 2017 全国卷Ⅱ理科第 6 题的志愿者合法工作安排、2012 陕西卷第 8 题乒乓球先赢三局的合法终局序列，各独立、等概率选一个。求过关并选到某一预先指定合法二元组的概率。"
+        },
+        {
+          "score": 0.11043,
+          "kind": "text_similarity",
+          "corpus_row": 12731,
+          "source_id": "CT-05",
+          "source": "data/eval/step_citations/cases.json",
+          "stem": "我想用两份交通题资料设置模拟。A 取 2017 年上海卷第 19 题共享单车模型里第 4 个月单月投放量减当月损失量，作为每家公司模拟发车的次数。B 取 2022 年全国甲卷文科第 17 题长途客车列联表，分别估计 A、B 公司每班准点的概率。用这些值算 A 公司比 B 公司预计多准点多少班。两家公司都用 A 项算出的相同班次数。"
+        }
+      ]
+    },
+    {
+      "question_id": "O-LC-02",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.11518,
+          "kind": "text_similarity",
+          "corpus_row": 12730,
+          "source_id": "CT-04",
+          "source": "data/eval/step_citations/cases.json",
+          "stem": "请用 2018 年全国卷Ⅲ文科第 5 题现金和非现金支付的资料，做一个新的条件概率练习。A 先求原群体里不用现金的比例。B 取出同一资料里两种方式都用的比例。只在这两类人合起来的群体中随机等概率抽一人，求抽到不用现金者的概率。"
+        },
+        {
+          "score": 0.10667,
+          "kind": "text_similarity",
+          "corpus_row": 12688,
+          "source_id": "LC-02",
+          "source": "data/eval/long_context_real/cases.json",
+          "stem": "请核对上一轮资料包里的三个计数与抽样案例。模拟闯关先按 2015 四川卷文科第 17 题的小客车就座规则，固定 P1 坐到 2 号座，P5 坐回 5 号座才过关。过关后，从 2017 全国卷Ⅱ理科第 6 题的志愿者合法工作安排、2012 陕西卷第 8 题乒乓球先赢三局的合法终局序列，各独立、等概率选一个。求过关并选到某一预先指定合法二元组的概率。"
+        },
+        {
+          "score": 0.0995,
+          "kind": "text_similarity",
+          "corpus_row": 12579,
+          "source_id": "XD-01",
+          "source": "data/eval/cross_document/cases.json",
+          "stem": "把两份资料里的数据统一换成无量纲的相对方差 R=方差/均值²。甲用 2014 年全国卷Ⅰ文科第 18 题企业产品质量指标的分组频数，中点代表各组。乙用 2024 年新高考Ⅰ卷第 9 题茶叶种植区推动出口后的亩收入样本统计量。求 R甲/R乙，说明哪份样本相对更分散。"
+        }
+      ]
+    }
+  ],
+  "rewrites_vs_earlier_utterances": [
+    {
+      "question_id": "O-RW-01",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.05714,
+          "kind": "text_similarity",
+          "corpus_row": 161,
+          "source_id": "DEV-RW-07",
+          "source": "data/eval/retrieval_followup/development.json",
+          "stem": "z 的共轭乘 2 再减 1，结果是 3+6i。那 z 本身是多少？"
+        },
+        {
+          "score": 0.05479,
+          "kind": "text_similarity",
+          "corpus_row": 132,
+          "source_id": "TA-VEC-04",
+          "source": "data/eval/independent_v1_1/questions.json",
+          "stem": "令 z=(1+i)^6/(1−2i)^2。只记录 z 的模，所得数值是多少？"
+        },
+        {
+          "score": 0.05479,
+          "kind": "text_similarity",
+          "corpus_row": 173,
+          "source_id": "DEV-NEW-09",
+          "source": "data/eval/retrieval_followup/development.json",
+          "stem": "令 z=(1+i)^6/(1−2i)^2。只记录 z 的模，所得数值是多少？"
+        }
+      ]
+    },
+    {
+      "question_id": "O-RW-02",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.07207,
+          "kind": "text_similarity",
+          "corpus_row": 50,
+          "source_id": "RW-18",
+          "source": "data/eval/independent_retrieval/queries.json",
+          "stem": "y²=4x 的准线同时截到一条横向双曲线的两条渐近线。两截点相距原点到焦点距离的四倍，这条双曲线的 e 能算出来吗？"
+        },
+        {
+          "score": 0.05769,
+          "kind": "text_similarity",
+          "corpus_row": 48,
+          "source_id": "RW-16",
+          "source": "data/eval/independent_retrieval/queries.json",
+          "stem": "横轴开口的标准双曲线，e=√5。它的一条渐近线穿过圆心 (2,3)、半径 1 的圆，留在圆里的那段直线有多长？"
+        },
+        {
+          "score": 0.04598,
+          "kind": "text_similarity",
+          "corpus_row": 20,
+          "source_id": null,
+          "source": "data/eval/clarification/followups.json",
+          "stem": "我用文字补一下图：A、B 是同一条直径的两个端点，T 是圆上与 A、B 都不同的切点。C 与所问的角无关。现在能求 ∠ATB 了吗？"
+        }
+      ]
+    },
+    {
+      "question_id": "O-RW-03",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.12281,
+          "kind": "text_similarity",
+          "corpus_row": 163,
+          "source_id": "DEV-RW-09",
+          "source": "data/eval/retrieval_followup/development.json",
+          "stem": "f(x)=[ax²−(4a+1)x+4a+3]eˣ。如果 x=1 时切线是平的，a 等于多少？另外如果改成 x=2 处取得极小值，a 应该落在哪个范围？"
+        },
+        {
+          "score": 0.08,
+          "kind": "text_similarity",
+          "corpus_row": 70,
+          "source_id": "NEW-08",
+          "source": "data/eval/independent_retrieval/queries.json",
+          "stem": "在区间 0≤x<2π 中，列出满足 2cos²x+3sin x=3 的所有不同的 x。它们的和为多少？"
+        },
+        {
+          "score": 0.08,
+          "kind": "text_similarity",
+          "corpus_row": 103,
+          "source_id": "TA-TRIG-05",
+          "source": "data/eval/independent_v1_1/questions.json",
+          "stem": "在区间 0≤x<2π 中，列出满足 2cos²x+3sin x=3 的所有不同的 x。它们的和为多少？"
+        }
+      ]
+    },
+    {
+      "question_id": "O-RW-04",
+      "accepted": true,
+      "nearest": [
+        {
+          "score": 0.12766,
+          "kind": "text_similarity",
+          "corpus_row": 64,
+          "source_id": "NEW-02",
+          "source": "data/eval/independent_retrieval/queries.json",
+          "stem": "某刻度换算需要满足 log₂(x−1)+log₂(x+2)=2，其中 log₂ 表示以 2 为底的对数。求符合定义域的 x。"
+        },
+        {
+          "score": 0.12766,
+          "kind": "text_similarity",
+          "corpus_row": 94,
+          "source_id": "TA-FUNC-02",
+          "source": "data/eval/independent_v1_1/questions.json",
+          "stem": "某刻度换算需要满足 log₂(x−1)+log₂(x+2)=2，其中 log₂ 表示以 2 为底的对数。求符合定义域的 x。"
+        },
+        {
+          "score": 0.02439,
+          "kind": "text_similarity",
+          "corpus_row": 110,
+          "source_id": "TA-SEQ-06",
+          "source": "data/eval/independent_v1_1/questions.json",
+          "stem": "把奇数 3、5、7、… 交替记为正、负、正、负。以 3 为第一项时，前十一项代数和为多少？"
+        }
+      ]
+    }
+  ],
+  "sources": {
+    "O-RW-01": [
+      {
+        "id": "doc-010413",
+        "year": "2015",
+        "exam": "全国2文",
+        "qno": "2",
+        "source": "gaokao/2015/2015_数学真题_全国2文_含解析.md",
+        "text_sha256": "186b35cc573b31a1da3a32b6371fc4821116f7c69e77b099941e885eeddcd82e"
+      }
+    ],
+    "O-RW-02": [
+      {
+        "id": "doc-010426",
+        "year": "2015",
+        "exam": "全国2文",
+        "qno": "15",
+        "source": "gaokao/2015/2015_数学真题_全国2文_含解析.md",
+        "text_sha256": "e2ee8c55bb1257a9e2bee8f4d04dfe77a28234ba0d8f3d8e636ee05cd6f2b14a"
+      }
+    ],
+    "O-RW-03": [
+      {
+        "id": "doc-010427",
+        "year": "2015",
+        "exam": "全国2文",
+        "qno": "16",
+        "source": "gaokao/2015/2015_数学真题_全国2文_含解析.md",
+        "text_sha256": "8792c2c54241bc0ff53c4c96e1d1d3b0b66d53831d47c5534c9043d8ee00fb1f"
+      }
+    ],
+    "O-RW-04": [
+      {
+        "id": "doc-010203",
+        "year": "2013",
+        "exam": "重庆卷",
+        "qno": "3",
+        "source": "gaokao/2013/2013_数学真题_重庆文_含解析.md",
+        "text_sha256": "f3eb0779e09599d4a7484d2ed1017fbd3c6e92948ad1b52ac84dad4b4ffdecbc"
+      }
+    ],
+    "O-XD-01": [
+      {
+        "id": "doc-010416",
+        "year": "2015",
+        "exam": "全国2文",
+        "qno": "5",
+        "source": "gaokao/2015/2015_数学真题_全国2文_含解析.md",
+        "text_sha256": "5ef0b1d97c6e4eb4121a08e51364688033fcf5be0977bd10a6a1082c398bdc02"
+      },
+      {
+        "id": "doc-010213",
+        "year": "2013",
+        "exam": "重庆卷",
+        "qno": "13",
+        "source": "gaokao/2013/2013_数学真题_重庆文_含解析.md",
+        "text_sha256": "574a613688292e1bf99d0e4a087fa76429dc526da1521e282081e4f9e9112c4a"
+      }
+    ],
+    "O-XD-02": [
+      {
+        "id": "doc-010418",
+        "year": "2015",
+        "exam": "全国2文",
+        "qno": "7",
+        "source": "gaokao/2015/2015_数学真题_全国2文_含解析.md",
+        "text_sha256": "01494c0e7160c89b0042cecec23c134aca5f6987261360c0587ba14c9a165d1b"
+      },
+      {
+        "id": "doc-010825",
+        "year": "2015",
+        "exam": "陕西理",
+        "qno": "14",
+        "source": "gaokao/2015/2015_数学真题_陕西理_含解析.md",
+        "text_sha256": "e3e9157cfca11fd3d95dc96a6197e78a11c71c96f1569034f722a31347f548fc"
+      }
+    ],
+    "O-XD-03": [
+      {
+        "id": "doc-010425",
+        "year": "2015",
+        "exam": "全国2文",
+        "qno": "14",
+        "source": "gaokao/2015/2015_数学真题_全国2文_含解析.md",
+        "text_sha256": "cc001303e81796f05b3c417cec13ea307eb359a523436163cafa3cedf2fb525c"
+      },
+      {
+        "id": "doc-010322",
+        "year": "2015",
+        "exam": "上海文",
+        "qno": "5",
+        "source": "gaokao/2015/2015_数学真题_上海文_含解析.md",
+        "text_sha256": "a0ad736199d4b9519c00aaf94ae4630114fecfecf519d3efe5d4b63c00141914"
+      }
+    ],
+    "O-XD-04": [
+      {
+        "id": "doc-011403",
+        "year": "2017",
+        "exam": "北京卷",
+        "qno": "2",
+        "source": "gaokao/2017/2017_数学真题_北京文_含解析.md",
+        "text_sha256": "986270db7d0ad5e685f71f47a44c4c4ce03c88580ff9833c5ce6f641ceed2d77"
+      },
+      {
+        "id": "doc-011540",
+        "year": "2018",
+        "exam": "全国2文",
+        "qno": "17",
+        "source": "gaokao/2018/2018_数学真题_全国2文_含解析.md",
+        "text_sha256": "cfda2625c6f9b11b903291d1fe7004420f36c171ae1c01b9600699942fb37992"
+      }
+    ],
+    "O-LC-01": [
+      {
+        "id": "doc-009906",
+        "year": "2012",
+        "exam": "陕西卷",
+        "qno": "17",
+        "source": "gaokao/2012/2012_数学真题_陕西理_含解析.md",
+        "text_sha256": "b9ef517633043ae6c5b535f7011d888a0b96a6dbd99965eaed2a795d7e1f9cdd"
+      },
+      {
+        "id": "doc-009920",
+        "year": "2013",
+        "exam": "全国卷Ⅰ·文科",
+        "qno": "10",
+        "source": "gaokao/2013/2013_数学真题_全国1文_含解析.md",
+        "text_sha256": "87e3aa1057ac66fdfa56a2ef1aaf8d02c460cca2f92e3326ba8556a6023a1b00"
+      },
+      {
+        "id": "doc-011120",
+        "year": "2016",
+        "exam": "天津文",
+        "qno": "13",
+        "source": "gaokao/2016/2016_数学真题_天津文_含解析.md",
+        "text_sha256": "6191d5967a3e28c7d2e010b5443adb55c29cdca96e9fcef1f8862fd589031a6e"
+      }
+    ],
+    "O-LC-02": [
+      {
+        "id": "doc-010185",
+        "year": "2013",
+        "exam": "辽宁卷",
+        "qno": "9",
+        "source": "gaokao/2013/2013_数学真题_辽宁文_含解析.md",
+        "text_sha256": "c3c07bbf3ea9b9b41b518cc6e695191d25440ee39a41bb4d77c42069761ad00f"
+      },
+      {
+        "id": "doc-010431",
+        "year": "2015",
+        "exam": "全国2文",
+        "qno": "20",
+        "source": "gaokao/2015/2015_数学真题_全国2文_含解析.md",
+        "text_sha256": "0362ecd73b2e415f4a26a3101d344be1f06bfc82fb5887f858a79efcfb56b76e"
+      },
+      {
+        "id": "doc-010910",
+        "year": "2016",
+        "exam": "全国1理",
+        "qno": "5",
+        "source": "gaokao/2016/2016_数学真题_全国1理_含解析.md",
+        "text_sha256": "34f0f175ee55deb0c0cd7e11f3b773c5791932677df67f8cab987c9cb0635b60"
+      }
+    ]
+  },
+  "synthetic_records_absent": [
+    "PZV-6N",
+    "ROZ-KM-702",
+    "TRK-8Q",
+    "TRK-8R",
+    "VBN-4F",
+    "VBN-4G"
+  ]
+}

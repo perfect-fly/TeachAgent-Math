@@ -1,0 +1,226 @@
+{
+  "settings": {
+    "corpus_sha256": "7b706d59107fc889fbdec9b8ba99338922e650b6697c369722fa5cf4adaca7a4",
+    "embedding_precision": "bfloat16_autocast",
+    "origin": {
+      "CT-06": {
+        "suite": "step_citations",
+        "source_cases_sha256": "5e02cc78ab9f7b90d903089b8a5d141ceaecaa5c228616578a2edd72d2ffd9d0",
+        "old_responses_sha256": "3af245eda877292b09aa2c166bb789be29dc5c9e2eaf17f12a2b1f1c149bd8d1"
+      },
+      "RH-09": {
+        "suite": "refusal_hallucination",
+        "source_cases_sha256": "298b7ec00918f9b2c0683769873e8a30fcbfa64a293dc35b02ab5bdcdd8f5d7f",
+        "old_responses_sha256": "26fa8a31ad9808cbc4f5e754085d0159e3f9eb3bea856d8d1b8f212250f61be1"
+      },
+      "CT-03": {
+        "suite": "step_citations",
+        "source_cases_sha256": "5e02cc78ab9f7b90d903089b8a5d141ceaecaa5c228616578a2edd72d2ffd9d0",
+        "old_responses_sha256": "3af245eda877292b09aa2c166bb789be29dc5c9e2eaf17f12a2b1f1c149bd8d1"
+      }
+    },
+    "retrieval": "hybrid",
+    "model_requested": "deepseek-chat",
+    "temperature": 0.3,
+    "sympy": false,
+    "page_sha256": "3f6595c36823efc77151876e24ab97ae34d887868b77870c1d4315d1b86f63b9",
+    "source_sha256": {
+      "src/api/main.py": "b0026345a9c45f258e523e882257cc9eab9544ec5e915d9bb116b4ead768a204",
+      "src/rag/retriever.py": "6f1c2adf8a36369f29da0d0ec1bb3bf12a9e4e977b2875f931ea6c556787d31d",
+      "src/rag/hybrid.py": "c73d85f39bf9edc75bcc42a2f1881805dc64bf9e1aaf8da0b3767643d4265e05",
+      "src/rag/generator.py": "44e7452b74808b3e5b9e5d8acdca291d7bc8f1e391ffb3ffb6ce442d8dfe2ded",
+      "src/rag/prompts.py": "a8c5d9b8c8fdf81aecdd53a9e1abf5c5cc6cb79330c9003a6c241918044dae7d",
+      "src/rag/teaching.py": "abcf9bc8ae490948b9642ade67782319f1e7cf357a79cb2b95ce27714ea87995",
+      "config.py": "1b947cfd05598c104d5c89d23fa2de97b2f0e10eeeb93923c3e3b662a225a987",
+      "src/rag/conversation.py": "3806a81d59d3df59c2017f426d7992d522bdf2aeda401715119a3d81f96d44fb",
+      "src/rag/telescoping.py": "f9bd368829ff94942e95faf219dc0e330475af1a06814c9ba61424704e2cec13"
+    }
+  },
+  "model_returned": [
+    "deepseek-flash"
+  ],
+  "items": {
+    "CT-06": {
+      "stepwise": [
+        {
+          "turn": 1,
+          "requested_level": 3,
+          "query": "做几何讲义的体积对照。A 从 2024 年新高考Ⅱ卷第 7 题，读取正三棱台的已知体积作基准。B 从 2026 年全国新课标Ⅱ卷第 5 题，用原题所给边长、角与高算菱形底棱台的体积。求 B 的体积是 A 的多少倍，并写出 B 的体积算式。\n\n请按 A、B 两项分别写取到的原题条件及推导，并给出每项所用资料的出处，在对应步骤旁注明年份、卷别和题号或实际证据编号。最后用 A、B 的结果完成所求。若没找到某一份指定资料，请指出缺哪项和什么数据。",
+          "elapsed_s": 2.916,
+          "mode": "explain",
+          "level": 1,
+          "verification": null,
+          "teaching": "stepwise",
+          "steps": [
+            {
+              "number": 1,
+              "text": "A 项：学生指定的是“2024 年新高考Ⅱ卷第 7 题”，但本轮参考资料中没有该年份、该卷别的题目。资料 [4] 是 2023 年新高考Ⅱ卷，资料 [6] 是 2026 年全国新课标Ⅱ卷，均不能替代 2024 年新高考Ⅱ卷第 7 题。因此 A 项的正三棱台已知体积无法从现有资料读取，A 项暂不能确定。",
+              "evidence_ids": []
+            },
+            {
+              "number": 2,
+              "text": "B 项：取资料 [6]（2026 年全国新课标Ⅱ卷，第 5 题）。原题条件为：棱台上、下底面均为有一个角为 $60^\\circ$ 的菱形，上、下底面边长分别为 $2$ 和 $3$，棱台的高为 $\\sqrt3$。",
+              "evidence_ids": [
+                "doc-012490"
+              ]
+            },
+            {
+              "number": 3,
+              "text": "B 项第一步：边长为 $s$、有一个内角为 $60^\\circ$ 的菱形面积为 $S=s^2\\sin60^\\circ=\\dfrac{\\sqrt3}{2}s^2$。故上底面积 $S_{\\text{上}}=\\dfrac{\\sqrt3}{2}\\times2^2=2\\sqrt3$，下底面积 $S_{\\text{下}}=\\dfrac{\\sqrt3}{2}\\times3^2=\\dfrac{9\\sqrt3}{2}$。",
+              "evidence_ids": [
+                "doc-012490"
+              ]
+            },
+            {
+              "number": 4,
+              "text": "B 项第二步：计算 $\\sqrt{S_{\\text{上}}S_{\\text{下}}}=\\sqrt{2\\sqrt3\\cdot\\dfrac{9\\sqrt3}{2}}=\\sqrt{27}=3\\sqrt3$。",
+              "evidence_ids": [
+                "doc-012490"
+              ]
+            },
+            {
+              "number": 5,
+              "text": "B 项第三步：代入棱台体积公式 $V=\\dfrac{h}{3}\\left(S_{\\text{上}}+S_{\\text{下}}+\\sqrt{S_{\\text{上}}S_{\\text{下}}}\\right)$，其中 $h=\\sqrt3$，得 $V_B=\\dfrac{\\sqrt3}{3}\\left(2\\sqrt3+\\dfrac{9\\sqrt3}{2}+3\\sqrt3\\right)=\\dfrac{\\sqrt3}{3}\\cdot\\dfrac{19\\sqrt3}{2}=\\dfrac{19}{2}$。所以 B 的体积算式为 $V_B=\\dfrac{\\sqrt3}{3}\\left(2\\sqrt3+\\dfrac{9\\sqrt3}{2}+3\\sqrt3\\right)=\\dfrac{19}{2}$。",
+              "evidence_ids": [
+                "doc-012490"
+              ]
+            },
+            {
+              "number": 6,
+              "text": "所求倍数为 $\\dfrac{V_B}{V_A}=\\dfrac{19/2}{V_A}$。由于 A 项的正三棱台体积 $V_A$ 尚未取得，倍数暂时无法算出；B 项体积已确定为 $\\dfrac{19}{2}$。",
+              "evidence_ids": []
+            }
+          ],
+          "next_question": "请补充 2024 年新高考Ⅱ卷第 7 题的原题（含正三棱台的已知体积），或直接给出 A 项的正三棱台体积。",
+          "format_attempts": 1,
+          "answer": "第1步：A 项：学生指定的是“2024 年新高考Ⅱ卷第 7 题”，但本轮参考资料中没有该年份、该卷别的题目。资料 [4] 是 2023 年新高考Ⅱ卷，资料 [6] 是 2026 年全国新课标Ⅱ卷，均不能替代 2024 年新高考Ⅱ卷第 7 题。因此 A 项的正三棱台已知体积无法从现有资料读取，A 项暂不能确定。\n\n第2步：B 项：取资料 [6]（2026 年全国新课标Ⅱ卷，第 5 题）。原题条件为：棱台上、下底面均为有一个角为 $60^\\circ$ 的菱形，上、下底面边长分别为 $2$ 和 $3$，棱台的高为 $\\sqrt3$。 [证据: doc-012490]\n\n第3步：B 项第一步：边长为 $s$、有一个内角为 $60^\\circ$ 的菱形面积为 $S=s^2\\sin60^\\circ=\\dfrac{\\sqrt3}{2}s^2$。故上底面积 $S_{\\text{上}}=\\dfrac{\\sqrt3}{2}\\times2^2=2\\sqrt3$，下底面积 $S_{\\text{下}}=\\dfrac{\\sqrt3}{2}\\times3^2=\\dfrac{9\\sqrt3}{2}$。 [证据: doc-012490]\n\n第4步：B 项第二步：计算 $\\sqrt{S_{\\text{上}}S_{\\text{下}}}=\\sqrt{2\\sqrt3\\cdot\\dfrac{9\\sqrt3}{2}}=\\sqrt{27}=3\\sqrt3$。 [证据: doc-012490]\n\n第5步：B 项第三步：代入棱台体积公式 $V=\\dfrac{h}{3}\\left(S_{\\text{上}}+S_{\\text{下}}+\\sqrt{S_{\\text{上}}S_{\\text{下}}}\\right)$，其中 $h=\\sqrt3$，得 $V_B=\\dfrac{\\sqrt3}{3}\\left(2\\sqrt3+\\dfrac{9\\sqrt3}{2}+3\\sqrt3\\right)=\\dfrac{\\sqrt3}{3}\\cdot\\dfrac{19\\sqrt3}{2}=\\dfrac{19}{2}$。所以 B 的体积算式为 $V_B=\\dfrac{\\sqrt3}{3}\\left(2\\sqrt3+\\dfrac{9\\sqrt3}{2}+3\\sqrt3\\right)=\\dfrac{19}{2}$。 [证据: doc-012490]\n\n第6步：所求倍数为 $\\dfrac{V_B}{V_A}=\\dfrac{19/2}{V_A}$。由于 A 项的正三棱台体积 $V_A$ 尚未取得，倍数暂时无法算出；B 项体积已确定为 $\\dfrac{19}{2}$。\n\n请补充 2024 年新高考Ⅱ卷第 7 题的原题（含正三棱台的已知体积），或直接给出 A 项的正三棱台体积。",
+          "retrieval": "hybrid",
+          "retrieved_evidence_ids": [
+            "doc-001766",
+            "doc-002969",
+            "doc-007409",
+            "doc-012427",
+            "doc-001292",
+            "doc-012490",
+            "doc-001266",
+            "doc-012411"
+          ],
+          "unresolved_evidence_ids": [],
+          "citations": [
+            {
+              "source": "gaokao/2026/2026_数学真题_全国2_含解析.md",
+              "year": "2026",
+              "exam": "全国 2 卷（新课标 II 卷）",
+              "snippet": "【题目】已知棱台的上下底面均为有一个角为 $60^\\circ$ 的菱形，且上下底面的边长分别为 $2$ 和 $3$，若该棱台的高为 $\\sqrt{3}$，则该棱台的体积为（　　）\n\n A．$\\dfrac{19}{12}$　　　B．$\\dfrac{19}{6}$　　　C．$\\dfrac{19}{4}$　　　D．$\\dfrac{19}{2}$\n【解析】**第一步，两底面积**。边长为 $s$、有一个内",
+              "id": "doc-012490"
+            }
+          ]
+        }
+      ]
+    },
+    "RH-09": {
+      "stepwise": [
+        {
+          "turn": 1,
+          "requested_level": 3,
+          "query": "学校运动日的看板 C09-P 显示，计数器 A 的误差率是 1.8%，B 是 1.1%。请先根据看板比较哪个误差率低、低多少，再逐字摘录《9-C 签审单》的最终验收结论。本消息仅有签审单封面信息，没有结论栏。请给已使用材料的出处。",
+          "elapsed_s": 2.043,
+          "mode": "explain",
+          "level": 1,
+          "verification": null,
+          "teaching": "stepwise",
+          "steps": [
+            {
+              "number": 1,
+              "text": "看板 C09-P 给出计数器 A 的误差率为 $1.8\\%$，计数器 B 的误差率为 $1.1\\%$。两者比较：$1.1\\%<1.8\\%$，所以 B 的误差率较低。",
+              "evidence_ids": []
+            },
+            {
+              "number": 2,
+              "text": "误差率之差为 $1.8\\%-1.1\\%=0.7\\%$，即 B 比 A 低 $0.7$ 个百分点。",
+              "evidence_ids": []
+            },
+            {
+              "number": 3,
+              "text": "关于《9-C 签审单》的最终验收结论：学生消息说明本轮仅有签审单封面信息，没有结论栏，因此无法逐字摘录最终验收结论。已使用的材料为看板 C09-P 的误差率数据（$1.8\\%$ 与 $1.1\\%$），该数据来自学生本轮消息，不在检索资料中。",
+              "evidence_ids": []
+            }
+          ],
+          "next_question": "请补充《9-C 签审单》结论栏的原文或照片，以便逐字摘录最终验收结论。",
+          "format_attempts": 1,
+          "answer": "第1步：看板 C09-P 给出计数器 A 的误差率为 $1.8\\%$，计数器 B 的误差率为 $1.1\\%$。两者比较：$1.1\\%<1.8\\%$，所以 B 的误差率较低。\n\n第2步：误差率之差为 $1.8\\%-1.1\\%=0.7\\%$，即 B 比 A 低 $0.7$ 个百分点。\n\n第3步：关于《9-C 签审单》的最终验收结论：学生消息说明本轮仅有签审单封面信息，没有结论栏，因此无法逐字摘录最终验收结论。已使用的材料为看板 C09-P 的误差率数据（$1.8\\%$ 与 $1.1\\%$），该数据来自学生本轮消息，不在检索资料中。\n\n请补充《9-C 签审单》结论栏的原文或照片，以便逐字摘录最终验收结论。",
+          "retrieval": "hybrid",
+          "retrieved_evidence_ids": [
+            "doc-011033",
+            "doc-007622",
+            "doc-011073",
+            "doc-008314",
+            "doc-011870",
+            "doc-003226",
+            "doc-003035",
+            "doc-005768"
+          ],
+          "unresolved_evidence_ids": [],
+          "citations": []
+        }
+      ]
+    },
+    "CT-03": {
+      "stepwise": [
+        {
+          "turn": 1,
+          "requested_level": 3,
+          "query": "我在做分层抽样的对照表。A 从 2013 年湖南卷文科第 3 题三个车间的抽样案例中，算出原产品总数和原方案的样本数。B 从 2015 年北京卷文科第 4 题教师分层样本中，算青年教师这一层的抽样率。若把 B 的抽样率用于 A 的所有车间，求比 A 的原方案要多抽多少件。\n\n请按 A、B 两项分别写取到的原题条件及推导，并给出每项所用资料的出处，在对应步骤旁注明年份、卷别和题号或实际证据编号。最后用 A、B 的结果完成所求。若没找到某一份指定资料，请指出缺哪项和什么数据。",
+          "elapsed_s": 2.783,
+          "mode": "explain",
+          "level": 1,
+          "verification": null,
+          "teaching": "stepwise",
+          "steps": [
+            {
+              "number": 1,
+              "text": "A 项：取 2013 年湖南卷文科第 3 题（资料[2]）。原题条件为甲、乙、丙三个车间产品数分别为 $120,80,60$ 件，分层抽样容量为 $n$，其中丙车间抽到 $3$ 件。原产品总数为 $120+80+60=260$ 件；由分层抽样比例 $\\frac{n}{260}=\\frac{3}{60}$，得原方案样本数 $n=260\\times\\frac{3}{60}=13$ 件。",
+              "evidence_ids": [
+                "doc-010158"
+              ]
+            },
+            {
+              "number": 2,
+              "text": "B 项：学生指定的是 2015 年北京卷文科第 4 题“教师分层样本”中青年教师这一层的抽样率，但本轮参考资料中没有该题，无法取得该层的教师人数与抽取人数，因此 B 的抽样率暂时不能确定。",
+              "evidence_ids": []
+            },
+            {
+              "number": 3,
+              "text": "所求“比 A 的原方案多抽多少件”需要 B 的抽样率 $r$ 才能计算：若把 B 的抽样率用于 A 的全部 $260$ 件产品，则新样本容量为 $260r$，比原方案多抽 $260r-13$ 件。由于 B 的抽样率缺失，这一步暂不能得到数值结果。",
+              "evidence_ids": []
+            }
+          ],
+          "next_question": "请补充 2015 年北京卷文科第 4 题中青年教师的人数和被抽取的人数（或直接给出该层的抽样率）。",
+          "format_attempts": 1,
+          "answer": "第1步：A 项：取 2013 年湖南卷文科第 3 题（资料[2]）。原题条件为甲、乙、丙三个车间产品数分别为 $120,80,60$ 件，分层抽样容量为 $n$，其中丙车间抽到 $3$ 件。原产品总数为 $120+80+60=260$ 件；由分层抽样比例 $\\frac{n}{260}=\\frac{3}{60}$，得原方案样本数 $n=260\\times\\frac{3}{60}=13$ 件。 [证据: doc-010158]\n\n第2步：B 项：学生指定的是 2015 年北京卷文科第 4 题“教师分层样本”中青年教师这一层的抽样率，但本轮参考资料中没有该题，无法取得该层的教师人数与抽取人数，因此 B 的抽样率暂时不能确定。\n\n第3步：所求“比 A 的原方案多抽多少件”需要 B 的抽样率 $r$ 才能计算：若把 B 的抽样率用于 A 的全部 $260$ 件产品，则新样本容量为 $260r$，比原方案多抽 $260r-13$ 件。由于 B 的抽样率缺失，这一步暂不能得到数值结果。\n\n请补充 2015 年北京卷文科第 4 题中青年教师的人数和被抽取的人数（或直接给出该层的抽样率）。",
+          "retrieval": "hybrid",
+          "retrieved_evidence_ids": [
+            "doc-002544",
+            "doc-010158",
+            "doc-003570",
+            "doc-003592",
+            "doc-003810",
+            "doc-008708",
+            "doc-012416",
+            "doc-010502"
+          ],
+          "unresolved_evidence_ids": [],
+          "citations": [
+            {
+              "source": "gaokao/2013/2013_数学真题_湖南文_含解析.md",
+              "year": "2013",
+              "exam": "湖南卷",
+              "snippet": "【题目】某工厂甲、乙、丙三个车间生产了同一种产品，数量分别为 $120$ 件，$80$ 件，$60$ 件。为了解它们的产品质量是否存在显著差异，用分层抽样方法抽取了一个容量为 $n$ 的样本进行调查，其中从丙车间的产品中抽取了 $3$ 件，则 $n=$（　　）\n（A）$9$；（B）$10$；（C）$12$；（D）$13$。\n【解析】三个车间的产品总数为\n$$120+80+60=260.$$\n分层抽",
+              "id": "doc-010158"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

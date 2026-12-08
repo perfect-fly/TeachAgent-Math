@@ -1,0 +1,56 @@
+{
+  "threshold": 32768,
+  "items": [
+    {
+      "id": "O-LC-02",
+      "status": "ok",
+      "calls": [
+        {
+          "tokens": 40783,
+          "finish_reason": "stop",
+          "case_id": "O-LC-02",
+          "packet_occurrences": 1,
+          "packet_sha256": "d4bd16d1a3d7c188c432bb056e11663adc0d0f32dbf72e2100cf36af293f987a",
+          "packet_start_char": 4692,
+          "messages": [
+            {
+              "role": "system",
+              "chars": 2861
+            },
+            {
+              "role": "user",
+              "chars": 59773
+            }
+          ],
+          "message_chars_including_separator": 62635,
+          "anchors": [
+            {
+              "position": "front",
+              "id": "doc-010185",
+              "locator": "O-LC-02-009",
+              "char_offset": 8933,
+              "char_fraction": 0.1426,
+              "fingerprint_outside_packet": true
+            },
+            {
+              "position": "middle",
+              "id": "doc-010431",
+              "locator": "O-LC-02-031",
+              "char_offset": 35350,
+              "char_fraction": 0.5644,
+              "fingerprint_outside_packet": true
+            },
+            {
+              "position": "end",
+              "id": "doc-010910",
+              "locator": "O-LC-02-058",
+              "char_offset": 58996,
+              "char_fraction": 0.9419,
+              "fingerprint_outside_packet": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

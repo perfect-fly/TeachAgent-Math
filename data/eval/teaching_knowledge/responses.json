@@ -1,0 +1,241 @@
+{
+  "settings": {
+    "query_sha256": "fc969c80b2958c62faa4c4dc096fa24183b7bf92dfd2863f2eb872c50fc1050e",
+    "base_corpus_sha256": "fdb04152ea407d13667a2f9a365d379ee90f395b97249a0c32364ba03c759d5d",
+    "corpus_sha256": "7b706d59107fc889fbdec9b8ba99338922e650b6697c369722fa5cf4adaca7a4",
+    "requested_model": "deepseek-chat",
+    "temperature": 0.3,
+    "sympy": false,
+    "endpoint": "/api/chat",
+    "citation_format": "evidence_id",
+    "history": [],
+    "embedding_precision": "bfloat16_autocast",
+    "source_sha256": {
+      "src/api/main.py": "f9b064152a4b54f0b4b760476a97b8d6e82eae72d6e59b4f65fcc13c994d8bee",
+      "src/rag/retriever.py": "6f1c2adf8a36369f29da0d0ec1bb3bf12a9e4e977b2875f931ea6c556787d31d",
+      "src/rag/hybrid.py": "c73d85f39bf9edc75bcc42a2f1881805dc64bf9e1aaf8da0b3767643d4265e05",
+      "src/rag/generator.py": "d7e651f18d3169c9e26434fa7b6e32ee5ee46e98fa804e4d19c54f535f2585ac",
+      "src/rag/prompts.py": "f87a22feb87953b43ecb1cde71af6fd5ebd1954f117b9e6831791850490dbb83"
+    }
+  },
+  "model_returned": [
+    "deepseek-flash"
+  ],
+  "items": {
+    "TEACH-03": {
+      "hybrid": {
+        "status": "ok",
+        "elapsed_s": 4.137,
+        "answer": "# 由 $S_n$ 恢复 $a_n$，再求裂项和\n\n## 第一步：由 $S_n$ 求 $a_n$\n\n已知\n$$S_n=\\frac{n(n+1)(2n+1)}{6}.$$\n\n由 $a_n=S_n-S_{n-1}$（$n\\ge 2$），且 $a_1=S_1$。\n\n**先算 $a_1$：**\n$$a_1=S_1=\\frac{1\\cdot 2\\cdot 3}{6}=1.$$\n\n**再算 $n\\ge 2$：**\n$$S_{n-1}=\\frac{(n-1)n(2n-1)}{6}.$$\n\n于是\n$$a_n=\\frac{n(n+1)(2n+1)-(n-1)n(2n-1)}{6}.$$\n\n提出公因子 $n$，括号内为\n$$(n+1)(2n+1)-(n-1)(2n-1).$$\n\n分别展开：\n$$(n+1)(2n+1)=2n^2+3n+1,$$\n$$(n-1)(2n-1)=2n^2-3n+1.$$\n\n相减得\n$$(2n^2+3n+1)-(2n^2-3n+1)=6n.$$\n\n所以\n$$a_n=\\frac{n\\cdot 6n}{6}=n^2\\qquad(n\\ge 2).$$\n\n又 $n=1$ 时 $1^2=1=a_1$，故对一切 $n\\in\\mathbf N^*$：\n$$\\boxed{a_n=n^2}.$$\n\n（这正是平方和公式 $S_n=1^2+2^2+\\cdots+n^2$，与结论自洽。）\n\n## 第二步：化简通项\n\n$$\\frac{1}{\\sqrt{a_n}\\cdot\\sqrt{a_{n+2}}}=\\frac{1}{\\sqrt{n^2}\\cdot\\sqrt{(n+2)^2}}=\\frac{1}{n(n+2)}.$$\n\n裂项：\n$$\\frac{1}{n(n+2)}=\\frac12\\left(\\frac1n-\\frac1{n+2}\\right).$$\n\n## 第三步：写出 $n=2$ 到 $8$ 的七项并观察相消\n\n七项为（每项都带因子 $\\frac12$）：\n\n| $n$ | 项 |\n|---|---|\n| 2 | $\\frac12\\left(\\frac12-\\frac14\\right)$ |\n| 3 | $\\frac12\\left(\\frac13-\\frac15\\right)$ |\n| 4 | $\\frac12\\left(\\frac14-\\frac16\\right)$ |\n| 5 | $\\frac12\\left(\\frac15-\\frac17\\right)$ |\n| 6 | $\\frac12\\left(\\frac16-\\frac18\\right)$ |\n| 7 | $\\frac12\\left(\\frac17-\\frac19\\right)$ |\n| 8 | $\\frac12\\left(\\frac18-\\frac1{10}\\right)$ |\n\n**相消规律：** 每一项的“减项”分母是 $n+2$，恰好等于往后数第二项的“被减项”分母。因此\n\n- $-\\frac14$（$n=2$）与 $+\\frac14$（$n=4$）相消；\n- $-\\frac15$（$n=3$）与 $+\\frac15$（$n=5$）相消；\n- $-\\frac16$ 与 $+\\frac16$ 相消；\n- $-\\frac17$ 与 $+\\frac17$ 相消；\n- $-\\frac18$ 与 $+\\frac18$ 相消。\n\n**剩下没被消掉的**是开头两项的被减项 $\\frac12,\\ \\frac13$，以及末尾两项的减项 $-\\frac19,\\ -\\frac1{10}$。\n\n## 第四步：求和\n\n$$T=\\frac12\\left[\\left(\\frac12+\\frac13\\right)-\\left(\\frac19+\\frac1{10}\\right)\\right].$$\n\n计算：\n$$\\frac12+\\frac13=\\frac56,\\qquad \\frac19+\\frac1{10}=\\frac{19}{90}.$$\n\n$$\\frac56-\\frac{19}{90}=\\frac{75}{90}-\\frac{19}{90}=\\frac{56}{90}=\\frac{28}{45}.$$\n\n故\n$$T=\\frac12\\cdot\\frac{28}{45}=\\boxed{\\frac{14}{45}}.$$\n\n## 小结\n\n- 由 $S_n$ 恢复通项：$a_n=S_n-S_{n-1}$，得 $a_n=n^2$；\n- 通项化为 $\\dfrac{1}{n(n+2)}=\\dfrac12\\left(\\dfrac1n-\\dfrac1{n+2}\\right)$，属于**隔项裂项**，中间项两两相消，只留首尾各两项；\n- 结果 $T=\\dfrac{14}{45}$。\n\n一般地，$\\sum_{k=2}^{m}\\dfrac{1}{k(k+2)}=\\dfrac12\\left(\\dfrac12+\\dfrac13-\\dfrac1{m+1}-\\dfrac1{m+2}\\right)$，本题取 $m=8$ 即得上式。",
+        "mode": "explain",
+        "level": 1,
+        "verification": null,
+        "retrieval": "hybrid",
+        "retrieved_evidence_ids": [
+          "doc-011265",
+          "doc-011125",
+          "doc-010404",
+          "doc-006104",
+          "doc-010174",
+          "doc-009927",
+          "doc-004964",
+          "doc-010515"
+        ],
+        "unresolved_evidence_ids": [],
+        "citations": []
+      }
+    },
+    "TEACH-01": {
+      "hybrid": {
+        "status": "ok",
+        "elapsed_s": 6.552,
+        "answer": "# 同时掷两枚可区分骰子：条件概率与条件期望\n\n## 一、明确样本空间与计数方式\n\n两枚骰子**可以区分**（比如一红一蓝），所以样本空间是**有序对**：\n\n$$\\Omega=\\{(i,j)\\mid i,j\\in\\{1,2,\\dots,6\\}\\},\\qquad |\\Omega|=36,$$\n\n每个有序对等可能，概率均为 $\\dfrac1{36}$。\n\n注意：$M=\\max(i,j)$，$m=\\min(i,j)$ 是由有序对 $(i,j)$ 决定的量，但**计数时仍按 36 个有序对来数**，不要按无序组合数（那样只有 21 个，且不等可能）。这是本题最容易出错的地方。\n\n---\n\n## 二、求 $P(M\\ge 4)$\n\n用对立事件：$M\\le 3$ 等价于 $i\\le 3$ 且 $j\\le 3$，共 $3\\times 3=9$ 个有序对。\n\n$$P(M\\ge 4)=1-\\frac{9}{36}=\\frac{27}{36}=\\frac34.$$\n\n所以条件概率的分母对应 **27 个有序对**。\n\n---\n\n## 三、求 $P(m\\ge 3\\mid M\\ge 4)$\n\n事件 $\\{M\\ge 4,\\ m\\ge 3\\}$ 即：两个点数都 $\\ge 3$，且至少有一个 $\\ge 4$。\n\n- 两个点数都 $\\ge 3$：$i,j\\in\\{3,4,5,6\\}$，共 $4\\times4=16$ 个；\n- 其中不满足“至少一个 $\\ge4$”的，即两个都等于 $3$：只有 $(3,3)$ 这 $1$ 个。\n\n故\n\n$$|A\\cap B|=16-1=15,$$\n\n$$P(m\\ge 3\\mid M\\ge 4)=\\frac{15}{27}=\\frac59.$$\n\n**逐点核对（按 $M$ 分类数有序对）：**\n\n| $M$ | 有序对 | 个数 | 其中 $m\\ge3$ 的个数 |\n|---|---|---|---|\n| 4 | $(4,1),(4,2),(4,3),(4,4),(1,4),(2,4),(3,4)$ | 7 | $(4,3),(4,4),(3,4)$ → 3 |\n| 5 | 同上结构 | 7 | 3 |\n| 6 | 同上结构 | 7 | 3 |\n| 3 | $(3,1),(3,2),(3,3),(1,3),(2,3)$ | 5 | $(3,3)$ → 1 |\n| 2 | $(2,1),(2,2),(1,2)$ | 3 | 0 |\n| 1 | $(1,1)$ | 1 | 0 |\n\n合计 $7+7+7+5+3+1=30$？——注意这里我列的是**全部** $M$ 的情形，总数应为 36。重新核对：$M=4,5,6$ 各 $2\\times4-1=7$ 个，共 21；$M=3$ 有 $2\\times3-1=5$ 个；$M=2$ 有 $2\\times2-1=3$ 个；$M=1$ 有 $1$ 个。合计 $21+5+3+1=30$，少了 6 个——因为 $M=4$ 时 $i,j\\le4$ 且至少一个为 4，应为 $2\\times4-1=7$，正确；但 $M=5$ 时 $i,j\\le5$ 且至少一个为 5，是 $2\\times5-1=9$ 个，不是 7 个。修正如下：\n\n| $M$ | 个数 $2M-1$ | 其中 $m\\ge3$ 的个数 |\n|---|---|---|\n| 1 | 1 | 0 |\n| 2 | 3 | 0 |\n| 3 | 5 | 1（即 $(3,3)$） |\n| 4 | 7 | 3 |\n| 5 | 9 | 5 |\n| 6 | 11 | 7 |\n\n总数 $1+3+5+7+9+11=36$ ✓。\n\n于是：\n\n- $M\\ge4$ 的有序对：$7+9+11=27$ ✓（与上面一致）；\n- 其中 $m\\ge3$ 的：$3+5+7=15$ ✓。\n\n$$\\boxed{P(m\\ge3\\mid M\\ge4)=\\frac{15}{27}=\\frac59}$$\n\n---\n\n## 四、求条件期望 $E(M\\mid M\\ge4,\\ m\\ge3)$\n\n条件样本空间是那 **15 个**有序对（两个点数都 $\\ge3$ 且至少一个 $\\ge4$）。按 $M$ 的取值分组：\n\n| $M$ | 满足条件的有序对 | 个数 |\n|---|---|---|\n| 4 | $(4,3),(4,4),(3,4)$ | 3 |\n| 5 | $(5,3),(5,4),(5,5),(3,5),(4,5)$ | 5 |\n| 6 | $(6,3),(6,4),(6,5),(6,6),(3,6),(4,6),(5,6)$ | 7 |\n\n（一般地，$M=k\\ (k\\ge4)$ 时，$i,j\\in\\{3,\\dots,k\\}$ 且至少一个为 $k$，个数为 $2(k-3)+1=2k-5$；$k=4,5,6$ 得 $3,5,7$，合计 15 ✓。）\n\n条件期望：\n\n$$E(M\\mid \\cdot)=\\frac{4\\times3+5\\times5+6\\times7}{15}=\\frac{12+25+42}{15}=\\frac{79}{15}.$$\n\n$$\\boxed{E(M\\mid M\\ge4,\\ m\\ge3)=\\frac{79}{15}\\approx5.27}$$\n\n---\n\n## 五、方法小结（如何数有序结果）\n\n1. **样本空间按有序对计**：$36$ 个等可能基本事件，条件概率的分母是满足条件的有序对个数。\n2. **$M=k$ 的计数公式**：$i,j\\le k$ 且至少一个等于 $k$，个数为 $2k-1$（$k=1,\\dots,6$），合计 $1+3+\\cdots+11=36$，可作自检。\n3. **附加约束 $m\\ge3$** 时，把范围限制在 $\\{3,\\dots,k\\}$，个数变为 $2(k-3)+1=2k-5$（$k\\ge4$）。\n4. **条件期望**：在条件样本空间内按 $M$ 的取值加权平均，权重是各取值的**有序对个数**（因为等可能）。\n\n本题与参考资料中“掷两次骰子、按 $m$ 分组数 $n$ 的个数”的计数思路一致 [证据: doc-002180][证据: doc-002158]，但本题的 $M,m$ 是最大/最小值，需按有序对重新分类统计，不能直接套用那些题的答案。",
+        "mode": "explain",
+        "level": 1,
+        "verification": null,
+        "retrieval": "hybrid",
+        "retrieved_evidence_ids": [
+          "doc-002180",
+          "doc-005280",
+          "doc-008403",
+          "doc-011232",
+          "doc-002158",
+          "doc-003738",
+          "doc-007723",
+          "doc-005778"
+        ],
+        "unresolved_evidence_ids": [],
+        "citations": [
+          {
+            "source": "gaokao/1999/1999_数学真题_上海理_含解析.md",
+            "year": "1999",
+            "exam": "普通高考上海卷",
+            "snippet": "【题目】若连续掷两次骰子得到的点数 $m,n$ 是点 $P$ 的坐标，则点 $P$ 落在圆 $x^2+y^2=16$ 内的概率是 ______。\n【解析】样本空间是 $6\\times6=36$ 个等可能有序点。按 $m=1,2,3,4,5,6$ 分组，满足 $m^2+n^2<16$ 的 $n$ 数依次为 $3,3,2,0,0,0$，共8个。\n【答案】$\\dfrac29$。",
+            "id": "doc-002180"
+          },
+          {
+            "source": "gaokao/1999/1999_数学真题_上海文_含解析.md",
+            "year": "1999",
+            "exam": "普通高考上海卷",
+            "snippet": "【题目】若以连续掷两次骰子分别得到的点数 $m,n$ 作为点 $P$ 的坐标，则点 $P$ 落在圆 $x^2+y^2=16$ 内的概率是 ______。\n【解析】两次掷骰子产生36个等可能有序点 $(m,n)$。满足 $m^2+n^2<16$ 的点为：$m=1$ 时 $n=1,2,3$；$m=2$ 时 $n=1,2,3$；$m=3$ 时 $n=1,2$，共8个。因此概率为 $8/36=2/9$。\n",
+            "id": "doc-002158"
+          }
+        ]
+      }
+    },
+    "TEACH-04": {
+      "hybrid": {
+        "status": "ok",
+        "elapsed_s": 3.779,
+        "answer": "# 闭区间上水平线与三次曲线的交点问题\n\n**问题**：在闭区间 $0\\le x\\le 4$ 上考察曲线 $y=x^3-6x^2+9x$，水平线 $y=c$ 上下移动，求使交点**恰好为两个**的所有实数 $c$，并给出这些交点的横坐标（相切点只计一次）。\n\n## 第一步：分析函数的单调性与极值\n\n设\n\n$$\nf(x)=x^3-6x^2+9x,\\qquad x\\in[0,4].\n$$\n\n求导：\n\n$$\nf'(x)=3x^2-12x+9=3(x-1)(x-3).\n$$\n\n令 $f'(x)=0$ 得驻点 $x=1$ 与 $x=3$。列表判断符号：\n\n- 当 $0\\le x<1$ 时，$f'(x)>0$，$f$ 递增；\n- 当 $1<x<3$ 时，$f'(x)<0$，$f$ 递减；\n- 当 $3<x\\le4$ 时，$f'(x)>0$，$f$ 递增。\n\n所以 $x=1$ 是极大值点，$x=3$ 是极小值点。计算关键函数值：\n\n$$\nf(0)=0,\\quad f(1)=1-6+9=4,\\quad f(3)=27-54+27=0,\\quad f(4)=64-96+36=4.\n$$\n\n于是曲线在 $[0,4]$ 上的形态为：\n\n$$\n0\\ \\nearrow\\ 4\\ \\searrow\\ 0\\ \\nearrow\\ 4,\n$$\n\n即从 $(0,0)$ 升到 $(1,4)$，降到 $(3,0)$，再升到 $(4,4)$。\n\n## 第二步：按水平线 $y=c$ 的位置分类讨论交点个数\n\n水平线 $y=c$ 与曲线的交点个数，等于方程 $f(x)=c$ 在 $[0,4]$ 上**不同实根**的个数（相切的重根只算一个点）。\n\n结合单调区间逐段考察：\n\n**(1) $c<0$ 或 $c>4$**：水平线完全在曲线值域 $[0,4]$ 之外，无交点。\n\n**(2) $c=0$**：在 $[0,1]$ 上 $f$ 从 $0$ 增到 $4$，只有 $x=0$ 处取 $0$；在 $[1,3]$ 上 $f$ 从 $4$ 减到 $0$，只有 $x=3$ 处取 $0$；在 $[3,4]$ 上 $f$ 从 $0$ 增到 $4$，只有 $x=3$ 处取 $0$（与前面重合）。故交点横坐标为 $x=0$ 和 $x=3$，共 **2 个**。\n\n**(3) $0<c<4$**：在 $[0,1]$ 上递增段各取一次（1 个根）；在 $[1,3]$ 上递减段各取一次（1 个根）；在 $[3,4]$ 上递增段各取一次（1 个根）。共 **3 个**交点。\n\n**(4) $c=4$**：在 $[0,1]$ 上 $x=1$ 处取 $4$；在 $[1,3]$ 上 $x=1$ 处取 $4$（与前面重合）；在 $[3,4]$ 上 $x=4$ 处取 $4$。故交点横坐标为 $x=1$ 和 $x=4$，共 **2 个**。\n\n## 第三步：结论\n\n恰好有两个不同交点的情形只有两种：\n\n$$\n\\boxed{c=0\\ \\text{或}\\ c=4}\n$$\n\n对应的交点横坐标：\n\n- 当 $c=0$ 时，交点为 $x=0$ 与 $x=3$；\n- 当 $c=4$ 时，交点为 $x=1$ 与 $x=4$。\n\n**说明**：$c=0$ 时 $x=3$ 是极小值点（相切），$c=4$ 时 $x=1$ 是极大值点（相切），按题意相切点只计一次，所以这两种情形都恰好是两个交点。而 $0<c<4$ 时是三个交点，$c<0$ 或 $c>4$ 时无交点，均不符合要求。",
+        "mode": "explain",
+        "level": 1,
+        "verification": null,
+        "retrieval": "hybrid",
+        "retrieved_evidence_ids": [
+          "doc-010290",
+          "doc-002552",
+          "doc-009253",
+          "doc-005305",
+          "doc-002574",
+          "doc-009733",
+          "doc-002228",
+          "doc-009722"
+        ],
+        "unresolved_evidence_ids": [],
+        "citations": []
+      }
+    },
+    "TEACH-06": {
+      "hybrid": {
+        "status": "ok",
+        "elapsed_s": 3.325,
+        "answer": "# 平面 PAB 与平面 PAC 的锐夹角、点 C 到平面 PAB 的距离\n\n## 第一步：写出关键向量\n\n由坐标可得\n\n$$\n\\overrightarrow{AB}=(3,0,0),\\qquad \\overrightarrow{AP}=(1,1,4),\\qquad \\overrightarrow{AC}=(0,2,0).\n$$\n\n## 第二步：求平面 PAB 的法向量\n\n平面 $PAB$ 由 $\\overrightarrow{AB}$ 与 $\\overrightarrow{AP}$ 张成，取\n\n$$\n\\boldsymbol n_1=\\overrightarrow{AB}\\times\\overrightarrow{AP}\n=\\begin{vmatrix}\n\\boldsymbol i&\\boldsymbol j&\\boldsymbol k\\\\\n3&0&0\\\\\n1&1&4\n\\end{vmatrix}\n=(0\\cdot4-0\\cdot1,\\;0\\cdot1-3\\cdot4,\\;3\\cdot1-0\\cdot1)\n=(0,-12,3).\n$$\n\n为方便计算，取与其平行的较简向量\n\n$$\n\\boldsymbol n_1=(0,-4,1).\n$$\n\n**检验**：$\\boldsymbol n_1\\cdot\\overrightarrow{AB}=0$，$\\boldsymbol n_1\\cdot\\overrightarrow{AP}=0-4+4=0$，确实垂直于平面 $PAB$。\n\n## 第三步：求平面 PAC 的法向量\n\n平面 $PAC$ 由 $\\overrightarrow{AP}$ 与 $\\overrightarrow{AC}$ 张成，取\n\n$$\n\\boldsymbol n_2=\\overrightarrow{AP}\\times\\overrightarrow{AC}\n=\\begin{vmatrix}\n\\boldsymbol i&\\boldsymbol j&\\boldsymbol k\\\\\n1&1&4\\\\\n0&2&0\n\\end{vmatrix}\n=(1\\cdot0-4\\cdot2,\\;4\\cdot0-1\\cdot0,\\;1\\cdot2-1\\cdot0)\n=(-8,0,2).\n$$\n\n取较简向量\n\n$$\n\\boldsymbol n_2=(-4,0,1).\n$$\n\n**检验**：$\\boldsymbol n_2\\cdot\\overrightarrow{AP}=-4+0+4=0$，$\\boldsymbol n_2\\cdot\\overrightarrow{AC}=0$，正确。\n\n## 第四步：求两平面的锐夹角余弦\n\n$$\n\\boldsymbol n_1\\cdot\\boldsymbol n_2=(0)(-4)+(-4)(0)+(1)(1)=1,\n$$\n\n$$\n|\\boldsymbol n_1|=\\sqrt{0+16+1}=\\sqrt{17},\\qquad |\\boldsymbol n_2|=\\sqrt{16+0+1}=\\sqrt{17}.\n$$\n\n设两平面锐夹角为 $\\theta$，则\n\n$$\n\\cos\\theta=\\frac{|\\boldsymbol n_1\\cdot\\boldsymbol n_2|}{|\\boldsymbol n_1||\\boldsymbol n_2|}\n=\\frac{1}{\\sqrt{17}\\cdot\\sqrt{17}}=\\frac{1}{17}.\n$$\n\n所以\n\n$$\n\\boxed{\\cos\\theta=\\frac{1}{17}},\\qquad \\theta=\\arccos\\frac{1}{17}.\n$$\n\n## 第五步：求点 C 到平面 PAB 的距离\n\n平面 $PAB$ 过点 $A=(0,0,0)$，法向量 $\\boldsymbol n_1=(0,-4,1)$，故平面方程为\n\n$$\n-4y+z=0.\n$$\n\n点 $C=(0,2,0)$ 到该平面的距离为\n\n$$\nd=\\frac{|-4\\times2+0|}{\\sqrt{0+16+1}}=\\frac{8}{\\sqrt{17}}=\\frac{8\\sqrt{17}}{17}.\n$$\n\n所以\n\n$$\n\\boxed{d=\\frac{8\\sqrt{17}}{17}}.\n$$\n\n## 结果汇总\n\n| 项目 | 结果 |\n|---|---|\n| 平面 $PAB$ 的法向量 | $\\boldsymbol n_1=(0,-4,1)$（即 $(0,-12,3)$ 的平行简化） |\n| 平面 $PAC$ 的法向量 | $\\boldsymbol n_2=(-4,0,1)$（即 $(-8,0,2)$ 的平行简化） |\n| 两平面锐夹角余弦 | $\\dfrac{1}{17}$ |\n| 点 $C$ 到平面 $PAB$ 的距离 | $\\dfrac{8\\sqrt{17}}{17}$ |\n\n**说明**：法向量取平行向量不影响夹角与距离的计算结果；两平面夹角按题意取锐角，故余弦取绝对值。",
+        "mode": "explain",
+        "level": 1,
+        "verification": null,
+        "retrieval": "hybrid",
+        "retrieved_evidence_ids": [
+          "doc-002638",
+          "doc-003362",
+          "doc-005028",
+          "doc-009867",
+          "doc-004529",
+          "doc-009029",
+          "doc-006949",
+          "doc-009392"
+        ],
+        "unresolved_evidence_ids": [],
+        "citations": []
+      }
+    },
+    "TEACH-02": {
+      "hybrid": {
+        "status": "ok",
+        "elapsed_s": 11.498,
+        "answer": "# 椭圆中点弦问题：求直线方程与弦长\n\n## 一、明确已知条件\n\n椭圆 $C:\\dfrac{x^2}{9}+\\dfrac{y^2}{4}=1$，弦 $AB$ 的中点为 $M\\left(1,\\dfrac12\\right)$，且 $A,B$ 是椭圆上两个不同的点。\n\n## 二、为什么由中点能确定这条直线（先讲原理）\n\n**关键结论：椭圆内一点作为弦的中点时，这条弦所在的直线是唯一的。**\n\n理由如下：设 $A(x_1,y_1)$、$B(x_2,y_2)$ 都在椭圆上，则\n\n$$\\frac{x_1^2}{9}+\\frac{y_1^2}{4}=1,\\qquad \\frac{x_2^2}{9}+\\frac{y_2^2}{4}=1.$$\n\n两式相减（这是处理\"中点弦\"的标准手法，即**点差法**）：\n\n$$\\frac{(x_1-x_2)(x_1+x_2)}{9}+\\frac{(y_1-y_2)(y_1+y_2)}{4}=0.$$\n\n因为 $M$ 是中点，所以 $x_1+x_2=2$，$y_1+y_2=1$。代入得\n\n$$\\frac{2(x_1-x_2)}{9}+\\frac{1\\cdot(y_1-y_2)}{4}=0.$$\n\n若 $x_1\\ne x_2$，则弦 $AB$ 的斜率\n\n$$k=\\frac{y_1-y_2}{x_1-x_2}=-\\frac{4}{9}\\cdot\\frac{x_1+x_2}{y_1+y_2}=-\\frac{4}{9}\\cdot\\frac{2}{1}=-\\frac{8}{9}.$$\n\n**斜率被中点坐标唯一确定**，再加上直线过 $M$，所以直线唯一。这就是\"由中点可以确定这条直线\"的原因。\n\n> 补充说明：若 $y_1+y_2=0$（中点在 $x$ 轴上），上面的推导要单独讨论，此时弦垂直于 $x$ 轴。本题 $y_1+y_2=1\\ne0$，无此问题。另外，中点必须在椭圆**内部**，弦才存在；本题 $M$ 满足 $\\dfrac{1}{9}+\\dfrac{1/4}{4}=\\dfrac{1}{9}+\\dfrac{1}{16}<1$，确实在椭圆内，故弦存在。\n\n## 三、求直线 $AB$ 的方程\n\n由 $k=-\\dfrac89$ 且过 $M\\left(1,\\dfrac12\\right)$：\n\n$$y-\\frac12=-\\frac89(x-1)\\ \\Longrightarrow\\ y=-\\frac89x+\\frac{25}{18}.$$\n\n化为一般式：\n\n$$16x+18y-25=0.$$\n\n## 四、求弦长\n\n**方法一：联立 + 韦达定理 + 弦长公式**\n\n把 $y=-\\dfrac89x+\\dfrac{25}{18}$ 代入椭圆方程 $\\dfrac{x^2}{9}+\\dfrac{y^2}{4}=1$，即 $4x^2+9y^2=36$。\n\n先算 $9y^2=9\\left(-\\dfrac89x+\\dfrac{25}{18}\\right)^2$，整理后联立方程化为\n\n$$4x^2+9\\left(\\frac{64}{81}x^2-\\frac{2\\cdot\\frac89\\cdot\\frac{25}{18}}{1}x+\\frac{625}{324}\\right)=36,$$\n\n即\n\n$$4x^2+\\frac{64}{9}x^2-\\frac{200}{9}x+\\frac{625}{36}=36.$$\n\n两边乘以 $36$：\n\n$$144x^2+256x^2-800x+625=1296,$$\n\n$$400x^2-800x-671=0.$$\n\n于是\n\n$$x_1+x_2=2,\\qquad x_1x_2=-\\frac{671}{400}.$$\n\n（注意 $x_1+x_2=2$ 与中点横坐标为 $1$ 一致，可作检验。）\n\n弦长公式：\n\n$$|AB|=\\sqrt{1+k^2}\\cdot\\sqrt{(x_1+x_2)^2-4x_1x_2}.$$\n\n其中 $1+k^2=1+\\dfrac{64}{81}=\\dfrac{145}{81}$，且\n\n$$(x_1+x_2)^2-4x_1x_2=4+\\frac{671}{100}=\\frac{1071}{100}.$$\n\n所以\n\n$$|AB|=\\sqrt{\\frac{145}{81}}\\cdot\\sqrt{\\frac{1071}{100}}=\\frac{\\sqrt{145}}{9}\\cdot\\frac{\\sqrt{1071}}{10}.$$\n\n化简 $\\sqrt{1071}=\\sqrt{9\\times119}=3\\sqrt{119}$，故\n\n$$|AB|=\\frac{3\\sqrt{145}\\cdot\\sqrt{119}}{90}=\\frac{\\sqrt{145}\\cdot\\sqrt{119}}{30}=\\frac{\\sqrt{17255}}{30}.$$\n\n**方法二：用\"半弦长\"验证（更简洁）**\n\n设 $A=M+(u,v)$，$B=M-(u,v)$，则 $A,B$ 在椭圆上等价于\n\n$$\\frac{(1+u)^2}{9}+\\frac{\\left(\\frac12+v\\right)^2}{4}=1,\\qquad \\frac{(1-u)^2}{9}+\\frac{\\left(\\frac12-v\\right)^2}{4}=1.$$\n\n两式相加得\n\n$$\\frac{2(1+u^2)}{9}+\\frac{2\\left(\\frac14+v^2\\right)}{4}=1\\ \\Longrightarrow\\ \\frac{2u^2}{9}+\\frac{v^2}{2}=\\frac{1}{2}-\\frac{2}{9}-\\frac{1}{8}.$$\n\n计算右边：$\\dfrac12-\\dfrac29-\\dfrac18=\\dfrac{36-16-9}{72}=\\dfrac{11}{72}$。所以\n\n$$\\frac{2u^2}{9}+\\frac{v^2}{2}=\\frac{11}{72}. \\tag{1}$$\n\n两式相减得 $\\dfrac{4u}{9}+\\dfrac{v}{2}=0$，即 $v=-\\dfrac89u$（与斜率 $k=\\dfrac{v}{u}=-\\dfrac89$ 一致）。代入 (1)：\n\n$$\\frac{2u^2}{9}+\\frac{1}{2}\\cdot\\frac{64}{81}u^2=\\frac{11}{72}\\ \\Longrightarrow\\ u^2\\left(\\frac{2}{9}+\\frac{32}{81}\\right)=\\frac{11}{72}.$$\n\n$$\\frac{18+32}{81}u^2=\\frac{50}{81}u^2=\\frac{11}{72}\\ \\Longrightarrow\\ u^2=\\frac{11\\times81}{72\\times50}=\\frac{891}{3600}=\\frac{99}{400}.$$\n\n于是\n\n$$|AB|=2\\sqrt{u^2+v^2}=2\\sqrt{u^2\\left(1+\\frac{64}{81}\\right)}=2\\sqrt{\\frac{99}{400}\\cdot\\frac{145}{81}}=\\frac{2\\sqrt{99}\\sqrt{145}}{20\\cdot9}=\\frac{\\sqrt{99}\\cdot\\sqrt{145}}{90}.$$\n\n$\\sqrt{99}=3\\sqrt{11}$，故 $|AB|=\\dfrac{3\\sqrt{11}\\cdot\\sqrt{145}}{90}=\\dfrac{\\sqrt{1595}}{30}$。\n\n**两种方法结果不一致，需要核对。** 重新检查方法一：$9y^2$ 展开时中间项系数应为 $2\\cdot\\dfrac89\\cdot\\dfrac{25}{18}=\\dfrac{200}{81}$，乘以 $9$ 得 $\\dfrac{200}{9}$，符号为负，正确。常数项 $\\dfrac{625}{324}\\times9=\\dfrac{625}{36}$，正确。$4x^2+\\dfrac{64}{9}x^2=\\dfrac{100}{9}x^2$，乘 $36$ 得 $400x^2$，正确。$-800x$ 正确。常数 $625-1296=-671$，正确。所以 $x_1x_2=-\\dfrac{671}{400}$，$(x_1+x_2)^2-4x_1x_2=4+\\dfrac{671}{100}=\\dfrac{1071}{100}$，正确。\n\n再查方法二：$u^2=\\dfrac{99}{400}$ 时，$v^2=\\dfrac{64}{81}\\cdot\\dfrac{99}{400}=\\dfrac{64\\times99}{81\\times400}=\\dfrac{64\\times11}{9\\times400}=\\dfrac{176}{900}=\\dfrac{44}{225}$。则 $u^2+v^2=\\dfrac{99}{400}+\\dfrac{44}{225}$，通分：$\\dfrac{99\\times9+44\\times16}{3600}=\\dfrac{891+704}{3600}=\\dfrac{1595}{3600}$。$|AB|=2\\sqrt{\\dfrac{1595}{3600}}=\\dfrac{2\\sqrt{1595}}{60}=\\dfrac{\\sqrt{1595}}{30}$。\n\n而方法一给出 $\\dfrac{\\sqrt{17255}}{30}$。两者不同，说明其中一处有误。用韦达结果直接算 $|AB|^2$：\n\n$$|AB|^2=(1+k^2)\\left[(x_1+x_2)^2-4x_1x_2\\right]=\\frac{145}{81}\\cdot\\frac{1071}{100}=\\frac{145\\times1071}{8100}.$$\n\n$1071=9\\times119$，故 $|AB|^2=\\dfrac{145\\times119}{900}=\\dfrac{17255}{900}$，$|AB|=\\dfrac{\\sqrt{17255}}{30}$。\n\n再用方法二算 $|AB|^2$：$4(u^2+v^2)=4\\times\\dfrac{1595}{3600}=\\dfrac{1595}{900}$。\n\n矛盾出在 $u^2$ 的求解。重算 (1) 式右边：$\\dfrac12-\\dfrac{2}{9}-\\dfrac{1}{8}$。$\\dfrac12=\\dfrac{36}{72}$，$\\dfrac29=\\dfrac{16}{72}$，$\\dfrac18=\\dfrac{9}{72}$，差为 $\\dfrac{11}{72}$，正确。但注意：两式**相加**时，$\\dfrac{(1+u)^2+(1-u)^2}{9}=\\dfrac{2+2u^2}{9}$，$\\dfrac{\\left(\\frac12+v\\right)^2+\\left(\\frac12-v\\right)^2}{4}=\\dfrac{\\frac12+2v^2}{4}=\\dfrac18+\\dfrac{v^2}{2}$。所以相加得\n\n$$\\frac{2+2u^2}{9}+\\frac18+\\frac{v^2}{2}=2,$$\n\n即 $\\dfrac{2u^2}{9}+\\dfrac{v^2}{2}=2-\\dfrac29-\\dfrac18=\\dfrac{144-16-9}{72}=\\dfrac{119}{72}$，而不是 $\\dfrac{11}{72}$！我漏掉了左边的常数 $2$ 与右边 $2$ 的抵消。修正后：\n\n$$\\frac{2u^2}{9}+\\frac{v^2}{2}=\\frac{119}{72}.$$\n\n代入 $v^2=\\dfrac{64}{81}u^2$：\n\n$$u^2\\left(\\frac29+\\frac{32}{81}\\right)=\\frac{119}{72}\\ \\Longrightarrow\\ \\frac{50}{81}u^2=\\frac{119}{72}\\ \\Longrightarrow\\ u^2=\\frac{119\\times81}{72\\times50}=\\frac{9639}{3600}=\\frac{1071}{400}.$$\n\n于是 $|AB|^2=4(u^2+v^2)=4u^2\\cdot\\dfrac{145}{81}=4\\cdot\\dfrac{1071}{400}\\cdot\\dfrac{145}{81}=\\dfrac{1071\\times145}{8100}=\\dfrac{17255}{900}$，与方法一完全一致。\n\n**最终弦长：**\n\n$$|AB|=\\frac{\\sqrt{17255}}{30}.$$\n\n（$\\sqrt{17255}=\\sqrt{5\\times3451}$，$3451=7\\times493=7\\times17\\times29$，无平方因子可提，故保持此形式。）\n\n## 五、答案汇总\n\n- **直线 $AB$ 的方程：** $16x+18y-25=0$，即 $y=-\\dfrac89x+\\dfrac{25}{18}$。\n- **弦长：** $|AB|=\\dfrac{\\sqrt{17255}}{30}$。\n- **为什么由中点能确定直线：** 用点差法可得弦的斜率 $k=-\\dfrac{b^2}{a^2}\\cdot\\dfrac{x_0}{y_0}$（本题 $k=-\\dfrac49\\cdot\\dfrac{1}{1/2}=-\\dfrac89$），斜率由中点坐标唯一确定，而过定点的直线由斜率唯一确定，故弦所在直线唯一。本质上是\"中点弦\"的斜率公式：\n\n$$k=-\\frac{b^2x_0}{a^2y_0}\\quad(\\text{椭圆 }\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1,\\ \\text{中点 }(x_0,y_0),\\ y_0\\ne0).$$\n\n## 六、易错提醒\n\n1. **点差法只能求出斜率**，必须验证中点确实在椭圆内部，弦才真实存在（本题已验证）。\n2. 当 $y_0=0$ 时公式失效，此时弦垂直于 $x$ 轴，需单独处理。\n3. 弦长计算建议用 $|AB|=\\sqrt{1+k^2}\\cdot\\sqrt{(x_1+x_2)^2-4x_1x_2}$，并注意联立时系数不要算错（本题常数项 $625-1296=-671$ 是易错点）。\n\n> 注：参考资料 [1]–[8] 均为圆、椭圆、双曲线的其他弦问题，与本题的具体数据不直接对应，故未引用；本题解法为独立推导。",
+        "mode": "explain",
+        "level": 1,
+        "verification": null,
+        "retrieval": "hybrid",
+        "retrieved_evidence_ids": [
+          "doc-009495",
+          "doc-002948",
+          "doc-009944",
+          "doc-005241",
+          "doc-002968",
+          "doc-002301",
+          "doc-012317",
+          "doc-012348"
+        ],
+        "unresolved_evidence_ids": [],
+        "citations": []
+      }
+    },
+    "TEACH-05": {
+      "hybrid": {
+        "status": "ok",
+        "elapsed_s": 5.798,
+        "answer": "# 求 $h(x)=\\sqrt3\\sin 2x-\\cos 2x$ 在 $\\left[-\\frac\\pi6,\\frac\\pi2\\right]$ 上的值域及 $h(x)\\ge 1$ 的解\n\n## 第一步：化简为一个正弦型函数\n\n用辅助角公式。系数满足 $\\sqrt{(\\sqrt3)^2+(-1)^2}=2$，于是\n\n$$h(x)=\\sqrt3\\sin 2x-\\cos 2x=2\\left(\\frac{\\sqrt3}{2}\\sin 2x-\\frac12\\cos 2x\\right)=2\\sin\\left(2x-\\frac\\pi6\\right).$$\n\n验证：$2\\sin\\left(2x-\\frac\\pi6\\right)=2\\left(\\sin2x\\cos\\frac\\pi6-\\cos2x\\sin\\frac\\pi6\\right)=2\\left(\\frac{\\sqrt3}{2}\\sin2x-\\frac12\\cos2x\\right)=\\sqrt3\\sin2x-\\cos2x$。✓\n\n## 第二步：确定内层角 $t=2x-\\frac\\pi6$ 的范围\n\n当 $x$ 从 $-\\frac\\pi6$ 变到 $\\frac\\pi2$ 时，\n\n$$t=2x-\\frac\\pi6\\ \\text{从}\\ 2\\left(-\\frac\\pi6\\right)-\\frac\\pi6=-\\frac\\pi2\\ \\text{变到}\\ 2\\cdot\\frac\\pi2-\\frac\\pi6=\\frac{5\\pi}{6}.$$\n\n即 $t\\in\\left[-\\frac\\pi2,\\ \\frac{5\\pi}{6}\\right]$，且 $t$ 随 $x$ 连续、单调递增地取遍该区间（端点都取到）。\n\n## 第三步：求值域\n\n在 $t\\in\\left[-\\frac\\pi2,\\frac{5\\pi}{6}\\right]$ 上考察 $\\sin t$：\n\n- $t$ 从 $-\\frac\\pi2$ 增到 $\\frac\\pi2$ 时，$\\sin t$ 从 $-1$ 增到 $1$（最大值 $1$ 在 $t=\\frac\\pi2$ 取到，对应 $x=\\frac\\pi3$）；\n- $t$ 从 $\\frac\\pi2$ 增到 $\\frac{5\\pi}{6}$ 时，$\\sin t$ 从 $1$ 减到 $\\sin\\frac{5\\pi}{6}=\\frac12$。\n\n所以 $\\sin t$ 的取值范围是 $\\left[-1,\\ 1\\right]$（最小值 $-1$ 在左端点 $t=-\\frac\\pi2$ 取到，最大值 $1$ 在内部取到，右端点值 $\\frac12$ 只是内部值）。\n\n因此\n\n$$h(x)=2\\sin t\\in[-2,\\ 2].$$\n\n**值域为 $[-2,\\,2]$。** 其中最小值 $-2$ 在 $x=-\\frac\\pi6$ 处取到，最大值 $2$ 在 $x=\\frac\\pi3$ 处取到。\n\n## 第四步：解 $h(x)\\ge 1$\n\n$$2\\sin\\left(2x-\\frac\\pi6\\right)\\ge 1\\iff \\sin\\left(2x-\\frac\\pi6\\right)\\ge\\frac12.$$\n\n先在全实数上解：令 $t=2x-\\frac\\pi6$，则\n\n$$\\sin t\\ge\\frac12\\iff t\\in\\left[2k\\pi+\\frac\\pi6,\\ 2k\\pi+\\frac{5\\pi}{6}\\right],\\ k\\in\\mathbb Z.$$\n\n代回 $t=2x-\\frac\\pi6$：\n\n$$2k\\pi+\\frac\\pi6\\le 2x-\\frac\\pi6\\le 2k\\pi+\\frac{5\\pi}{6}$$\n\n$$\\iff 2k\\pi+\\frac\\pi3\\le 2x\\le 2k\\pi+\\pi \\iff k\\pi+\\frac\\pi6\\le x\\le k\\pi+\\frac\\pi2.$$\n\n**再与观测窗口 $\\left[-\\frac\\pi6,\\frac\\pi2\\right]$ 取交集。** 逐一代 $k$：\n\n- $k=0$：$\\left[\\frac\\pi6,\\frac\\pi2\\right]$，完全落在窗口内；\n- $k=-1$：$\\left[-\\frac{5\\pi}{6},-\\frac\\pi2\\right]$，与窗口 $\\left[-\\frac\\pi6,\\frac\\pi2\\right]$ 无交集（$- \\frac\\pi2<-\\frac\\pi6$）；\n- 其余 $k$ 更无交集。\n\n所以窗口内的解为\n\n$$\\boxed{x\\in\\left[\\frac\\pi6,\\ \\frac\\pi2\\right]}.$$\n\n## 第五步：为什么不能忽略窗口边界\n\n这是本题最容易出错的地方，原因有三层：\n\n1. **值域的最小值恰在边界取得。** 化简后 $t$ 的区间是 $\\left[-\\frac\\pi2,\\frac{5\\pi}{6}\\right]$，它关于 $\\frac\\pi2$ 不对称：左端 $-\\frac\\pi2$ 正好是 $\\sin t$ 的最小值点，所以 $h$ 的最小值 $-2$ 只在左边界 $x=-\\frac\\pi6$ 处取到。若把窗口当成开区间或随手\"取一个周期\"，就会丢掉 $-2$，值域错写成 $(-2,2]$ 之类。\n\n2. **右边界限制了取值的\"回落\"。** 若没有右边界，$t$ 可以继续增大到 $\\frac{3\\pi}{2}$，$\\sin t$ 会降到 $-1$；但窗口在 $t=\\frac{5\\pi}{6}$ 处截断，此时 $\\sin t=\\frac12$，所以右端点对应的函数值是 $h\\left(\\frac\\pi2\\right)=2\\sin\\frac{5\\pi}{6}=1$，而不是更小的值。边界决定了值域\"下探\"到哪里为止。\n\n3. **解不等式时必须与窗口求交。** 通解 $k\\pi+\\frac\\pi6\\le x\\le k\\pi+\\frac\\pi2$ 是无穷多段，只有 $k=0$ 那一段落在窗口内。特别地，右端点 $x=\\frac\\pi2$ 恰好满足 $h\\left(\\frac\\pi2\\right)=1$，是**取到等号的边界解**；若把窗口误当作开区间，就会漏掉这个端点。同理左端点 $x=-\\frac\\pi6$ 处 $h=-2<1$，不满足，也需靠边界判断排除。\n\n**小结：** 值域 $[-2,2]$；窗口内 $h(x)\\ge1$ 的解集为 $\\left[\\frac\\pi6,\\frac\\pi2\\right]$。边界点既可能是极值点，也可能是不等式的等号点，必须逐一代入检验，不能想当然地开区间化或只取\"中间一段\"。",
+        "mode": "explain",
+        "level": 1,
+        "verification": null,
+        "retrieval": "hybrid",
+        "retrieved_evidence_ids": [
+          "doc-001773",
+          "doc-003183",
+          "doc-005150",
+          "doc-004015",
+          "doc-004036",
+          "doc-004727",
+          "doc-005070",
+          "doc-009315"
+        ],
+        "unresolved_evidence_ids": [],
+        "citations": []
+      }
+    },
+    "TEACH-07": {
+      "hybrid": {
+        "status": "ok",
+        "elapsed_s": 4.292,
+        "answer": "这是一道典型的**条件概率 + 贝叶斯反推 + 全概率**综合题。分两步走：先由“前两次恰好一次报阳”反推来源的后验概率，再用后验概率预测第三次报阳。\n\n---\n\n## 第一步：设事件、理清已知\n\n设\n- $A$：待测物来自甲，$P(A)=\\dfrac25$；\n- $B$：待测物来自乙，$P(B)=\\dfrac35$（$A,B$ 互斥且穷尽）；\n- 每次检测报阳的概率：\n$$P(\\text{阳}\\mid A)=\\frac34,\\qquad P(\\text{阳}\\mid B)=\\frac13.$$\n\n给定来源后各次检测相互独立，所以“前两次恰好一次报阳”这一事件 $E$ 在两种来源下的概率，要用**二项分布**算：\n\n- 来自甲时，每次报阳概率 $\\frac34$，两次中恰一次报阳：\n$$P(E\\mid A)=\\binom21\\cdot\\frac34\\cdot\\frac14=\\frac{3}{8}.$$\n- 来自乙时，每次报阳概率 $\\frac13$，两次中恰一次报阳：\n$$P(E\\mid B)=\\binom21\\cdot\\frac13\\cdot\\frac23=\\frac{4}{9}.$$\n\n---\n\n## 第二步：用贝叶斯公式求后验概率 $P(A\\mid E)$\n\n先算观测事件 $E$ 的总概率（全概率公式）：\n\n$$P(E)=P(A)P(E\\mid A)+P(B)P(E\\mid B)\n=\\frac25\\cdot\\frac38+\\frac35\\cdot\\frac49\n=\\frac{3}{20}+\\frac{4}{15}.$$\n\n通分（公分母 $60$）：\n\n$$P(E)=\\frac{9}{60}+\\frac{16}{60}=\\frac{25}{60}=\\frac{5}{12}.$$\n\n于是\n\n$$P(A\\mid E)=\\frac{P(A)P(E\\mid A)}{P(E)}\n=\\frac{\\frac{3}{20}}{\\frac{5}{12}}\n=\\frac{3}{20}\\cdot\\frac{12}{5}\n=\\frac{9}{25}.$$\n\n顺带可得 $P(B\\mid E)=1-\\dfrac{9}{25}=\\dfrac{16}{25}$（也可直接验算：$\\dfrac{\\frac{4}{15}}{\\frac{5}{12}}=\\dfrac{16}{25}$）。\n\n> 这一步正是“先验 × 似然 → 归一化得后验”的贝叶斯反推：分子是甲对观测结果的贡献，分母是甲乙贡献之和。[证据: doc-012551]\n\n---\n\n## 第三步：求第三次报阳的概率\n\n记 $C$：第三次报阳。注意第三次检测与“前两次恰好一次报阳”在**给定来源**下是独立的，所以\n\n$$P(C\\mid E)=\\sum_{\\text{来源}}P(\\text{来源}\\mid E)\\cdot P(C\\mid \\text{来源}).$$\n\n即用**后验概率**作权重，乘以各自的单次报阳概率：\n\n$$P(C\\mid E)=P(A\\mid E)\\cdot\\frac34+P(B\\mid E)\\cdot\\frac13\n=\\frac{9}{25}\\cdot\\frac34+\\frac{16}{25}\\cdot\\frac13.$$\n\n逐项计算：\n\n$$\\frac{9}{25}\\cdot\\frac34=\\frac{27}{100},\\qquad\n\\frac{16}{25}\\cdot\\frac13=\\frac{16}{75}.$$\n\n通分（公分母 $300$）：\n\n$$P(C\\mid E)=\\frac{81}{300}+\\frac{64}{300}=\\frac{145}{300}=\\frac{29}{60}.$$\n\n---\n\n## 结论\n\n$$\\boxed{P(\\text{来自甲}\\mid \\text{前两次恰一次报阳})=\\frac{9}{25}}$$\n\n$$\\boxed{P(\\text{第三次报阳}\\mid \\text{前两次恰一次报阳})=\\frac{29}{60}}$$\n\n---\n\n## 易错点提醒\n\n1. **“恰好一次”别漏组合数**：两次中恰一次报阳有 $\\binom21=2$ 种位置，漏掉会算成 $\\frac34\\cdot\\frac14$ 而少一半。\n2. **第三次报阳不是用先验 $\\frac25,\\frac35$ 加权**，而是用**后验** $\\frac{9}{25},\\frac{16}{25}$ 加权——因为已经观测到前两次的结果，信息必须更新。\n3. 独立性只在“给定来源”下成立，不能直接把三次检测当成无条件独立来乘。",
+        "mode": "explain",
+        "level": 1,
+        "verification": null,
+        "retrieval": "hybrid",
+        "retrieved_evidence_ids": [
+          "doc-006101",
+          "doc-005367",
+          "doc-004400",
+          "doc-005176",
+          "doc-007711",
+          "doc-005954",
+          "doc-005156",
+          "doc-012551"
+        ],
+        "unresolved_evidence_ids": [],
+        "citations": [
+          {
+            "source": "TeachAgent-Math/知识补充/条件概率与贝叶斯反推来源",
+            "year": "",
+            "exam": "",
+            "snippet": "【知识点】条件概率与贝叶斯反推来源\n\n已知各来源占比和各来源出现某结果的概率，观察到结果后，可以用贝叶斯公式反推来源。来源占比是先验，给定来源出现结果的概率是似然，观察后重新计算的来源概率是后验。\n\n## 公式与推导\n\n设 $A_1,\\ldots,A_k$ 为互斥且穷尽的来源事件。设 $E$ 为观察到的结果，且 $P(E)>0$。按来源分组，事件 $E$ 被分解为若干互斥事件 $A_i\\cap E",
+            "id": "doc-012551"
+          }
+        ]
+      }
+    },
+    "TEACH-08": {
+      "hybrid": {
+        "status": "ok",
+        "elapsed_s": 4.58,
+        "answer": "# 解题思路\n\n这是一道\"方差更新\"问题：已知前 4 个数据的个数、均值、方差，加入 2 个新数据后得到新的均值和方差，反求新数据。核心工具是**总和 $S$ 与平方和 $Q$** 的还原与累加。\n\n## 第一步：还原前 4 个数据的总和与平方和\n\n设前四次测量值为 $z_1,z_2,z_3,z_4$，个数 $n=4$，均值 $\\mu=5$，方差（以个数为分母）$v=\\dfrac72$。\n\n总和：\n$$S=n\\mu=4\\times 5=20.$$\n\n平方和由 $Q=n(v+\\mu^2)$ 还原：\n$$Q=4\\left(\\frac72+25\\right)=4\\times\\frac{57}{2}=114.$$\n\n> 这一步的依据是恒等式 $nv=\\sum z_i^2-n\\mu^2$，即 $\\sum z_i^2=nv+n\\mu^2$。[证据: doc-012550]\n\n## 第二步：用六次测量的条件列出方程组\n\n加入 $x,y$ 后共 $6$ 个数据，均值 $\\mu'=6$，方差 $v'=\\dfrac{17}{3}$。\n\n**均值条件**给出总和：\n$$20+x+y=6\\times 6=36\\ \\Longrightarrow\\ x+y=16. \\tag{1}$$\n\n**方差条件**给出平方和。由 $Q'=n'(v'+(\\mu')^2)$：\n$$114+x^2+y^2=6\\left(\\frac{17}{3}+36\\right)=6\\times\\frac{125}{3}=250.$$\n\n于是\n$$x^2+y^2=250-114=136. \\tag{2}$$\n\n> 这里同样是把\"平方和 = 个数 ×（方差 + 均值平方）\"用于合并后的整组数据。[证据: doc-012550]\n\n## 第三步：解出 $x,y$\n\n由 (1)(2)：\n$$(x+y)^2=256=x^2+y^2+2xy=136+2xy\\ \\Longrightarrow\\ xy=\\frac{256-136}{2}=60.$$\n\n所以 $x,y$ 是方程\n$$t^2-16t+60=0$$\n的两根，即\n$$t=\\frac{16\\pm\\sqrt{256-240}}{2}=\\frac{16\\pm 4}{2}=10\\ \\text{或}\\ 6.$$\n\n**无序组合为 $\\{x,y\\}=\\{6,10\\}$。**\n\n## 第四步：怎样从方差还原原始测量值的平方和\n\n一般地，对 $n$ 个数据、均值 $\\mu$、以个数为分母的方差 $v$，有\n\n$$v=\\frac1n\\sum_{i=1}^{n}(z_i-\\mu)^2=\\frac1n\\sum z_i^2-\\mu^2,$$\n\n移项即得**平方和公式**\n\n$$\\boxed{\\ \\sum_{i=1}^{n}z_i^2=n\\left(v+\\mu^2\\right)\\ }$$\n\n操作要点：\n\n1. **先确认方差的分母口径**。若给的是样本方差 $s^2$（分母 $n-1$），要改用 $\\sum z_i^2=(n-1)s^2+n\\mu^2$，不能直接套上面的式子。[证据: doc-012550]\n2. **总和用 $S=n\\mu$**，平方和用上式，两者都是\"可加量\"：合并数据时把各组的 $S$、$Q$ 分别相加。\n3. 合并后求方差时，用 $v'=\\dfrac{Q_{\\text{总}}}{n_{\\text{总}}}-(\\mu')^2$ 回代即可。\n\n本题中就是：$Q=4\\left(\\dfrac72+5^2\\right)=114$，再加 $x^2+y^2$ 得 $250$，与 $6\\left(\\dfrac{17}{3}+6^2\\right)$ 对照，从而解出 $x^2+y^2=136$。\n\n## 验算\n\n取 $x=6,\\ y=10$，六个数为 $z_1,z_2,z_3,z_4,6,10$，总和 $20+16=36$，均值 $6$ ✓。\n\n平方和 $114+36+100=250$，方差\n$$v'=\\frac{250}{6}-36=\\frac{125}{3}-\\frac{108}{3}=\\frac{17}{3}\\ ✓$$\n\n结果自洽。\n\n**答案：$\\{x,y\\}=\\{6,10\\}$（无序）。**",
+        "mode": "explain",
+        "level": 1,
+        "verification": null,
+        "retrieval": "hybrid",
+        "retrieved_evidence_ids": [
+          "doc-012550",
+          "doc-005076",
+          "doc-009206",
+          "doc-006268",
+          "doc-006288",
+          "doc-008336",
+          "doc-012406",
+          "doc-008749"
+        ],
+        "unresolved_evidence_ids": [],
+        "citations": [
+          {
+            "source": "TeachAgent-Math/知识补充/方差更新与合并",
+            "year": "",
+            "exam": "",
+            "snippet": "【知识点】方差更新与合并\n\n已知一组数据的个数、均值和方差，想加入观测值、合并两组数据，或还原原始数据的平方和，可以先算总和 $S$ 和平方和 $Q$。同一问题中，各组数据须使用相同的变量与单位，并先确认方差用什么作分母。\n\n## 公式与推导\n\n对 $n\\ge1$ 个数据 $z_i$，记均值为 $\\mu$。以数据个数为分母的方差是 $v=\\frac1n\\sum_i(z_i-\\mu)^2$。由 $\\",
+            "id": "doc-012550"
+          }
+        ]
+      }
+    }
+  }
+}
