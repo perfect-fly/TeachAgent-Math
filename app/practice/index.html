@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>TeachAgent Math v3 · 自适应练习</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/math.js"></script>
+<script defer src="vendor/tex-svg-full.js"></script>
+<script defer src="assets/practice.js"></script>
+</head>
+<body>
+<header><div class="bar">
+<a class="brand" href="#practice"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true"><rect width="40" height="40" rx="13" fill="#13675b"/><path d="M7 23h5l5 8L26 9h8" stroke="#c3f5aa" stroke-width="3" stroke-linejoin="round"/><circle cx="28" cy="24" r="4" fill="white"/></svg><span>TeachAgent <small>数学</small></span></a>
+<nav><a href="#practice">自适应练习</a><a href="#bank">真题检索</a><a href="#graph">知识图谱</a><a href="#history">学习记录</a></nav>
+<button class="quiet" id="account">本机档案</button>
+</div></header>
+<main><div id="notice" role="alert" hidden></div>
+<section id="practice">
+ <div class="title"><div><span class="kicker">自主练习　·　v3</span><h1 id="heading">从一道题开始</h1></div>
+ <label>练习范围 <select id="topic" aria-label="练习范围"><option value="">自动推荐</option></select></label></div>
+ <div class="layout"><div><article id="problem" aria-live="polite"><p>正在读取本地题库…</p></article>
+ <div class="footnote">题目来自历年高考数学试卷。难度、考点与认知层级为估计值。只有独立提交的答案会更新掌握度。</div></div>
+ <aside><section id="progress" class="card"></section><section id="insights" class="card"></section></aside></div>
+</section>
+<section id="bank" hidden>
+  <div class="title"><div><span class="kicker">离线题库</span><h1>真题检索</h1></div>
+    <form id="library"><input id="keywords" maxlength="100" placeholder="如 全国乙文 第1题" aria-label="题目关键词">
+      <select id="year" aria-label="年份"><option value="">全部年份</option></select><button class="primary">搜索</button></form></div>
+  <div class="row"><span id="bankcount"></span><button id="showall" class="link">显示全部</button></div>
+  <p class="subtle">查看解析会将同题移出独立练习，保留已有记录。标记为图表的题目可能缺图。</p>
+  <div id="bankitems"></div><div class="row"><button id="previous">上一页</button><span id="pages"></span><button id="more">下一页</button></div>
+</section>
+<section id="graph" hidden>
+ <div class="title"><div><span class="kicker">课程地图</span><h1>知识图谱</h1></div><form id="finder"><input id="term" maxlength="64" placeholder="搜索知识点，例如导数"><button class="primary">查找</button></form></div>
+ <div class="graphlayout"><article id="matches"></article><article id="map"></article></div>
+</section>
+<section id="history" hidden>
+ <div class="title"><div><span class="kicker">个人进度</span><h1>学习记录</h1></div><button id="export">导出本机记录</button></div>
+ <div class="layout"><article><div class="row"><h2>最近作答</h2><label><input id="mistakes" type="checkbox"> 只看错题</label></div><div id="trend"></div><div id="records"></div></article><aside><section class="card" id="skills"></section></aside></div>
+</section>
+<footer>TeachAgent Math <b>v3</b>　·　本机运行　·　练习记录只保存在本地　·　<span id="stats"></span><br>题源　<a href="https://github.com/LightYourJourney/gaokao-math-latex" rel="noreferrer" target="_blank">LightYourJourney / gaokao-math-latex</a>（<a href="https://creativecommons.org/licenses/by/4.0/" rel="noreferrer" target="_blank">CC BY 4.0</a>，已清洗）　·　知识点　math-atlas</footer>
+</main>
+<dialog id="privacy"><h2>本机匿名档案</h2><p>此浏览器用随机标识连接本机记录。系统只记录题号、选项、提示使用、掌握度估计和作答时间，无需姓名或密钥。共用此浏览器的人能看到本机档案。</p><p>清空将永久删除当前档案的练习和进度。可先在学习记录页导出。</p><div class="row"><button id="erase" class="danger">清空档案</button><button class="primary" id="close">知道了</button></div></dialog>
+</body></html>

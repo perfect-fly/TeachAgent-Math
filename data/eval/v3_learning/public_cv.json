@@ -1,0 +1,629 @@
+{
+  "status": "REAL_PUBLIC_RESPONSES_RETROSPECTIVE_EXPLORATORY",
+  "split": "sha256(user)[:8] modulo 5, no overlapping learners between test folds. Fold 0 repeats v3.",
+  "data_sha256": "f22e3fb7872c1784ce93b0f9ebabbe0cbcac4f896fd8b4a11667b9715d77dbdc",
+  "script_sha256": "1f8e3dc19b56e9084dae1c14c1ccad7ff63a5b67afe7c4b35df67982e65ac965",
+  "source_sha256": "40b815e86d5625e3f7c1f64a39d0b6a5bcbfc7aa33f7c10fe21af13ec54b5a02",
+  "seed": 4519,
+  "folds": [
+    {
+      "users_train_test": [
+        3138,
+        780
+      ],
+      "scored_users": 724,
+      "budgeted_users": 648,
+      "skills": 65,
+      "rows": 31270,
+      "errors": 8215,
+      "budget": 6253,
+      "metrics": {
+        "mean": {
+          "n": 31270,
+          "auc": 0.59947,
+          "log_loss": 0.563,
+          "brier": 0.18884
+        },
+        "default": {
+          "n": 31270,
+          "auc": 0.62363,
+          "log_loss": 0.58631,
+          "brier": 0.19606
+        },
+        "fitted": {
+          "n": 31270,
+          "auc": 0.66403,
+          "log_loss": 0.5426,
+          "brier": 0.18038
+        }
+      },
+      "precision_delta_vs_previous": {
+        "random": {
+          "pp": -7.229,
+          "interval": [
+            -8.62,
+            -5.863
+          ]
+        },
+        "previous": {
+          "pp": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "mean": {
+          "pp": 1.071,
+          "interval": [
+            -0.316,
+            2.48
+          ]
+        },
+        "default": {
+          "pp": 0.656,
+          "interval": [
+            -0.628,
+            1.894
+          ]
+        },
+        "fitted": {
+          "pp": 2.511,
+          "interval": [
+            1.263,
+            3.672
+          ]
+        },
+        "previous_mean": {
+          "pp": 4.142,
+          "interval": [
+            3.175,
+            5.127
+          ]
+        }
+      },
+      "fitted_vs_previous_mean": {
+        "pp": -1.631,
+        "interval": [
+          -2.699,
+          -0.565
+        ]
+      },
+      "targeting": {
+        "random": {
+          "hits": 1628,
+          "precision": 0.26036,
+          "recall": 0.19817
+        },
+        "previous": {
+          "hits": 2080,
+          "precision": 0.33264,
+          "recall": 0.2532
+        },
+        "mean": {
+          "hits": 2147,
+          "precision": 0.34336,
+          "recall": 0.26135
+        },
+        "default": {
+          "hits": 2121,
+          "precision": 0.3392,
+          "recall": 0.25819
+        },
+        "fitted": {
+          "hits": 2237,
+          "precision": 0.35775,
+          "recall": 0.27231
+        },
+        "previous_mean": {
+          "hits": 2339,
+          "precision": 0.37406,
+          "recall": 0.28472
+        }
+      }
+    },
+    {
+      "users_train_test": [
+        3148,
+        770
+      ],
+      "scored_users": 715,
+      "budgeted_users": 629,
+      "skills": 68,
+      "rows": 29035,
+      "errors": 7792,
+      "budget": 5793,
+      "metrics": {
+        "mean": {
+          "n": 29035,
+          "auc": 0.61367,
+          "log_loss": 0.5651,
+          "brier": 0.18987
+        },
+        "default": {
+          "n": 29035,
+          "auc": 0.63886,
+          "log_loss": 0.58217,
+          "brier": 0.19473
+        },
+        "fitted": {
+          "n": 29035,
+          "auc": 0.67831,
+          "log_loss": 0.54193,
+          "brier": 0.18022
+        }
+      },
+      "precision_delta_vs_previous": {
+        "random": {
+          "pp": -7.682,
+          "interval": [
+            -9.09,
+            -6.258
+          ]
+        },
+        "previous": {
+          "pp": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "mean": {
+          "pp": 1.916,
+          "interval": [
+            0.254,
+            3.581
+          ]
+        },
+        "default": {
+          "pp": 0.777,
+          "interval": [
+            -0.517,
+            2.125
+          ]
+        },
+        "fitted": {
+          "pp": 1.985,
+          "interval": [
+            0.547,
+            3.371
+          ]
+        },
+        "previous_mean": {
+          "pp": 3.366,
+          "interval": [
+            2.422,
+            4.332
+          ]
+        }
+      },
+      "fitted_vs_previous_mean": {
+        "pp": -1.381,
+        "interval": [
+          -2.557,
+          -0.224
+        ]
+      },
+      "targeting": {
+        "random": {
+          "hits": 1562,
+          "precision": 0.26964,
+          "recall": 0.20046
+        },
+        "previous": {
+          "hits": 2007,
+          "precision": 0.34645,
+          "recall": 0.25757
+        },
+        "mean": {
+          "hits": 2118,
+          "precision": 0.36561,
+          "recall": 0.27182
+        },
+        "default": {
+          "hits": 2052,
+          "precision": 0.35422,
+          "recall": 0.26335
+        },
+        "fitted": {
+          "hits": 2122,
+          "precision": 0.3663,
+          "recall": 0.27233
+        },
+        "previous_mean": {
+          "hits": 2202,
+          "precision": 0.38011,
+          "recall": 0.2826
+        }
+      }
+    },
+    {
+      "users_train_test": [
+        3156,
+        762
+      ],
+      "scored_users": 710,
+      "budgeted_users": 642,
+      "skills": 65,
+      "rows": 32453,
+      "errors": 8124,
+      "budget": 6483,
+      "metrics": {
+        "mean": {
+          "n": 32453,
+          "auc": 0.60079,
+          "log_loss": 0.5512,
+          "brier": 0.18364
+        },
+        "default": {
+          "n": 32453,
+          "auc": 0.61899,
+          "log_loss": 0.57572,
+          "brier": 0.19154
+        },
+        "fitted": {
+          "n": 32453,
+          "auc": 0.6619,
+          "log_loss": 0.53265,
+          "brier": 0.17606
+        }
+      },
+      "precision_delta_vs_previous": {
+        "random": {
+          "pp": -6.957,
+          "interval": [
+            -8.289,
+            -5.599
+          ]
+        },
+        "previous": {
+          "pp": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "mean": {
+          "pp": -1.018,
+          "interval": [
+            -2.492,
+            0.426
+          ]
+        },
+        "default": {
+          "pp": -0.632,
+          "interval": [
+            -1.694,
+            0.446
+          ]
+        },
+        "fitted": {
+          "pp": 0.571,
+          "interval": [
+            -0.61,
+            1.713
+          ]
+        },
+        "previous_mean": {
+          "pp": 2.53,
+          "interval": [
+            1.752,
+            3.3
+          ]
+        }
+      },
+      "fitted_vs_previous_mean": {
+        "pp": -1.959,
+        "interval": [
+          -3.001,
+          -0.908
+        ]
+      },
+      "targeting": {
+        "random": {
+          "hits": 1667,
+          "precision": 0.25713,
+          "recall": 0.20519
+        },
+        "previous": {
+          "hits": 2118,
+          "precision": 0.3267,
+          "recall": 0.26071
+        },
+        "mean": {
+          "hits": 2052,
+          "precision": 0.31652,
+          "recall": 0.25258
+        },
+        "default": {
+          "hits": 2077,
+          "precision": 0.32038,
+          "recall": 0.25566
+        },
+        "fitted": {
+          "hits": 2155,
+          "precision": 0.33241,
+          "recall": 0.26526
+        },
+        "previous_mean": {
+          "hits": 2282,
+          "precision": 0.352,
+          "recall": 0.2809
+        }
+      }
+    },
+    {
+      "users_train_test": [
+        3086,
+        832
+      ],
+      "scored_users": 764,
+      "budgeted_users": 677,
+      "skills": 64,
+      "rows": 35743,
+      "errors": 9498,
+      "budget": 7158,
+      "metrics": {
+        "mean": {
+          "n": 35743,
+          "auc": 0.61309,
+          "log_loss": 0.56252,
+          "brier": 0.18886
+        },
+        "default": {
+          "n": 35743,
+          "auc": 0.62628,
+          "log_loss": 0.58622,
+          "brier": 0.1957
+        },
+        "fitted": {
+          "n": 35743,
+          "auc": 0.67033,
+          "log_loss": 0.54295,
+          "brier": 0.18072
+        }
+      },
+      "precision_delta_vs_previous": {
+        "random": {
+          "pp": -7.586,
+          "interval": [
+            -8.913,
+            -6.256
+          ]
+        },
+        "previous": {
+          "pp": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "mean": {
+          "pp": 1.76,
+          "interval": [
+            0.455,
+            3.032
+          ]
+        },
+        "default": {
+          "pp": 1.481,
+          "interval": [
+            0.335,
+            2.605
+          ]
+        },
+        "fitted": {
+          "pp": 3.297,
+          "interval": [
+            2.06,
+            4.501
+          ]
+        },
+        "previous_mean": {
+          "pp": 4.345,
+          "interval": [
+            3.542,
+            5.136
+          ]
+        }
+      },
+      "fitted_vs_previous_mean": {
+        "pp": -1.048,
+        "interval": [
+          -2.079,
+          -0.079
+        ]
+      },
+      "targeting": {
+        "random": {
+          "hits": 1834,
+          "precision": 0.25622,
+          "recall": 0.19309
+        },
+        "previous": {
+          "hits": 2377,
+          "precision": 0.33208,
+          "recall": 0.25026
+        },
+        "mean": {
+          "hits": 2503,
+          "precision": 0.34968,
+          "recall": 0.26353
+        },
+        "default": {
+          "hits": 2483,
+          "precision": 0.34688,
+          "recall": 0.26142
+        },
+        "fitted": {
+          "hits": 2613,
+          "precision": 0.36505,
+          "recall": 0.27511
+        },
+        "previous_mean": {
+          "hits": 2688,
+          "precision": 0.37552,
+          "recall": 0.28301
+        }
+      }
+    },
+    {
+      "users_train_test": [
+        3144,
+        774
+      ],
+      "scored_users": 723,
+      "budgeted_users": 642,
+      "skills": 65,
+      "rows": 30657,
+      "errors": 7560,
+      "budget": 6140,
+      "metrics": {
+        "mean": {
+          "n": 30657,
+          "auc": 0.61317,
+          "log_loss": 0.54475,
+          "brier": 0.18085
+        },
+        "default": {
+          "n": 30657,
+          "auc": 0.61533,
+          "log_loss": 0.57117,
+          "brier": 0.1896
+        },
+        "fitted": {
+          "n": 30657,
+          "auc": 0.66752,
+          "log_loss": 0.52595,
+          "brier": 0.17334
+        }
+      },
+      "precision_delta_vs_previous": {
+        "random": {
+          "pp": -6.156,
+          "interval": [
+            -7.554,
+            -4.758
+          ]
+        },
+        "previous": {
+          "pp": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "mean": {
+          "pp": 1.906,
+          "interval": [
+            0.396,
+            3.387
+          ]
+        },
+        "default": {
+          "pp": 0.521,
+          "interval": [
+            -0.572,
+            1.573
+          ]
+        },
+        "fitted": {
+          "pp": 2.264,
+          "interval": [
+            1.079,
+            3.428
+          ]
+        },
+        "previous_mean": {
+          "pp": 3.534,
+          "interval": [
+            2.566,
+            4.502
+          ]
+        }
+      },
+      "fitted_vs_previous_mean": {
+        "pp": -1.27,
+        "interval": [
+          -2.451,
+          -0.151
+        ]
+      },
+      "targeting": {
+        "random": {
+          "hits": 1526,
+          "precision": 0.24853,
+          "recall": 0.20185
+        },
+        "previous": {
+          "hits": 1904,
+          "precision": 0.3101,
+          "recall": 0.25185
+        },
+        "mean": {
+          "hits": 2021,
+          "precision": 0.32915,
+          "recall": 0.26733
+        },
+        "default": {
+          "hits": 1936,
+          "precision": 0.31531,
+          "recall": 0.25608
+        },
+        "fitted": {
+          "hits": 2043,
+          "precision": 0.33274,
+          "recall": 0.27024
+        },
+        "previous_mean": {
+          "hits": 2121,
+          "precision": 0.34544,
+          "recall": 0.28056
+        }
+      }
+    }
+  ],
+  "summary": {
+    "scored_users": 3636,
+    "budgeted_users": 3238,
+    "rows": 159158,
+    "budget": 31827,
+    "errors": 41189,
+    "targeting": {
+      "random": {
+        "hits": 8217,
+        "precision": 0.25817701951173533,
+        "recall": 0.1994950108038554
+      },
+      "previous": {
+        "hits": 10486,
+        "precision": 0.3294686901058849,
+        "recall": 0.25458253417174487
+      },
+      "mean": {
+        "hits": 10841,
+        "precision": 0.34062274169730106,
+        "recall": 0.26320134016363594
+      },
+      "default": {
+        "hits": 10669,
+        "precision": 0.33521852515160083,
+        "recall": 0.25902546796474785
+      },
+      "fitted": {
+        "hits": 11170,
+        "precision": 0.35095987683413454,
+        "recall": 0.2711889096603462
+      },
+      "previous_mean": {
+        "hits": 11632,
+        "precision": 0.36547585383479436,
+        "recall": 0.28240549661317343
+      }
+    },
+    "macro_auc": {
+      "mean": 0.608038,
+      "default": 0.624618,
+      "fitted": 0.668418
+    }
+  }
+}

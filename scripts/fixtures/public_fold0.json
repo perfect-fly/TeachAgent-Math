@@ -1,0 +1,115 @@
+{
+  "users_train_test": [
+    3138,
+    780
+  ],
+  "scored_users": 724,
+  "budgeted_users": 648,
+  "skills": 65,
+  "rows": 31270,
+  "errors": 8215,
+  "budget": 6253,
+  "metrics": {
+    "mean": {
+      "n": 31270,
+      "auc": 0.59947,
+      "log_loss": 0.563,
+      "brier": 0.18884
+    },
+    "default": {
+      "n": 31270,
+      "auc": 0.62363,
+      "log_loss": 0.58631,
+      "brier": 0.19606
+    },
+    "fitted": {
+      "n": 31270,
+      "auc": 0.66403,
+      "log_loss": 0.5426,
+      "brier": 0.18038
+    }
+  },
+  "precision_delta_vs_previous": {
+    "random": {
+      "pp": -7.229,
+      "interval": [
+        -8.62,
+        -5.863
+      ]
+    },
+    "previous": {
+      "pp": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ]
+    },
+    "mean": {
+      "pp": 1.071,
+      "interval": [
+        -0.316,
+        2.48
+      ]
+    },
+    "default": {
+      "pp": 0.656,
+      "interval": [
+        -0.628,
+        1.894
+      ]
+    },
+    "fitted": {
+      "pp": 2.511,
+      "interval": [
+        1.263,
+        3.672
+      ]
+    },
+    "previous_mean": {
+      "pp": 4.142,
+      "interval": [
+        3.175,
+        5.127
+      ]
+    }
+  },
+  "fitted_vs_previous_mean": {
+    "pp": -1.631,
+    "interval": [
+      -2.699,
+      -0.565
+    ]
+  },
+  "targeting": {
+    "random": {
+      "hits": 1628,
+      "precision": 0.26036,
+      "recall": 0.19817
+    },
+    "previous": {
+      "hits": 2080,
+      "precision": 0.33264,
+      "recall": 0.2532
+    },
+    "mean": {
+      "hits": 2147,
+      "precision": 0.34336,
+      "recall": 0.26135
+    },
+    "default": {
+      "hits": 2121,
+      "precision": 0.3392,
+      "recall": 0.25819
+    },
+    "fitted": {
+      "hits": 2237,
+      "precision": 0.35775,
+      "recall": 0.27231
+    },
+    "previous_mean": {
+      "hits": 2339,
+      "precision": 0.37406,
+      "recall": 0.28472
+    }
+  }
+}

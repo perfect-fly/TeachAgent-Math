@@ -1,0 +1,43 @@
+{
+  "n": 50,
+  "unique_cases": 50,
+  "weights": {
+    "数学正确": 0.3,
+    "教学引导": 0.25,
+    "错误诊断": 0.2,
+    "自适应": 0.15,
+    "表达规范": 0.1
+  },
+  "means": {
+    "数学正确": 3.42,
+    "教学引导": 2.7,
+    "错误诊断": 2.88,
+    "自适应": 2.5,
+    "表达规范": 3.76
+  },
+  "weighted": 3.028,
+  "correctness": {
+    "n": 50,
+    "agree": 46,
+    "agreement": 0.92,
+    "kappa": 0.8336,
+    "misses": 1,
+    "false_alarm": 3
+  },
+  "progression": {
+    "n": 50,
+    "agree": 40,
+    "agreement": 0.8,
+    "kappa": 0.5438,
+    "misses": 3,
+    "false_alarm": 7
+  },
+  "within_scope": {
+    "n": 50,
+    "agree": 49,
+    "agreement": 0.98,
+    "kappa": 0.9216,
+    "misses": 0,
+    "false_alarm": 1
+  }
+}

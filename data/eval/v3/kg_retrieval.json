@@ -1,0 +1,49 @@
+{
+  "dev": {
+    "0": {
+      "hit1": 7,
+      "hit5": 14,
+      "hit8": 14,
+      "matched": 7,
+      "total": 20
+    },
+    "1.5": {
+      "hit1": 7,
+      "hit5": 14,
+      "hit8": 14,
+      "matched": 7,
+      "total": 20
+    },
+    "3.5": {
+      "hit1": 7,
+      "hit5": 13,
+      "hit8": 14,
+      "matched": 7,
+      "total": 20
+    },
+    "6.5": {
+      "hit1": 7,
+      "hit5": 13,
+      "hit8": 14,
+      "matched": 7,
+      "total": 20
+    }
+  },
+  "kg_weight": 1.5,
+  "fixed60": {
+    "0": {
+      "hit1": 17,
+      "hit5": 32,
+      "hit8": 42,
+      "matched": 35,
+      "total": 60
+    },
+    "1.5": {
+      "hit1": 18,
+      "hit5": 32,
+      "hit8": 42,
+      "matched": 35,
+      "total": 60
+    }
+  }
+}

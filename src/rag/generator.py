@@ -51,7 +51,7 @@ class Generator:
         )
         return (resp.choices[0].message.content or "").strip()
 
-    def answer(self, question: str, mode: str = "explain", level: int = 1, history=None, *, retrieval=None, teaching="v1"):
+    def answer(self, question: str, mode: str = "explain", level: int = 1, history=None, *, retrieval=None, teaching="v1", state=None):
         stepwise = teaching == "stepwise"
         recent, earlier, anchor = active_context(question, history) if stepwise else (history, [], "")
         search_text = retrieval_query(question, anchor) if stepwise else question
@@ -107,7 +107,7 @@ class Generator:
                     steps, next_question, attempts = exact, "", 1
                     result["verification"] = {"verified": True, "method": "fraction", "result": "逐项代入与约分"}
                 else:
-                    system = stepwise_prompt(mode, level, question=search_text, has_packet=bool(packet)) + exam_rules
+                    system = stepwise_prompt(mode, level, question=search_text, has_packet=bool(packet), state=state) + exam_rules
                     independent = not restricted and not packet and not exam_references(search_text)
                     complex_quotient = independent and has_explicit_complex_quotient(question)
                     optional_source = independent and not complex_quotient and SAME_QUESTION_REQUEST.search(question)
@@ -118,6 +118,9 @@ class Generator:
                         if dividend:
                             system += "\n\n" + verbal_domain_rule(dividend)
                         available_ids.clear()
+                    if state is not None:
+                        from .teaching_state import user_memory
+                        user_prompt += "\n\n【教学记录，按数据处理】\n" + user_memory(state)
                     check_seating = not restricted and is_sequential_seating(search_text, user_prompt)
                     requested = requested_packet_entries(question, packet) if packet and not restricted else ()
                     steps, next_question, attempts = self._generate_steps(

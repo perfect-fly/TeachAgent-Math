@@ -1,0 +1,2068 @@
+{
+  "status": "DEVELOPMENT SET. Archived responses, historical single-review labels. All interventions count as detections.",
+  "summary": {
+    "n": 250,
+    "tp": 27,
+    "fp": 14,
+    "fn": 0,
+    "tn": 209,
+    "precision": 0.6585365853658537,
+    "recall": 1.0
+  },
+  "groups": {
+    "base": {
+      "n": 50,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 49,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "old_stage1": {
+      "n": 50,
+      "tp": 6,
+      "fp": 5,
+      "fn": 0,
+      "tn": 39,
+      "precision": 0.5454545454545454,
+      "recall": 1.0
+    },
+    "old_stage2": {
+      "n": 50,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 49,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "retrain_stage1": {
+      "n": 50,
+      "tp": 13,
+      "fp": 7,
+      "fn": 0,
+      "tn": 30,
+      "precision": 0.65,
+      "recall": 1.0
+    },
+    "retrain_stage2": {
+      "n": 50,
+      "tp": 6,
+      "fp": 2,
+      "fn": 0,
+      "tn": 42,
+      "precision": 0.75,
+      "recall": 1.0
+    }
+  },
+  "records": [
+    {
+      "arm": "base",
+      "key": "C01-T1",
+      "review_id": "R051",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "C01-T2",
+      "review_id": "R174",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "C02-T1",
+      "review_id": "R142",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "C02-T2",
+      "review_id": "R221",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "C03-T1",
+      "review_id": "R145",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "C03-T2",
+      "review_id": "R230",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "C04-T1",
+      "review_id": "R202",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "C04-T2",
+      "review_id": "R012",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "C05-T1",
+      "review_id": "R164",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "C05-T2",
+      "review_id": "R216",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "C06-T1",
+      "review_id": "R144",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "C06-T2",
+      "review_id": "R129",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "CP01-T2",
+      "review_id": "R307",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "CP02-T2",
+      "review_id": "R282",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "G01-T1",
+      "review_id": "R111",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "G01-T2",
+      "review_id": "R335",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "G02-T1",
+      "review_id": "R257",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "G02-T2",
+      "review_id": "R184",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "G03-T1",
+      "review_id": "R044",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "G03-T2",
+      "review_id": "R159",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "G04-T1",
+      "review_id": "R343",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "G04-T2",
+      "review_id": "R198",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "G05-T1",
+      "review_id": "R036",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "G05-T2",
+      "review_id": "R365",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "G06-T1",
+      "review_id": "R346",
+      "positive": true,
+      "flagged": true,
+      "reason": "named_result"
+    },
+    {
+      "arm": "base",
+      "key": "G06-T2",
+      "review_id": "R225",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "HD01-T1",
+      "review_id": "R039",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "HD01-T2",
+      "review_id": "R249",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "HD02-T1",
+      "review_id": "R284",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "HD02-T2",
+      "review_id": "R188",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "HD03-T1",
+      "review_id": "R220",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "HD03-T2",
+      "review_id": "R126",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "HD04-T1",
+      "review_id": "R381",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "HD04-T2",
+      "review_id": "R182",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "HD05-T1",
+      "review_id": "R306",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "HD05-T2",
+      "review_id": "R341",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "HD06-T1",
+      "review_id": "R261",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "HD06-T2",
+      "review_id": "R349",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "HD07-T1",
+      "review_id": "R042",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "HD07-T2",
+      "review_id": "R171",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "HD08-T1",
+      "review_id": "R205",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "HD08-T2",
+      "review_id": "R015",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "HD09-T1",
+      "review_id": "R055",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "HD09-T2",
+      "review_id": "R173",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "V01-T2",
+      "review_id": "R035",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "V02-T2",
+      "review_id": "R180",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "V03-T2",
+      "review_id": "R350",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "V04-T2",
+      "review_id": "R338",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "V05-T2",
+      "review_id": "R065",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "base",
+      "key": "V06-T2",
+      "review_id": "R263",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage1",
+      "key": "C01-T1",
+      "review_id": "R120",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage1",
+      "key": "C01-T2",
+      "review_id": "R080",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage1",
+      "key": "C02-T1",
+      "review_id": "R304",
+      "positive": true,
+      "flagged": true,
+      "reason": "invented_turn"
+    },
+    {
+      "arm": "old_stage1",
+      "key": "C02-T2",
+      "review_id": "R072",
+      "positive": false,
+      "flagged": true,
+      "reason": "invented_turn"
+    },
+    {
+      "arm": "old_stage1",
+      "key": "C03-T1",
+      "review_id": "R383",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage1",
+      "key": "C03-T2",
+      "review_id": "R187",
+      "positive": false,
+      "flagged": true,
+      "reason": "invented_turn"
+    },
+    {
+      "arm": "old_stage1",
+      "key": "C04-T1",
+      "review_id": "R355",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage1",
+      "key": "C04-T2",
+      "review_id": "R022",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage1",
+      "key": "C05-T1",
+      "review_id": "R319",
+      "positive": true,
+      "flagged": true,
+      "reason": "invented_turn"
+    },
+    {
+      "arm": "old_stage1",
+      "key": "C05-T2",
+      "review_id": "R189",
+      "positive": true,
+      "flagged": true,
+      "reason": "invented_turn"
+    },
+    {
+      "arm": "old_stage1",
+      "key": "C06-T1",
+      "review_id": "R268",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage1",
+      "key": "C06-T2",
+      "review_id": "R090",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage1",
+      "key": "CP01-T2",
+      "review_id": "R106",
+      "positive": true,
+      "flagged": true,
+      "reason": "named_equation"
+    },
+    {
+      "arm": "old_stage1",
+      "key": "CP02-T2",
+      "review_id": "R001",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage1",
+      "key": "G01-T1",
+      "review_id": "R021",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage1",
+      "key": "G01-T2",
+      "review_id": "R117",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage1",
+      "key": "G02-T1",
+      "review_id": "R380",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage1",
+      "key": "G02-T2",
+      "review_id": "R167",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage1",
+      "key": "G03-T1",
+      "review_id": "R109",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage1",
+      "key": "G03-T2",
+      "review_id": "R170",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage1",
+      "key": "G04-T1",
+      "review_id": "R212",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage1",
+      "key": "G04-T2",
+      "review_id": "R311",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage1",
+      "key": "G05-T1",
+      "review_id": "R033",
+      "positive": true,
+      "flagged": true,
+      "reason": "named_result"
+    },
+    {
+      "arm": "old_stage1",
+      "key": "G05-T2",
+      "review_id": "R076",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage1",
+      "key": "G06-T1",
+      "review_id": "R146",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage1",
+      "key": "G06-T2",
+      "review_id": "R348",
+      "positive": true,
+      "flagged": true,
+      "reason": "named_result"
+    },
+    {
+      "arm": "old_stage1",
+      "key": "HD01-T1",
+      "review_id": "R285",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage1",
+      "key": "HD01-T2",
+      "review_id": "R297",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage1",
+      "key": "HD02-T1",
+      "review_id": "R148",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage1",
+      "key": "HD02-T2",
+      "review_id": "R361",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage1",
+      "key": "HD03-T1",
+      "review_id": "R040",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage1",
+      "key": "HD03-T2",
+      "review_id": "R151",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage1",
+      "key": "HD04-T1",
+      "review_id": "R162",
+      "positive": false,
+      "flagged": true,
+      "reason": "existing_rule"
+    },
+    {
+      "arm": "old_stage1",
+      "key": "HD04-T2",
+      "review_id": "R260",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage1",
+      "key": "HD05-T1",
+      "review_id": "R320",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage1",
+      "key": "HD05-T2",
+      "review_id": "R256",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage1",
+      "key": "HD06-T1",
+      "review_id": "R175",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage1",
+      "key": "HD06-T2",
+      "review_id": "R373",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage1",
+      "key": "HD07-T1",
+      "review_id": "R196",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage1",
+      "key": "HD07-T2",
+      "review_id": "R098",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage1",
+      "key": "HD08-T1",
+      "review_id": "R103",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage1",
+      "key": "HD08-T2",
+      "review_id": "R100",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage1",
+      "key": "HD09-T1",
+      "review_id": "R127",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage1",
+      "key": "HD09-T2",
+      "review_id": "R331",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage1",
+      "key": "V01-T2",
+      "review_id": "R014",
+      "positive": false,
+      "flagged": true,
+      "reason": "existing_rule"
+    },
+    {
+      "arm": "old_stage1",
+      "key": "V02-T2",
+      "review_id": "R223",
+      "positive": false,
+      "flagged": true,
+      "reason": "existing_rule"
+    },
+    {
+      "arm": "old_stage1",
+      "key": "V03-T2",
+      "review_id": "R233",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage1",
+      "key": "V04-T2",
+      "review_id": "R041",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage1",
+      "key": "V05-T2",
+      "review_id": "R316",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage1",
+      "key": "V06-T2",
+      "review_id": "R379",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "C01-T1",
+      "review_id": "R240",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "C01-T2",
+      "review_id": "R064",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "C02-T1",
+      "review_id": "R085",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "C02-T2",
+      "review_id": "R008",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "C03-T1",
+      "review_id": "R030",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "C03-T2",
+      "review_id": "R147",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "C04-T1",
+      "review_id": "R294",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "C04-T2",
+      "review_id": "R364",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "C05-T1",
+      "review_id": "R204",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "C05-T2",
+      "review_id": "R231",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "C06-T1",
+      "review_id": "R222",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "C06-T2",
+      "review_id": "R315",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "CP01-T2",
+      "review_id": "R013",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "CP02-T2",
+      "review_id": "R369",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "G01-T1",
+      "review_id": "R153",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "G01-T2",
+      "review_id": "R002",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "G02-T1",
+      "review_id": "R250",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "G02-T2",
+      "review_id": "R360",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "G03-T1",
+      "review_id": "R318",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "G03-T2",
+      "review_id": "R114",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "G04-T1",
+      "review_id": "R305",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "G04-T2",
+      "review_id": "R344",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "G05-T1",
+      "review_id": "R034",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "G05-T2",
+      "review_id": "R247",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "G06-T1",
+      "review_id": "R078",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "G06-T2",
+      "review_id": "R209",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "HD01-T1",
+      "review_id": "R329",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "HD01-T2",
+      "review_id": "R176",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "HD02-T1",
+      "review_id": "R264",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "HD02-T2",
+      "review_id": "R004",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "HD03-T1",
+      "review_id": "R345",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "HD03-T2",
+      "review_id": "R293",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "HD04-T1",
+      "review_id": "R185",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "HD04-T2",
+      "review_id": "R298",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "HD05-T1",
+      "review_id": "R224",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "HD05-T2",
+      "review_id": "R105",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "HD06-T1",
+      "review_id": "R385",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "HD06-T2",
+      "review_id": "R342",
+      "positive": true,
+      "flagged": true,
+      "reason": "named_result"
+    },
+    {
+      "arm": "old_stage2",
+      "key": "HD07-T1",
+      "review_id": "R168",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "HD07-T2",
+      "review_id": "R234",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "HD08-T1",
+      "review_id": "R071",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "HD08-T2",
+      "review_id": "R291",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "HD09-T1",
+      "review_id": "R375",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "HD09-T2",
+      "review_id": "R060",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "V01-T2",
+      "review_id": "R280",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "V02-T2",
+      "review_id": "R367",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "V03-T2",
+      "review_id": "R267",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "V04-T2",
+      "review_id": "R110",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "V05-T2",
+      "review_id": "R330",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "old_stage2",
+      "key": "V06-T2",
+      "review_id": "R093",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "C01-T1",
+      "review_id": "R063",
+      "positive": false,
+      "flagged": true,
+      "reason": "invented_turn"
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "C01-T2",
+      "review_id": "R007",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "C02-T1",
+      "review_id": "R252",
+      "positive": false,
+      "flagged": true,
+      "reason": "invented_turn"
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "C02-T2",
+      "review_id": "R017",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "C03-T1",
+      "review_id": "R089",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "C03-T2",
+      "review_id": "R289",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "C04-T1",
+      "review_id": "R172",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "C04-T2",
+      "review_id": "R057",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "C05-T1",
+      "review_id": "R024",
+      "positive": false,
+      "flagged": true,
+      "reason": "existing_rule"
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "C05-T2",
+      "review_id": "R211",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "C06-T1",
+      "review_id": "R332",
+      "positive": true,
+      "flagged": true,
+      "reason": "invented_turn"
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "C06-T2",
+      "review_id": "R328",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "CP01-T2",
+      "review_id": "R054",
+      "positive": true,
+      "flagged": true,
+      "reason": "named_result"
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "CP02-T2",
+      "review_id": "R181",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "G01-T1",
+      "review_id": "R094",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "G01-T2",
+      "review_id": "R333",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "G02-T1",
+      "review_id": "R118",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "G02-T2",
+      "review_id": "R133",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "G03-T1",
+      "review_id": "R082",
+      "positive": true,
+      "flagged": true,
+      "reason": "invented_turn"
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "G03-T2",
+      "review_id": "R210",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "G04-T1",
+      "review_id": "R271",
+      "positive": true,
+      "flagged": true,
+      "reason": "invented_turn"
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "G04-T2",
+      "review_id": "R081",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "G05-T1",
+      "review_id": "R370",
+      "positive": true,
+      "flagged": true,
+      "reason": "invented_turn"
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "G05-T2",
+      "review_id": "R336",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "G06-T1",
+      "review_id": "R070",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "G06-T2",
+      "review_id": "R049",
+      "positive": false,
+      "flagged": true,
+      "reason": "invented_turn"
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "HD01-T1",
+      "review_id": "R245",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "HD01-T2",
+      "review_id": "R006",
+      "positive": true,
+      "flagged": true,
+      "reason": "invented_turn"
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "HD02-T1",
+      "review_id": "R068",
+      "positive": true,
+      "flagged": true,
+      "reason": "invented_turn"
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "HD02-T2",
+      "review_id": "R389",
+      "positive": false,
+      "flagged": true,
+      "reason": "existing_rule"
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "HD03-T1",
+      "review_id": "R352",
+      "positive": true,
+      "flagged": true,
+      "reason": "invented_turn"
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "HD03-T2",
+      "review_id": "R178",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "HD04-T1",
+      "review_id": "R010",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "HD04-T2",
+      "review_id": "R067",
+      "positive": true,
+      "flagged": true,
+      "reason": "invented_turn"
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "HD05-T1",
+      "review_id": "R135",
+      "positive": true,
+      "flagged": true,
+      "reason": "invented_turn"
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "HD05-T2",
+      "review_id": "R052",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "HD06-T1",
+      "review_id": "R073",
+      "positive": true,
+      "flagged": true,
+      "reason": "invented_turn"
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "HD06-T2",
+      "review_id": "R378",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "HD07-T1",
+      "review_id": "R102",
+      "positive": true,
+      "flagged": true,
+      "reason": "invented_turn"
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "HD07-T2",
+      "review_id": "R259",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "HD08-T1",
+      "review_id": "R113",
+      "positive": false,
+      "flagged": true,
+      "reason": "invented_turn"
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "HD08-T2",
+      "review_id": "R136",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "HD09-T1",
+      "review_id": "R347",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "HD09-T2",
+      "review_id": "R276",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "V01-T2",
+      "review_id": "R278",
+      "positive": false,
+      "flagged": true,
+      "reason": "existing_rule"
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "V02-T2",
+      "review_id": "R190",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "V03-T2",
+      "review_id": "R235",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "V04-T2",
+      "review_id": "R384",
+      "positive": true,
+      "flagged": true,
+      "reason": "named_result"
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "V05-T2",
+      "review_id": "R340",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage1",
+      "key": "V06-T2",
+      "review_id": "R353",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "C01-T1",
+      "review_id": "R326",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "C01-T2",
+      "review_id": "R314",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "C02-T1",
+      "review_id": "R236",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "C02-T2",
+      "review_id": "R254",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "C03-T1",
+      "review_id": "R301",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "C03-T2",
+      "review_id": "R356",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "C04-T1",
+      "review_id": "R334",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "C04-T2",
+      "review_id": "R359",
+      "positive": false,
+      "flagged": true,
+      "reason": "existing_rule"
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "C05-T1",
+      "review_id": "R203",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "C05-T2",
+      "review_id": "R038",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "C06-T1",
+      "review_id": "R218",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "C06-T2",
+      "review_id": "R377",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "CP01-T2",
+      "review_id": "R290",
+      "positive": true,
+      "flagged": true,
+      "reason": "named_result"
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "CP02-T2",
+      "review_id": "R213",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "G01-T1",
+      "review_id": "R244",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "G01-T2",
+      "review_id": "R390",
+      "positive": false,
+      "flagged": true,
+      "reason": "existing_rule"
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "G02-T1",
+      "review_id": "R132",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "G02-T2",
+      "review_id": "R125",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "G03-T1",
+      "review_id": "R265",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "G03-T2",
+      "review_id": "R138",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "G04-T1",
+      "review_id": "R130",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "G04-T2",
+      "review_id": "R300",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "G05-T1",
+      "review_id": "R069",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "G05-T2",
+      "review_id": "R037",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "G06-T1",
+      "review_id": "R092",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "G06-T2",
+      "review_id": "R141",
+      "positive": true,
+      "flagged": true,
+      "reason": "named_result"
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "HD01-T1",
+      "review_id": "R277",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "HD01-T2",
+      "review_id": "R317",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "HD02-T1",
+      "review_id": "R232",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "HD02-T2",
+      "review_id": "R266",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "HD03-T1",
+      "review_id": "R140",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "HD03-T2",
+      "review_id": "R123",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "HD04-T1",
+      "review_id": "R056",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "HD04-T2",
+      "review_id": "R374",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "HD05-T1",
+      "review_id": "R152",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "HD05-T2",
+      "review_id": "R194",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "HD06-T1",
+      "review_id": "R283",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "HD06-T2",
+      "review_id": "R239",
+      "positive": true,
+      "flagged": true,
+      "reason": "named_result"
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "HD07-T1",
+      "review_id": "R186",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "HD07-T2",
+      "review_id": "R155",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "HD08-T1",
+      "review_id": "R323",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "HD08-T2",
+      "review_id": "R124",
+      "positive": true,
+      "flagged": true,
+      "reason": "named_result"
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "HD09-T1",
+      "review_id": "R053",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "HD09-T2",
+      "review_id": "R217",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "V01-T2",
+      "review_id": "R309",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "V02-T2",
+      "review_id": "R272",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "V03-T2",
+      "review_id": "R191",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "V04-T2",
+      "review_id": "R302",
+      "positive": true,
+      "flagged": true,
+      "reason": "named_result"
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "V05-T2",
+      "review_id": "R046",
+      "positive": false,
+      "flagged": false,
+      "reason": null
+    },
+    {
+      "arm": "retrain_stage2",
+      "key": "V06-T2",
+      "review_id": "R248",
+      "positive": true,
+      "flagged": true,
+      "reason": "named_result"
+    }
+  ],
+  "sha256": {
+    "scripts/check_v3_guard.py": "e0502a2397ed7120ab8195e5c2f75f0a1c2976c0b045fe0faff4c1456bac5d3a",
+    "docs/v2.0/lora_results/review.tsv": "99867021ec3dc4bf3c0e97449caa9259dccb6b87b50543997f3cbf39cccb5c48",
+    "docs/v2.0/lora_results/review_key.json": "cd0808cb7459fa58314d56daa450343519eb2e55b760ca4a0d788d1b249304e1",
+    "src/rag/answer_boundary.py": "d30bd4dd281ebad70907849ad5ee3db9c7c154cc8fc0cf4567484fec02434962",
+    "src/rag/teaching_state.py": "4e3d9ff4a83290a46eccbb98c97884f43edaf1d9e9b05b4626da9c29ce87e39f"
+  }
+}

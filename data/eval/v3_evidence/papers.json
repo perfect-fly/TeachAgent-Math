@@ -1,0 +1,268 @@
+{
+  "inputs": {
+    "main_regressions/main_analysis.R": [
+      "https://raw.githubusercontent.com/obastani/GenAICanHarmLearning/2f63dae1a01d51453826fe07ef5cf6678e339588/main_regressions/main_analysis.R",
+      "cc4b648ab969789e5590983f7e4f8fdcf5d83916957716df8f8bbb29d1d5449c"
+    ],
+    "main_regressions/final_data.csv": [
+      "https://raw.githubusercontent.com/obastani/GenAICanHarmLearning/2f63dae1a01d51453826fe07ef5cf6678e339588/main_regressions/final_data.csv",
+      "430055b4633eaaf87879bb38eb4b1c9425b91e1d7f529029dc1883e33d91df0a"
+    ],
+    "Participants.csv": [
+      "https://ndownloader.figshare.com/files/41974569",
+      "e6801fb72e0642df548d63fa75ec3487e3b4b283df5759ba2b70d7e2e41289c4"
+    ],
+    "src/components/problem-layout/HintSystem.js": [
+      "https://raw.githubusercontent.com/CAHLR/OATutor-GPT-Study/04a6ccd27b0731a5e012a577d795287b320c41c0/src/components/problem-layout/HintSystem.js",
+      "911eb37cff697279c313f5dd71921ac96ad1efce875aa5c77668a5d188d5dd75"
+    ],
+    "src/models/BKT/BKT-brain.js": [
+      "https://raw.githubusercontent.com/CAHLR/OATutor-GPT-Study/04a6ccd27b0731a5e012a577d795287b320c41c0/src/models/BKT/BKT-brain.js",
+      "4c1f100642b93127c0a30644600363587438b5ba7308ef3ae8d36bc52a06a53c"
+    ]
+  },
+  "script": "08834bda67ced31f2977c719de8a2c6360f185013832abecb4d9829b71b43a33",
+  "node_script": "e851e9b2a0b255ed82a173dfa35ca5586cbb8fded96d4e707e2c38ba18696dbe",
+  "R": "R version 4.6.0 (2026-04-24)",
+  "analysis": "Two published main ITT formulas executed via R, Python cluster HC1. OATutor JS update plus independent ranked analysis.",
+  "bastani": {
+    "Part2Tot": {
+      "n": 2848,
+      "students": 825,
+      "classes": 44,
+      "rank": 35,
+      "terms": [
+        "GPTBase",
+        "GPTTutor",
+        "gpa_prev"
+      ],
+      "estimates": [
+        0.1370176956571938,
+        0.36128085268688725,
+        0.8022654502155148
+      ],
+      "cluster_se": [
+        0.03098488537500966,
+        0.03172864073895923,
+        0.0763014774134778
+      ],
+      "R2": 0.38943058448719625,
+      "adjusted": 0.38205079062746095,
+      "paper": [
+        0.137,
+        0.361,
+        0.802,
+        0.031,
+        0.032,
+        0.076,
+        0.389,
+        0.382
+      ],
+      "match_3dp": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "original_lm_output": [
+        2848,
+        0.13701769565718241,
+        0.3612808526868861,
+        0.8022654502155168,
+        0.3894305844871963,
+        0.38205079062746117
+      ],
+      "independent_max_difference": 1.1379786002407855e-14
+    },
+    "Part3Tot": {
+      "n": 2848,
+      "students": 825,
+      "classes": 44,
+      "rank": 35,
+      "terms": [
+        "GPTBase",
+        "GPTTutor",
+        "gpa_prev"
+      ],
+      "estimates": [
+        -0.05434633764103414,
+        -0.004317757173922576,
+        1.3342072633831779
+      ],
+      "cluster_se": [
+        0.02243848971888974,
+        0.013384983658644087,
+        0.06920480870285986
+      ],
+      "R2": 0.38603414361611155,
+      "adjusted": 0.3786132978581833,
+      "paper": [
+        -0.054,
+        -0.004,
+        1.334,
+        0.022,
+        0.013,
+        0.069,
+        0.386,
+        0.379
+      ],
+      "match_3dp": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "original_lm_output": [
+        2848,
+        -0.05434633764103184,
+        -0.0043177571739232284,
+        1.3342072633831765,
+        0.38603414361611127,
+        0.378613297858183
+      ],
+      "independent_max_difference": 2.2967738821932926e-15
+    }
+  },
+  "oatutor": {
+    "n": 274,
+    "groups": {
+      "ChatGPT": {
+        "n": 98,
+        "pre": 0.43508163265306127,
+        "post": 0.6052142857142857,
+        "gain": 0.17001020408163267,
+        "prepost_kruskal_p": 0.0011753464748724806
+      },
+      "Human tutor": {
+        "n": 86,
+        "pre": 0.5345581395348836,
+        "post": 0.6509186046511628,
+        "gain": 0.11623255813953488,
+        "prepost_kruskal_p": 0.019349435018445073
+      },
+      "No-hint control": {
+        "n": 90,
+        "pre": 0.5515222222222222,
+        "post": 0.5701111111111111,
+        "gain": 0.018533333333333336,
+        "prepost_kruskal_p": 0.6055328939043849
+      }
+    },
+    "primary": {
+      "anova": {
+        "condition": {
+          "F": 5.036817637144327,
+          "p": 0.007137448352487581,
+          "df": [
+            2,
+            262
+          ],
+          "paper": 5.037,
+          "match": true
+        },
+        "subject": {
+          "F": 6.736892860484514,
+          "p": 0.00021484590214848614,
+          "df": [
+            3,
+            262
+          ],
+          "paper": 6.737,
+          "match": true
+        },
+        "interaction": {
+          "F": 0.900505864352552,
+          "p": 0.49500580721874077,
+          "df": [
+            6,
+            262
+          ],
+          "paper": 0.901,
+          "match": true
+        }
+      },
+      "dunn": {
+        "ChatGPT / Human tutor": {
+          "p": 0.416166496605356,
+          "holm": 0.416166496605356
+        },
+        "ChatGPT / No-hint control": {
+          "p": 0.0036458406575094883,
+          "holm": 0.010937521972528464
+        },
+        "Human tutor / No-hint control": {
+          "p": 0.043582776202136464,
+          "holm": 0.08716555240427293
+        }
+      }
+    },
+    "rounded_column_check": {
+      "anova": {
+        "condition": {
+          "F": 4.770428401390475,
+          "p": 0.009226990152987976,
+          "df": [
+            2,
+            262
+          ],
+          "paper": 5.037,
+          "match": false
+        },
+        "subject": {
+          "F": 7.3475381785989615,
+          "p": 9.54733966113385e-05,
+          "df": [
+            3,
+            262
+          ],
+          "paper": 6.737,
+          "match": false
+        },
+        "interaction": {
+          "F": 0.7487846230098906,
+          "p": 0.6108746990241134,
+          "df": [
+            6,
+            262
+          ],
+          "paper": 0.901,
+          "match": false
+        }
+      },
+      "dunn": {
+        "ChatGPT / Human tutor": {
+          "p": 0.4588119131034113,
+          "holm": 0.4588119131034113
+        },
+        "ChatGPT / No-hint control": {
+          "p": 0.0051823926343226075,
+          "holm": 0.015547177902967823
+        },
+        "Human tutor / No-hint control": {
+          "p": 0.04762967241040888,
+          "holm": 0.09525934482081776
+        }
+      }
+    },
+    "paper_within": [
+      "<0.001",
+      "0.001",
+      "0.192"
+    ],
+    "paper_dunn": [
+      0.416,
+      0.011,
+      0.087
+    ]
+  },
+  "bkt_updates": 2048,
+  "bkt_max_error": 8.43769498715119e-15
+}

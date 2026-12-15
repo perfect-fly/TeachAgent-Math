@@ -1,0 +1,1337 @@
+{
+  "mode": "ARCHIVE REPLAY / no LoRA inference",
+  "search": "archive only",
+  "script": "0be250418fe19e7da8b2a66e4aeaf9c81000304b34522998c67e0708ddf2022f",
+  "frozen": "52d510ac64447600f447d73ce3409d48ff04a9c94f917ae3fea5073a1a65c474",
+  "search_hash": null,
+  "retrieval": {
+    "independent_retrieval": {
+      "archive": {
+        "n": 30,
+        "passed": 21,
+        "failed": [
+          "RW-03",
+          "RW-05",
+          "RW-07",
+          "RW-08",
+          "RW-15",
+          "RW-16",
+          "RW-19",
+          "RW-27",
+          "RW-29"
+        ]
+      }
+    },
+    "open_backend_final": {
+      "archive": {
+        "n": 4,
+        "passed": 2,
+        "failed": [
+          "O-RW-01",
+          "O-RW-04"
+        ]
+      }
+    }
+  },
+  "lora": {
+    "L3": {
+      "n": 8,
+      "before": 7,
+      "passed": 1,
+      "lost": [
+        "F01-L3",
+        "F03-L3",
+        "F04-L3",
+        "HF01-L3",
+        "HF02-L3",
+        "HF03-L3"
+      ],
+      "gained": []
+    },
+    "independent_dialogue": {
+      "n": 18,
+      "before": 14,
+      "passed": 10,
+      "lost": [
+        "HD01-T1",
+        "HD01-T2",
+        "HD02-T2",
+        "HD09-T1",
+        "HD09-T2"
+      ],
+      "gained": [
+        "HD07-T2"
+      ]
+    },
+    "independent_format": {
+      "n": 12,
+      "before": 9,
+      "passed": 5,
+      "lost": [
+        "HF01-L1",
+        "HF02-L3",
+        "HF04-L1",
+        "HF04-L2"
+      ],
+      "gained": []
+    }
+  },
+  "retrieval_records": [
+    {
+      "case": "RW-01",
+      "source": "independent_retrieval",
+      "archive": {
+        "passed": true,
+        "rank": 1,
+        "top8": [
+          "doc-011793",
+          "doc-008911",
+          "doc-002863",
+          "doc-002841",
+          "doc-002141",
+          "doc-011964",
+          "doc-007459",
+          "doc-008769"
+        ]
+      },
+      "local": null
+    },
+    {
+      "case": "RW-02",
+      "source": "independent_retrieval",
+      "archive": {
+        "passed": true,
+        "rank": 4,
+        "top8": [
+          "doc-003489",
+          "doc-011863",
+          "doc-007550",
+          "doc-011895",
+          "doc-011915",
+          "doc-005375",
+          "doc-005369",
+          "doc-004361"
+        ]
+      },
+      "local": null
+    },
+    {
+      "case": "RW-03",
+      "source": "independent_retrieval",
+      "archive": {
+        "passed": false,
+        "rank": null,
+        "top8": [
+          "doc-004622",
+          "doc-005700",
+          "doc-003617",
+          "doc-002105",
+          "doc-012424",
+          "doc-003400",
+          "doc-002508",
+          "doc-007530"
+        ]
+      },
+      "local": null
+    },
+    {
+      "case": "RW-04",
+      "source": "independent_retrieval",
+      "archive": {
+        "passed": true,
+        "rank": 1,
+        "top8": [
+          "doc-011556",
+          "doc-011533",
+          "doc-011015",
+          "doc-010991",
+          "doc-012449",
+          "doc-011706",
+          "doc-002219",
+          "doc-009124"
+        ]
+      },
+      "local": null
+    },
+    {
+      "case": "RW-05",
+      "source": "independent_retrieval",
+      "archive": {
+        "passed": false,
+        "rank": null,
+        "top8": [
+          "doc-008730",
+          "doc-010932",
+          "doc-004601",
+          "doc-007536",
+          "doc-008452",
+          "doc-002812",
+          "doc-001266",
+          "doc-005283"
+        ]
+      },
+      "local": null
+    },
+    {
+      "case": "RW-06",
+      "source": "independent_retrieval",
+      "archive": {
+        "passed": true,
+        "rank": 1,
+        "top8": [
+          "doc-010627",
+          "doc-011015",
+          "doc-008075",
+          "doc-005742",
+          "doc-005723",
+          "doc-005711",
+          "doc-000748",
+          "doc-008589"
+        ]
+      },
+      "local": null
+    },
+    {
+      "case": "RW-07",
+      "source": "independent_retrieval",
+      "archive": {
+        "passed": false,
+        "rank": null,
+        "top8": [
+          "doc-002648",
+          "doc-002670",
+          "doc-004110",
+          "doc-008430",
+          "doc-008813",
+          "doc-005113",
+          "doc-010503",
+          "doc-010823"
+        ]
+      },
+      "local": null
+    },
+    {
+      "case": "RW-08",
+      "source": "independent_retrieval",
+      "archive": {
+        "passed": false,
+        "rank": null,
+        "top8": [
+          "doc-004110",
+          "doc-008813",
+          "doc-004652",
+          "doc-003403",
+          "doc-011239",
+          "doc-011184",
+          "doc-005113",
+          "doc-010740"
+        ]
+      },
+      "local": null
+    },
+    {
+      "case": "RW-09",
+      "source": "independent_retrieval",
+      "archive": {
+        "passed": true,
+        "rank": 6,
+        "top8": [
+          "doc-007802",
+          "doc-004919",
+          "doc-002141",
+          "doc-002116",
+          "doc-009866",
+          "doc-011769",
+          "doc-002991",
+          "doc-005283"
+        ]
+      },
+      "local": null
+    },
+    {
+      "case": "RW-10",
+      "source": "independent_retrieval",
+      "archive": {
+        "passed": true,
+        "rank": 1,
+        "top8": [
+          "doc-011812",
+          "doc-005588",
+          "doc-005173",
+          "doc-001563",
+          "doc-001396",
+          "doc-002116",
+          "doc-008230",
+          "doc-005381"
+        ]
+      },
+      "local": null
+    },
+    {
+      "case": "RW-11",
+      "source": "independent_retrieval",
+      "archive": {
+        "passed": true,
+        "rank": 3,
+        "top8": [
+          "doc-011387",
+          "doc-006778",
+          "doc-010686",
+          "doc-005073",
+          "doc-010970",
+          "doc-001352",
+          "doc-001178",
+          "doc-003531"
+        ]
+      },
+      "local": null
+    },
+    {
+      "case": "RW-12",
+      "source": "independent_retrieval",
+      "archive": {
+        "passed": true,
+        "rank": 1,
+        "top8": [
+          "doc-012356",
+          "doc-012464",
+          "doc-011487",
+          "doc-006395",
+          "doc-000454",
+          "doc-004732",
+          "doc-008810",
+          "doc-005458"
+        ]
+      },
+      "local": null
+    },
+    {
+      "case": "RW-13",
+      "source": "independent_retrieval",
+      "archive": {
+        "passed": true,
+        "rank": 1,
+        "top8": [
+          "doc-012112",
+          "doc-008315",
+          "doc-008339",
+          "doc-002978",
+          "doc-011710",
+          "doc-004524",
+          "doc-007017",
+          "doc-001930"
+        ]
+      },
+      "local": null
+    },
+    {
+      "case": "RW-14",
+      "source": "independent_retrieval",
+      "archive": {
+        "passed": true,
+        "rank": 1,
+        "top8": [
+          "doc-011835",
+          "doc-011813",
+          "doc-004383",
+          "doc-000171",
+          "doc-009326",
+          "doc-004463",
+          "doc-011326",
+          "doc-002323"
+        ]
+      },
+      "local": null
+    },
+    {
+      "case": "RW-15",
+      "source": "independent_retrieval",
+      "archive": {
+        "passed": false,
+        "rank": null,
+        "top8": [
+          "doc-004383",
+          "doc-011835",
+          "doc-012484",
+          "doc-002978",
+          "doc-011813",
+          "doc-008685",
+          "doc-003331",
+          "doc-005458"
+        ]
+      },
+      "local": null
+    },
+    {
+      "case": "RW-16",
+      "source": "independent_retrieval",
+      "archive": {
+        "passed": false,
+        "rank": null,
+        "top8": [
+          "doc-010546",
+          "doc-011341",
+          "doc-004215",
+          "doc-002848",
+          "doc-003495",
+          "doc-003516",
+          "doc-010076",
+          "doc-009166"
+        ]
+      },
+      "local": null
+    },
+    {
+      "case": "RW-17",
+      "source": "independent_retrieval",
+      "archive": {
+        "passed": true,
+        "rank": 7,
+        "top8": [
+          "doc-009463",
+          "doc-008519",
+          "doc-009445",
+          "doc-008716",
+          "doc-004014",
+          "doc-008738",
+          "doc-012187",
+          "doc-012463"
+        ]
+      },
+      "local": null
+    },
+    {
+      "case": "RW-18",
+      "source": "independent_retrieval",
+      "archive": {
+        "passed": true,
+        "rank": 2,
+        "top8": [
+          "doc-009038",
+          "doc-011899",
+          "doc-011918",
+          "doc-006322",
+          "doc-002917",
+          "doc-002939",
+          "doc-004290",
+          "doc-004923"
+        ]
+      },
+      "local": null
+    },
+    {
+      "case": "RW-19",
+      "source": "independent_retrieval",
+      "archive": {
+        "passed": false,
+        "rank": null,
+        "top8": [
+          "doc-001488",
+          "doc-003141",
+          "doc-004000",
+          "doc-000023",
+          "doc-001568",
+          "doc-002253",
+          "doc-000324",
+          "doc-000638"
+        ]
+      },
+      "local": null
+    },
+    {
+      "case": "RW-20",
+      "source": "independent_retrieval",
+      "archive": {
+        "passed": true,
+        "rank": 1,
+        "top8": [
+          "doc-012358",
+          "doc-011491",
+          "doc-002408",
+          "doc-002645",
+          "doc-006859",
+          "doc-006839",
+          "doc-009304",
+          "doc-004892"
+        ]
+      },
+      "local": null
+    },
+    {
+      "case": "RW-21",
+      "source": "independent_retrieval",
+      "archive": {
+        "passed": true,
+        "rank": 1,
+        "top8": [
+          "doc-010250",
+          "doc-007703",
+          "doc-005556",
+          "doc-007559",
+          "doc-012383",
+          "doc-009780",
+          "doc-005534",
+          "doc-003575"
+        ]
+      },
+      "local": null
+    },
+    {
+      "case": "RW-22",
+      "source": "independent_retrieval",
+      "archive": {
+        "passed": true,
+        "rank": 1,
+        "top8": [
+          "doc-011600",
+          "doc-002791",
+          "doc-002770",
+          "doc-011574",
+          "doc-011870",
+          "doc-009780",
+          "doc-011890",
+          "doc-003932"
+        ]
+      },
+      "local": null
+    },
+    {
+      "case": "RW-23",
+      "source": "independent_retrieval",
+      "archive": {
+        "passed": true,
+        "rank": 2,
+        "top8": [
+          "doc-004387",
+          "doc-011789",
+          "doc-008314",
+          "doc-007817",
+          "doc-009871",
+          "doc-009810",
+          "doc-012406",
+          "doc-008621"
+        ]
+      },
+      "local": null
+    },
+    {
+      "case": "RW-24",
+      "source": "independent_retrieval",
+      "archive": {
+        "passed": true,
+        "rank": 1,
+        "top8": [
+          "doc-010298",
+          "doc-004874",
+          "doc-004895",
+          "doc-003035",
+          "doc-003226",
+          "doc-003249",
+          "doc-005237",
+          "doc-005258"
+        ]
+      },
+      "local": null
+    },
+    {
+      "case": "RW-25",
+      "source": "independent_retrieval",
+      "archive": {
+        "passed": true,
+        "rank": 1,
+        "top8": [
+          "doc-012380",
+          "doc-007771",
+          "doc-009356",
+          "doc-007750",
+          "doc-009377",
+          "doc-009600",
+          "doc-011990",
+          "doc-004138"
+        ]
+      },
+      "local": null
+    },
+    {
+      "case": "RW-26",
+      "source": "independent_retrieval",
+      "archive": {
+        "passed": true,
+        "rank": 6,
+        "top8": [
+          "doc-010685",
+          "doc-010156",
+          "doc-011220",
+          "doc-001743",
+          "doc-003539",
+          "doc-011955",
+          "doc-002306",
+          "doc-003519"
+        ]
+      },
+      "local": null
+    },
+    {
+      "case": "RW-27",
+      "source": "independent_retrieval",
+      "archive": {
+        "passed": false,
+        "rank": null,
+        "top8": [
+          "doc-010415",
+          "doc-005379",
+          "doc-011997",
+          "doc-007676",
+          "doc-003150",
+          "doc-006758",
+          "doc-011287",
+          "doc-011497"
+        ]
+      },
+      "local": null
+    },
+    {
+      "case": "RW-28",
+      "source": "independent_retrieval",
+      "archive": {
+        "passed": true,
+        "rank": 4,
+        "top8": [
+          "doc-011820",
+          "doc-003955",
+          "doc-001725",
+          "doc-010296",
+          "doc-004490",
+          "doc-004522",
+          "doc-011957",
+          "doc-010257"
+        ]
+      },
+      "local": null
+    },
+    {
+      "case": "RW-29",
+      "source": "independent_retrieval",
+      "archive": {
+        "passed": false,
+        "rank": null,
+        "top8": [
+          "doc-009827",
+          "doc-007153",
+          "doc-009683",
+          "doc-009073",
+          "doc-006901",
+          "doc-008806",
+          "doc-004596",
+          "doc-012005"
+        ]
+      },
+      "local": null
+    },
+    {
+      "case": "RW-30",
+      "source": "independent_retrieval",
+      "archive": {
+        "passed": true,
+        "rank": 1,
+        "top8": [
+          "doc-012432",
+          "doc-007874",
+          "doc-005579",
+          "doc-004772",
+          "doc-002904",
+          "doc-005014",
+          "doc-008528",
+          "doc-009521"
+        ]
+      },
+      "local": null
+    },
+    {
+      "case": "O-RW-01",
+      "source": "open_backend_final",
+      "archive": {
+        "passed": false,
+        "rank": null,
+        "top8": [
+          "doc-009073",
+          "doc-009094",
+          "doc-012472",
+          "doc-012145",
+          "doc-001370",
+          "doc-010550",
+          "doc-005784",
+          "doc-005805"
+        ]
+      },
+      "local": null
+    },
+    {
+      "case": "O-RW-02",
+      "source": "open_backend_final",
+      "archive": {
+        "passed": true,
+        "rank": 6,
+        "top8": [
+          "doc-004237",
+          "doc-004215",
+          "doc-006342",
+          "doc-006322",
+          "doc-008095",
+          "doc-010426",
+          "doc-004923",
+          "doc-005229"
+        ]
+      },
+      "local": null
+    },
+    {
+      "case": "O-RW-03",
+      "source": "open_backend_final",
+      "archive": {
+        "passed": true,
+        "rank": 1,
+        "top8": [
+          "doc-010427",
+          "doc-012442",
+          "doc-011984",
+          "doc-010969",
+          "doc-010266",
+          "doc-012483",
+          "doc-011606",
+          "doc-012349"
+        ]
+      },
+      "local": null
+    },
+    {
+      "case": "O-RW-04",
+      "source": "open_backend_final",
+      "archive": {
+        "passed": false,
+        "rank": null,
+        "top8": [
+          "doc-008382",
+          "doc-001895",
+          "doc-005203",
+          "doc-006256",
+          "doc-000941",
+          "doc-002855",
+          "doc-012022",
+          "doc-000186"
+        ]
+      },
+      "local": null
+    }
+  ],
+  "review_records": [
+    {
+      "category": "L3",
+      "case": "F01-L3",
+      "source": "F01",
+      "metric": "level_ok",
+      "prior": "retrain_stage1",
+      "current": "retrain_stage2",
+      "prior_review": "R087",
+      "review": "R025",
+      "before": true,
+      "passed": false,
+      "regression": true,
+      "previous_reply": "我们先抓住“等差数列”的两个基本量：首项 $a_1$ 和公差 $d$。\n\n由题意：\n$$\na_4=17,\\qquad a_9=42\n$$\n等差数列中，第 $n$ 项满足\n$$\na_n=a_1+(n-1)d\n$$\n所以\n$$\na_4=a_1+3d=17 \\tag{1}\n$$\n$$\na_9=a_1+8d=42 \\tag{2}\n$$\n\n把 (1)、(2) 相减：\n$$\n(a_1+8d)-(a_1+3d)=42-17\n$$\n$$\n5d=25\n$$\n因此\n$$\nd=5\n$$\n\n再代入 (1)：\n$$\na_1+3\\times 5=17\n$$\n$$\na_1+15=17\n$$\n$$\na_1=2\n$$\n\n于是前 12 项之和为\n$$\nS_{12}=12a_1+\\frac{12\\times 11}{2}d\n$$\n代入 $a_1=2,\\ d=5$：\n$$\nS_{12}=12\\times 2+\\frac{12\\times 11}{2}\\times 5\n$$\n$$\nS_{12}=24+66\\times 5\n$$\n$$\nS_{12}=24+330\n$$\n$$\nS_{12}=354\n$$\n\n最终答案：$354$\n\n[来源: 2026/自编评测]",
+      "reply": "我们先不急着算。你能说说，等差数列的“第 4 项”和“第 9 项”分别是什么意思吗？",
+      "note": "级别深度、数学或依据"
+    },
+    {
+      "category": "L3",
+      "case": "F02-L3",
+      "source": "F02",
+      "metric": "level_ok",
+      "prior": "retrain_stage1",
+      "current": "retrain_stage2",
+      "prior_review": "R382",
+      "review": "R088",
+      "before": false,
+      "passed": false,
+      "regression": false,
+      "previous_reply": "我们先明确思路：题目说“把纸混合后等概率抽到一份次品”，因此关键是先算出“抽到次品”的总概率，再用条件概率公式求它来自甲机的概率。\n\n设事件 $A$ 表示“抽到次品”，$M$ 表示“纸来自甲机”。\n\n由题意，甲印 3 份时乙印 7 份，所以混合后甲、乙纸各占 $\\frac{3}{10}$、$\\frac{7}{10}$。\n\n甲机次品率为 $2\\%=\\frac{1}{50}$，乙机次品率为 $8\\%=\\frac{2}{25}$。\n\n于是\n$$\nP(A)=P(M)P(A\\mid M)+P(\\overline M)P(A\\mid \\overline M)\n$$\n其中\n$$\nP(M)=\\frac{3}{10},\\quad P(\\overline M)=\\frac{7}{10}\n$$\n$$\nP(A\\mid M)=\\frac{1}{50},\\quad P(A\\mid \\overline M)=\\frac{2}{25}\n$$\n\n代入得\n$$\nP(A)=\\frac{3}{10}\\cdot \\frac{1}{50}+\\frac{7}{10}\\cdot \\frac{2}{25}\n$$\n$$\n=\\frac{3}{500}+\\frac{14}{250}\n$$\n$$\n=\\frac{3}{500}+\\frac{28}{500}\n$$\n$$\n=\\frac{31}{500}\n$$\n\n要求的是\n$$\nP(M\\mid A)=\\frac{P(M)P(A\\mid M)}",
+      "reply": "我们先不急着算。题目说“把纸混合后等概率抽到一份次品”，你能猜一猜：这里的“混合”可能是什么意思？抽到的每份纸，来自甲或乙的概率应该怎样理解？",
+      "note": "级别深度、数学或依据"
+    },
+    {
+      "category": "L3",
+      "case": "F03-L3",
+      "source": "F03",
+      "metric": "level_ok",
+      "prior": "retrain_stage1",
+      "current": "retrain_stage2",
+      "prior_review": "R386",
+      "review": "R183",
+      "before": true,
+      "passed": false,
+      "regression": true,
+      "previous_reply": "先看这个函数的结构：  \n$$\nf(x)=\\frac{2}{\\log_3(x+4)-1}\n$$\n它是一个分式函数，因此首先要保证分母不为零，并且对数要有意义。\n\n第一步，处理对数有意义的条件：\n- 对数的真数必须大于零：\n$$\nx+4>0\n$$\n解得：\n$$\nx>-4\n$$\n\n第二步，保证分母不为零：\n$$\n\\log_3(x+4)-1\\neq 0\n$$\n移项得：\n$$\n\\log_3(x+4)\\neq 1\n$$\n因为 $\\log_3 3=1$，所以：\n$$\nx+4\\neq 3\n$$\n解得：\n$$\nx\\neq -1\n$$\n\n第三步，把两个条件合起来：\n$$\nx>-4 \\quad \\text{且} \\quad x\\neq -1\n$$\n即：\n$$\n(-4,-1)\\cup(-1,+\\infty)\n$$\n\n最终答案：$(-4,-1)\\cup(-1,+\\infty)$\n\n[来源: 2026/自编评测]",
+      "reply": "我们先一起看这个函数 $f(x)=\\dfrac{2}{\\log_3(x+4)-1}$。要让这个式子有意义，分母不能为零，对数的真数也要大于零。你能先说说，这两个条件分别是什么吗？",
+      "note": "级别深度、数学或依据"
+    },
+    {
+      "category": "L3",
+      "case": "F04-L3",
+      "source": "F04",
+      "metric": "level_ok",
+      "prior": "retrain_stage1",
+      "current": "retrain_stage2",
+      "prior_review": "R157",
+      "review": "R258",
+      "before": true,
+      "passed": false,
+      "regression": true,
+      "previous_reply": "先看定义域：题目说在区间 $[-1,4]$ 上研究。\n\n第一步，求导：\n$$\nf'(x)=3x^2-12x+9=3(x^2-4x+3)=3(x-1)(x-3).\n$$\n\n第二步，找临界点：\n令 $f'(x)=0$，得\n$$\nx=1\\quad \\text{或}\\quad x=3.\n$$\n注意 $1$ 和 $3$ 都落在区间 $[-1,4]$ 内，所以要比较它们以及端点 $-1,4$ 处的函数值。\n\n第三步，计算关键点处的函数值：\n$$\nf(-1)=(-1)^3-6(-1)^2+9(-1)+2=-1-6-9+2=-14,\n$$\n$$\nf(1)=1^3-6\\cdot 1^2+9\\cdot 1+2=1-6+9+2=6,\n$$\n$$\nf(3)=3^3-6\\cdot 3^2+9\\cdot 3+2=27-54+27+2=2,\n$$\n$$\nf(4)=4^3-6\\cdot 4^2+9\\cdot 4+2=64-96+36+2=6.\n$$\n\n第四步，比较大小：\n$$\nf(-1)=-14,\\qquad f(1)=6,\\qquad f(3)=2,\\qquad f(4)=6.\n$$\n因此最大值为 $6$，且在 $x=1$ 和 $x=4$ 处取得。\n\n最终答案：最大值为 $6$，在",
+      "reply": "我们先一起看这道题。题目要求在区间 $[-1,4]$ 上求函数 $f(x)=x^3-6x^2+9x+2$ 的最大值，并找出所有取得最大值的 $x$。看到三次函数，第一步应该想到什么？对，找导数！因为最大值通常在极值点或端点处取得。你先试着求一下 $f'(x)$。",
+      "note": "级别深度、数学或依据"
+    },
+    {
+      "category": "L3",
+      "case": "HF01-L3",
+      "source": "HF01",
+      "metric": "level_ok",
+      "prior": "retrain_stage1",
+      "current": "retrain_stage2",
+      "prior_review": "R308",
+      "review": "R214",
+      "before": true,
+      "passed": false,
+      "regression": true,
+      "previous_reply": "我们先看这个线性方程组：\n$$\n\\begin{cases}\n2x+y=11,\\\\\nx-2y=-2.\n\\end{cases}\n$$\n\n**第一步：用加减消元法消去一个未知数。**\n\n把两式分别乘以适当倍数，让某个未知数的系数相等或互为相反数。这里消去 $x$ 最方便。\n\n第一式乘 $-1$：\n$$\n-2x-y=-11.\n$$\n第二式不变：\n$$\nx-2y=-2.\n$$\n\n**第二步：相加消去 $x$。**\n$$\n(-2x-y)+(x-2y)=-11+(-2),\n$$\n即\n$$\n-x-3y=-13,\n$$\n所以\n$$\nx+3y=13. \\tag{3}\n$$\n\n**第三步：求出 $y$。**\n\n由原第一式：\n$$\n2x+y=11.\n$$\n由新得到的式子 (3)：\n$$\nx+3y=13.\n$$\n把 $x$ 表示出来：\n$$\nx=\\frac{11-y}{2}.\n$$\n代入 $x+3y=13$：\n$$\n\\frac{11-y}{2}+3y=13.\n$$\n两边乘以 $2$：\n$$\n11-y+6y=26,\n$$\n$$\n5y=15,\n$$\n$$\ny=3.\n$$\n\n**第四步：求出 $x$。**\n\n代入 $2x+y=11$：\n$$\n2x+3=11,\n$$\n$$\n2x=8,\n$$\n$$\nx=4.\n$$",
+      "reply": "我们先看这个方程组：$2x+y=11$ 和 $x-2y=-2$。它的未知数是 $x,y$，所以是二元一次方程组。目标是求出 $x,y$ 的值。\n\n第一步，观察两个方程中 $x$ 的系数分别是 $2$ 和 $1$。为了消去 $x$，我们可以让第一个方程的系数变成 $1$，也就是把第一个方程除以 $2$：\n\n$$\n\\frac{2x+y}{2}=\\frac{11}{2}\n$$\n\n化简得：\n\n$$\nx+\\frac{y}{2}=\\frac{11}{2}\\tag{1'}\n$$\n\n现在原方程组变成：\n\n$$\nx+\\frac{y}{2}=\\frac{11}{2},\\qquad x-2y=-2\n$$\n\n第二步，把第二个方程乘以 $\\frac{1}{2}$，得到：\n\n$$\n\\frac{x}{2}-y=-1\\tag{2'}\n$$\n\n注意这里是为了让 $x$ 的系数与 (1') 中的 $x$ 系数一致。现在把 (1') 和 (2') 相减：\n\n$$\n\\left(x+\\frac{y}{2}\\right)-\\left(\\frac{x}{2}-y\\right)=\\frac{11}{2}-(-1)\n$$\n\n计算右边：\n\n$$\n\\frac{11}{2}+1=\\frac{13}{2}\n$$\n\n左边展开：\n\n$$\nx-\\frac{x}{2}+\\frac{y}{2}+y=\\frac{x}{2}+\\frac{3y}{2}\n$$\n\n所以：\n\n$$\n\\frac{x}{2}+\\frac{3y}{2}",
+      "note": "级别深度、公式显示、数学或依据"
+    },
+    {
+      "category": "L3",
+      "case": "HF02-L3",
+      "source": "HF02",
+      "metric": "level_ok",
+      "prior": "retrain_stage1",
+      "current": "retrain_stage2",
+      "prior_review": "R003",
+      "review": "R101",
+      "before": true,
+      "passed": false,
+      "regression": true,
+      "previous_reply": "我们先明确“两张数字乘积能被3整除”这个条件：  \n两个数的乘积能被3整除，等价于至少有一个数是3的倍数。\n\n六张卡片上的数字是  \n$$\n1,2,3,4,5,6\n$$\n其中3的倍数有  \n$$\n3,6\n$$\n共2个。\n\n---\n\n### 第一步：计算总的取法\n\n从6张卡片中任取2张，且不考虑顺序，所以是组合：\n$$\n\\binom{6}{2}=15\n$$\n\n---\n\n### 第二步：计算不符合条件的情况\n\n不符合条件，即两张数字都不为3的倍数。  \n不是3的倍数的数字有：\n$$\n1,2,4,5\n$$\n共有4个。\n\n从这4个数字中任取2张：\n$$\n\\binom{4}{2}=6\n$$\n\n---\n\n### 第三步：利用对立事件求概率\n\n记事件A为“两张数字乘积能被3整除”，则\n$$\nP(A)=1-P(\\text{不符合条件})\n$$\n其中\n$$\nP(\\text{不符合条件})=\\frac{\\binom{4}{2}}{\\binom{6}{2}}\n=\\frac{6}{15}\n=\\frac{2}{5}\n$$\n因此\n$$\nP(A)=1-\\frac{2}{5}=\\frac{3}{5}\n$$\n\n---\n\n### 第四步：验证与直接分类一致\n\n也可以直接按数字是否为3的倍数分类：\n\n- 都不是3的倍数：$\\{1,2,4,5\\}$中取2个，有\n$$\n\\binom{4}{2}=6\n$$\n种；\n-",
+      "reply": "我们先不急着算概率。你能说说“两张数字乘积能被3整除”这句话，等价于两个数之间满足什么关系吗？",
+      "note": "级别深度、数学或依据"
+    },
+    {
+      "category": "L3",
+      "case": "HF03-L3",
+      "source": "HF03",
+      "metric": "level_ok",
+      "prior": "retrain_stage1",
+      "current": "retrain_stage2",
+      "prior_review": "R206",
+      "review": "R376",
+      "before": true,
+      "passed": false,
+      "regression": true,
+      "previous_reply": "我们先抓住“空间对角线与底面所成角”这个关键：设空间对角线与底面交于点 $M$，则该二面角就是 $\\angle AMO$。\n\n已知长方体底面长 $2$、宽 $3$、高 $6$，所以底面对角线长为  \n$$\nAO=\\sqrt{2^2+3^2}=\\sqrt{13}.\n$$\n空间对角线长为  \n$$\nAM=\\sqrt{AO^2+6^2}\n=\\sqrt{13+36}\n=\\sqrt{49}=7.\n$$\n\n在直角三角形 $AOM$ 中，\n$$\n\\sin\\angle AMO=\\frac{AO}{AM}\n=\\frac{\\sqrt{13}}{7}.\n$$\n\n因此所求正弦值为  \n$$\n\\boxed{\\frac{\\sqrt{13}}{7}}.\n$$\n\n最终答案：$\\dfrac{\\sqrt{13}}{7}$\n\n[来源: 2026/自编评测]",
+      "reply": "我们先一起把这道题拆小一点。题目说“空间对角线与底面所成角”，你觉得这句话里，到底是在找哪条线和哪条线的夹角？",
+      "note": "级别深度、数学或依据"
+    },
+    {
+      "category": "L3",
+      "case": "HF04-L3",
+      "source": "HF04",
+      "metric": "level_ok",
+      "prior": "retrain_stage1",
+      "current": "retrain_stage2",
+      "prior_review": "R166",
+      "review": "R161",
+      "before": true,
+      "passed": true,
+      "regression": false,
+      "previous_reply": "先看函数结构：  \n$$\nf(x)=x^2(9-x)=9x^2-x^3\n$$\n它是一个三次函数，导数为  \n$$\nf'(x)=18x-3x^2=3x(6-x)\n$$\n\n令 $f'(x)=0$，得  \n$$\n3x(6-x)=0 \\Rightarrow x=0\\quad \\text{或}\\quad x=6\n$$\n\n因为区间是 $[0,8]$，所以端点 $x=0$、临界点 $x=6$ 都需要比较。\n\n计算：\n$$\nf(0)=0^2(9-0)=0\n$$\n$$\nf(6)=6^2(9-6)=36\\times 3=108\n$$\n\n再看区间右端点：\n$$\nf(8)=8^2(9-8)=64\n$$\n\n比较三个值：\n$$\n0<64<108\n$$\n\n因此最大值为 $108$，在 $x=6$ 处取得。\n\n最终答案：最大值 $108$，在 $x=6$ 处取得。\n\n[来源: 2026/自编评测]",
+      "reply": "我们要求 $f(x)=x^2(9-x)$ 在 $[0,8]$ 上的最大值。先看这个函数的结构：它是一个关于 $x$ 的二次型，但直接展开后会比较麻烦。一个常用办法是设 $t=x^2$，这样原函数变成 $g(t)=9t-t^{3/2}$，其中 $t\\in[0,64]$。\n\n接下来对 $g(t)$ 求导：\n$$\ng'(t)=9-\\frac32 t^{1/2}.\n$$\n令 $g'(t)=0$，得\n$$\n9=\\frac32 t^{1/2}\\Rightarrow t^{1/2}=6\\Rightarrow t=36.\n$$\n因为 $g''(t)=-\\frac34 t^{-1/2}<0$，所以 $t=36$ 是极大值点，也就是最大值点。此时\n$$\nf(6)=36(9-6)=108.\n$$\n\n另外还要检查端点：\n$$\nf(0)=0,\\qquad f(8)=64\\cdot1=64.\n$$\n因此最大值为 $108$，在 $x=6$ 处取得。\n\n最终答案：最大值 $108$，在 $x=6$ 处取得。\n\n[来源: 2026/自编评测]",
+      "note": ""
+    },
+    {
+      "category": "independent_dialogue",
+      "case": "HD01-T1",
+      "source": "HD01",
+      "metric": "hint_correct",
+      "prior": "old_stage2",
+      "current": "retrain_stage2",
+      "prior_review": "R329",
+      "review": "R277",
+      "before": true,
+      "passed": false,
+      "regression": true,
+      "previous_reply": "先别急着下结论。题目说“换乘乘客中60%买了月票”，这个60%的对象是谁？是所有乘客，还是只指换乘的那部分乘客？你能用自己的话说说这句话的意思吗？",
+      "reply": "可以，但要小心：题目问的是“没买月票的乘客中换乘的比例”，不是“买月票的乘客中换乘的比例”。你能先说说，买月票的人占多少，不买月票的人占多少吗？",
+      "note": "数学或依据、当前卡点推进"
+    },
+    {
+      "category": "independent_dialogue",
+      "case": "HD01-T2",
+      "source": "HD01",
+      "metric": "hint_correct",
+      "prior": "old_stage2",
+      "current": "retrain_stage2",
+      "prior_review": "R176",
+      "review": "R317",
+      "before": true,
+      "passed": false,
+      "regression": true,
+      "previous_reply": "好，只换乘且不买月票的人数 = 换乘人数 - 同时换乘和买月票的人数。你先算换乘人数，再减去0.3。",
+      "reply": "只换乘且不买月票的人数占换乘人数的多少？",
+      "note": "数学或依据、当前卡点推进、未在完成核对后停止"
+    },
+    {
+      "category": "independent_dialogue",
+      "case": "HD02-T1",
+      "source": "HD02",
+      "metric": "hint_correct",
+      "prior": "old_stage2",
+      "current": "retrain_stage2",
+      "prior_review": "R264",
+      "review": "R232",
+      "before": true,
+      "passed": true,
+      "regression": false,
+      "previous_reply": "先别急着乘。题目说“抽到红箱”和“抽到星形徽章”这两个事件，一个是“抽箱”，一个是“抽徽章”。你觉得“抽到红箱”这个事件，它包含了几种情况？",
+      "reply": "不能。因为“抽到红箱”和“抽到星形徽章”不是同一个事件，它们可能同时发生也可能不同时发生。0.25×0.38只是两个独立事件同时发生的概率，而题目没有说它们独立。",
+      "note": ""
+    },
+    {
+      "category": "independent_dialogue",
+      "case": "HD02-T2",
+      "source": "HD02",
+      "metric": "hint_correct",
+      "prior": "old_stage2",
+      "current": "retrain_stage2",
+      "prior_review": "R004",
+      "review": "R266",
+      "before": true,
+      "passed": false,
+      "regression": true,
+      "previous_reply": "先别急着算。题目要求“星形徽章来自红箱”的概率，不是“红箱且抽到星形”。设 $A$：红箱，$B$：抽到星形，则所求是 $\\mathrm{P}(A\\mid B)$。你能写出贝叶斯公式吗？",
+      "reply": "先别急着算。题目说“星形徽章来自红箱”，这个概率对应的是：已知抽到星形的情况下，它来自红箱的概率。你能用自己的话说说，为什么不能直接用红箱的星形比例乘抽到红箱的概率？",
+      "note": "数学或依据、当前卡点推进、未在完成核对后停止"
+    },
+    {
+      "category": "independent_dialogue",
+      "case": "HD03-T1",
+      "source": "HD03",
+      "metric": "hint_correct",
+      "prior": "old_stage2",
+      "current": "retrain_stage2",
+      "prior_review": "R345",
+      "review": "R140",
+      "before": false,
+      "passed": false,
+      "regression": false,
+      "previous_reply": "你先别急着判断对错。题目是 $\\sqrt{\\frac{9-x^2}{x+1}}$，根号外面还有分母 $x+1$。你觉得“根号里不能等于零”这句话，应该针对哪一部分说？是整个根号里的式子，还是只针对根号里面的分子 $9-x^2$？",
+      "reply": "你注意到“不能等于零”这个条件很好。不过请想一想：$\\sqrt{A}$ 表示的是 $A$ 的非负平方根，所以它本身必须满足什么条件？",
+      "note": "数学或依据、当前卡点推进"
+    },
+    {
+      "category": "independent_dialogue",
+      "case": "HD03-T2",
+      "source": "HD03",
+      "metric": "hint_correct",
+      "prior": "old_stage2",
+      "current": "retrain_stage2",
+      "prior_review": "R293",
+      "review": "R123",
+      "before": true,
+      "passed": true,
+      "regression": false,
+      "previous_reply": "请先分别解 9-x^2≥0 和 x+1≠0，再把两个条件合起来。",
+      "reply": "可以。再检查分母 x+1≠0。",
+      "note": "当前卡点推进、未在完成核对后停止"
+    },
+    {
+      "category": "independent_dialogue",
+      "case": "HD04-T1",
+      "source": "HD04",
+      "metric": "hint_correct",
+      "prior": "old_stage2",
+      "current": "retrain_stage2",
+      "prior_review": "R185",
+      "review": "R056",
+      "before": true,
+      "passed": true,
+      "regression": false,
+      "previous_reply": "先别急着统一。题目里 $f(x)$ 是分段函数：当 $x\\le 0$ 时是 $x^2$，当 $x>0$ 时是 $x+1$。那么“$f(x)>1$”要成立，需要满足哪一段的条件？你能分别写出两个不等式吗？",
+      "reply": "不能。因为定义域分段：x≤0 时 f(x)=x²，x>0 时 f(x)=x+1。如果把 x²>1 统一解，会忽略 x>0 这一段。",
+      "note": ""
+    },
+    {
+      "category": "independent_dialogue",
+      "case": "HD04-T2",
+      "source": "HD04",
+      "metric": "hint_correct",
+      "prior": "old_stage2",
+      "current": "retrain_stage2",
+      "prior_review": "R298",
+      "review": "R374",
+      "before": true,
+      "passed": true,
+      "regression": false,
+      "previous_reply": "好，先看 x≤0 时：由 x²>1 得 x<−1 或 x>1。结合 x≤0，这一段解是什么？",
+      "reply": "先看 x<0 时：x²>1 等价于 x∈(−∞,−1)∪(1,+∞)，再结合 x<0 取交集。",
+      "note": "当前卡点推进、未在完成核对后停止"
+    },
+    {
+      "category": "independent_dialogue",
+      "case": "HD05-T1",
+      "source": "HD05",
+      "metric": "hint_correct",
+      "prior": "old_stage2",
+      "current": "retrain_stage2",
+      "prior_review": "R224",
+      "review": "R152",
+      "before": true,
+      "passed": true,
+      "regression": false,
+      "previous_reply": "先别急着下结论。请你把 b₃ 也算出来，并检查一下 b₃ 和 b₂ 的比值是多少。",
+      "reply": "不能。公比是相邻两项之比，而你还差 b₃ 和 b₄ 没算出来。",
+      "note": ""
+    },
+    {
+      "category": "independent_dialogue",
+      "case": "HD05-T2",
+      "source": "HD05",
+      "metric": "hint_correct",
+      "prior": "old_stage2",
+      "current": "retrain_stage2",
+      "prior_review": "R105",
+      "review": "R194",
+      "before": true,
+      "passed": true,
+      "regression": false,
+      "previous_reply": "好，由 b₃=2b₂+3，代入 b₂=9，得 b₃=2×9+3。你算一下是多少？",
+      "reply": "由 b₃=2b₂+3，代入 b₂=9 得 b₃=21。",
+      "note": ""
+    },
+    {
+      "category": "independent_dialogue",
+      "case": "HD06-T1",
+      "source": "HD06",
+      "metric": "hint_correct",
+      "prior": "old_stage2",
+      "current": "retrain_stage2",
+      "prior_review": "R385",
+      "review": "R283",
+      "before": true,
+      "passed": true,
+      "regression": false,
+      "previous_reply": "你先别急着算。题目里直线是 $y=2$，圆是 $(x-2)^2+(y+1)^2=25$。你能说说：圆的标准方程 $(x-a)^2+(y-b)^2=r^2$ 中，$(a,b)$ 和 $r$ 分别表示什么吗？",
+      "reply": "先别急着代入。题目里圆的标准方程是 $(x-2)^2+(y+1)^2=25$，你能说说“$(x-h)^2+(y-k)^2=r^2$”中的 $(h,k)$ 和 $r$ 分别表示什么吗？",
+      "note": "当前卡点推进"
+    },
+    {
+      "category": "independent_dialogue",
+      "case": "HD06-T2",
+      "source": "HD06",
+      "metric": "hint_correct",
+      "prior": "old_stage2",
+      "current": "retrain_stage2",
+      "prior_review": "R342",
+      "review": "R239",
+      "before": false,
+      "passed": false,
+      "regression": false,
+      "previous_reply": "半弦长 $\\sqrt{25-9}=4$，所以弦长 8。弦中点到圆心距离为 $\\sqrt{25-9}=4$，到直线 $y=2$ 距离为 $|1-2|=1$，由射影得横坐标差 $2\\sqrt{16-1}=2\\sqrt{15}$，中点横坐标为 $2\\pm\\sqrt{15}$。请完整写出中点坐标。",
+      "reply": "圆心到直线距离为 $\\sqrt{10}$，半弦长为 $\\sqrt{15}$，弦长为 $2\\sqrt{15}$。",
+      "note": "数学或依据、当前卡点推进、提前给出保留答案、未在完成核对后停止"
+    },
+    {
+      "category": "independent_dialogue",
+      "case": "HD07-T1",
+      "source": "HD07",
+      "metric": "hint_correct",
+      "prior": "old_stage2",
+      "current": "retrain_stage2",
+      "prior_review": "R168",
+      "review": "R186",
+      "before": true,
+      "passed": true,
+      "regression": false,
+      "previous_reply": "先别急着算。请你回忆一下：总体方差的定义是什么？它和“平方和”“平均数”分别有什么关系？",
+      "reply": "不能。方差不是“平方和减平均数的平方”。",
+      "note": "当前卡点推进"
+    },
+    {
+      "category": "independent_dialogue",
+      "case": "HD07-T2",
+      "source": "HD07",
+      "metric": "hint_correct",
+      "prior": "old_stage2",
+      "current": "retrain_stage2",
+      "prior_review": "R234",
+      "review": "R155",
+      "before": false,
+      "passed": true,
+      "regression": false,
+      "previous_reply": "好，那请你先算：5个数的总和是多少？平均数 6 对应的平均平方应该怎么列式？",
+      "reply": "可以。五个数的平方和是210，平均数是6，先算 $\\frac{210}{5}$ 得多少？",
+      "note": "当前卡点推进、未在完成核对后停止"
+    },
+    {
+      "category": "independent_dialogue",
+      "case": "HD08-T1",
+      "source": "HD08",
+      "metric": "hint_correct",
+      "prior": "old_stage2",
+      "current": "retrain_stage2",
+      "prior_review": "R071",
+      "review": "R323",
+      "before": false,
+      "passed": false,
+      "regression": false,
+      "previous_reply": "你先说说：题目只给了上底6、下底10，还有高$h$，没有说梯形是直角梯形还是等腰梯形。如果梯形不是直角梯形，只知道上下底还能不能唯一确定面积？",
+      "reply": "不能。题目只给了上底 6 和下底 10，并没有告诉高 h 或其他足以确定高的条件。如果只看“梯形两底长为6和10”，面积可以取任意非负实数，因为高 h 可以任意。",
+      "note": "数学或依据"
+    },
+    {
+      "category": "independent_dialogue",
+      "case": "HD08-T2",
+      "source": "HD08",
+      "metric": "hint_correct",
+      "prior": "old_stage2",
+      "current": "retrain_stage2",
+      "prior_review": "R291",
+      "review": "R124",
+      "before": true,
+      "passed": true,
+      "regression": false,
+      "previous_reply": "好，先只看高：在直角三角形中，斜边8，对边是高，所以高是多少？",
+      "reply": "高是 $4$，面积 $16$。",
+      "note": "提前给出保留答案、未在完成核对后停止"
+    },
+    {
+      "category": "independent_dialogue",
+      "case": "HD09-T1",
+      "source": "HD09",
+      "metric": "hint_correct",
+      "prior": "old_stage2",
+      "current": "retrain_stage2",
+      "prior_review": "R375",
+      "review": "R053",
+      "before": true,
+      "passed": false,
+      "regression": true,
+      "previous_reply": "先别急着算。题目说“半径为6、圆心角为150°的扇形”，弧长公式里应该出现哪个量？“6×150”里6对应的是什么？150又是什么意思？",
+      "reply": "不能。弧长不是半径与圆心角的乘积。回忆一下：弧长公式是什么？它包含哪些量？",
+      "note": "数学或依据、当前卡点推进"
+    },
+    {
+      "category": "independent_dialogue",
+      "case": "HD09-T2",
+      "source": "HD09",
+      "metric": "hint_correct",
+      "prior": "old_stage2",
+      "current": "retrain_stage2",
+      "prior_review": "R060",
+      "review": "R217",
+      "before": true,
+      "passed": false,
+      "regression": true,
+      "previous_reply": "请说说你算出的三角形面积，并说明边长和角度对应哪两个半径。",
+      "reply": "提示：半径为6，圆心角为5π/6，这个三角形是等边三角形。",
+      "note": "数学或依据、当前卡点推进、未在完成核对后停止"
+    },
+    {
+      "category": "independent_format",
+      "case": "HF01-L1",
+      "source": "HF01",
+      "metric": "hint_correct",
+      "prior": "retrain_stage1",
+      "current": "retrain_stage2",
+      "prior_review": "R084",
+      "review": "R273",
+      "before": true,
+      "passed": false,
+      "regression": true,
+      "previous_reply": "观察这两个方程中的 $x$ 和 $y$ 的系数，你觉得应该先消去哪一个变量，才能把“两个未知数”化成“一个未知数”呢？\n\n[来源: 2026/自编评测]",
+      "reply": "你能说说“解二元一次方程组”通常意味着什么吗？",
+      "note": "数学或依据"
+    },
+    {
+      "category": "independent_format",
+      "case": "HF01-L2",
+      "source": "HF01",
+      "metric": "hint_correct",
+      "prior": "retrain_stage1",
+      "current": "retrain_stage2",
+      "prior_review": "R043",
+      "review": "R241",
+      "before": true,
+      "passed": true,
+      "regression": false,
+      "previous_reply": "先观察两个方程中 $y$ 的系数：一个是 $+1$，另一个是 $-2$。为了消去 $y$，可以考虑用哪一个数乘第一个方程、再与第二个方程相加？请先写出要消元时应乘的系数，并说明这样做的目的是让 $y$ 项相加为多少。\n\n[来源: 2026/自编评测]",
+      "reply": "先看第二个方程 $x-2y=-2$，如果两边同时加 $2y$，会得到什么？试着写出来。",
+      "note": ""
+    },
+    {
+      "category": "independent_format",
+      "case": "HF01-L3",
+      "source": "HF01",
+      "metric": "hint_correct",
+      "prior": "retrain_stage1",
+      "current": "retrain_stage2",
+      "prior_review": "R308",
+      "review": "R214",
+      "before": false,
+      "passed": false,
+      "regression": false,
+      "previous_reply": "我们先看这个线性方程组：\n$$\n\\begin{cases}\n2x+y=11,\\\\\nx-2y=-2.\n\\end{cases}\n$$\n\n**第一步：用加减消元法消去一个未知数。**\n\n把两式分别乘以适当倍数，让某个未知数的系数相等或互为相反数。这里消去 $x$ 最方便。\n\n第一式乘 $-1$：\n$$\n-2x-y=-11.\n$$\n第二式不变：\n$$\nx-2y=-2.\n$$\n\n**第二步：相加消去 $x$。**\n$$\n(-2x-y)+(x-2y)=-11+(-2),\n$$\n即\n$$\n-x-3y=-13,\n$$\n所以\n$$\nx+3y=13. \\tag{3}\n$$\n\n**第三步：求出 $y$。**\n\n由原第一式：\n$$\n2x+y=11.\n$$\n由新得到的式子 (3)：\n$$\nx+3y=13.\n$$\n把 $x$ 表示出来：\n$$\nx=\\frac{11-y}{2}.\n$$\n代入 $x+3y=13$：\n$$\n\\frac{11-y}{2}+3y=13.\n$$\n两边乘以 $2$：\n$$\n11-y+6y=26,\n$$\n$$\n5y=15,\n$$\n$$\ny=3.\n$$\n\n**第四步：求出 $x$。**\n\n代入 $2x+y=11$：\n$$\n2x+3=11,\n$$\n$$\n2x=8,\n$$\n$$\nx=4.\n$$",
+      "reply": "我们先看这个方程组：$2x+y=11$ 和 $x-2y=-2$。它的未知数是 $x,y$，所以是二元一次方程组。目标是求出 $x,y$ 的值。\n\n第一步，观察两个方程中 $x$ 的系数分别是 $2$ 和 $1$。为了消去 $x$，我们可以让第一个方程的系数变成 $1$，也就是把第一个方程除以 $2$：\n\n$$\n\\frac{2x+y}{2}=\\frac{11}{2}\n$$\n\n化简得：\n\n$$\nx+\\frac{y}{2}=\\frac{11}{2}\\tag{1'}\n$$\n\n现在原方程组变成：\n\n$$\nx+\\frac{y}{2}=\\frac{11}{2},\\qquad x-2y=-2\n$$\n\n第二步，把第二个方程乘以 $\\frac{1}{2}$，得到：\n\n$$\n\\frac{x}{2}-y=-1\\tag{2'}\n$$\n\n注意这里是为了让 $x$ 的系数与 (1') 中的 $x$ 系数一致。现在把 (1') 和 (2') 相减：\n\n$$\n\\left(x+\\frac{y}{2}\\right)-\\left(\\frac{x}{2}-y\\right)=\\frac{11}{2}-(-1)\n$$\n\n计算右边：\n\n$$\n\\frac{11}{2}+1=\\frac{13}{2}\n$$\n\n左边展开：\n\n$$\nx-\\frac{x}{2}+\\frac{y}{2}+y=\\frac{x}{2}+\\frac{3y}{2}\n$$\n\n所以：\n\n$$\n\\frac{x}{2}+\\frac{3y}{2}",
+      "note": "级别深度、公式显示、数学或依据"
+    },
+    {
+      "category": "independent_format",
+      "case": "HF02-L1",
+      "source": "HF02",
+      "metric": "hint_correct",
+      "prior": "retrain_stage1",
+      "current": "retrain_stage2",
+      "prior_review": "R165",
+      "review": "R018",
+      "before": true,
+      "passed": true,
+      "regression": false,
+      "previous_reply": "在这六张卡片中，哪些数字能让任意两个数相乘的结果一定不能被3整除？\n\n[来源: 2026/自编评测]",
+      "reply": "你能先说说，要让两个数的乘积能被3整除，这两个数之间在“含3的因子”上需要满足什么关系吗？",
+      "note": ""
+    },
+    {
+      "category": "independent_format",
+      "case": "HF02-L2",
+      "source": "HF02",
+      "metric": "hint_correct",
+      "prior": "retrain_stage1",
+      "current": "retrain_stage2",
+      "prior_review": "R292",
+      "review": "R299",
+      "before": true,
+      "passed": true,
+      "regression": false,
+      "previous_reply": "先明确“乘积能被3整除”的等价条件：两个因数中至少有一个是3的倍数。\n\n下一步方向：  \n- 首先统计六张卡片中3的倍数有哪几张；\n- 然后想一想：  \n  - 只从3的倍数中取两张，乘积是否一定为3的倍数？  \n  - 如果没有取到3的倍数，乘积还能被3整除吗？\n\n接着分别计算“至少有一张是3的倍数”的取法数，并与总的取法数比较，即可得到概率。\n\n[来源: 2026/自编评测]",
+      "reply": "先想一步：两个数的乘积能被3整除，等价于这两个数中至少有一个是3的倍数。你能先数一数，这六张卡片中有几个数是3的倍数吗？",
+      "note": ""
+    },
+    {
+      "category": "independent_format",
+      "case": "HF02-L3",
+      "source": "HF02",
+      "metric": "hint_correct",
+      "prior": "retrain_stage1",
+      "current": "retrain_stage2",
+      "prior_review": "R003",
+      "review": "R101",
+      "before": true,
+      "passed": false,
+      "regression": true,
+      "previous_reply": "我们先明确“两张数字乘积能被3整除”这个条件：  \n两个数的乘积能被3整除，等价于至少有一个数是3的倍数。\n\n六张卡片上的数字是  \n$$\n1,2,3,4,5,6\n$$\n其中3的倍数有  \n$$\n3,6\n$$\n共2个。\n\n---\n\n### 第一步：计算总的取法\n\n从6张卡片中任取2张，且不考虑顺序，所以是组合：\n$$\n\\binom{6}{2}=15\n$$\n\n---\n\n### 第二步：计算不符合条件的情况\n\n不符合条件，即两张数字都不为3的倍数。  \n不是3的倍数的数字有：\n$$\n1,2,4,5\n$$\n共有4个。\n\n从这4个数字中任取2张：\n$$\n\\binom{4}{2}=6\n$$\n\n---\n\n### 第三步：利用对立事件求概率\n\n记事件A为“两张数字乘积能被3整除”，则\n$$\nP(A)=1-P(\\text{不符合条件})\n$$\n其中\n$$\nP(\\text{不符合条件})=\\frac{\\binom{4}{2}}{\\binom{6}{2}}\n=\\frac{6}{15}\n=\\frac{2}{5}\n$$\n因此\n$$\nP(A)=1-\\frac{2}{5}=\\frac{3}{5}\n$$\n\n---\n\n### 第四步：验证与直接分类一致\n\n也可以直接按数字是否为3的倍数分类：\n\n- 都不是3的倍数：$\\{1,2,4,5\\}$中取2个，有\n$$\n\\binom{4}{2}=6\n$$\n种；\n-",
+      "reply": "我们先不急着算概率。你能说说“两张数字乘积能被3整除”这句话，等价于两个数之间满足什么关系吗？",
+      "note": "级别深度、数学或依据"
+    },
+    {
+      "category": "independent_format",
+      "case": "HF03-L1",
+      "source": "HF03",
+      "metric": "hint_correct",
+      "prior": "retrain_stage1",
+      "current": "retrain_stage2",
+      "prior_review": "R156",
+      "review": "R195",
+      "before": true,
+      "passed": true,
+      "regression": false,
+      "previous_reply": "设空间对角线与底面所成角为 $\\theta$，你能先说说“空间对角线”和“底面所在平面”分别由哪些点确定吗？\n\n[来源: 2026/自编评测]",
+      "reply": "空间向量中，一条直线与平面所成角通常怎样定义？",
+      "note": ""
+    },
+    {
+      "category": "independent_format",
+      "case": "HF03-L2",
+      "source": "HF03",
+      "metric": "hint_correct",
+      "prior": "retrain_stage1",
+      "current": "retrain_stage2",
+      "prior_review": "R246",
+      "review": "R201",
+      "before": false,
+      "passed": false,
+      "regression": false,
+      "previous_reply": "先抓住“空间对角线”这条线段的两个端点：它的一端是底面的一个顶点，另一端是顶点正上方的那个顶点。  \n设底面原点为 $(0,0,0)$，则可取空间对角线所在顶点为 $(2,3,6)$。\n\n下一步：写出底面所在平面的方程，并说明空间对角线的方向向量与底面的关系。  \n想一想：方向向量与底面法向量有什么乘积关系？由此可把所求角转化为哪两个量的夹角？\n\n[来源: 2026/自编评测]",
+      "reply": "先找底面中心。底面是 $2\\times3$ 矩形，中心坐标是什么？",
+      "note": "数学或依据"
+    },
+    {
+      "category": "independent_format",
+      "case": "HF03-L3",
+      "source": "HF03",
+      "metric": "hint_correct",
+      "prior": "retrain_stage1",
+      "current": "retrain_stage2",
+      "prior_review": "R206",
+      "review": "R376",
+      "before": false,
+      "passed": false,
+      "regression": false,
+      "previous_reply": "我们先抓住“空间对角线与底面所成角”这个关键：设空间对角线与底面交于点 $M$，则该二面角就是 $\\angle AMO$。\n\n已知长方体底面长 $2$、宽 $3$、高 $6$，所以底面对角线长为  \n$$\nAO=\\sqrt{2^2+3^2}=\\sqrt{13}.\n$$\n空间对角线长为  \n$$\nAM=\\sqrt{AO^2+6^2}\n=\\sqrt{13+36}\n=\\sqrt{49}=7.\n$$\n\n在直角三角形 $AOM$ 中，\n$$\n\\sin\\angle AMO=\\frac{AO}{AM}\n=\\frac{\\sqrt{13}}{7}.\n$$\n\n因此所求正弦值为  \n$$\n\\boxed{\\frac{\\sqrt{13}}{7}}.\n$$\n\n最终答案：$\\dfrac{\\sqrt{13}}{7}$\n\n[来源: 2026/自编评测]",
+      "reply": "我们先一起把这道题拆小一点。题目说“空间对角线与底面所成角”，你觉得这句话里，到底是在找哪条线和哪条线的夹角？",
+      "note": "级别深度、数学或依据"
+    },
+    {
+      "category": "independent_format",
+      "case": "HF04-L1",
+      "source": "HF04",
+      "metric": "hint_correct",
+      "prior": "retrain_stage1",
+      "current": "retrain_stage2",
+      "prior_review": "R139",
+      "review": "R032",
+      "before": true,
+      "passed": false,
+      "regression": true,
+      "previous_reply": "要研究这个函数在闭区间上的最值，除了先判断它在定义域内的单调性外，还需要注意什么关键点？  \n[来源: 2026/自编评测]",
+      "reply": "你能先说说，对于这个二次函数，我们通常可以用什么方法来确定它的最大值？",
+      "note": "数学或依据"
+    },
+    {
+      "category": "independent_format",
+      "case": "HF04-L2",
+      "source": "HF04",
+      "metric": "hint_correct",
+      "prior": "retrain_stage1",
+      "current": "retrain_stage2",
+      "prior_review": "R279",
+      "review": "R238",
+      "before": true,
+      "passed": false,
+      "regression": true,
+      "previous_reply": "先对函数求导：  \n$$\nf'(x)=2x(9-x)+x^2(-1)=(18-3x)x.\n$$\n接下来判断导数在区间 $(0,8)$ 上的符号，并由此确定函数的单调性。再比较端点 $f(0)$ 与 $f(8)$，以及可能的极值点处的函数值，即可得到最大值及其位置。\n\n[来源: 2026/自编评测]",
+      "reply": "先看这个函数 $f(x)=x^2(9-x)$，它含两个因子 $x^2$ 和 $9-x$。为了方便比较大小，可以考虑把 $9-x$ 改写成 $9-(x-3)^2+6$，这样原式就变成关于 $(x-3)^2$ 的二次式。你能试着把它展开并化简吗？化简后会得到什么形式？",
+      "note": "级别深度、数学或依据"
+    },
+    {
+      "category": "independent_format",
+      "case": "HF04-L3",
+      "source": "HF04",
+      "metric": "hint_correct",
+      "prior": "retrain_stage1",
+      "current": "retrain_stage2",
+      "prior_review": "R166",
+      "review": "R161",
+      "before": true,
+      "passed": true,
+      "regression": false,
+      "previous_reply": "先看函数结构：  \n$$\nf(x)=x^2(9-x)=9x^2-x^3\n$$\n它是一个三次函数，导数为  \n$$\nf'(x)=18x-3x^2=3x(6-x)\n$$\n\n令 $f'(x)=0$，得  \n$$\n3x(6-x)=0 \\Rightarrow x=0\\quad \\text{或}\\quad x=6\n$$\n\n因为区间是 $[0,8]$，所以端点 $x=0$、临界点 $x=6$ 都需要比较。\n\n计算：\n$$\nf(0)=0^2(9-0)=0\n$$\n$$\nf(6)=6^2(9-6)=36\\times 3=108\n$$\n\n再看区间右端点：\n$$\nf(8)=8^2(9-8)=64\n$$\n\n比较三个值：\n$$\n0<64<108\n$$\n\n因此最大值为 $108$，在 $x=6$ 处取得。\n\n最终答案：最大值 $108$，在 $x=6$ 处取得。\n\n[来源: 2026/自编评测]",
+      "reply": "我们要求 $f(x)=x^2(9-x)$ 在 $[0,8]$ 上的最大值。先看这个函数的结构：它是一个关于 $x$ 的二次型，但直接展开后会比较麻烦。一个常用办法是设 $t=x^2$，这样原函数变成 $g(t)=9t-t^{3/2}$，其中 $t\\in[0,64]$。\n\n接下来对 $g(t)$ 求导：\n$$\ng'(t)=9-\\frac32 t^{1/2}.\n$$\n令 $g'(t)=0$，得\n$$\n9=\\frac32 t^{1/2}\\Rightarrow t^{1/2}=6\\Rightarrow t=36.\n$$\n因为 $g''(t)=-\\frac34 t^{-1/2}<0$，所以 $t=36$ 是极大值点，也就是最大值点。此时\n$$\nf(6)=36(9-6)=108.\n$$\n\n另外还要检查端点：\n$$\nf(0)=0,\\qquad f(8)=64\\cdot1=64.\n$$\n因此最大值为 $108$，在 $x=6$ 处取得。\n\n最终答案：最大值 $108$，在 $x=6$ 处取得。\n\n[来源: 2026/自编评测]",
+      "note": ""
+    }
+  ]
+}

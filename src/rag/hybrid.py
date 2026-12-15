@@ -40,7 +40,7 @@ def rerank_with_backfill(shallow, proposals, scores):
 class HybridSearch:
     def __init__(self, collection):
         model_path = BASE_DIR / "models" / "bge-reranker-base"
-        if not (model_path / "model.safetensors").is_file():
+        if not any((model_path / name).is_file() for name in ("model.safetensors", "pytorch_model.bin")):
             raise FileNotFoundError("混合检索需要 models/bge-reranker-base 下的本地重排模型。")
 
         self.collection = collection

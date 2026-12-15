@@ -37,3 +37,25 @@ Thumbs.db
 
 # Generated training and evaluation outputs
 outputs/
+
+# v3 derived corpus, local student records and public training data
+data/kg/*.jsonl
+data/kg/*.sqlite*
+data/kg/*.tmp
+data/learning/
+data/eval/v3/*.jsonl
+
+# Local-only training, review and packaging files
+data/sft/
+cloud_deploy/
+cloud_training/**/datasets/*.jsonl
+.env.*
+!.env.example
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.pem
+*.key
+*.log
+.venv*/

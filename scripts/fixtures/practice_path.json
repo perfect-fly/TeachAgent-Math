@@ -1,0 +1,215 @@
+{
+  "status": "SIMULATED regression fixture, 30 archived actions",
+  "rows": [
+    {
+      "qid": "Q2022-e528fdd81774cf75",
+      "offer": 1,
+      "level": 0,
+      "correct": 1,
+      "posterior": 0.700523560209424
+    },
+    {
+      "qid": "Q2026-8a9691fe5303d6c8",
+      "offer": 1,
+      "level": 0,
+      "correct": 0,
+      "posterior": 0.32921108742004257
+    },
+    {
+      "qid": "Q2020-207527227a4976d0",
+      "offer": 1,
+      "level": 1,
+      "correct": 1,
+      "posterior": 0.35
+    },
+    {
+      "qid": "Q2019-0236ff4dcb959c12",
+      "offer": 1,
+      "level": 0,
+      "correct": 1,
+      "posterior": 0.700523560209424
+    },
+    {
+      "qid": "Q2021-668e43c38101f63e",
+      "offer": 2,
+      "level": 0,
+      "correct": 1,
+      "posterior": 0.6819447635678506
+    },
+    {
+      "qid": "Q2025-5b322d2d34e91572",
+      "offer": 1,
+      "level": 0,
+      "correct": 1,
+      "posterior": 0.8990685477776922
+    },
+    {
+      "qid": "Q2010-5b510a8eb350a26f",
+      "offer": 1,
+      "level": 0,
+      "correct": 1,
+      "posterior": 0.9733879861418574
+    },
+    {
+      "qid": "Q2023-f0d0fe90162eb40f",
+      "offer": 1,
+      "level": 0,
+      "correct": 0,
+      "posterior": 0.32921108742004257
+    },
+    {
+      "qid": "Q2017-9b7d8f4fc7b912d0",
+      "offer": 2,
+      "level": 0,
+      "correct": 0,
+      "posterior": 0.17404829149926407
+    },
+    {
+      "qid": "Q2015-c8c4bf2ccc303996",
+      "offer": 1,
+      "level": 0,
+      "correct": 1,
+      "posterior": 0.700523560209424
+    },
+    {
+      "qid": "Q2016-d37a6090b6ff6d9b",
+      "offer": 2,
+      "level": 0,
+      "correct": 1,
+      "posterior": 0.4996043274223443
+    },
+    {
+      "qid": "Q2019-97719a660dad1125",
+      "offer": 1,
+      "level": 0,
+      "correct": 1,
+      "posterior": 0.8084585913722505
+    },
+    {
+      "qid": "Q2025-d22dc1b99f9f45dd",
+      "offer": 1,
+      "level": 3,
+      "correct": null,
+      "posterior": 0.700523560209424
+    },
+    {
+      "qid": "Q2015-d7763487db8c6258",
+      "offer": 1,
+      "level": 0,
+      "correct": 1,
+      "posterior": 0.9065914489311163
+    },
+    {
+      "qid": "Q2021-6e4cd6b281d78c83",
+      "offer": 1,
+      "level": 0,
+      "correct": 1,
+      "posterior": 0.700523560209424
+    },
+    {
+      "qid": "Q2023-04f28024c0a45328",
+      "offer": 1,
+      "level": 0,
+      "correct": 1,
+      "posterior": 0.9065914489311163
+    },
+    {
+      "qid": "Q2015-db22eb39caff61e4",
+      "offer": 1,
+      "level": 0,
+      "correct": 1,
+      "posterior": 0.9755149980012099
+    },
+    {
+      "qid": "Q2016-7d5a3b1ee92279da",
+      "offer": 1,
+      "level": 0,
+      "correct": 1,
+      "posterior": 0.700523560209424
+    },
+    {
+      "qid": "Q2019-9809aa85fa8e3a63",
+      "offer": 1,
+      "level": 1,
+      "correct": 1,
+      "posterior": 0.700523560209424
+    },
+    {
+      "qid": "Q2013-972ab81fc545a867",
+      "offer": 1,
+      "level": 0,
+      "correct": 1,
+      "posterior": 0.700523560209424
+    },
+    {
+      "qid": "Q2023-bc255a80c2e9386d",
+      "offer": 1,
+      "level": 0,
+      "correct": 1,
+      "posterior": 0.9065914489311163
+    },
+    {
+      "qid": "Q2018-fd4dc71254535508",
+      "offer": 1,
+      "level": 0,
+      "correct": 1,
+      "posterior": 0.9065914489311163
+    },
+    {
+      "qid": "Q2014-651cadacbaf9b222",
+      "offer": 1,
+      "level": 0,
+      "correct": 1,
+      "posterior": 0.700523560209424
+    },
+    {
+      "qid": "Q2022-2a0df1d0511fb8bd",
+      "offer": 1,
+      "level": 0,
+      "correct": 0,
+      "posterior": 0.32921108742004257
+    },
+    {
+      "qid": "Q2023-cb07a090a95c018b",
+      "offer": 1,
+      "level": 0,
+      "correct": 1,
+      "posterior": 0.700523560209424
+    },
+    {
+      "qid": "Q2010-89dd1cedbac118d8",
+      "offer": 2,
+      "level": 0,
+      "correct": 1,
+      "posterior": 0.6819447635678506
+    },
+    {
+      "qid": "Q2019-10a03c022ea210cb",
+      "offer": 1,
+      "level": 0,
+      "correct": 1,
+      "posterior": 0.8990685477776922
+    },
+    {
+      "qid": "Q2026-eea3bb30207d33a6",
+      "offer": 1,
+      "level": 3,
+      "correct": null,
+      "posterior": 0.8990685477776922
+    },
+    {
+      "qid": "Q2021-304c6c32ccba93d9",
+      "offer": 1,
+      "level": 0,
+      "correct": 1,
+      "posterior": 0.9065914489311163
+    },
+    {
+      "qid": "Q2011-84948709b980734e",
+      "offer": 1,
+      "level": 0,
+      "correct": 1,
+      "posterior": 0.700523560209424
+    }
+  ]
+}
